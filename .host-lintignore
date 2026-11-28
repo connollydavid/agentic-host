@@ -57,3 +57,4 @@ plan/0113-host-deep-research-ab/harness/confirmation/draws/
 # Smoke draw evidence (plan/0113): the per-arm live smoke reports, ledgers,
 # snapshots and native outputs; verbatim, never reworded.
 plan/0113-host-deep-research-ab/harness/smoke/draws/
+plan/0113-host-deep-research-ab/harness/ship/ship-run/
