@@ -25538,11 +25538,12 @@ half through a tight MCP side.</li>
 with a report. Every ticket closes with a comment citing its release and run
 URLs. host#18 stays plan/0075's, last by standing order, outside this queue.</p>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="plan0113-host-deep-research-the-ab-that-selects-it"><a class="header" href="#plan0113-host-deep-research-the-ab-that-selects-it">plan/0113: host-deep-research, the A/B that selects it</a></h1>
-<p><strong>Status: cut 2026-11-26, in build (updated 2026-11-27)</strong> (operator
-direction: claim a plan and design the A/B for a deep-research integration). The wrapper is ruled
-<code>host-deep-research</code>, a house component that shims whichever arm the test
-selects. This milestone is the design and its build sequence, not a shipped
-component. The arm snapshots are pinned with their licenses recorded
+<p><strong>Status: complete 2026-11-28; NO-SHIP, the null incumbent ships; the
+operator's acceptance is owed</strong> (operator direction: claim a plan and design
+the A/B for a deep-research integration). The wrapper is ruled
+<code>host-deep-research</code>, a released house component that shims whichever arm the
+test selects. The selection returned NO-SHIP, so the null arm ships. The arm
+snapshots are pinned with their licenses recorded
 (<a href="plan/0113-host-deep-research-ab/arms/README.html">arms/README.md</a>): the four roster arms qualify, and the
 optional verification pipeline is excluded for a missing license at its pin.
 The run harness is pinned at OpenCode v2.4.2, with its draw pre-flight and
@@ -25561,7 +25562,7 @@ as harness-defective: the only contract-valid draw is the null's host-lint
 task, so its lock carries no measurement of the arms
 (<a href="plan/0113-host-deep-research-ab/harness/selection/README.html">selection/README.md</a>). The corrections are the
 new tasks in the build sequence, and the redo selection follows the smoke test
-and the redo cast review.; active goal since 2026-11-27</p>
+and the redo cast review.; complete 2026-11-28, acceptance owed</p>
 <h2 id="rulings-1"><a class="header" href="#rulings-1">Rulings</a></h2>
 <p>The operator's rulings of 2026-11-26, and the facts the design rests on.</p>
 <ul>
@@ -45503,8 +45504,8 @@ Write README.md for host-lint</li>
 <h3 id="notes-4"><a class="header" href="#notes-4">Notes</a></h3>
 <p>Cargo conversion is required for proptest. Allium spec defines formal behavior. CI builds and tests the project, then publishes releases.</p>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="the-active-goal"><a class="header" href="#the-active-goal">The active goal</a></h1>
-<p>plan/0113-host-deep-research-ab: Research reaches the record as findings, not as sources.</p>
-<p>Orient with: host-lifecycle goal show .</p>
+<p>plan/0113-host-deep-research-ab is complete; the operator's semantic acceptance is owed.</p>
+<p>Close with: host-lifecycle goal accept .</p>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="skill-hardeningmd"><a class="header" href="#skill-hardeningmd">SKILL-HARDENING.md</a></h1>
 <h2 id="skill-hardening"><a class="header" href="#skill-hardening">Skill Hardening</a></h2>
 <h3 id="goals-3"><a class="header" href="#goals-3">Goals</a></h3>
