@@ -25949,7 +25949,8 @@ operator-held key; it never creates a key. The code is tested against a
 temporary one-task seal. The verdict is not run yet.</li>
 <li>Pending: the locked arm from the selection round and the 20 live draws. The
 fresh-2 set is sealed (plaintext digest <code>5e056b70…</code>, ciphertext
-<code>3186331c…</code>); its key is outside the repository and the run takes <code>--key</code>.
+<code>3186331c…</code>); its key is outside the repository and the run takes <code>--key</code>; the durable
+custody copy is the private repo <code>connollydavid/plan0113-fresh2-key</code>.
 A missing key or an unlocked selection refuses, and the operator's <code>goal accept</code> remains the milestone.</li>
 </ul>
 <h3 id="fen-acceptance"><a class="header" href="#fen-acceptance">Fen acceptance</a></h3>
@@ -26892,8 +26893,9 @@ the verdict is evidence, not the acceptance.</p>
 <h2 id="state"><a class="header" href="#state">State</a></h2>
 <p>The fresh-2 set is sealed: five tasks (two known-answer, three house), plaintext
 set digest <code>5e056b70…</code>, ciphertext <code>3186331c…</code>. <code>confirm.py --check</code> passes
-without a key. The key is outside the repository and the run takes <code>--key</code>;
-the plaintext task text is not in the tree. The selection round must lock an
+without a key. The key is outside the repository and the run takes <code>--key</code>; its durable
+custody copy is the private repo <code>connollydavid/plan0113-fresh2-key</code>
+(<code>fresh2.key</code>). The plaintext task text is not in the tree. The selection round must lock an
 arm before the confirmation can run.</p>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="who-accompanied-lilian-ngoyi-on-the-illegal-journey-to-lausanne"><a class="header" href="#who-accompanied-lilian-ngoyi-on-the-illegal-journey-to-lausanne">Who accompanied Lilian Ngoyi on the illegal journey to Lausanne?</a></h1>
 <h2 id="answer"><a class="header" href="#answer">Answer</a></h2>
@@ -30943,7 +30945,8 @@ python3 confirm.py --check
 set digest with <code>sets-fresh2.json.held_out.plaintext_set_digest</code>.</p>
 <h2 id="what-is-still-open"><a class="header" href="#what-is-still-open">What is still open</a></h2>
 <p>The fresh-2 set is sealed; its key is outside the repository and the
-confirmation takes <code>--key</code> explicitly. The selection must lock an arm before
+confirmation takes <code>--key</code> explicitly. The durable custody copy is the private
+repo <code>connollydavid/plan0113-fresh2-key</code> (<code>fresh2.key</code>). The selection must lock an arm before
 the 20 confirmation draws can run. The draw protocol is fixed at two fresh
 draws per held-out task per arm.</p>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="software-where"><a class="header" href="#software-where">Software: where</a></h1>
