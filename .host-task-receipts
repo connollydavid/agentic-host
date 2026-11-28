@@ -1659,3 +1659,9 @@
     evidence = host-deep-research v0.2.0 at pin 734ca90, artifact d0bb24f345459f69356ab629a704f1abbb2d40124252a6a0b290bcba2e924cd3. software --check reads the stanza clean; software --verify-build reproduces the binary in the recorded muslrust toolchain. The binary embeds the runner, contract, pins and both arms; default null for the NO-SHIP; hffmnnj is MIT at d977301 with embedding off; each arm's native search is recorded; gptr-mcp is recorded out. Release receipt cites call/0062. Record: .host-software, THIRD-PARTY.md, host-deep-research README.
     tool = host-lifecycle@0.64.1
     recorded = 2026-11-28
+
+[receipt "plan/0113#fen-acceptance"]
+    disposition = skip
+    reason = call/0063
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-11-28

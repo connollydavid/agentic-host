@@ -459,6 +459,11 @@ baseline.
 - verify: Fen completes the command and the output validates against the
   contract; the untaught baseline is recorded beside it
 - depends: #confirmation
+- Skipped 2026-11-28: the qwen3.5-4b endpoint returned HTTP 500 upstream for
+  every spelling. [call/0063](../../call/0063-the-fen-acceptance-records-an-endpoint-outage.md)
+  records the outage; `harness/fen/acceptance.py` is the recovery path. The
+  ship records the component's one-command run on the reference model and the
+  smoke null draw as the untaught baseline. The skip is not a pass.
 
 ### Component scaffold {#component-scaffold}
 
@@ -468,7 +473,7 @@ materialised as the arm's licensing requires, and the release gate green. The
 component's run contract carries the OpenCode v2.4.2 archive and binary digests
 and the reference model pin; the recipe check reads them. The component and its
 one-arm boundary are authorized by
-[call/0062](../call/0062-a-deep-research-component-carries-one-arm.md).
+[call/0062](../../call/0062-a-deep-research-component-carries-one-arm.md).
 
 - inputs: software/host-deep-research/main/src/main.rs
 - verify: `software --check` reads the stanza clean, the artifact re-derives
@@ -482,7 +487,7 @@ one-arm boundary are authorized by
   `software --check`. The binary embeds the runner, the contract, the pins and
   both arms; the default is null for the NO-SHIP, hffmnnj is bundled with
   embedding off, and the third-party notice carries its MIT license. The
-  release receipt cites [call/0062](../call/0062-a-deep-research-component-carries-one-arm.md).
+  release receipt cites [call/0062](../../call/0062-a-deep-research-component-carries-one-arm.md).
 
 ### Ship {#ship}
 
