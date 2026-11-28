@@ -1,0 +1,599 @@
+tree-sitter plain text grammar txt at DuckDuckGo
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+
+
+  
+
+  
+    
+  
+
+  
+    
+
+    
+      
+
+      
+        
+          
+          
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+              All Regions
+            
+              Argentina
+            
+              Australia
+            
+              Austria
+            
+              Belgium (fr)
+            
+              Belgium (nl)
+            
+              Brazil
+            
+              Bulgaria
+            
+              Canada (en)
+            
+              Canada (fr)
+            
+              Catalonia
+            
+              Chile
+            
+              China
+            
+              Colombia
+            
+              Croatia
+            
+              Czech Republic
+            
+              Denmark
+            
+              Estonia
+            
+              Finland
+            
+              France
+            
+              Germany
+            
+              Greece
+            
+              Hong Kong
+            
+              Hungary
+            
+              Iceland
+            
+              India (en)
+            
+              Indonesia (en)
+            
+              Ireland
+            
+              Israel (en)
+            
+              Italy
+            
+              Japan
+            
+              Korea
+            
+              Latvia
+            
+              Lithuania
+            
+              Malaysia (en)
+            
+              Mexico
+            
+              Netherlands
+            
+              New Zealand
+            
+              Norway
+            
+              Pakistan (en)
+            
+              Peru
+            
+              Philippines (en)
+            
+              Poland
+            
+              Portugal
+            
+              Romania
+            
+              Russia
+            
+              Saudi Arabia
+            
+              Singapore
+            
+              Slovakia
+            
+              Slovenia
+            
+              South Africa
+            
+              Spain (ca)
+            
+              Spain (es)
+            
+              Sweden
+            
+              Switzerland (de)
+            
+              Switzerland (fr)
+            
+              Taiwan
+            
+              Thailand (en)
+            
+              Turkey
+            
+              US (English)
+            
+              US (Spanish)
+            
+              Ukraine
+            
+              United Kingdom
+            
+              Vietnam (en)
+            
+          
+        
+
+        
+          
+            
+              Any Time
+            
+              Past Day
+            
+              Past Week
+            
+              Past Month
+            
+              Past Year
+            
+          
+        
+      
+    
+
+    
+
+    
+      
+      
+        
+          
+            
+
+            
+              
+                
+                   
+                    
+                      
+                        GitHub - plainlang/tree-sitter-plain: Tree-sitter grammar for the ...
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            github.com/plainlang/tree-sitter-plain
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        The language in one minute ***plain is a prose-heavy, line-oriented spec format: mostly free natural-language text with a few special constructs.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        Tree-sitter Grammars · GitHub
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            github.com/tree-sitter-grammars/
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Hey and welcome to the Tree-Sitter-Grammars organization! This org contains a well-maintained bundle of grammar repositories for any downstream users to easily find a grammar they're interested in. If you'd like to chat about tree-sitter, you can do so on Matrix or Discord.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        Writing the Grammar - Tree-sitter
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            tree-sitter.github.io/tree-sitter/creating-parsers/3-writing-the-grammar.html
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        To produce a good Tree-sitter parser, you need to create a grammar with two important properties: An intuitive structure — Tree-sitter's output is a concrete syntax tree; each node in the tree corresponds directly to a terminal or non-terminal symbol in the grammar.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        Introduction - Tree-sitter
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            tree-sitter.github.io/tree-sitter/
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Tree-sitter is a parser generator tool and an incremental parsing library. It can build a concrete syntax tree for a source file and efficiently update the syntax tree as the source file is edited.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        Guide to writing your first Tree-sitter grammar · GitHub
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            gist.github.com/Aerijo/df27228d70c633e088b0591b8857eeef
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Guide to writing your first Tree-sitter grammar. GitHub Gist: instantly share code, notes, and snippets.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        Neovim: treesitter.txt
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            neo.vimhelp.org/treesitter.txt.html
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        To associate certain filetypes with a treesitter language (name of parser), use vim.treesitter.language.register ().
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        Guide to writing your first Tree-sitter grammar · GitHub
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            gist.github.com/fjsnogueira/76843f5e3d8a81c3d6e1c7b923d17ade
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Guide to writing your first Tree-sitter grammar. GitHub Gist: instantly share code, notes, and snippets.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        tree-sitter-plain — Rust parser // Lib.rs
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            lib.rs/crates/tree-sitter-plain
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        This is a very simple tree-sitter grammar for plaintext files. It is a permissive grammar that identifies paragraph-scale units like paragraphs and fenced code blocks
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        How to write a tree-sitter grammar in an afternoon
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            siraben.dev/2022/03/01/tree-sitter.html
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Before I elaborate what tree-sitter is, here's what you'll be able to achieve much more easily: And the best part is that you can do it in an afternoon! In this post we'll write a grammar for Imp, a simple imperative language, and you can get the source code here.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        Treesitter integration - Neovim docs
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            neovim.io/doc/user/treesitter/
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        A "treesitter tree" represents the parsed contents of a buffer, which can be used to perform further analysis. It is a userdata reference to an object held by the treesitter library.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+
+            
+              
+              
+                
+                  
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                      
+                    
+                    
+                    
+                    
+                  
+                
+              
+            
+
+            
+              Feedback

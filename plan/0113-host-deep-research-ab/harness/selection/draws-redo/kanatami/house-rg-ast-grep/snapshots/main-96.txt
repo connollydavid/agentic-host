@@ -1,0 +1,562 @@
+"ast-grep" markdown rule docs lint code fence tree-sitter at DuckDuckGo
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+
+
+  
+
+  
+    
+  
+
+  
+    
+
+    
+      
+
+      
+        
+          
+          
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+              All Regions
+            
+              Argentina
+            
+              Australia
+            
+              Austria
+            
+              Belgium (fr)
+            
+              Belgium (nl)
+            
+              Brazil
+            
+              Bulgaria
+            
+              Canada (en)
+            
+              Canada (fr)
+            
+              Catalonia
+            
+              Chile
+            
+              China
+            
+              Colombia
+            
+              Croatia
+            
+              Czech Republic
+            
+              Denmark
+            
+              Estonia
+            
+              Finland
+            
+              France
+            
+              Germany
+            
+              Greece
+            
+              Hong Kong
+            
+              Hungary
+            
+              Iceland
+            
+              India (en)
+            
+              Indonesia (en)
+            
+              Ireland
+            
+              Israel (en)
+            
+              Italy
+            
+              Japan
+            
+              Korea
+            
+              Latvia
+            
+              Lithuania
+            
+              Malaysia (en)
+            
+              Mexico
+            
+              Netherlands
+            
+              New Zealand
+            
+              Norway
+            
+              Pakistan (en)
+            
+              Peru
+            
+              Philippines (en)
+            
+              Poland
+            
+              Portugal
+            
+              Romania
+            
+              Russia
+            
+              Saudi Arabia
+            
+              Singapore
+            
+              Slovakia
+            
+              Slovenia
+            
+              South Africa
+            
+              Spain (ca)
+            
+              Spain (es)
+            
+              Sweden
+            
+              Switzerland (de)
+            
+              Switzerland (fr)
+            
+              Taiwan
+            
+              Thailand (en)
+            
+              Turkey
+            
+              US (English)
+            
+              US (Spanish)
+            
+              Ukraine
+            
+              United Kingdom
+            
+              Vietnam (en)
+            
+          
+        
+
+        
+          
+            
+              Any Time
+            
+              Past Day
+            
+              Past Week
+            
+              Past Month
+            
+              Past Year
+            
+          
+        
+      
+    
+
+    
+
+    
+      
+      
+        
+          
+            
+
+            
+              
+                
+                   
+                    
+                      
+                        Lint Rule | ast-grep
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            ast-grep.github.io/guide/project/lint-rule
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Lint rule in ast-grep is natural extension of the core rule object. There are several additional fields to enable even more powerful code analysis and transformation.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        Rule Essentials | ast-grep
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            ast-grep.github.io/guide/rule-config
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        During scanning and rewriting, ast-grep will produce multiple matches to report all AST nodes that satisfies the rule condition as matched instances. Though one rule match only have one AST node as matched, we can have more auxiliary nodes to display context or to perform rewrite.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        AST-Grep Lint Rules | workos/case | DeepWiki
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            deepwiki.com/workos/case/8.2-ast-grep-lint-rules
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Structural linting in the Case codebase is handled by ast-grep, which uses Tree-sitter patterns to enforce code invariants that standard linters (like ESLint) often struggle to capture.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        ast-grep · GitHub
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            github.com/ast-grep
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        A lightning fast code search/rewrite tool! ast-grep has 16 repositories available. Follow their code on GitHub.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        ast-grep - CodeRabbit
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            docs.coderabbit.ai/tools/ast-grep
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        How CodeRabbit runs ast-grep to find code patterns and report rule matches in pull requests, and how to write your own ast-grep rules.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        ast-grep - structural code search and rewriting - LinuxLinks
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            www.linuxlinks.com/ast-grep-performs-structural-search-lint-rewriting/
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        ast-grep is a tool for searching, analysing and rewriting source code using its syntactic structure. Instead of matching ordinary text, it examines abstract syntax trees generated by tree-sitter parsers.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        ast-grep · GitHub
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            gist.github.com/eightHundreds/70c9ec82c2b7ba7140dc2cfaa311e8d1
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Generally speaking, ast-grep takes user queries of various input formats, parses the code into an AST using TreeSitter, and performs search, rewrite, lint, and analysis, utilizing the full power of CPU cores.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        Building ast-grep-rules: Structural Code Analysis with AST Queries
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            wildermoth.com/posts/ast-grep-rules
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        A curated rule set for ast-grep that enables structural code analysis, automated linting, and large-scale refactoring using syntax-aware queries.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        ast-grep: Search, rewrite, and lint code using AST pattern matching ...
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            skills.rest/skill/ast-grep-drunkcoding
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Search, rewrite, and lint code using AST pattern matching with tree-sitter grammars. Browse installation instructions, technical dependencies, and related skills by drunkcoding.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+
+            
+              
+              
+                
+                  
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                      
+                    
+                    
+                    
+                    
+                  
+                
+              
+            
+
+            
+              Feedback

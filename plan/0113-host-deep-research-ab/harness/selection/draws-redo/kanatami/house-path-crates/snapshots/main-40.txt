@@ -1,0 +1,214 @@
+Pattern in os_str_bytes - Rust
+
+
+
+
+
+    
+        
+            
+
+                
+                
+                    
+                    Docs.rs
+                
+    
+            
+                
+                os_str_bytes-7.2.1
+            
+                
+                
+                    
+                        os_str_bytes 7.2.1
+                        
+                    
+                         Permalink
+                        
+                    
+                        
+                             Docs.rs crate page
+                        
+                    
+                            
+                            MIT OR Apache-2.0
+                        
+                            
+                                 22 November 2026
+                            
+                        
+
+                
+                    
+                        
+                            Links
+
+                            
+                                    
+                                         Repository
+                                    
+                                
+                                
+                                     crates.io
+                                
+                            
+
+                            
+                            
+                                
+                                     Source
+                                
+                            
+                        
+                    
+                        
+                            Owners
+                                    
+                                         dylni
+                                    
+                                
+                    
+                
+
+                
+                    
+                        
+                            Dependencies
+
+                            
+                            
+                                
+                                    
+                                        
+                memchr ^2.3.5
+                
+                    normal
+                    
+                        optional
+                    
+                
+            
+        
+                fastrand ^2.0
+                
+                    dev
+                    
+                
+            
+        
+                lazy_static ^1.0.3
+                
+                    dev
+                    
+                
+            
+        
+                tempfile ^3.8
+                
+                    dev
+                    
+                
+            
+        
+                                    
+                                
+                            
+                        
+                    
+
+                    
+                        
+                            Versions
+
+                            
+                                
+                                    
+                                
+                            
+                        
+                    
+                
+                    
+                    
+                    
+                        
+                            
+                                
+                                    
+                                        100%
+                                        of the crate is documented
+                                    
+                                
+                            
+                        
+                    
+        
+                
+                    
+                    Platform
+                
+
+                
+                
+            x86_64-unknown-linux-gnu
+        
+            
+                
+                    
+                    Feature flags
+                
+            
+        
+    
+    
+
+                
+                
+
+                
+                    
+                        docs.rs
+                         About docs.rs Badges Builds Metadata Shorthand URLs Download Rustdoc JSON Build queue Privacy policy
+                        
+                    
+                
+                
+                        Rust
+                        
+                            Rust website
+                            The Book
+
+                            Standard Library API Reference
+
+                            Rust by Example
+
+                            The Cargo Guide
+
+                            Clippy Documentation
+                        
+                    
+                
+                
+                
+                    
+                        
+                    
+
+                    
+                    
+                    
+                
+            
+        
+    
+
+
+
+
+
+
+Skip to main contentPatternos_str_bytes7.2.1PatternDyn CompatibilityImplementations on Foreign Types&'a String&strcharImplementorsIn crate os_str_bytesos_str_bytesTrait Pattern Copy item pathSource pub trait Pattern: Sealed { }Available on crate feature raw_os_str only.Expand descriptionAllows a type to be used for searching by RawOsStr and RawOsString.
+This trait is very similar to str::pattern::Pattern, but its methods
+are private and it is implemented for different types.
+Dyn Compatibility§This trait is dyn compatible.In older versions of Rust, dyn compatibility was called "object safety".Implementations on Foreign Types§Source§impl Pattern for &strSource§impl Pattern for charSource§impl<'a> Pattern for &'a StringImplementors§

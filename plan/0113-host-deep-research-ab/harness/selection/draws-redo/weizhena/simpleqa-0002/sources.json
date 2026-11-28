@@ -1,0 +1,24 @@
+{
+  "sources": [
+    {
+      "url": "https://www.radcliffe.harvard.edu/about-the-institute/history",
+      "quote": "- https://www.radcliffe.harvard.edu/about-the-institute/history\n- https://en.wikipedia.org/wiki/Radcliffe_College\n- https://guides.library.harvard.edu/c.php?g=1108872&p=8085578\n- https://www.thecrimson.com/article/1999-10-1/harvard-radcliffe-merger-official-today-radcliffe-college/",
+      "locator": "report paragraph 13"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Radcliffe_College",
+      "quote": "- https://www.radcliffe.harvard.edu/about-the-institute/history\n- https://en.wikipedia.org/wiki/Radcliffe_College\n- https://guides.library.harvard.edu/c.php?g=1108872&p=8085578\n- https://www.thecrimson.com/article/1999-10-1/harvard-radcliffe-merger-official-today-radcliffe-college/",
+      "locator": "report paragraph 13"
+    },
+    {
+      "url": "https://guides.library.harvard.edu/c.php?g=1108872&p=8085578",
+      "quote": "- https://www.radcliffe.harvard.edu/about-the-institute/history\n- https://en.wikipedia.org/wiki/Radcliffe_College\n- https://guides.library.harvard.edu/c.php?g=1108872&p=8085578\n- https://www.thecrimson.com/article/1999-10-1/harvard-radcliffe-merger-official-today-radcliffe-college/",
+      "locator": "report paragraph 13"
+    },
+    {
+      "url": "https://www.thecrimson.com/article/1999-10-1/harvard-radcliffe-merger-official-today-radcliffe-college/",
+      "quote": "- https://www.radcliffe.harvard.edu/about-the-institute/history\n- https://en.wikipedia.org/wiki/Radcliffe_College\n- https://guides.library.harvard.edu/c.php?g=1108872&p=8085578\n- https://www.thecrimson.com/article/1999-10-1/harvard-radcliffe-merger-official-today-radcliffe-college/",
+      "locator": "report paragraph 13"
+    }
+  ]
+}

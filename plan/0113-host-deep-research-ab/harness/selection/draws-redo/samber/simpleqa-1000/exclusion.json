@@ -1,0 +1,7 @@
+{
+  "arm": "samber",
+  "task": "selection/simpleqa-1000",
+  "status": "excluded",
+  "reason": "The report cites 15 source URL(s), but the run fetched 10 of them; the ledger cannot carry a quote for a page the run never fetched.",
+  "evidence": "report.md cites 15 URL(s); the fetch log carries 141 URL(s). Missing snapshots: https://www.prnewswire.com/news-releases/canon-announces-new-wide-angle-portable-zoom-lens-designed-for-4k-broadcast-cameras-300912499.html, https://www.usa.canon.com/newsroom/2019/20190402-lens, https://nab.vporoom.com/2019-04-02-Canon-Introduces-Two-New-UHDgc-2-3-inch-Portable-Zoom-Lenses-Designed-For-4K-UHD-Broadcast-Cameras, https://www.gurufocus.com/news/841394/canon-introduces-two-new-uhdgc-23inch-portable-zoom-lenses-designed-for-4k-uhd-broadcast-cameras, https://uk.advfn.com/stock-market/NYSE/CAJ/share-news/Canon-Introduces-Two-New-UHDgc-2-3-inch-Portable-Z/79609071."
+}

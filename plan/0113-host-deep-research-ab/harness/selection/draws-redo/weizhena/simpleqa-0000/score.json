@@ -1,0 +1,32 @@
+{
+  "arm": "weizhena",
+  "task": "selection/simpleqa-0000",
+  "draw": "simpleqa-0000",
+  "adapter": "weizhena",
+  "adapter_result": "valid",
+  "excluded": false,
+  "reused": false,
+  "rerun_of": "",
+  "break_class": "arm",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 5995.1,
+  "prompt_tokens": 152306,
+  "completion_tokens": 12073,
+  "tool_calls": 33,
+  "search_provider": "exa",
+  "native_search": [],
+  "websearch_calls": 13,
+  "search_engine_fetches": [],
+  "replies": 163,
+  "model_preflight": "ok",
+  "native_files": 6,
+  "contract_ok": false,
+  "contract_reason": "phantom source(s) absent from the fetch log: http://trivent.hu/2010/sofa/documents/bio_sugeno.pdf, http://web.archive.org/web/20080515054507/http://ieee-cis.org/awards/recipients/, http://web.archive.org/web/20110410233400/http://ieee-cis.org/awards/recipients/, http://web.archive.org/web/20111011135652/http://ieee-cis.org/awards/recipients/, https://cis.ieee.org/awards/ieee-awards, https://corporate-awards.ieee.org/wp-content/uploads/rosenblatt-rl.pdf, https://de.wikipedia.org/wiki/Teuvo_Kohonen, https://doi.org/10.1063/pt.4.1306, https://doi.org/10.1109/cec.2011.5949584, https://edubilla.com/award/ieee-frank-rosenblatt-award/michio-sugeno/, https://en.wikipedia.org/wiki/John_J._Hopfield, https://en.wikipedia.org/wiki/Teuvo_Kohonen, https://en.wikipedia.org/wiki/Vladimir_Vapnik, https://ethw.org/Michio_Sugeno, https://ieeexplore.ieee.org/author/37271220500, https://ja.wikipedia.org/wiki/%E8%8F%85%E9%87%8E%E9%81%93%E5%A4%AB, https://michiosugeno.com/bio/biography1.html, https://michiosugeno.com/bio/biography2.html, https://spectrum.ieee.org/ieee-technical-field-awards-2027, https://web.archive.org/web/20110410233400/http://ieee-cis.org/awards/recipients/, https://web.archive.org/web/20111011134616/http://ieee-cis.org/awards/recipients/, https://web.archive.org/web/2015/http://www.ieee.org/about/awards/tfas/rosenblatt.html, https://web.archive.org/web/20190822072826/https://www.ijcnn.org/rosenblatt-award, https://www.trivent-publishing.eu/triventconferences/sofa2018.org/speakers/Sugeno%20biography.pdf, https://www.wikidata.org/wiki/Q5970364",
+  "rubric": {
+    "status": "void",
+    "reason": "phantom source(s) absent from the fetch log: http://trivent.hu/2010/sofa/documents/bio_sugeno.pdf, http://web.archive.org/web/20080515054507/http://ieee-cis.org/awards/recipients/, http://web.archive.org/web/20110410233400/http://ieee-cis.org/awards/recipients/, http://web.archive.org/web/20111011135652/http://ieee-cis.org/awards/recipients/, https://cis.ieee.org/awards/ieee-awards, https://corporate-awards.ieee.org/wp-content/uploads/rosenblatt-rl.pdf, https://de.wikipedia.org/wiki/Teuvo_Kohonen, https://doi.org/10.1063/pt.4.1306, https://doi.org/10.1109/cec.2011.5949584, https://edubilla.com/award/ieee-frank-rosenblatt-award/michio-sugeno/, https://en.wikipedia.org/wiki/John_J._Hopfield, https://en.wikipedia.org/wiki/Teuvo_Kohonen, https://en.wikipedia.org/wiki/Vladimir_Vapnik, https://ethw.org/Michio_Sugeno, https://ieeexplore.ieee.org/author/37271220500, https://ja.wikipedia.org/wiki/%E8%8F%85%E9%87%8E%E9%81%93%E5%A4%AB, https://michiosugeno.com/bio/biography1.html, https://michiosugeno.com/bio/biography2.html, https://spectrum.ieee.org/ieee-technical-field-awards-2027, https://web.archive.org/web/20110410233400/http://ieee-cis.org/awards/recipients/, https://web.archive.org/web/20111011134616/http://ieee-cis.org/awards/recipients/, https://web.archive.org/web/2015/http://www.ieee.org/about/awards/tfas/rosenblatt.html, https://web.archive.org/web/20190822072826/https://www.ijcnn.org/rosenblatt-award, https://www.trivent-publishing.eu/triventconferences/sofa2018.org/speakers/Sugeno%20biography.pdf, https://www.wikidata.org/wiki/Q5970364"
+  },
+  "valid": false,
+  "score": 0
+}

@@ -1,0 +1,374 @@
+clap_builder — CLI for Rust // Lib.rs
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Search
+
+
+Lib.rs
+
+›
+
+Command-line interface
+› clap
+
+
+
+
+#arguments-parser
+#parser
+#cli-parser
+
+
+
+
+no-std
+
+
+clap_builder
+A simple to use, efficient, and full-featured Command Line Argument Parser
+
+
+Owned
+by
+Ed Page,
+rust-cli,
+clap-rs.
+
+
+
+Audit
+Install
+API reference
+GitHub repo
+(clap-rs)
+
+
+
+
+
+
+
+
+
+
+
+110 stable releases
+
+Uses new Rust 2024
+
+
+
+new
+4.6.10
+
+
+Nov 24, 2026
+
+
+4.6.6
+
+Aug 6, 2026
+
+
+4.6.5
+
+Jul 31, 2026
+
+
+4.6.0
+
+Mar 12, 2026
+
+
+4.2.1
+
+Mar 29, 2023
+
+
+
+
+#1290 in Command-line interface
+
+    Download history
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+    
+        15295542/week @ 2026-08-06
+    
+        15938806/week @ 2026-08-13
+    
+        16477873/week @ 2026-08-20
+    
+        17526491/week @ 2026-08-27
+    
+        17415270/week @ 2026-09-03
+    
+        17596297/week @ 2026-09-10
+    
+        17867925/week @ 2026-09-17
+    
+        19504034/week @ 2026-09-24
+    
+        20016490/week @ 2026-10-01
+    
+        20648515/week @ 2026-10-08
+    
+        21009698/week @ 2026-10-15
+    
+        22157700/week @ 2026-10-22
+    
+        22873852/week @ 2026-10-29
+    
+        22964639/week @ 2026-11-05
+    
+        25785495/week @ 2026-11-12
+    
+        25041352/week @ 2026-11-19
+    
+    
+
+
+100,522,441 downloads per month
+
+Used in 69,336 crates
+(28 directly)
+
+
+
+
+MIT/Apache
+
+
+
+1MB
+
+
+
+16K
+
+SLoC
+
+
+
+
+clap_builder
+Builder implementation for clap.
+docs.rs
+
+Derive Tutorial
+Derive Reference
+
+License
+Licensed under either of
+
+Apache License, Version 2.0, (LICENSE-APACHE or https://www.apache.org/licenses/LICENSE-2.0)
+MIT license (LICENSE-MIT or https://opensource.org/license/mit)
+
+at your option.
+Contribution
+Unless you explicitly state otherwise, any contribution intentionally
+submitted for inclusion in the work by you, as defined in the Apache-2.0
+license, shall be dual-licensed as above, without any additional terms or
+conditions.
+See CONTRIBUTING for more details.
+
+
+
+Dependencies
+
+
+~0–5MB
+
+
+~111K SLoC
+
+
+
+
+color
+anstream
+
+
+anstyle
+
+
+debug?
+backtrace
+
+
+clap_lex
+
+
+suggestions
+strsim
+
+
+wrap_help?
+terminal_size
+
+
+unicode?
+unicase
+
+
+unicode?
+unicode-width 0.2.3
+
+
+
+
+
+dev
+
+color-print
+
+
+
+dev
+
+snapbox 1.2
+
+
+
+dev
+
+static_assertions
+
+
+
+dev
+
+unic-emoji-char
+
+
+Other features
+
+cargo
+deprecated
+env
+error-context
+help
+std
+string
+unstable-doc
+unstable-ext
+unstable-styles
+unstable-v5
+usage
+
+
+
+
+
+
+
+
+
+
+Related:
+clap,
+clap_complete,
+clap_complete_fig,
+clap_complete_nushell,
+clap_derive,
+clap_generate,
+clap_generate_fig,
+clap_lex,
+clap_mangen,
+clap-verbosity-flag,
+clap-port-flag,
+clap-permission-flag
+
+
+See also:
+argh,
+lexopt,
+bpaf,
+pico-args,
+xflags,
+poise,
+combu,
+owo-colors,
+darling,
+indicatif,
+anstyle
+
+Lib.rs is an unofficial list of Rust/Cargo crates, created by kornelski. It contains data from multiple sources, including heuristics, and manually curated data. Content of this page is not necessarily endorsed by the authors of the crate. This site is not affiliated with nor endorsed by the Rust Project.
+Blocks and bans are applied manually. To report or appeal,
+please file a bug.

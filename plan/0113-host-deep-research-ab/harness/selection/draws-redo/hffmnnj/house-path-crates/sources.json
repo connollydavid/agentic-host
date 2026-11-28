@@ -1,0 +1,400 @@
+{
+  "sources": [
+    {
+      "id": "rn_mx0u15bn65xg",
+      "url": "https://crates.io/api/v1/crates/bstr",
+      "quote": "\"license\":\"MIT OR Apache-2.0\"",
+      "locator": "bstr license field is exactly MIT OR Apache-2.0, dual-licensed at user option"
+    },
+    {
+      "id": "rn_mx0u15bn65xg",
+      "url": "https://raw.githubusercontent.com/BurntSushi/bstr/master/Cargo.toml",
+      "quote": "license = \"MIT OR Apache-2.0\"",
+      "locator": "bstr license field is exactly MIT OR Apache-2.0, dual-licensed at user option"
+    },
+    {
+      "id": "rn_mx0u15bn65xg",
+      "url": "https://raw.githubusercontent.com/BurntSushi/bstr/master/LICENSE-MIT",
+      "quote": "The MIT License (MIT)\n\nCopyright (c) 2018-2019 Andrew Gallant",
+      "locator": "bstr license field is exactly MIT OR Apache-2.0, dual-licensed at user option"
+    },
+    {
+      "id": "rn_mx0u15bn65xg",
+      "url": "https://raw.githubusercontent.com/BurntSushi/bstr/master/LICENSE-APACHE",
+      "quote": "Apache License\n                        Version 2.0, January 2004",
+      "locator": "bstr license field is exactly MIT OR Apache-2.0, dual-licensed at user option"
+    },
+    {
+      "id": "rn_mx0u15bn65xg",
+      "url": "https://raw.githubusercontent.com/BurntSushi/bstr/master/README.md",
+      "quote": "This project is licensed under either of\n\n * Apache License, Version 2.0, ([LICENSE-APACHE](LICENSE-APACHE) or\n   https://www.apache.org/licenses/LICENSE-2.0)\n * MIT license ([LICENSE-MIT](LICENSE-MIT) or\n   https://opensource.org/licenses/MIT)\n\nat your option.",
+      "locator": "bstr license field is exactly MIT OR Apache-2.0, dual-licensed at user option"
+    },
+    {
+      "id": "rn_mx0u9mr2xjfb",
+      "url": "https://crates.io/api/v1/crates/os_str_bytes",
+      "quote": "\"license\":\"MIT OR Apache-2.0\"",
+      "locator": "os_str_bytes is dual-licensed MIT OR Apache-2.0 (crates.io field + LICENSE-MIT, LICENSE-APACHE, COPYRIGHT)"
+    },
+    {
+      "id": "rn_mx0u9mr2xjfb",
+      "url": "https://raw.githubusercontent.com/dylni/os_str_bytes/master/COPYRIGHT",
+      "quote": "Licensed under the Apache License, Version 2.0 <LICENSE-APACHE> or the MIT license <LICENSE-MIT>, at your option.",
+      "locator": "os_str_bytes is dual-licensed MIT OR Apache-2.0 (crates.io field + LICENSE-MIT, LICENSE-APACHE, COPYRIGHT)"
+    },
+    {
+      "id": "rn_mx0u9mr2xjfb",
+      "url": "https://raw.githubusercontent.com/dylni/os_str_bytes/master/LICENSE-MIT",
+      "quote": "MIT License\n\nCopyright (c) 2019 dylni (https://github.com/dylni)",
+      "locator": "os_str_bytes is dual-licensed MIT OR Apache-2.0 (crates.io field + LICENSE-MIT, LICENSE-APACHE, COPYRIGHT)"
+    },
+    {
+      "id": "rn_mx0u9mr2xjfb",
+      "url": "https://github.com/dylni/os_str_bytes",
+      "quote": "Apache-2.0, MIT licenses found",
+      "locator": "os_str_bytes is dual-licensed MIT OR Apache-2.0 (crates.io field + LICENSE-MIT, LICENSE-APACHE, COPYRIGHT)"
+    },
+    {
+      "id": "rn_mx0u15bpdb1d",
+      "url": "https://docs.rs/bstr/latest/bstr/",
+      "quote": "BString in bstr - Rust",
+      "locator": "bstr exposes no ByteString type: the primary owned byte string type is BString"
+    },
+    {
+      "id": "rn_mx0u15bpdb1d",
+      "url": "https://docs.rs/bstr/latest/bstr/struct.ByteString.html",
+      "quote": "The latest version of `bstr` (1.14.0) exists, but this page inside it could not be found.",
+      "locator": "bstr exposes no ByteString type: the primary owned byte string type is BString"
+    },
+    {
+      "id": "rn_mx0u15bpdb1d",
+      "url": "https://raw.githubusercontent.com/BurntSushi/bstr/master/src/lib.rs",
+      "quote": "pub use crate::bstring::BString;",
+      "locator": "bstr exposes no ByteString type: the primary owned byte string type is BString"
+    },
+    {
+      "id": "rn_mx0u15bqgv3g",
+      "url": "https://docs.rs/bstr/latest/bstr/struct.BString.html",
+      "quote": "A wrapper for Vec<u8> that provides convenient string oriented trait impls. A BString has ownership over its contents and corresponds to a growable or shrinkable buffer. Its borrowed counterpart is a BStr, called a byte string slice.",
+      "locator": "bstr::BString is the owned growable byte string, BStr the borrowed view; Bytes is an iterator, not a string type"
+    },
+    {
+      "id": "rn_mx0u15bqgv3g",
+      "url": "https://docs.rs/bstr/latest/bstr/struct.BStr.html",
+      "quote": "A wrapper for &[u8] that provides convenient string oriented trait impls. If you need ownership or a growable byte string buffer, then use BString.",
+      "locator": "bstr::BString is the owned growable byte string, BStr the borrowed view; Bytes is an iterator, not a string type"
+    },
+    {
+      "id": "rn_mx0u15bqgv3g",
+      "url": "https://docs.rs/bstr/latest/bstr/struct.Bytes.html",
+      "quote": "An iterator over the bytes in a byte string.",
+      "locator": "bstr::BString is the owned growable byte string, BStr the borrowed view; Bytes is an iterator, not a string type"
+    },
+    {
+      "id": "rn_mx0u15bsyctx",
+      "url": "https://docs.rs/bstr/latest/bstr/trait.OsStrBytes.html",
+      "quote": "The latest version of `bstr` (1.14.0) exists, but this page inside it could not be found.",
+      "locator": "bstr has no OsStrBytes or PathBytes traits; the sealed traits ByteSlice and ByteVec carry path access"
+    },
+    {
+      "id": "rn_mx0u15bsyctx",
+      "url": "https://raw.githubusercontent.com/BurntSushi/bstr/master/src/lib.rs",
+      "quote": "[`ByteSlice`](trait.ByteSlice.html) extends the `[u8]` type with additional\n  string oriented methods.\n* [`ByteVec`](trait.ByteVec.html) extends the `Vec<u8>` type with additional\n  string oriented methods.",
+      "locator": "bstr has no OsStrBytes or PathBytes traits; the sealed traits ByteSlice and ByteVec carry path access"
+    },
+    {
+      "id": "rn_mx0u15bsyctx",
+      "url": "https://raw.githubusercontent.com/BurntSushi/bstr/master/src/ext_slice.rs",
+      "quote": "A trait that extends &\\[u8\\] with string oriented methods.",
+      "locator": "bstr has no OsStrBytes or PathBytes traits; the sealed traits ByteSlice and ByteVec carry path access"
+    },
+    {
+      "id": "rn_mx0u2y0edurj",
+      "url": "https://raw.githubusercontent.com/BurntSushi/bstr/master/src/ext_slice.rs",
+      "quote": "fn from_path(path: &Path) -> Option<&[u8]>",
+      "locator": "bstr path byte access comes from ByteSlice::from_path and ByteVec::from_path_buf plus into_path_buf"
+    },
+    {
+      "id": "rn_mx0u2y0edurj",
+      "url": "https://raw.githubusercontent.com/BurntSushi/bstr/master/src/ext_vec.rs",
+      "quote": "fn from_path_buf(path: PathBuf) -> Result<Vec<u8>, PathBuf>",
+      "locator": "bstr path byte access comes from ByteSlice::from_path and ByteVec::from_path_buf plus into_path_buf"
+    },
+    {
+      "id": "rn_mx0u2y0edurj",
+      "url": "https://docs.rs/bstr/latest/bstr/",
+      "quote": "On Unix, all of these conversions are rigorously zero cost, which gives one\na way to ergonomically deal with raw file paths exactly as they are using\nnormal string-related functions.",
+      "locator": "bstr path byte access comes from ByteSlice::from_path and ByteVec::from_path_buf plus into_path_buf"
+    },
+    {
+      "id": "rn_mx0u9mqyrbgl",
+      "url": "https://docs.rs/os_str_bytes",
+      "quote": "OsStrBytes: A platform agnostic variant of OsStrExt. … RawOsString: A container for owned byte strings converted by this crate.",
+      "locator": "os_str_bytes 7.x API: OsStrBytes/OsStrBytesExt/OsStringBytes traits + RawOsStr/RawOsString wrappers; no ByteString"
+    },
+    {
+      "id": "rn_mx0u9mqyrbgl",
+      "url": "https://docs.rs/os_str_bytes/6.6.1/os_str_bytes/struct.ByteString.html",
+      "quote": "StatusCode: non 2xx status code (404 GET https://docs.rs/os_str_bytes/6.6.1/os_str_bytes/struct.ByteString.html)",
+      "locator": "os_str_bytes 7.x API: OsStrBytes/OsStrBytesExt/OsStringBytes traits + RawOsStr/RawOsString wrappers; no ByteString"
+    },
+    {
+      "id": "rn_mx0u9mr00o2n",
+      "url": "https://docs.rs/os_str_bytes/latest/os_str_bytes/trait.OsStrBytes.html",
+      "quote": "pub trait OsStrBytes: Sealed + ToOwned { fn assert_from_raw_bytes ... fn from_io_bytes(string: &[u8]) -> Option<&Self>; ... fn to_raw_bytes(&self) -> Cow<'_, [u8]> } … impl OsStrBytes for Path",
+      "locator": "OsStrBytes trait converts std OsStr and Path to/from raw bytes, losslessly for invalid UTF-8"
+    },
+    {
+      "id": "rn_mx0u15bi3o2v",
+      "url": "https://crates.io/api/v1/crates/bstr",
+      "quote": "\"max_version\":\"1.14.0\",\"newest_version\":\"1.14.0\",\"max_stable_version\":\"1.14.0\"",
+      "locator": "bstr 1.14.0 is the current stable release, published 2026-11-18"
+    },
+    {
+      "id": "rn_mx0u9mqwsp84",
+      "url": "https://crates.io/api/v1/crates/os_str_bytes",
+      "quote": "\"default_version\":\"7.2.1\",\"num_versions\":45 ... \"num\":\"7.2.1\" ... \"created_at\":\"2026-07-16T02:47:19.792003Z\",\"yanked\":false",
+      "locator": "os_str_bytes current release is 7.2.1, published 2026-07-16"
+    },
+    {
+      "id": "rn_mx0u9mqwsp84",
+      "url": "https://docs.rs/os_str_bytes",
+      "quote": "os_str_bytes 7.2.1 … 22 November 2026 … Repository … crates.io … MIT OR Apache-2.0",
+      "locator": "os_str_bytes current release is 7.2.1, published 2026-07-16"
+    },
+    {
+      "id": "rn_mx0u9mr4rc5q",
+      "url": "https://api.github.com/repos/dylni/os_str_bytes/commits?per_page=3",
+      "quote": "\"date\":\"2026-09-26T15:55:06Z\" ... \"message\":\"Fix warning\"",
+      "locator": "os_str_bytes is actively maintained: releases through 2026-07-16 and last commit 2026-09-26"
+    },
+    {
+      "id": "rn_mx0u9mr4rc5q",
+      "url": "https://github.com/dylni/os_str_bytes",
+      "quote": "265 Commits … master … 75 stars … 11 forks",
+      "locator": "os_str_bytes is actively maintained: releases through 2026-07-16 and last commit 2026-09-26"
+    },
+    {
+      "id": "rn_mx0u9mr4rc5q",
+      "url": "https://crates.io/api/v1/crates/os_str_bytes",
+      "quote": "\"num\":\"7.2.0\" … \"created_at\":\"2026-05-02T17:21:52.824078Z\" … \"num\":\"7.1.1\" … \"created_at\":\"2025-06-21T23:28:18.080376Z\"",
+      "locator": "os_str_bytes is actively maintained: releases through 2026-07-16 and last commit 2026-09-26"
+    },
+    {
+      "id": "rn_mx0u9mr9pd4g",
+      "url": "https://crates.io/api/v1/crates/os_str_bytes",
+      "quote": "\"repository\":\"https://github.com/dylni/os_str_bytes\"",
+      "locator": "The os_str_bytes canonical repository is github.com/dylni/os_str_bytes; dnstwntd/os-str-bytes is 404"
+    },
+    {
+      "id": "rn_mx0u9mr9pd4g",
+      "url": "https://github.com/dnstwntd/os-str-bytes",
+      "quote": "StatusCode: non 2xx status code (404 GET https://github.com/dnstwntd/os-str-bytes)",
+      "locator": "The os_str_bytes canonical repository is github.com/dylni/os_str_bytes; dnstwntd/os-str-bytes is 404"
+    },
+    {
+      "id": "rn_mx0u2y0oditp",
+      "url": "https://raw.githubusercontent.com/BurntSushi/ripgrep/master/Cargo.toml",
+      "quote": "bstr = \"1.7.0\"",
+      "locator": "ripgrep and globset both depend on bstr 1.x, pinning bstr = 1.7.0 and 1.6.2 with std-only features"
+    },
+    {
+      "id": "rn_mx0u2y0oditp",
+      "url": "https://raw.githubusercontent.com/BurntSushi/ripgrep/master/crates/globset/Cargo.toml",
+      "quote": "bstr = { version = \"1.6.2\", default-features = false, features = [\"std\"] }",
+      "locator": "ripgrep and globset both depend on bstr 1.x, pinning bstr = 1.7.0 and 1.6.2 with std-only features"
+    },
+    {
+      "id": "rn_mx0u2y0oditp",
+      "url": "https://raw.githubusercontent.com/BurntSushi/ripgrep/master/crates/printer/Cargo.toml",
+      "quote": "bstr = \"1.6.2\"",
+      "locator": "ripgrep and globset both depend on bstr 1.x, pinning bstr = 1.7.0 and 1.6.2 with std-only features"
+    },
+    {
+      "id": "rn_mx0tr1w3hjuy",
+      "url": "https://crates.io/api/v1/crates/ripgrep/15.1.0/dependencies",
+      "quote": "bstr req=^1.7.0",
+      "locator": "ripgrep's crate stack is the strongest bstr workload-fit evidence: ripgrep depends on bstr directly"
+    },
+    {
+      "id": "rn_mx0tr1w3hjuy",
+      "url": "https://docs.rs/globset/latest/globset/",
+      "quote": "bstr ^1.6.2",
+      "locator": "ripgrep's crate stack is the strongest bstr workload-fit evidence: ripgrep depends on bstr directly"
+    },
+    {
+      "id": "rn_mx0u9mr66kvw",
+      "url": "https://crates.io/api/v1/crates/os_str_bytes",
+      "quote": "\"downloads\":213332741,\"recent_downloads\":20337710 ... \"num\":\"6.6.1\" ... \"downloads\":87637357",
+      "locator": "os_str_bytes adoption: 213M+ all-time downloads; v6.6.1 alone ~87.6M, driven by the clap 3.x-era ecosystem"
+    },
+    {
+      "id": "rn_mx0u9mr66kvw",
+      "url": "https://crates.io/api/v1/crates/os_str_bytes/reverse_dependencies",
+      "quote": "{\"crate_id\":\"os_str_bytes\",\"req\":\">=5, <7\",\"optional\":true ... \"downloads\":77019861} ... {\"crate\":\"argfile\",\"num\":\"1.0.0\" ... \"req\":\"^7.0\"",
+      "locator": "os_str_bytes adoption: 213M+ all-time downloads; v6.6.1 alone ~87.6M, driven by the clap 3.x-era ecosystem"
+    },
+    {
+      "id": "rn_mx0tr1w2ur5q",
+      "url": "https://doc.rust-lang.org/std/os/unix/ffi/trait.OsStrExt.html",
+      "quote": "Available on Unix only.",
+      "locator": "Rust std can hold non-UTF-8 paths, but direct byte access is Unix-only (OsStrExt::as_bytes)"
+    },
+    {
+      "id": "rn_mx0tr1w2ur5q",
+      "url": "https://doc.rust-lang.org/std/path/struct.Path.html",
+      "quote": "non-UTF-8 strings are perfectly valid for some OS",
+      "locator": "Rust std can hold non-UTF-8 paths, but direct byte access is Unix-only (OsStrExt::as_bytes)"
+    },
+    {
+      "id": "rn_mx0tr1w2apxi",
+      "url": "https://doc.rust-lang.org/std/ffi/index.html",
+      "quote": "This provides an iterator that can be collected into a vector of u16",
+      "locator": "Windows OS strings are u16/UTF-16 based and can hold invalid sequences, capping byte-level path handling"
+    },
+    {
+      "id": "rn_mx0tr1w2apxi",
+      "url": "https://doc.rust-lang.org/std/ffi/struct.OsStr.html",
+      "quote": "The value 0xD800 is a lone surrogate half, invalid in a UTF-16 sequence.",
+      "locator": "Windows OS strings are u16/UTF-16 based and can hold invalid sequences, capping byte-level path handling"
+    },
+    {
+      "id": "rn_mx0tr1w2apxi",
+      "url": "https://docs.rs/bstr/latest/bstr/trait.ByteSlice.html",
+      "quote": "when the underlying bytes are inaccessible on Windows, file paths are allowed to be a sequence of arbitrary 16-bit integers. Not all such sequences can be transcoded to valid UTF-8.",
+      "locator": "Windows OS strings are u16/UTF-16 based and can hold invalid sequences, capping byte-level path handling"
+    },
+    {
+      "id": "rn_mx0tr1w25x1s",
+      "url": "https://doc.rust-lang.org/std/ffi/struct.OsStr.html",
+      "quote": "The byte encoding is an unspecified, platform-specific, self-synchronizing superset of UTF-8.",
+      "locator": "std's cross-platform byte hook (OsStr::as_encoded_bytes, 1.74+) is opaque, not plain OS bytes"
+    },
+    {
+      "id": "rn_mx0tr1w25x1s",
+      "url": "https://docs.rs/os_str_bytes/latest/os_str_bytes/",
+      "quote": "Since this encoding can change between versions and platforms, it should not be used for storage.",
+      "locator": "std's cross-platform byte hook (OsStr::as_encoded_bytes, 1.74+) is opaque, not plain OS bytes"
+    },
+    {
+      "id": "rn_mx0tr1w2u430",
+      "url": "https://doc.rust-lang.org/std/ffi/struct.OsStr.html",
+      "quote": "Any non-UTF-8 sequences are replaced with U+FFFD REPLACEMENT CHARACTER.",
+      "locator": "Lossy OsStr conversions (to_string_lossy, display) are information-losing and unusable for path classification round-trips"
+    },
+    {
+      "id": "rn_mx0tr1w2u430",
+      "url": "https://docs.rs/bstr/latest/bstr/trait.ByteSlice.html",
+      "quote": "Note that this can prevent the correct roundtripping of file paths when the representation of Path is opaque.",
+      "locator": "Lossy OsStr conversions (to_string_lossy, display) are information-losing and unusable for path classification round-trips"
+    },
+    {
+      "id": "rn_mx0tr1w2h923",
+      "url": "https://doc.rust-lang.org/std/path/struct.Path.html",
+      "quote": "Only considers whole path components to match.",
+      "locator": "Std alone covers component checks, extension extraction, and ASCII case-insensitive equality on non-UTF-8 paths"
+    },
+    {
+      "id": "rn_mx0tr1w2h923",
+      "url": "https://doc.rust-lang.org/std/ffi/struct.OsStr.html",
+      "quote": "Checks that two strings are an ASCII case-insensitive match.",
+      "locator": "Std alone covers component checks, extension extraction, and ASCII case-insensitive equality on non-UTF-8 paths"
+    },
+    {
+      "id": "rn_mx0u2y0latpn",
+      "url": "https://raw.githubusercontent.com/BurntSushi/bstr/master/src/ext_slice.rs",
+      "quote": "fn find_byteset<B: AsRef<[u8]>>(&self, byteset: B) -> Option<usize>",
+      "locator": "bstr covers byte-path operations: find/replace, char and Unicode iterators, case conversion, trim/split, io line reading"
+    },
+    {
+      "id": "rn_mx0u2y0latpn",
+      "url": "https://raw.githubusercontent.com/BurntSushi/bstr/master/src/ext_vec.rs",
+      "quote": "fn drain_bytes<R>(&mut self, range: R) -> DrainBytes<'_>",
+      "locator": "bstr covers byte-path operations: find/replace, char and Unicode iterators, case conversion, trim/split, io line reading"
+    },
+    {
+      "id": "rn_mx0u2y0latpn",
+      "url": "https://raw.githubusercontent.com/BurntSushi/bstr/master/README.md",
+      "quote": "Here are some examples that are _probably_ out of scope for this crate:\n\n* Regular expressions.\n* Unicode collation.",
+      "locator": "bstr covers byte-path operations: find/replace, char and Unicode iterators, case conversion, trim/split, io line reading"
+    },
+    {
+      "id": "rn_mx0tr1w2ofrp",
+      "url": "https://docs.rs/globset/latest/globset/",
+      "quote": "The globset crate provides cross platform single glob and glob set matching.",
+      "locator": "bstr's ecosystem ships a ready path classifier: globset (same author) matches globs over paths and depends on bstr"
+    },
+    {
+      "id": "rn_mx0tr1w2op7q",
+      "url": "https://docs.rs/bstr/latest/bstr/trait.ByteSlice.html",
+      "quote": "This routine is guaranteed to have worst case linear time complexity with respect to both the needle and the haystack.",
+      "locator": "bstr ByteSlice supplies the full primitive set for byte-level path classification, including OsStr/Path bridges"
+    },
+    {
+      "id": "rn_mx0u2y0hoe7p",
+      "url": "https://raw.githubusercontent.com/BurntSushi/bstr/master/src/lib.rs",
+      "quote": "While this library may provide facilities for (1) in the future, currently,\nthis library only provides facilities for (2) and (3).",
+      "locator": "bstr author states bstr cannot losslessly round-trip non-UTF-16 Windows paths; os_str_bytes re-implements WTF-8"
+    },
+    {
+      "id": "rn_mx0u2y0hoe7p",
+      "url": "https://docs.rs/bstr/latest/bstr/",
+      "quote": "This means that you cannot roundtrip all file paths on Windows correctly using these conversion routines.",
+      "locator": "bstr author states bstr cannot losslessly round-trip non-UTF-16 Windows paths; os_str_bytes re-implements WTF-8"
+    },
+    {
+      "id": "rn_mx0u9mr149e8",
+      "url": "https://docs.rs/os_str_bytes",
+      "quote": "Methods provided by the “conversions” feature use an intentionally unspecified encoding. It may vary for different platforms, so defining it would run contrary to the goal of generic string handling.",
+      "locator": "os_str_bytes deliberately leaves its byte encoding unspecified; docs never name WTF-8 or claim Windows byte validity"
+    },
+    {
+      "id": "rn_mx0u9mr149e8",
+      "url": "https://docs.rs/os_str_bytes",
+      "quote": "Since this encoding can change between versions and platforms, it should not be used for storage. The standard library provides implementations of OsStrExt and OsStringExt for various platforms, which should be preferred for that use case.",
+      "locator": "os_str_bytes deliberately leaves its byte encoding unspecified; docs never name WTF-8 or claim Windows byte validity"
+    },
+    {
+      "id": "rn_mx0u9mr8wleu",
+      "url": "https://docs.rs/os_str_bytes/2.4.0/os_str_bytes/index.html",
+      "quote": "They reject some byte sequences used to represent valid platform strings, which would be undesirable for reliable path handling. They are best used only when accepting unknown input. This crate is meant to help when you already have an instance of OsStr and need to modify the data in a lossless way.",
+      "locator": "os_str_bytes' docs position the crate against bstr: bstr input conversion rejects some valid platform strings"
+    },
+    {
+      "id": "rn_mx0u9mr8wleu",
+      "url": "https://docs.rs/os_str_bytes",
+      "quote": "Most methods in this crate should not be used to convert byte sequences that did not originate from OsStr or a related struct.",
+      "locator": "os_str_bytes' docs position the crate against bstr: bstr input conversion rejects some valid platform strings"
+    },
+    {
+      "id": "rn_mx0u9mr7kh5n",
+      "url": "https://raw.githubusercontent.com/clap-rs/clap/master/clap_builder/Cargo.toml",
+      "quote": "[dependencies]\nclap_lex = { path = \"../clap_lex\", version = \"1.0.0\" }\nunicase = { version = \"2.10.0\", optional = true }",
+      "locator": "Current clap does not depend on os_str_bytes; clap 3.0.x and clap_lex 0.2/0.3.x did; clap noted removal in 4.1.14"
+    },
+    {
+      "id": "rn_mx0u9mr7kh5n",
+      "url": "https://raw.githubusercontent.com/clap-rs/clap/v4.5.0/clap_builder/Cargo.toml",
+      "quote": "clap_lex = { path = \"../clap_lex\", version = \"0.7.0\" } … unicode-width = { version = \"0.1.9\", optional = true }",
+      "locator": "Current clap does not depend on os_str_bytes; clap 3.0.x and clap_lex 0.2/0.3.x did; clap noted removal in 4.1.14"
+    },
+    {
+      "id": "rn_mx0u9mr7kh5n",
+      "url": "https://raw.githubusercontent.com/clap-rs/clap/master/CHANGELOG.md",
+      "quote": "## [4.1.14] - 2023-03-28 … - `os_str_bytes` dependency was removed for faster builds and smaller binaries",
+      "locator": "Current clap does not depend on os_str_bytes; clap 3.0.x and clap_lex 0.2/0.3.x did; clap noted removal in 4.1.14"
+    },
+    {
+      "id": "rn_mx0u9mr7kh5n",
+      "url": "https://crates.io/api/v1/crates/clap/3.0.0/dependencies",
+      "quote": "{\"crate\":\"os_str_bytes\",\"req\":\"^6.0\",\"optional\":false,\"kind\":\"normal\"}",
+      "locator": "Current clap does not depend on os_str_bytes; clap 3.0.x and clap_lex 0.2/0.3.x did; clap noted removal in 4.1.14"
+    },
+    {
+      "id": "rn_mx0u9mr7kh5n",
+      "url": "https://crates.io/api/v1/crates/clap_lex/0.2.4/dependencies",
+      "quote": "{\"crate\":\"os_str_bytes\",\"req\":\"^6.0\",\"optional\":false,\"kind\":\"normal\"}",
+      "locator": "Current clap does not depend on os_str_bytes; clap 3.0.x and clap_lex 0.2/0.3.x did; clap noted removal in 4.1.14"
+    }
+  ]
+}

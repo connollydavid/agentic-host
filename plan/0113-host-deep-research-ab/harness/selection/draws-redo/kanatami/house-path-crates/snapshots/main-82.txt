@@ -1,0 +1,251 @@
+camino - Rust
+
+
+
+
+
+    
+        
+            
+
+                
+                
+                    
+                    Docs.rs
+                
+    
+            
+                
+                camino-1.2.6
+            
+                
+                
+                    
+                        camino 1.2.6
+                        
+                    
+                         Permalink
+                        
+                    
+                        
+                             Docs.rs crate page
+                        
+                    
+                            
+                            MIT OR Apache-2.0
+                        
+                            
+                                 08 November 2026
+                            
+                        
+
+                
+                    
+                        
+                            Links
+
+                            
+                                    
+                                         Repository
+                                    
+                                
+                                
+                                     crates.io
+                                
+                            
+
+                            
+                            
+                                
+                                     Source
+                                
+                            
+                        
+                    
+                        
+                            Owners
+                                    
+                                         Manishearth
+                                    
+                                
+                                    
+                                         sunshowers
+                                    
+                                
+                    
+                
+
+                
+                    
+                        
+                            Dependencies
+
+                            
+                            
+                                
+                                    
+                                        
+                proptest ^1.0.0
+                
+                    normal
+                    
+                        optional
+                    
+                
+            
+        
+                serde_core ^1
+                
+                    normal
+                    
+                        optional
+                    
+                
+            
+        
+                bincode ^1
+                
+                    dev
+                    
+                
+            
+        
+                serde ^1.0.223
+                
+                    dev
+                    
+                
+            
+        
+                serde_bytes ^0.11.8
+                
+                    dev
+                    
+                
+            
+        
+                                    
+                                
+                            
+                        
+                    
+
+                    
+                        
+                            Versions
+
+                            
+                                
+                                    
+                                
+                            
+                        
+                    
+                
+                    
+                    
+                    
+                        
+                            
+                                
+                                    
+                                        100%
+                                        of the crate is documented
+                                    
+                                
+                            
+                        
+                    
+        
+                
+                    
+                    Platform
+                
+
+                
+                
+            x86_64-unknown-linux-gnu
+        
+            
+                
+                    
+                    Feature flags
+                
+            
+        
+    
+    
+
+                
+                
+
+                
+                    
+                        docs.rs
+                         About docs.rs Badges Builds Metadata Shorthand URLs Download Rustdoc JSON Build queue Privacy policy
+                        
+                    
+                
+                
+                        Rust
+                        
+                            Rust website
+                            The Book
+
+                            Standard Library API Reference
+
+                            Rust by Example
+
+                            The Cargo Guide
+
+                            Clippy Documentation
+                        
+                    
+                
+                
+                
+                    
+                        
+                    
+
+                    
+                    
+                    
+                
+            
+        
+    
+
+
+
+
+
+
+Skip to main contentCrate caminocamino1.2.6All ItemsCrate ItemsStructsEnumsFunctionsCrate camino Copy item pathSource Expand descriptionUTF-8 encoded paths.
+camino is an extension of the std::path module that adds new Utf8PathBuf and Utf8Path
+types. These are like the standard library’s PathBuf and Path types, except they are
+guaranteed to only contain UTF-8 encoded data. Therefore, they expose the ability to get their
+contents as strings, they implement Display, etc.
+The std::path types are not guaranteed to be valid UTF-8. This is the right decision for the standard library,
+since it must be as general as possible. However, on all platforms, non-Unicode paths are vanishingly uncommon for a
+number of reasons:
+
+Unicode won. There are still some legacy codebases that store paths in encodings like Shift-JIS, but most
+have been converted to Unicode at this point.
+Unicode is the common subset of supported paths across Windows and Unix platforms. (On Windows, Rust stores paths
+as an extension to UTF-8, and converts them to UTF-16 at Win32
+API boundaries.)
+There are already many systems, such as Cargo, that only support UTF-8 paths. If your own tool interacts with any such
+system, you can assume that paths are valid UTF-8 without creating any additional burdens on consumers.
+The “makefile problem”
+(which also applies to Cargo.toml, and any other metadata file that lists the names of other files) has no general,
+cross-platform solution in systems that support non-UTF-8 paths. However, restricting paths to UTF-8 eliminates
+this problem.
+
+Therefore, many programs that want to manipulate paths do assume they contain UTF-8 data, and convert them to strs
+as  necessary. However, because this invariant is not encoded in the Path type, conversions such as
+path.to_str().unwrap() need to be repeated again and again, creating a frustrating experience.
+Instead, camino allows you to check that your paths are UTF-8 once, and then manipulate them
+as valid UTF-8 from there on, avoiding repeated lossy and confusing conversions.
+Structs§FromBoxedPathErrorA possible error value while converting a Box<Path> to a Box<Utf8Path>.FromOsStrErrorA possible error value while converting a OsStr to a Utf8Path.FromOsStringErrorA possible error value while converting a OsString to a Utf8PathBuf.FromPathBufErrorA possible error value while converting a PathBuf to a Utf8PathBuf.FromPathErrorA possible error value while converting a Path to a Utf8Path.IterAn iterator over the Utf8Components of a Utf8Path, as str slices.ReadDirUtf8Iterator over the entries in a directory.Utf8AncestorsAn iterator over Utf8Path and its ancestors.Utf8ComponentsAn iterator over the Utf8Components of a Utf8Path.Utf8DirEntryEntries returned by the ReadDirUtf8 iterator.Utf8PathA slice of a UTF-8 path (akin to str).Utf8PathBufAn owned, mutable UTF-8 path (akin to String).Utf8PrefixComponentA structure wrapping a Windows path prefix as well as its unparsed string
+representation.Enums§Utf8ComponentA single component of a path.Utf8PrefixWindows path prefixes, e.g., C: or \\server\share.Functions§absolute_utf8absolute_pathMakes the path absolute without accessing the filesystem, converting it to a Utf8PathBuf.

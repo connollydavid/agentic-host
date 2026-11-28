@@ -1,0 +1,968 @@
+[Skip to main content](#main-content)
+
+## [OsStr](#)
+
+[![logo](../../../static.files/rust-logo-9a9549ea.svg)](../../../std/index.html)
+
+## [std](../../../std/index.html)1\.100.1
+
+(20ddd0171 2026-11-25)
+
+## [OsStr](#)
+
+### [Associated Functions](#implementations)
+
+- [new](#method.new "new")
+
+- [from\_encoded\_bytes\_unchecked](#method.from_encoded_bytes_unchecked "from_encoded_bytes_unchecked")
+
+### [Methods](#implementations)
+
+- [as\_encoded\_bytes](#method.as_encoded_bytes "as_encoded_bytes")
+
+- [as\_os\_str](#method.as_os_str "as_os_str")
+
+- [display](#method.display "display")
+
+- [eq\_ignore\_ascii\_case](#method.eq_ignore_ascii_case "eq_ignore_ascii_case")
+
+- [into\_os\_string](#method.into_os_string "into_os_string")
+
+- [is\_ascii](#method.is_ascii "is_ascii")
+
+- [is\_empty](#method.is_empty "is_empty")
+
+- [len](#method.len "len")
+
+- [make\_ascii\_lowercase](#method.make_ascii_lowercase "make_ascii_lowercase")
+
+- [make\_ascii\_uppercase](#method.make_ascii_uppercase "make_ascii_uppercase")
+
+- [slice\_encoded\_bytes](#method.slice_encoded_bytes "slice_encoded_bytes")
+
+- [split\_at](#method.split_at "split_at")
+
+- [split\_at\_checked](#method.split_at_checked "split_at_checked")
+
+- [to\_ascii\_lowercase](#method.to_ascii_lowercase "to_ascii_lowercase")
+
+- [to\_ascii\_uppercase](#method.to_ascii_uppercase "to_ascii_uppercase")
+
+- [to\_os\_string](#method.to_os_string "to_os_string")
+
+- [to\_str](#method.to_str "to_str")
+
+- [to\_string\_lossy](#method.to_string_lossy "to_string_lossy")
+
+### [Trait Implementations](#trait-implementations)
+
+- [AsRef\<OsStr\>](#impl-AsRef%3COsStr%3E-for-Component%3C'_%3E "AsRef<OsStr>")
+
+- [AsRef\<OsStr\>](#impl-AsRef%3COsStr%3E-for-Components%3C'_%3E "AsRef<OsStr>")
+
+- [AsRef\<OsStr\>](#impl-AsRef%3COsStr%3E-for-Iter%3C'_%3E "AsRef<OsStr>")
+
+- [AsRef\<OsStr\>](#impl-AsRef%3COsStr%3E-for-OsStr "AsRef<OsStr>")
+
+- [AsRef\<OsStr\>](#impl-AsRef%3COsStr%3E-for-OsString "AsRef<OsStr>")
+
+- [AsRef\<OsStr\>](#impl-AsRef%3COsStr%3E-for-Path "AsRef<OsStr>")
+
+- [AsRef\<OsStr\>](#impl-AsRef%3COsStr%3E-for-PathBuf "AsRef<OsStr>")
+
+- [AsRef\<OsStr\>](#impl-AsRef%3COsStr%3E-for-String "AsRef<OsStr>")
+
+- [AsRef\<OsStr\>](#impl-AsRef%3COsStr%3E-for-str "AsRef<OsStr>")
+
+- [AsRef\<Path\>](#impl-AsRef%3CPath%3E-for-OsStr "AsRef<Path>")
+
+- [Borrow\<OsStr\>](#impl-Borrow%3COsStr%3E-for-OsString "Borrow<OsStr>")
+
+- [Clone](#impl-Clone-for-Box%3COsStr,+A%3E "Clone")
+
+- [CloneToUninit](#impl-CloneToUninit-for-OsStr "CloneToUninit")
+
+- [Debug](#impl-Debug-for-OsStr "Debug")
+
+- [Default](#impl-Default-for-%26OsStr "Default")
+
+- [Default](#impl-Default-for-Box%3COsStr%3E "Default")
+
+- [Eq](#impl-Eq-for-OsStr "Eq")
+
+- [Extend\<&'a OsStr\>](#impl-Extend%3C%26OsStr%3E-for-OsString "Extend<&'a OsStr>")
+
+- [From\<&'a OsStr\>](#impl-From%3C%26OsStr%3E-for-Cow%3C'a,+OsStr%3E "From<&'a OsStr>")
+
+- [From\<&OsStr\>](#impl-From%3C%26OsStr%3E-for-Arc%3COsStr%3E "From<&OsStr>")
+
+- [From\<&OsStr\>](#impl-From%3C%26OsStr%3E-for-Box%3COsStr%3E "From<&OsStr>")
+
+- [From\<&OsStr\>](#impl-From%3C%26OsStr%3E-for-Rc%3COsStr%3E "From<&OsStr>")
+
+- [From\<&mut OsStr\>](#impl-From%3C%26mut+OsStr%3E-for-Arc%3COsStr%3E "From<&mut OsStr>")
+
+- [From\<&mut OsStr\>](#impl-From%3C%26mut+OsStr%3E-for-Box%3COsStr%3E "From<&mut OsStr>")
+
+- [From\<&mut OsStr\>](#impl-From%3C%26mut+OsStr%3E-for-Rc%3COsStr%3E "From<&mut OsStr>")
+
+- [From\<Box\<OsStr\>\>](#impl-From%3CBox%3COsStr%3E%3E-for-OsString "From<Box<OsStr>>")
+
+- [From\<Cow\<'\_, OsStr\>\>](#impl-From%3CCow%3C'_,+OsStr%3E%3E-for-Box%3COsStr%3E "From<Cow<'_, OsStr>>")
+
+- [From\<OsString\>](#impl-From%3COsString%3E-for-Box%3COsStr%3E "From<OsString>")
+
+- [FromIterator\<&'a OsStr\>](#impl-FromIterator%3C%26OsStr%3E-for-OsString "FromIterator<&'a OsStr>")
+
+- [Hash](#impl-Hash-for-OsStr "Hash")
+
+- [Join\<&OsStr\>](#impl-Join%3C%26OsStr%3E-for-%5BS%5D "Join<&OsStr>")
+
+- [Ord](#impl-Ord-for-OsStr "Ord")
+
+- [OsStrExt](#impl-OsStrExt-for-OsStr "OsStrExt")
+
+- [OsStrExt](#impl-OsStrExt-for-OsStr-1 "OsStrExt")
+
+- [OsStrExt](#impl-OsStrExt-for-OsStr-2 "OsStrExt")
+
+- [PartialEq](#impl-PartialEq-for-OsStr "PartialEq")
+
+- [PartialEq\<&OsStr\>](#impl-PartialEq%3C%26OsStr%3E-for-Cow%3C'_,+OsStr%3E "PartialEq<&OsStr>")
+
+- [PartialEq\<&OsStr\>](#impl-PartialEq%3C%26OsStr%3E-for-Cow%3C'_,+Path%3E "PartialEq<&OsStr>")
+
+- [PartialEq\<&OsStr\>](#impl-PartialEq%3C%26OsStr%3E-for-OsString "PartialEq<&OsStr>")
+
+- [PartialEq\<&OsStr\>](#impl-PartialEq%3C%26OsStr%3E-for-Path "PartialEq<&OsStr>")
+
+- [PartialEq\<&OsStr\>](#impl-PartialEq%3C%26OsStr%3E-for-PathBuf "PartialEq<&OsStr>")
+
+- [PartialEq\<&Path\>](#impl-PartialEq%3C%26Path%3E-for-OsStr "PartialEq<&Path>")
+
+- [PartialEq\<Cow\<'\_, OsStr\>\>](#impl-PartialEq%3CCow%3C'_,+OsStr%3E%3E-for-%26OsStr "PartialEq<Cow<'_, OsStr>>")
+
+- [PartialEq\<Cow\<'\_, OsStr\>\>](#impl-PartialEq%3CCow%3C'_,+OsStr%3E%3E-for-OsStr "PartialEq<Cow<'_, OsStr>>")
+
+- [PartialEq\<Cow\<'\_, Path\>\>](#impl-PartialEq%3CCow%3C'_,+Path%3E%3E-for-%26OsStr "PartialEq<Cow<'_, Path>>")
+
+- [PartialEq\<Cow\<'\_, Path\>\>](#impl-PartialEq%3CCow%3C'_,+Path%3E%3E-for-OsStr "PartialEq<Cow<'_, Path>>")
+
+- [PartialEq\<OsStr\>](#impl-PartialEq%3COsStr%3E-for-%26Path "PartialEq<OsStr>")
+
+- [PartialEq\<OsStr\>](#impl-PartialEq%3COsStr%3E-for-Cow%3C'_,+OsStr%3E "PartialEq<OsStr>")
+
+- [PartialEq\<OsStr\>](#impl-PartialEq%3COsStr%3E-for-Cow%3C'_,+Path%3E "PartialEq<OsStr>")
+
+- [PartialEq\<OsStr\>](#impl-PartialEq%3COsStr%3E-for-OsString "PartialEq<OsStr>")
+
+- [PartialEq\<OsStr\>](#impl-PartialEq%3COsStr%3E-for-Path "PartialEq<OsStr>")
+
+- [PartialEq\<OsStr\>](#impl-PartialEq%3COsStr%3E-for-PathBuf "PartialEq<OsStr>")
+
+- [PartialEq\<OsStr\>](#impl-PartialEq%3COsStr%3E-for-str "PartialEq<OsStr>")
+
+- [PartialEq\<OsString\>](#impl-PartialEq%3COsString%3E-for-%26OsStr "PartialEq<OsString>")
+
+- [PartialEq\<OsString\>](#impl-PartialEq%3COsString%3E-for-OsStr "PartialEq<OsString>")
+
+- [PartialEq\<Path\>](#impl-PartialEq%3CPath%3E-for-%26OsStr "PartialEq<Path>")
+
+- [PartialEq\<Path\>](#impl-PartialEq%3CPath%3E-for-OsStr "PartialEq<Path>")
+
+- [PartialEq\<PathBuf\>](#impl-PartialEq%3CPathBuf%3E-for-%26OsStr "PartialEq<PathBuf>")
+
+- [PartialEq\<PathBuf\>](#impl-PartialEq%3CPathBuf%3E-for-OsStr "PartialEq<PathBuf>")
+
+- [PartialEq\<str\>](#impl-PartialEq%3Cstr%3E-for-OsStr "PartialEq<str>")
+
+- [PartialOrd](#impl-PartialOrd-for-OsStr "PartialOrd")
+
+- [PartialOrd\<&OsStr\>](#impl-PartialOrd%3C%26OsStr%3E-for-Cow%3C'_,+OsStr%3E "PartialOrd<&OsStr>")
+
+- [PartialOrd\<&OsStr\>](#impl-PartialOrd%3C%26OsStr%3E-for-Cow%3C'_,+Path%3E "PartialOrd<&OsStr>")
+
+- [PartialOrd\<&OsStr\>](#impl-PartialOrd%3C%26OsStr%3E-for-OsString "PartialOrd<&OsStr>")
+
+- [PartialOrd\<&OsStr\>](#impl-PartialOrd%3C%26OsStr%3E-for-Path "PartialOrd<&OsStr>")
+
+- [PartialOrd\<&OsStr\>](#impl-PartialOrd%3C%26OsStr%3E-for-PathBuf "PartialOrd<&OsStr>")
+
+- [PartialOrd\<&Path\>](#impl-PartialOrd%3C%26Path%3E-for-OsStr "PartialOrd<&Path>")
+
+- [PartialOrd\<Cow\<'\_, OsStr\>\>](#impl-PartialOrd%3CCow%3C'_,+OsStr%3E%3E-for-%26OsStr "PartialOrd<Cow<'_, OsStr>>")
+
+- [PartialOrd\<Cow\<'\_, OsStr\>\>](#impl-PartialOrd%3CCow%3C'_,+OsStr%3E%3E-for-OsStr "PartialOrd<Cow<'_, OsStr>>")
+
+- [PartialOrd\<Cow\<'\_, Path\>\>](#impl-PartialOrd%3CCow%3C'_,+Path%3E%3E-for-%26OsStr "PartialOrd<Cow<'_, Path>>")
+
+- [PartialOrd\<Cow\<'\_, Path\>\>](#impl-PartialOrd%3CCow%3C'_,+Path%3E%3E-for-OsStr "PartialOrd<Cow<'_, Path>>")
+
+- [PartialOrd\<OsStr\>](#impl-PartialOrd%3COsStr%3E-for-%26Path "PartialOrd<OsStr>")
+
+- [PartialOrd\<OsStr\>](#impl-PartialOrd%3COsStr%3E-for-Cow%3C'_,+OsStr%3E "PartialOrd<OsStr>")
+
+- [PartialOrd\<OsStr\>](#impl-PartialOrd%3COsStr%3E-for-Cow%3C'_,+Path%3E "PartialOrd<OsStr>")
+
+- [PartialOrd\<OsStr\>](#impl-PartialOrd%3COsStr%3E-for-OsString "PartialOrd<OsStr>")
+
+- [PartialOrd\<OsStr\>](#impl-PartialOrd%3COsStr%3E-for-Path "PartialOrd<OsStr>")
+
+- [PartialOrd\<OsStr\>](#impl-PartialOrd%3COsStr%3E-for-PathBuf "PartialOrd<OsStr>")
+
+- [PartialOrd\<OsString\>](#impl-PartialOrd%3COsString%3E-for-%26OsStr "PartialOrd<OsString>")
+
+- [PartialOrd\<OsString\>](#impl-PartialOrd%3COsString%3E-for-OsStr "PartialOrd<OsString>")
+
+- [PartialOrd\<Path\>](#impl-PartialOrd%3CPath%3E-for-%26OsStr "PartialOrd<Path>")
+
+- [PartialOrd\<Path\>](#impl-PartialOrd%3CPath%3E-for-OsStr "PartialOrd<Path>")
+
+- [PartialOrd\<PathBuf\>](#impl-PartialOrd%3CPathBuf%3E-for-%26OsStr "PartialOrd<PathBuf>")
+
+- [PartialOrd\<PathBuf\>](#impl-PartialOrd%3CPathBuf%3E-for-OsStr "PartialOrd<PathBuf>")
+
+- [PartialOrd\<str\>](#impl-PartialOrd%3Cstr%3E-for-OsStr "PartialOrd<str>")
+
+- [ToOwned](#impl-ToOwned-for-OsStr "ToOwned")
+
+- [TryFrom\<&'a OsStr\>](#impl-TryFrom%3C%26OsStr%3E-for-%26str "TryFrom<&'a OsStr>")
+
+### [Auto Trait Implementations](#synthetic-implementations)
+
+- [!Sized](#impl-Sized-for-OsStr "!Sized")
+
+- [Freeze](#impl-Freeze-for-OsStr "Freeze")
+
+- [RefUnwindSafe](#impl-RefUnwindSafe-for-OsStr "RefUnwindSafe")
+
+- [Send](#impl-Send-for-OsStr "Send")
+
+- [Sync](#impl-Sync-for-OsStr "Sync")
+
+- [Unpin](#impl-Unpin-for-OsStr "Unpin")
+
+- [UnsafeUnpin](#impl-UnsafeUnpin-for-OsStr "UnsafeUnpin")
+
+- [UnwindSafe](#impl-UnwindSafe-for-OsStr "UnwindSafe")
+
+### [Blanket Implementations](#blanket-implementations)
+
+- [Any](#impl-Any-for-T "Any")
+
+- [Borrow\<T\>](#impl-Borrow%3CT%3E-for-T "Borrow<T>")
+
+- [BorrowMut\<T\>](#impl-BorrowMut%3CT%3E-for-T "BorrowMut<T>")
+
+## [In std::ffi::os\_str](index.html)
+
+[std](../../index.html)::[ffi](../index.html)::[os\_str](index.html)
+
+# Struct OsStr Copy item path
+
+1\.87.0 · [Source](../../../src/std/ffi/os_str.rs.html#116-118)
+
+```
+pub struct OsStr { /* private fields */ }
+```
+
+Expand description
+
+Borrowed reference to an OS string (see [`OsString`](../struct.OsString.html "struct std::ffi::OsString")).
+
+This type represents a borrowed reference to a string in the operating system’s preferred representation.
+
+`&OsStr` is to [`OsString`](../struct.OsString.html "struct std::ffi::OsString") as `&`[`str`](../../primitive.str.html "primitive str") is to [`String`](../../string/struct.String.html "struct std::string::String"): the former in each pair are borrowed references; the latter are owned strings.
+
+See the [module’s toplevel documentation about conversions](../index.html#conversions "mod std::ffi") for a discussion on the traits which `OsStr` implements for [conversions](../index.html#conversions "mod std::ffi") from/to native representations.
+
+## Implementations[§](#implementations)
+
+[Source](../../../src/std/ffi/os_str.rs.html#818-1346)[§](#impl-OsStr)
+
+### impl [OsStr](../struct.OsStr.html "struct std::ffi::OsStr")
+
+1\.0.0 (const: [unstable](https://github.com/rust-lang/rust/issues/143773 "Tracking issue for const_convert")) · [Source](../../../src/std/ffi/os_str.rs.html#831-833)
+
+#### pub fn [new](#method.new)\<S: [AsRef](../../convert/trait.AsRef.html "trait std::convert::AsRef")\<[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\> \+ ?[Sized](../../marker/trait.Sized.html "trait std::marker::Sized")\>(s: [&S](../../primitive.reference.html)) \-\> &[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")
+
+Coerces into an `OsStr` slice.
+
+##### [§](#examples)Examples
+
+```
+use std::ffi::OsStr;
+
+let os_str = OsStr::new("foo");
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::ffi::OsStr;%0A++++%0A++++let+os_str+=+OsStr::new\(%22foo%22\);%0A%7D&edition=2024 "Run code")
+
+1\.74.0 · [Source](../../../src/std/ffi/os_str.rs.html#874-876)
+
+#### pub unsafe fn [from\_encoded\_bytes\_unchecked](#method.from_encoded_bytes_unchecked)(bytes: &\[[u8](../../primitive.u8.html)\]) \-\> &Self
+
+Converts a slice of bytes to an OS string slice without checking that the string contains valid `OsStr`\-encoded data.
+
+The byte encoding is an unspecified, platform-specific, self-synchronizing superset of UTF-8. By being a self-synchronizing superset of UTF-8, this encoding is also a superset of 7-bit ASCII.
+
+See the [module’s toplevel documentation about conversions](../index.html#conversions "mod std::ffi") for safe, cross-platform [conversions](../index.html#conversions "mod std::ffi") from/to native representations.
+
+##### [§](#safety)Safety
+
+As the encoding is unspecified, callers must pass in bytes that originated as a mixture of validated UTF-8 and bytes from [`OsStr::as_encoded_bytes`](../struct.OsStr.html#method.as_encoded_bytes "method std::ffi::OsStr::as_encoded_bytes") from within the same Rust version built for the same target platform. For example, reconstructing an `OsStr` from bytes sent over the network or stored in a file will likely violate these safety rules.
+
+Due to the encoding being self-synchronizing, the bytes from [`OsStr::as_encoded_bytes`](../struct.OsStr.html#method.as_encoded_bytes "method std::ffi::OsStr::as_encoded_bytes") can be split either immediately before or immediately after any valid non-empty UTF-8 substring.
+
+##### [§](#example)Example
+
+~~~
+use std::ffi::OsStr;
+
+let os_str = OsStr::new("Mary had a little lamb");
+let bytes = os_str.as_encoded_bytes();
+let words = bytes.split(|b| *b == b' ');
+let words: Vec<&OsStr> = words.map(|word| {
+    // SAFETY:
+    // - Each `word` only contains content that originated from `OsStr::as_encoded_bytes`
+    // - Only split with ASCII whitespace which is a non-empty UTF-8 substring
+    unsafe { OsStr::from_encoded_bytes_unchecked(word) }
+}).collect();
+~~~
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::ffi::OsStr;%0A++++%0A++++let+os_str+=+OsStr::new\(%22Mary+had+a+little+lamb%22\);%0A++++let+bytes+=+os_str.as_encoded_bytes\(\);%0A++++let+words+=+bytes.split\(%7Cb%7C+*b+==+b'+'\);%0A++++let+words:+Vec%3C%26OsStr%3E+=+words.map\(%7Cword%7C+%7B%0A++++++++//+SAFETY:%0A++++++++//+-+Each+%60word%60+only+contains+content+that+originated+from+%60OsStr::as_encoded_bytes%60%0A++++++++//+-+Only+split+with+ASCII+whitespace+which+is+a+non-empty+UTF-8+substring%0A++++++++unsafe+%7B+OsStr::from_encoded_bytes_unchecked\(word\)+%7D%0A++++%7D\).collect\(\);%0A%7D&edition=2024 "Run code")
+
+1\.0.0 · [Source](../../../src/std/ffi/os_str.rs.html#912-914)
+
+#### pub fn [to\_str](#method.to_str)(&self) \-\> [Option](../../option/enum.Option.html "enum std::option::Option")\<&[str](../../primitive.str.html)\>
+
+Yields a `&`[`str`](../../primitive.str.html "primitive str") slice if the `OsStr` is valid Unicode.
+
+This conversion may entail doing a check for UTF-8 validity.
+
+##### [§](#examples-1)Examples
+
+```
+use std::ffi::OsStr;
+
+let os_str = OsStr::new("foo");
+assert_eq!(os_str.to_str(), Some("foo"));
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::ffi::OsStr;%0A++++%0A++++let+os_str+=+OsStr::new\(%22foo%22\);%0A++++assert_eq!\(os_str.to_str\(\),+Some\(%22foo%22\)\);%0A%7D&edition=2024 "Run code")
+
+1\.0.0 · [Source](../../../src/std/ffi/os_str.rs.html#965-967)
+
+#### pub fn [to\_string\_lossy](#method.to_string_lossy)(&self) \-\> [Cow](../../borrow/enum.Cow.html "enum std::borrow::Cow")\<'\_, [str](../../primitive.str.html)\>
+
+Converts an `OsStr` to a [`Cow`](../../borrow/enum.Cow.html "enum std::borrow::Cow")`<`[`str`](../../primitive.str.html "primitive str")`>`.
+
+Any non-UTF-8 sequences are replaced with [`U+FFFD REPLACEMENT CHARACTER`](../../primitive.char.html#associatedconstant.REPLACEMENT_CHARACTER "associated constant char::REPLACEMENT_CHARACTER").
+
+##### [§](#examples-2)Examples
+
+Calling `to_string_lossy` on an `OsStr` with invalid unicode:
+
+~~~
+// Note, due to differences in how Unix and Windows represent strings,
+// we are forced to complicate this example, setting up example `OsStr`s
+// with different source data and via different platform extensions.
+// Understand that in reality you could end up with such example invalid
+// sequences simply through collecting user command line arguments, for
+// example.
+
+#[cfg(unix)] {
+    use std::ffi::OsStr;
+    use std::os::unix::ffi::OsStrExt;
+
+    // Here, the values 0x66 and 0x6f correspond to 'f' and 'o'
+    // respectively. The value 0x80 is a lone continuation byte, invalid
+    // in a UTF-8 sequence.
+    let source = [0x66, 0x6f, 0x80, 0x6f];
+    let os_str = OsStr::from_bytes(&source[..]);
+
+    assert_eq!(os_str.to_string_lossy(), "fo�o");
+}
+#[cfg(windows)] {
+    use std::ffi::OsString;
+    use std::os::windows::prelude::*;
+
+    // Here the values 0x0066 and 0x006f correspond to 'f' and 'o'
+    // respectively. The value 0xD800 is a lone surrogate half, invalid
+    // in a UTF-16 sequence.
+    let source = [0x0066, 0x006f, 0xD800, 0x006f];
+    let os_string = OsString::from_wide(&source[..]);
+    let os_str = os_string.as_os_str();
+
+    assert_eq!(os_str.to_string_lossy(), "fo�o");
+}
+~~~
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++//+Note,+due+to+differences+in+how+Unix+and+Windows+represent+strings,%0A++++//+we+are+forced+to+complicate+this+example,+setting+up+example+%60OsStr%60s%0A++++//+with+different+source+data+and+via+different+platform+extensions.%0A++++//+Understand+that+in+reality+you+could+end+up+with+such+example+invalid%0A++++//+sequences+simply+through+collecting+user+command+line+arguments,+for%0A++++//+example.%0A++++%0A++++%23%5Bcfg\(unix\)%5D+%7B%0A++++++++use+std::ffi::OsStr;%0A++++++++use+std::os::unix::ffi::OsStrExt;%0A++++%0A++++++++//+Here,+the+values+0x66+and+0x6f+correspond+to+'f'+and+'o'%0A++++++++//+respectively.+The+value+0x80+is+a+lone+continuation+byte,+invalid%0A++++++++//+in+a+UTF-8+sequence.%0A++++++++let+source+=+%5B0x66,+0x6f,+0x80,+0x6f%5D;%0A++++++++let+os_str+=+OsStr::from_bytes\(%26source%5B..%5D\);%0A++++%0A++++++++assert_eq!\(os_str.to_string_lossy\(\),+%22fo%EF%BF%BDo%22\);%0A++++%7D%0A++++%23%5Bcfg\(windows\)%5D+%7B%0A++++++++use+std::ffi::OsString;%0A++++++++use+std::os::windows::prelude::*;%0A++++%0A++++++++//+Here+the+values+0x0066+and+0x006f+correspond+to+'f'+and+'o'%0A++++++++//+respectively.+The+value+0xD800+is+a+lone+surrogate+half,+invalid%0A++++++++//+in+a+UTF-16+sequence.%0A++++++++let+source+=+%5B0x0066,+0x006f,+0xD800,+0x006f%5D;%0A++++++++let+os_string+=+OsString::from_wide\(%26source%5B..%5D\);%0A++++++++let+os_str+=+os_string.as_os_str\(\);%0A++++%0A++++++++assert_eq!\(os_str.to_string_lossy\(\),+%22fo%EF%BF%BDo%22\);%0A++++%7D%0A%7D&edition=2024 "Run code")
+
+1\.0.0 · [Source](../../../src/std/ffi/os_str.rs.html#985-987)
+
+#### pub fn [to\_os\_string](#method.to_os_string)(&self) \-\> [OsString](../struct.OsString.html "struct std::ffi::OsString")
+
+Copies the slice into an owned [`OsString`](../struct.OsString.html "struct std::ffi::OsString").
+
+##### [§](#examples-3)Examples
+
+```
+use std::ffi::{OsStr, OsString};
+
+let os_str = OsStr::new("foo");
+let os_string = os_str.to_os_string();
+assert_eq!(os_string, OsString::from("foo"));
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::ffi::%7BOsStr,+OsString%7D;%0A++++%0A++++let+os_str+=+OsStr::new\(%22foo%22\);%0A++++let+os_string+=+os_str.to_os_string\(\);%0A++++assert_eq!\(os_string,+OsString::from\(%22foo%22\)\);%0A%7D&edition=2024 "Run code")
+
+1\.9.0 · [Source](../../../src/std/ffi/os_str.rs.html#1005-1007)
+
+#### pub fn [is\_empty](#method.is_empty)(&self) \-\> [bool](../../primitive.bool.html)
+
+Checks whether the `OsStr` is empty.
+
+##### [§](#examples-4)Examples
+
+```
+use std::ffi::OsStr;
+
+let os_str = OsStr::new("");
+assert!(os_str.is_empty());
+
+let os_str = OsStr::new("foo");
+assert!(!os_str.is_empty());
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::ffi::OsStr;%0A++++%0A++++let+os_str+=+OsStr::new\(%22%22\);%0A++++assert!\(os_str.is_empty\(\)\);%0A++++%0A++++let+os_str+=+OsStr::new\(%22foo%22\);%0A++++assert!\(!os_str.is_empty\(\)\);%0A%7D&edition=2024 "Run code")
+
+1\.9.0 · [Source](../../../src/std/ffi/os_str.rs.html#1039-1041)
+
+#### pub fn [len](#method.len)(&self) \-\> [usize](../../primitive.usize.html)
+
+Returns the length of this `OsStr`.
+
+Note that this does **not** return the number of bytes in the string in OS string form.
+
+The length returned is that of the underlying storage used by `OsStr`. As discussed in the [`OsString`](../struct.OsString.html "struct std::ffi::OsString") introduction, [`OsString`](../struct.OsString.html "struct std::ffi::OsString") and `OsStr` store strings in a form best suited for cheap inter-conversion between native-platform and Rust string forms, which may differ significantly from both of them, including in storage size and encoding.
+
+This number is simply useful for passing to other methods, like [`OsString::with_capacity`](../struct.OsString.html#method.with_capacity "associated function std::ffi::OsString::with_capacity") to avoid reallocations.
+
+See the main `OsString` documentation information about encoding and capacity units.
+
+##### [§](#examples-5)Examples
+
+```
+use std::ffi::OsStr;
+
+let os_str = OsStr::new("");
+assert_eq!(os_str.len(), 0);
+
+let os_str = OsStr::new("foo");
+assert_eq!(os_str.len(), 3);
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::ffi::OsStr;%0A++++%0A++++let+os_str+=+OsStr::new\(%22%22\);%0A++++assert_eq!\(os_str.len\(\),+0\);%0A++++%0A++++let+os_str+=+OsStr::new\(%22foo%22\);%0A++++assert_eq!\(os_str.len\(\),+3\);%0A%7D&edition=2024 "Run code")
+
+1\.20.0 · [Source](../../../src/std/ffi/os_str.rs.html#1046-1049)
+
+#### pub fn [into\_os\_string](#method.into_os_string)(self: [Box](../../boxed/struct.Box.html "struct std::boxed::Box")\<Self\>) \-\> [OsString](../struct.OsString.html "struct std::ffi::OsString")
+
+Converts a [`Box`](../../boxed/struct.Box.html "struct std::boxed::Box")`<`[`OsStr`](../struct.OsStr.html "struct std::ffi::OsStr")`>` into an [`OsString`](../struct.OsString.html "struct std::ffi::OsString") without copying or allocating.
+
+[Source](../../../src/std/ffi/os_str.rs.html#1064-1069)
+
+#### pub fn [split\_at](#method.split_at)(&self, mid: [usize](../../primitive.usize.html)) \-\> (&[OsStr](../struct.OsStr.html "struct std::ffi::OsStr"), &[OsStr](../struct.OsStr.html "struct std::ffi::OsStr"))
+
+🔬This is a nightly-only experimental API. (`os_str_split_at`)
+
+Divides one string slice into two at an index.
+
+The two slices returned go from the start of the string slice to `mid`, and from `mid` to the end of the string slice.
+
+The argument, `mid`, should be a byte offset from the start of the string. It must also be on a valid `OsStr` boundary. See [`split_at_checked`](../struct.OsStr.html#method.split_at_checked "method std::ffi::OsStr::split_at_checked") for the definition of a valid boundary.
+
+Panics
+
+Panics if `mid` is not on a valid boundary, or if it is past the end of the last code point of the string slice. For a non-panicking alternative see [`split_at_checked`](../struct.OsStr.html#method.split_at_checked "method std::ffi::OsStr::split_at_checked").
+
+[Source](../../../src/std/ffi/os_str.rs.html#1084-1089)
+
+#### pub fn [split\_at\_checked](#method.split_at_checked)(&self, mid: [usize](../../primitive.usize.html)) \-\> [Option](../../option/enum.Option.html "enum std::option::Option")\<(&[OsStr](../struct.OsStr.html "struct std::ffi::OsStr"), &[OsStr](../struct.OsStr.html "struct std::ffi::OsStr"))\>
+
+🔬This is a nightly-only experimental API. (`os_str_split_at`)
+
+Divides one string slice into two at an index.
+
+The two slices returned go from the start of the string slice to `mid`, and from `mid` to the end of the string slice.
+
+The argument, `mid`, should be a valid byte offset from the start of the string. It must also be on a valid `OsStr` boundary. The method returns `None` if that’s not the case. A valid `OsStr` boundary is one of:
+
+- The start of the string
+
+- The end of the string
+
+- The start of a valid non-empty UTF-8 substring
+
+- Immediately follows a valid non-empty UTF-8 substring
+
+1\.74.0 · [Source](../../../src/std/ffi/os_str.rs.html#1122-1124)
+
+#### pub fn [as\_encoded\_bytes](#method.as_encoded_bytes)(&self) \-\> &\[[u8](../../primitive.u8.html)\] [ⓘ](#)
+
+Converts an OS string slice to a byte slice. To convert the byte slice back into an OS string slice, use the [`OsStr::from_encoded_bytes_unchecked`](../struct.OsStr.html#method.from_encoded_bytes_unchecked "associated function std::ffi::OsStr::from_encoded_bytes_unchecked") function.
+
+The byte encoding is an unspecified, platform-specific, self-synchronizing superset of UTF-8. By being a self-synchronizing superset of UTF-8, this encoding is also a superset of 7-bit ASCII.
+
+Note: As the encoding is unspecified, any sub-slice of bytes that is not valid UTF-8 should be treated as opaque and only comparable within the same Rust version built for the same target platform. For example, sending the slice over the network or storing it in a file will likely result in incompatible byte slices. See [`OsString`](../struct.OsString.html "struct std::ffi::OsString") for more encoding details and [`std::ffi`](../index.html "mod std::ffi") for platform-specific, specified conversions.
+
+[Source](../../../src/std/ffi/os_str.rs.html#1158-1174)
+
+#### pub fn [slice\_encoded\_bytes](#method.slice_encoded_bytes)\<R: [RangeBounds](../../ops/trait.RangeBounds.html "trait std::ops::RangeBounds")\<[usize](../../primitive.usize.html)\>\>(&self, range: R) \-\> &Self
+
+🔬This is a nightly-only experimental API. (`os_str_slice` [\#118485](https://github.com/rust-lang/rust/issues/118485))
+
+Takes a substring based on a range that corresponds to the return value of [`OsStr::as_encoded_bytes`](../struct.OsStr.html#method.as_encoded_bytes "method std::ffi::OsStr::as_encoded_bytes").
+
+The range’s start and end must lie on valid `OsStr` boundaries. A valid `OsStr` boundary is one of:
+
+- The start of the string
+
+- The end of the string
+
+- Immediately before a valid non-empty UTF-8 substring
+
+- Immediately after a valid non-empty UTF-8 substring
+
+##### [§](#panics)Panics
+
+Panics if `range` does not lie on valid `OsStr` boundaries or if it exceeds the end of the string.
+
+##### [§](#example-1)Example
+
+```
+#![feature(os_str_slice)]
+
+use std::ffi::OsStr;
+
+let os_str = OsStr::new("foo=bar");
+let bytes = os_str.as_encoded_bytes();
+if let Some(index) = bytes.iter().position(|b| *b == b'=') {
+    let key = os_str.slice_encoded_bytes(..index);
+    let value = os_str.slice_encoded_bytes(index + 1..);
+    assert_eq!(key, "foo");
+    assert_eq!(value, "bar");
+}
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0A%23!%5Bfeature\(os_str_slice\)%5D%0A%0A%0Afn+main\(\)+%7B%0A++++use+std::ffi::OsStr;%0A++++%0A++++let+os_str+=+OsStr::new\(%22foo=bar%22\);%0A++++let+bytes+=+os_str.as_encoded_bytes\(\);%0A++++if+let+Some\(index\)+=+bytes.iter\(\).position\(%7Cb%7C+*b+==+b'='\)+%7B%0A++++++++let+key+=+os_str.slice_encoded_bytes\(..index\);%0A++++++++let+value+=+os_str.slice_encoded_bytes\(index+%2B+1..\);%0A++++++++assert_eq!\(key,+%22foo%22\);%0A++++++++assert_eq!\(value,+%22bar%22\);%0A++++%7D%0A%7D&version=nightly&edition=2024 "Run code")
+
+1\.53.0 · [Source](../../../src/std/ffi/os_str.rs.html#1197-1199)
+
+#### pub fn [make\_ascii\_lowercase](#method.make_ascii_lowercase)(&mut self)
+
+Converts this string to its ASCII lower case equivalent in-place.
+
+ASCII letters ‘A’ to ‘Z’ are mapped to ‘a’ to ‘z’, but non-ASCII letters are unchanged.
+
+To return a new lowercased value without modifying the existing one, use [`OsStr::to_ascii_lowercase`](../struct.OsStr.html#method.to_ascii_lowercase "method std::ffi::OsStr::to_ascii_lowercase").
+
+##### [§](#examples-6)Examples
+
+```
+use std::ffi::OsString;
+
+let mut s = OsString::from("GRÜßE, JÜRGEN ❤");
+
+s.make_ascii_lowercase();
+
+assert_eq!("grÜße, jÜrgen ❤", s);
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::ffi::OsString;%0A++++%0A++++let+mut+s+=+OsString::from\(%22GR%C3%9C%C3%9FE,+J%C3%9CRGEN+%E2%9D%A4%22\);%0A++++%0A++++s.make_ascii_lowercase\(\);%0A++++%0A++++assert_eq!\(%22gr%C3%9C%C3%9Fe,+j%C3%9Crgen+%E2%9D%A4%22,+s\);%0A%7D&edition=2024 "Run code")
+
+1\.53.0 · [Source](../../../src/std/ffi/os_str.rs.html#1222-1224)
+
+#### pub fn [make\_ascii\_uppercase](#method.make_ascii_uppercase)(&mut self)
+
+Converts this string to its ASCII upper case equivalent in-place.
+
+ASCII letters ‘a’ to ‘z’ are mapped to ‘A’ to ‘Z’, but non-ASCII letters are unchanged.
+
+To return a new uppercased value without modifying the existing one, use [`OsStr::to_ascii_uppercase`](../struct.OsStr.html#method.to_ascii_uppercase "method std::ffi::OsStr::to_ascii_uppercase").
+
+##### [§](#examples-7)Examples
+
+```
+use std::ffi::OsString;
+
+let mut s = OsString::from("Grüße, Jürgen ❤");
+
+s.make_ascii_uppercase();
+
+assert_eq!("GRüßE, JüRGEN ❤", s);
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::ffi::OsString;%0A++++%0A++++let+mut+s+=+OsString::from\(%22Gr%C3%BC%C3%9Fe,+J%C3%BCrgen+%E2%9D%A4%22\);%0A++++%0A++++s.make_ascii_uppercase\(\);%0A++++%0A++++assert_eq!\(%22GR%C3%BC%C3%9FE,+J%C3%BCRGEN+%E2%9D%A4%22,+s\);%0A%7D&edition=2024 "Run code")
+
+1\.53.0 · [Source](../../../src/std/ffi/os_str.rs.html#1244-1246)
+
+#### pub fn [to\_ascii\_lowercase](#method.to_ascii_lowercase)(&self) \-\> [OsString](../struct.OsString.html "struct std::ffi::OsString")
+
+Returns a copy of this string where each character is mapped to its ASCII lower case equivalent.
+
+ASCII letters ‘A’ to ‘Z’ are mapped to ‘a’ to ‘z’, but non-ASCII letters are unchanged.
+
+To lowercase the value in-place, use [`OsStr::make_ascii_lowercase`](../struct.OsStr.html#method.make_ascii_lowercase "method std::ffi::OsStr::make_ascii_lowercase").
+
+##### [§](#examples-8)Examples
+
+```
+use std::ffi::OsString;
+let s = OsString::from("Grüße, Jürgen ❤");
+
+assert_eq!("grüße, jürgen ❤", s.to_ascii_lowercase());
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::ffi::OsString;%0A++++let+s+=+OsString::from\(%22Gr%C3%BC%C3%9Fe,+J%C3%BCrgen+%E2%9D%A4%22\);%0A++++%0A++++assert_eq!\(%22gr%C3%BC%C3%9Fe,+j%C3%BCrgen+%E2%9D%A4%22,+s.to_ascii_lowercase\(\)\);%0A%7D&edition=2024 "Run code")
+
+1\.53.0 · [Source](../../../src/std/ffi/os_str.rs.html#1266-1268)
+
+#### pub fn [to\_ascii\_uppercase](#method.to_ascii_uppercase)(&self) \-\> [OsString](../struct.OsString.html "struct std::ffi::OsString")
+
+Returns a copy of this string where each character is mapped to its ASCII upper case equivalent.
+
+ASCII letters ‘a’ to ‘z’ are mapped to ‘A’ to ‘Z’, but non-ASCII letters are unchanged.
+
+To uppercase the value in-place, use [`OsStr::make_ascii_uppercase`](../struct.OsStr.html#method.make_ascii_uppercase "method std::ffi::OsStr::make_ascii_uppercase").
+
+##### [§](#examples-9)Examples
+
+```
+use std::ffi::OsString;
+let s = OsString::from("Grüße, Jürgen ❤");
+
+assert_eq!("GRüßE, JüRGEN ❤", s.to_ascii_uppercase());
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::ffi::OsString;%0A++++let+s+=+OsString::from\(%22Gr%C3%BC%C3%9Fe,+J%C3%BCrgen+%E2%9D%A4%22\);%0A++++%0A++++assert_eq!\(%22GR%C3%BC%C3%9FE,+J%C3%BCRGEN+%E2%9D%A4%22,+s.to_ascii_uppercase\(\)\);%0A%7D&edition=2024 "Run code")
+
+1\.53.0 · [Source](../../../src/std/ffi/os_str.rs.html#1288-1290)
+
+#### pub fn [is\_ascii](#method.is_ascii)(&self) \-\> [bool](../../primitive.bool.html)
+
+Checks if all characters in this string are within the ASCII range.
+
+An empty string returns `true`.
+
+##### [§](#examples-10)Examples
+
+```
+use std::ffi::OsString;
+
+let ascii = OsString::from("hello!\n");
+let non_ascii = OsString::from("Grüße, Jürgen ❤");
+
+assert!(ascii.is_ascii());
+assert!(!non_ascii.is_ascii());
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::ffi::OsString;%0A++++%0A++++let+ascii+=+OsString::from\(%22hello!%5Cn%22\);%0A++++let+non_ascii+=+OsString::from\(%22Gr%C3%BC%C3%9Fe,+J%C3%BCrgen+%E2%9D%A4%22\);%0A++++%0A++++assert!\(ascii.is_ascii\(\)\);%0A++++assert!\(!non_ascii.is_ascii\(\)\);%0A%7D&edition=2024 "Run code")
+
+1\.53.0 · [Source](../../../src/std/ffi/os_str.rs.html#1307-1309)
+
+#### pub fn [eq\_ignore\_ascii\_case](#method.eq_ignore_ascii_case)\<S: [AsRef](../../convert/trait.AsRef.html "trait std::convert::AsRef")\<[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\>\>(&self, other: S) \-\> [bool](../../primitive.bool.html)
+
+Checks that two strings are an ASCII case-insensitive match.
+
+Same as `to_ascii_lowercase(a) == to_ascii_lowercase(b)`, but without allocating and copying temporaries.
+
+##### [§](#examples-11)Examples
+
+```
+use std::ffi::OsString;
+
+assert!(OsString::from("Ferris").eq_ignore_ascii_case("FERRIS"));
+assert!(OsString::from("Ferrös").eq_ignore_ascii_case("FERRöS"));
+assert!(!OsString::from("Ferrös").eq_ignore_ascii_case("FERRÖS"));
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::ffi::OsString;%0A++++%0A++++assert!\(OsString::from\(%22Ferris%22\).eq_ignore_ascii_case\(%22FERRIS%22\)\);%0A++++assert!\(OsString::from\(%22Ferr%C3%B6s%22\).eq_ignore_ascii_case\(%22FERR%C3%B6S%22\)\);%0A++++assert!\(!OsString::from\(%22Ferr%C3%B6s%22\).eq_ignore_ascii_case\(%22FERR%C3%96S%22\)\);%0A%7D&edition=2024 "Run code")
+
+1\.87.0 · [Source](../../../src/std/ffi/os_str.rs.html#1332-1334)
+
+#### pub fn [display](#method.display)(&self) \-\> [Display](struct.Display.html "struct std::ffi::os_str::Display")\<'\_\>
+
+Returns an object that implements [`Display`](../../fmt/trait.Display.html "trait std::fmt::Display") for safely printing an [`OsStr`](../struct.OsStr.html "struct std::ffi::OsStr") that may contain non-Unicode data. This may perform lossy conversion, depending on the platform. If you would like an implementation which escapes the [`OsStr`](../struct.OsStr.html "struct std::ffi::OsStr") please use [`Debug`](../../fmt/trait.Debug.html "trait std::fmt::Debug") instead.
+
+##### [§](#examples-12)Examples
+
+```
+use std::ffi::OsStr;
+
+let s = OsStr::new("Hello, world!");
+println!("{}", s.display());
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::ffi::OsStr;%0A++++%0A++++let+s+=+OsStr::new\(%22Hello,+world!%22\);%0A++++println!\(%22%7B%7D%22,+s.display\(\)\);%0A%7D&edition=2024 "Run code")
+
+[Source](../../../src/std/ffi/os_str.rs.html#1343-1345)
+
+#### pub const fn [as\_os\_str](#method.as_os_str)(&self) \-\> &[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")
+
+🔬This is a nightly-only experimental API. (`str_as_str` [\#130366](https://github.com/rust-lang/rust/issues/130366))
+
+Returns the same string as a string slice `&OsStr`.
+
+This method is redundant when used directly on `&OsStr`, but it helps dereferencing other string-like types to string slices, for example references to `Box<OsStr>` or `Arc<OsStr>`.
+
+## Trait Implementations[§](#trait-implementations)
+
+1\.0.0 (const: [unstable](https://github.com/rust-lang/rust/issues/143773 "Tracking issue for const_convert")) · [Source](../../../src/std/ffi/os_str.rs.html#1754-1759)[§](#impl-AsRef%3COsStr%3E-for-OsStr)
+
+### impl [AsRef](../../convert/trait.AsRef.html "trait std::convert::AsRef")\<[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\> for [OsStr](../struct.OsStr.html "struct std::ffi::OsStr")
+
+[Source](../../../src/std/ffi/os_str.rs.html#1756-1758)[§](#method.as_ref)
+
+#### fn [as\_ref](../../convert/trait.AsRef.html#tymethod.as_ref)(&self) \-\> &[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")
+
+Converts this type into a shared reference of the (usually inferred) input type.
+
+1\.0.0 · [Source](../../../src/std/ffi/os_str.rs.html#1762-1767)[§](#impl-AsRef%3COsStr%3E-for-OsString)
+
+### impl [AsRef](../../convert/trait.AsRef.html "trait std::convert::AsRef")\<[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\> for [OsString](../struct.OsString.html "struct std::ffi::OsString")
+
+[Source](../../../src/std/ffi/os_str.rs.html#1764-1766)[§](#method.as_ref-1)
+
+#### fn [as\_ref](../../convert/trait.AsRef.html#tymethod.as_ref)(&self) \-\> &[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")
+
+Converts this type into a shared reference of the (usually inferred) input type.
+
+1\.0.0 · [Source](../../../src/std/ffi/os_str.rs.html#1770-1775)[§](#impl-AsRef%3COsStr%3E-for-str)
+
+### impl [AsRef](../../convert/trait.AsRef.html "trait std::convert::AsRef")\<[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\> for [str](../../primitive.str.html)
+
+[Source](../../../src/std/ffi/os_str.rs.html#1772-1774)[§](#method.as_ref-2)
+
+#### fn [as\_ref](../../convert/trait.AsRef.html#tymethod.as_ref)(&self) \-\> &[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")
+
+Converts this type into a shared reference of the (usually inferred) input type.
+
+1\.0.0 · [Source](../../../src/std/ffi/os_str.rs.html#1778-1783)[§](#impl-AsRef%3COsStr%3E-for-String)
+
+### impl [AsRef](../../convert/trait.AsRef.html "trait std::convert::AsRef")\<[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\> for [String](../../string/struct.String.html "struct std::string::String")
+
+[Source](../../../src/std/ffi/os_str.rs.html#1780-1782)[§](#method.as_ref-3)
+
+#### fn [as\_ref](../../convert/trait.AsRef.html#tymethod.as_ref)(&self) \-\> &[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")
+
+Converts this type into a shared reference of the (usually inferred) input type.
+
+1\.0.0 · [Source](../../../src/std/path.rs.html#586-591)[§](#impl-AsRef%3COsStr%3E-for-Component%3C'_%3E)
+
+### impl [AsRef](../../convert/trait.AsRef.html "trait std::convert::AsRef")\<[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\> for [Component](../../path/enum.Component.html "enum std::path::Component")\<'\_\>
+
+[Source](../../../src/std/path.rs.html#588-590)[§](#method.as_ref-4)
+
+#### fn [as\_ref](../../convert/trait.AsRef.html#tymethod.as_ref)(&self) \-\> &[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")
+
+Converts this type into a shared reference of the (usually inferred) input type.
+
+1\.0.0 · [Source](../../../src/std/path.rs.html#839-844)[§](#impl-AsRef%3COsStr%3E-for-Components%3C'_%3E)
+
+### impl [AsRef](../../convert/trait.AsRef.html "trait std::convert::AsRef")\<[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\> for [Components](../../path/struct.Components.html "struct std::path::Components")\<'\_\>
+
+[Source](../../../src/std/path.rs.html#841-843)[§](#method.as_ref-5)
+
+#### fn [as\_ref](../../convert/trait.AsRef.html#tymethod.as_ref)(&self) \-\> &[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")
+
+Converts this type into a shared reference of the (usually inferred) input type.
+
+1\.0.0 · [Source](../../../src/std/path.rs.html#892-897)[§](#impl-AsRef%3COsStr%3E-for-Iter%3C'_%3E)
+
+### impl [AsRef](../../convert/trait.AsRef.html "trait std::convert::AsRef")\<[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\> for [Iter](../../path/struct.Iter.html "struct std::path::Iter")\<'\_\>
+
+[Source](../../../src/std/path.rs.html#894-896)[§](#method.as_ref-6)
+
+#### fn [as\_ref](../../convert/trait.AsRef.html#tymethod.as_ref)(&self) \-\> &[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")
+
+Converts this type into a shared reference of the (usually inferred) input type.
+
+1\.0.0 · [Source](../../../src/std/path.rs.html#2312-2317)[§](#impl-AsRef%3COsStr%3E-for-PathBuf)
+
+### impl [AsRef](../../convert/trait.AsRef.html "trait std::convert::AsRef")\<[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\> for [PathBuf](../../path/struct.PathBuf.html "struct std::path::PathBuf")
+
+[Source](../../../src/std/path.rs.html#2314-2316)[§](#method.as_ref-7)
+
+#### fn [as\_ref](../../convert/trait.AsRef.html#tymethod.as_ref)(&self) \-\> &[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")
+
+Converts this type into a shared reference of the (usually inferred) input type.
+
+1\.0.0 (const: [unstable](https://github.com/rust-lang/rust/issues/143773 "Tracking issue for const_convert")) · [Source](../../../src/std/path.rs.html#3704-3709)[§](#impl-AsRef%3COsStr%3E-for-Path)
+
+### impl [AsRef](../../convert/trait.AsRef.html "trait std::convert::AsRef")\<[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\> for [Path](../../path/struct.Path.html "struct std::path::Path")
+
+[Source](../../../src/std/path.rs.html#3706-3708)[§](#method.as_ref-8)
+
+#### fn [as\_ref](../../convert/trait.AsRef.html#tymethod.as_ref)(&self) \-\> &[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")
+
+Converts this type into a shared reference of the (usually inferred) input type.
+
+1\.0.0 (const: [unstable](https://github.com/rust-lang/rust/issues/143773 "Tracking issue for const_convert")) · [Source](../../../src/std/path.rs.html#3884-3889)[§](#impl-AsRef%3CPath%3E-for-OsStr)
+
+### impl [AsRef](../../convert/trait.AsRef.html "trait std::convert::AsRef")\<[Path](../../path/struct.Path.html "struct std::path::Path")\> for [OsStr](../struct.OsStr.html "struct std::ffi::OsStr")
+
+[Source](../../../src/std/path.rs.html#3886-3888)[§](#method.as_ref-9)
+
+#### fn [as\_ref](../../convert/trait.AsRef.html#tymethod.as_ref)(&self) \-\> &[Path](../../path/struct.Path.html "struct std::path::Path")
+
+Converts this type into a shared reference of the (usually inferred) input type.
+
+1\.0.0 · [Source](../../../src/std/ffi/os_str.rs.html#1732-1737)[§](#impl-Borrow%3COsStr%3E-for-OsString)
+
+### impl [Borrow](../../borrow/trait.Borrow.html "trait std::borrow::Borrow")\<[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\> for [OsString](../struct.OsString.html "struct std::ffi::OsString")
+
+[Source](../../../src/std/ffi/os_str.rs.html#1734-1736)[§](#method.borrow)
+
+#### fn [borrow](../../borrow/trait.Borrow.html#tymethod.borrow)(&self) \-\> &[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")
+
+Immutably borrows from an owned value. [Read more](../../borrow/trait.Borrow.html#tymethod.borrow)
+
+1\.29.0 · [Source](../../../src/std/ffi/os_str.rs.html#1399-1404)[§](#impl-Clone-for-Box%3COsStr,+A%3E)
+
+### impl\<A: [Allocator](../../alloc/trait.Allocator.html "trait std::alloc::Allocator") \+ [Clone](../../clone/trait.Clone.html "trait std::clone::Clone")\> [Clone](../../clone/trait.Clone.html "trait std::clone::Clone") for [Box](../../boxed/struct.Box.html "struct std::boxed::Box")\<[OsStr](../struct.OsStr.html "struct std::ffi::OsStr"), A\>
+
+[Source](../../../src/std/ffi/os_str.rs.html#1401-1403)[§](#method.clone)
+
+#### fn [clone](../../clone/trait.Clone.html#tymethod.clone)(&self) \-\> Self
+
+Returns a duplicate of the value. [Read more](../../clone/trait.Clone.html#tymethod.clone)
+
+1\.0.0 (const: [unstable](https://github.com/rust-lang/rust/issues/142757 "Tracking issue for const_clone")) · [Source](../../../src/core/clone.rs.html#245-247)[§](#method.clone_from)
+
+#### fn [clone\_from](../../clone/trait.Clone.html#method.clone_from)(&mut self, source: &Self)
+
+Performs copy-assignment from `source`. [Read more](../../clone/trait.Clone.html#method.clone_from)
+
+[Source](../../../src/std/ffi/os_str.rs.html#1407-1414)[§](#impl-CloneToUninit-for-OsStr)
+
+### impl [CloneToUninit](../../clone/trait.CloneToUninit.html "trait std::clone::CloneToUninit") for [OsStr](../struct.OsStr.html "struct std::ffi::OsStr")
+
+[Source](../../../src/std/ffi/os_str.rs.html#1410-1413)[§](#method.clone_to_uninit)
+
+#### unsafe fn [clone\_to\_uninit](../../clone/trait.CloneToUninit.html#tymethod.clone_to_uninit)(&self, dst: [\*mut](../../primitive.pointer.html) [u8](../../primitive.u8.html))
+
+🔬This is a nightly-only experimental API. (`clone_to_uninit` [\#126799](https://github.com/rust-lang/rust/issues/126799))
+
+Performs copy-assignment from `self` to `dest`. [Read more](../../clone/trait.CloneToUninit.html#tymethod.clone_to_uninit)
+
+1\.0.0 · [Source](../../../src/std/ffi/os_str.rs.html#1670-1674)[§](#impl-Debug-for-OsStr)
+
+### impl [Debug](../../fmt/trait.Debug.html "trait std::fmt::Debug") for [OsStr](../struct.OsStr.html "struct std::ffi::OsStr")
+
+[Source](../../../src/std/ffi/os_str.rs.html#1671-1673)[§](#method.fmt)
+
+#### fn [fmt](../../fmt/trait.Debug.html#tymethod.fmt)(&self, formatter: &mut [Formatter](../../fmt/struct.Formatter.html "struct std::fmt::Formatter")\<'\_\>) \-\> [Result](../../fmt/type.Result.html "type std::fmt::Result")
+
+Formats the value using the given formatter. [Read more](../../fmt/trait.Debug.html#tymethod.fmt)
+
+1\.17.0 · [Source](../../../src/std/ffi/os_str.rs.html#1532-1538)[§](#impl-Default-for-Box%3COsStr%3E)
+
+### impl [Default](../../default/trait.Default.html "trait std::default::Default") for [Box](../../boxed/struct.Box.html "struct std::boxed::Box")\<[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\>
+
+[Source](../../../src/std/ffi/os_str.rs.html#1534-1537)[§](#method.default)
+
+#### fn [default](../../default/trait.Default.html#tymethod.default)() \-\> [Box](../../boxed/struct.Box.html "struct std::boxed::Box")\<[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\>
+
+Returns the “default value” for a type. [Read more](../../default/trait.Default.html#tymethod.default)
+
+1\.9.0 · [Source](../../../src/std/ffi/os_str.rs.html#1541-1547)[§](#impl-Default-for-%26OsStr)
+
+### impl [Default](../../default/trait.Default.html "trait std::default::Default") for &[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")
+
+[Source](../../../src/std/ffi/os_str.rs.html#1544-1546)[§](#method.default-1)
+
+#### fn [default](../../default/trait.Default.html#tymethod.default)() \-\> Self
+
+Creates an empty `OsStr`.
+
+1\.0.0 · [Source](../../../src/std/ffi/os_str.rs.html#1574)[§](#impl-Eq-for-OsStr)
+
+### impl [Eq](../../cmp/trait.Eq.html "trait std::cmp::Eq") for [OsStr](../struct.OsStr.html "struct std::ffi::OsStr")
+
+1\.52.0 · [Source](../../../src/std/ffi/os_str.rs.html#1827-1834)[§](#impl-Extend%3C%26OsStr%3E-for-OsString)
+
+### impl\<'a\> [Extend](../../iter/trait.Extend.html "trait std::iter::Extend")\<&'a [OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\> for [OsString](../struct.OsString.html "struct std::ffi::OsString")
+
+[Source](../../../src/std/ffi/os_str.rs.html#1829-1833)[§](#method.extend)
+
+#### fn [extend](../../iter/trait.Extend.html#tymethod.extend)\<I: [IntoIterator](../../iter/trait.IntoIterator.html "trait std::iter::IntoIterator")\<Item = &'a [OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\>\>(&mut self, iter: I)
+
+Extends a collection with the contents of an iterator. [Read more](../../iter/trait.Extend.html#tymethod.extend)
+
+[Source](../../../src/core/iter/traits/collect.rs.html#420)[§](#method.extend_one)
+
+#### fn [extend\_one](../../iter/trait.Extend.html#method.extend_one)(&mut self, item: T)
+
+🔬This is a nightly-only experimental API. (`extend_one` [\#72631](https://github.com/rust-lang/rust/issues/72631))
+
+Extends a collection with exactly one element.
+
+[Source](../../../src/core/iter/traits/collect.rs.html#428)[§](#method.extend_reserve)
+
+#### fn [extend\_reserve](../../iter/trait.Extend.html#method.extend_reserve)(&mut self, additional: [usize](../../primitive.usize.html))
+
+🔬This is a nightly-only experimental API. (`extend_one` [\#72631](https://github.com/rust-lang/rust/issues/72631))
+
+Reserves capacity in a collection for the given number of additional elements. [Read more](../../iter/trait.Extend.html#method.extend_reserve)
+
+1\.28.0 · [Source](../../../src/std/ffi/os_str.rs.html#1486-1492)[§](#impl-From%3C%26OsStr%3E-for-Cow%3C'a,+OsStr%3E)
+
+### impl\<'a\> [From](../../convert/trait.From.html "trait std::convert::From")\<&'a [OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\> for [Cow](../../borrow/enum.Cow.html "enum std::borrow::Cow")\<'a, [OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\>
+
+[Source](../../../src/std/ffi/os_str.rs.html#1489-1491)[§](#method.from)
+
+#### fn [from](../../convert/trait.From.html#tymethod.from)(s: &'a [OsStr](../struct.OsStr.html "struct std::ffi::OsStr")) \-\> [Cow](../../borrow/enum.Cow.html "enum std::borrow::Cow")\<'a, [OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\>
+
+Converts the string reference into a [`Cow::Borrowed`](../../borrow/enum.Cow.html#variant.Borrowed "variant std::borrow::Cow::Borrowed").
+
+1\.17.0 · [Source](../../../src/std/ffi/os_str.rs.html#1349-1355)[§](#impl-From%3C%26OsStr%3E-for-Box%3COsStr%3E)
+
+### impl [From](../../convert/trait.From.html "trait std::convert::From")\<&[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\> for [Box](../../boxed/struct.Box.html "struct std::boxed::Box")\<[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\>
+
+[Source](../../../src/std/ffi/os_str.rs.html#1352-1354)[§](#method.from-1)
+
+#### fn [from](../../convert/trait.From.html#tymethod.from)(s: &[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")) \-\> [Box](../../boxed/struct.Box.html "struct std::boxed::Box")\<[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\>
+
+Copies the string into a newly allocated [`Box`](../../boxed/struct.Box.html "struct std::boxed::Box")`<`[`OsStr`](../struct.OsStr.html "struct std::ffi::OsStr")`>`.
+
+1\.24.0 · [Source](../../../src/std/ffi/os_str.rs.html#1428-1435)[§](#impl-From%3C%26OsStr%3E-for-Arc%3COsStr%3E)
+
+### impl [From](../../convert/trait.From.html "trait std::convert::From")\<&[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\> for [Arc](../../sync/struct.Arc.html "struct std::sync::Arc")\<[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\>
+
+[Source](../../../src/std/ffi/os_str.rs.html#1431-1434)[§](#method.from-2)
+
+#### fn [from](../../convert/trait.From.html#tymethod.from)(s: &[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")) \-\> [Arc](../../sync/struct.Arc.html "struct std::sync::Arc")\<[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\> [ⓘ](#)
+
+Copies the string into a newly allocated [`Arc`](../../sync/struct.Arc.html "struct std::sync::Arc")`<`[`OsStr`](../struct.OsStr.html "struct std::ffi::OsStr")`>`.
+
+1\.24.0 · [Source](../../../src/std/ffi/os_str.rs.html#1458-1465)[§](#impl-From%3C%26OsStr%3E-for-Rc%3COsStr%3E)
+
+### impl [From](../../convert/trait.From.html "trait std::convert::From")\<&[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\> for [Rc](../../rc/struct.Rc.html "struct std::rc::Rc")\<[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\>
+
+[Source](../../../src/std/ffi/os_str.rs.html#1461-1464)[§](#method.from-3)
+
+#### fn [from](../../convert/trait.From.html#tymethod.from)(s: &[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")) \-\> [Rc](../../rc/struct.Rc.html "struct std::rc::Rc")\<[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\>
+
+Copies the string into a newly allocated [`Rc`](../../rc/struct.Rc.html "struct std::rc::Rc")`<`[`OsStr`](../struct.OsStr.html "struct std::ffi::OsStr")`>`.
+
+1\.84.0 · [Source](../../../src/std/ffi/os_str.rs.html#1358-1364)[§](#impl-From%3C%26mut+OsStr%3E-for-Box%3COsStr%3E)
+
+### impl [From](../../convert/trait.From.html "trait std::convert::From")\<&mut [OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\> for [Box](../../boxed/struct.Box.html "struct std::boxed::Box")\<[OsStr](../struct.OsStr.html "struct std::ffi::OsStr")\>
+
+[Source](../../../src/std/ffi/os_str.rs.html#1361-1363)[§](#method.from-4)
+
+#### fn [from](../../convert/trait.From.html#tymethod.from)(s: &mut [OsStr](../str
+[showing lines 1-967 of 2435 (last line cut); full output saved to /tmp/opencode/plan0113/selection/null-house-path-crates/data/opencode/tool-output/tool_222974e63001FUsh3gv8jEezEV]

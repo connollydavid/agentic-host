@@ -1,0 +1,287 @@
+[](/)
+
+[Home](/)
+
+Projects
+
+Guides
+
+[Course](/course)[AI](/ai)[Questions](/questions)[Show](/show)[Meta](/meta)
+
+[](/search)[AI Tools](/ai-tools)[Write](/new)[Sign in](/login)
+
+CLI tool
+
+![ast-grep/ast-grep avatar](/_next/image?url=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F114017360%3Fv%3D4&w=256&q=75)
+
+ast-grep/ast-grep
+
+# ast-grep: structural search and rewriting with tree-sitter patterns
+
+⚡A CLI tool for code structural search, lint and rewriting. Written in Rust
+
+16,744 stars515 forksRustMIT
+
+[GitHub](https://github.com/ast-grep/ast-grep) [Official website](https://ast-grep.github.io/)
+
+[](#comments "Comments")
+
+Advertisement
+
+## At a glance
+
+**What is it?**
+: ast-grep matches AST nodes instead of text, so a pattern written like ordinary code can find matching syntax across formatting differences. It is a strong fit for codemods and custom lint rules, and a poor fit for plain text search.
+
+**Who is it for?**
+: Adopt ast-grep if you maintain a library with breaking changes, enforce team-specific code rules, or need one-off codemods across a large repository. Do not adopt it as a replacement for ripgrep when your target is text rather than syntax, and do not expect the YAML rule format to be documented exhaustively; the README only names the format.
+
+**Can I use it commercially?**
+: Yes. MIT is a permissive licence: you can use, modify and sell software built on it, as long as you keep its copyright and licence notices.
+
+**Is it still maintained?**
+: Yes. The repository last received commits 1 day ago.
+
+**What is it written in?**
+: Mainly Rust, according to GitHub's language statistics.
+
+Answers come from the project's GitHub data, last synced on November 27, 2026, and from our analysis. They are not legal advice.
+
+From daily snapshots
+
+## Star history
+
+- **ast-grep/ast-grep**16,744 ★ · \+755
+
+Star history
+
+| Repository | 2026-09-21 | 2026-11-27 |
+| --- | --- | --- |
+| ast-grep/ast-grep | 16k | 16\.7k |
+
+755 Stars in the last 67 days, measured from the daily GitHub snapshot. [Compare with other projects](/compare-stars?repos=ast-grep-ast-grep)
+
+## Editorial analysis
+
+Written with AI assistance from the project's public sources and checked automatically. Published September 21, 2026\. Last updated October 6, 2026\. 7 min read
+
+**Contents**[The problem ast-grep solves: matching syntax, not characters](#section-1)[How the matching engine works: tree-sitter parsing plus $ wildcards](#section-2)[Installing ast-grep and running a first rewrite](#section-3)[Where ast-grep is the wrong tool](#section-4)[ast-grep compared with Semgrep and ripgrep](#section-5)[Maintenance, licensing and the cost of upgrading](#section-6)[What to check before you commit to it](#section-7)
+
+### The problem ast-grep solves: matching syntax, not characters
+
+Text search tools find strings. That breaks down the moment the same construct is written two ways. A regex for a null-coalescing rewrite has to anticipate optional chaining, whitespace, and line breaks, and it will still fire inside comments and string literals. ast-grep takes a different route. It parses each file into an abstract syntax tree produced by tree-sitter, then matches your pattern against nodes in that tree. The README describes the pattern itself as "isomorphic to code": you write the code you want to find, and ast-grep matches every occurrence with the same syntactic structure.
+
+The audience is narrow and specific. The README names three: open-source library authors who want users to absorb breaking changes, tech leads enforcing house rules, and security researchers writing detection rules quickly. If your task is renaming a log message, use grep. If your task is finding every call to a deprecated function regardless of how it is formatted, the AST is the right level of abstraction.
+
+Advertisement
+
+### How the matching engine works: tree-sitter parsing plus $ wildcards
+
+The core is an algorithm that searches and replaces code based on the abstract syntax tree, and the README states the trees come from tree-sitter. The workspace layout confirms the split: crates/core holds the matching engine, crates/language wraps the tree-sitter grammars, crates/config parses the YAML rule format, crates/cli is the binary, and crates/lsp is a language server. Cargo.toml pins tree-sitter at 0\.27.0 and the whole workspace at version 0\.51.1.
+
+Wildcards are the part that makes patterns usable. A dollar sign followed by upper-case letters, such as $MATCH, matches any single AST node. The README compares it to the regular expression dot, with the qualification that it is not textual: it binds to one node in the tree, so it will not swallow half an expression. Because the engine works on nodes, a pattern for a call expression matches that call whether it sits on one line or is wrapped across five.
+
+Two other capabilities are named in the README. There is a jQuery-like API for AST traversal and manipulation. And there is a YAML configuration format for writing lint rules or code modifications, which is what turns one-off searches into repeatable project rules. The README does not document the YAML schema itself.
+
+### Installing ast-grep and running a first rewrite
+
+The README lists npm, pip, cargo, cargo-binstall, homebrew, scoop, mise and MacPorts as installation routes. The three shortest are below. Note that the pip distribution is named ast-grep-cli, not ast-grep, and the npm package is scoped.
+
+bashCopy
+
+~~~
+npm install --global @ast-grep/cli
+# `pnpm approve-builds` may be needed
+pip install ast-grep-cli
+brew install ast-grep
+~~~
+
+The README notes that \`pnpm approve-builds\` may be needed, which matters if you install through pnpm and the postinstall step is blocked. Rust users can install from source instead:
+
+bashCopy
+
+```
+cargo install ast-grep --locked
+```
+
+The CLI takes a pattern, a language and optionally a rewrite. The README gives this exact form:
+
+bashCopy
+
+```
+ast-grep --pattern 'var code = $PATTERN' --rewrite 'let code = new $PATTERN' --lang ts
+```
+
+Here \--pattern is the code to find, $PATTERN is the wildcard capturing a single node, \--rewrite is the replacement using the same capture, and \--lang ts selects the TypeScript grammar. The README's own example rewrites an optional call:
+
+bashCopy
+
+```
+ast-grep -p '$A && $A()' -l ts -r '$A?.()'
+```
+
+The short flags are \-p, \-l and \-r. The README also shows \-i used with a Zodios migration example, \`ast-grep \-p 'new Zodios($URL, $CONF as const,)' \-l ts \-r 'new Zodios($URL, $CONF)' \-i\`, but the README does not state what \-i does, so treat it as something to confirm with \`ast-grep \--help\` before relying on it.
+
+### Where ast-grep is the wrong tool
+
+The first limitation is coverage. Matching happens inside the tree-sitter grammar for the target language, so anything the grammar does not model is invisible to a pattern. Comments, string contents and formatting are not the same kind of node as a function call, and a pattern written as code will not reach into them. If your search target is a licence header, a TODO marker or a secret in a config file, ast-grep is the wrong instrument and ripgrep is the right one.
+
+The second is that pattern matching is not semantic analysis. ast-grep matches structure, so it cannot tell whether $A refers to the imported function or a same-named local. The README's own framing, "lightweight static analysis", is accurate and worth taking literally. Type-aware rules belong in a compiler or a type checker.
+
+The third is packaging. The pyproject.toml classifier declares Development Status 3 \- Alpha, and the version is 0\.51.1, below 1\.0. That is a statement about interface stability, not about whether the tool works, but it means the CLI surface and the YAML rule format can change between minor releases. Pin a version in CI rather than tracking latest. The project is not archived and the last push was on 2026-11-02, with 0\.51.1 released on 2026-11-02, so releases are still coming; that is also why pinning matters.
+
+Advertisement
+
+### ast-grep compared with Semgrep and ripgrep
+
+The two comparisons that come up most are against ripgrep and against Semgrep, and they fail in different directions.
+
+ripgrep is a text search tool. It reads lines and matches regular expressions against bytes, which makes it fast, dependency-free and indifferent to language. ast-grep has to parse the file first, which costs more per file, and it needs a grammar for the language. The payoff is that ast-grep will not match a pattern inside a comment or a string, and it will match a call that ripgrep's line-based regex misses because the arguments are split across lines. If your query is genuinely textual, ripgrep wins on every axis. If your query is a code shape, ripgrep cannot express it reliably.
+
+Semgrep also does structural matching over parsed code, and it also ships a YAML rule format, so the two occupy overlapping ground. The README does not make a comparison, so the honest difference is architectural: ast-grep is written in Rust, uses tree-sitter grammars, and is distributed as a single compiled binary with no runtime dependency on Python or a hosted service. Semgrep's rule ecosystem and its cross-file taint analysis are outside what ast-grep's README claims. If you need dataflow tracking across files, ast-grep's node-level matching is not that.
+
+### Maintenance, licensing and the cost of upgrading
+
+The repository is MIT licensed, stated in Cargo.toml as \`license = "MIT"\` and in pyproject.toml as an OSI-approved MIT classifier. MIT is permissive: it allows commercial use, modification and redistribution, and it requires that the copyright notice and permission notice be preserved. The LICENSE file sits at the repository root. Whether that notice needs to travel with a binary you ship is a question for your own legal review; the licence text is short and readable.
+
+The upgrade cost is concentrated in the YAML rule format. Because the version is pre-1.0, a rule written against 0\.51.x may need edits when the schema changes. The workspace pins every internal crate to the same version string, so the CLI, config parser and language bindings move together. Building from source requires Rust 1\.90.0, the rust-version declared in Cargo.toml, and Cargo.lock is committed, so a \`cargo install \--locked\` build is reproducible. The README's source build path is:
+
+bashCopy
+
+```
+cargo install --path ./crates/cli --locked
+```
+
+If you write rules for a team, keep them in the repository and run them in CI so a version bump surfaces breakage as a failing job rather than a silent change in what gets rewritten.
+
+### What to check before you commit to it
+
+Two things are under-documented in the README and worth resolving first. The YAML rule schema is described only as existing, so budget time to read the rule documentation before promising a rule set to anyone. And the \-i flag appears in one example without explanation, so verify its behaviour against \`ast-grep \--help\` rather than inferring it.
+
+On the language side, the crates/language crate is where tree-sitter grammars live, and the README does not enumerate which languages are covered. If your codebase is in a language outside the common set, check that grammar before evaluating the tool at all. The npm and pip packages are thin wrappers around the compiled binary, so a language that the crates do not support will not be fixed by installing a different package manager's build.
+
+Finally, run your intended codemod against a fixture directory before pointing it at a working tree. The rewrite path edits files, and the README does not document a dry-run flag or a rollback mechanism; search the CLI help for one instead of assuming the rewrite is reversible.
+
+### Editorial conclusion
+
+Adopt ast-grep if you maintain a library with breaking changes, enforce team-specific code rules, or need one-off codemods across a large repository. Do not adopt it as a replacement for ripgrep when your target is text rather than syntax, and do not expect the YAML rule format to be documented exhaustively; the README only names the format. Before committing to it in CI, verify rule behaviour on your own fixtures, confirm the binary installs through your package manager, and check that the language you target has tree-sitter support in the crates/language crate.
+
+### Frequently asked questions
+
+#### What is ast-grep?
+
+ast-grep is a CLI tool for code structural search, lint and rewriting, written in Rust. It parses code with tree-sitter and matches patterns against AST nodes rather than text, so a pattern written like ordinary code finds every syntactically equivalent occurrence.
+
+#### How do I install ast-grep?
+
+The README lists npm, pip, cargo, cargo-binstall, homebrew, scoop, mise and MacPorts. The pip distribution is named ast-grep-cli and the npm package is scoped as @ast-grep/cli; Rust users can run cargo install ast-grep \--locked or build from source with cargo install \--path ./crates/cli \--locked.
+
+#### What are some alternatives to ast-grep?
+
+ripgrep searches text with regular expressions and cannot express a code shape, while Semgrep also matches over parsed code and ships a YAML rule format. ast-grep's README does not make these comparisons; the difference is that ast-grep is a single Rust binary using tree-sitter grammars.
+
+#### How do I use ast-grep?
+
+Pass a pattern, a language and optionally a rewrite. The README gives ast-grep \--pattern 'var code = $PATTERN' \--rewrite 'let code = new $PATTERN' \--lang ts, where $PATTERN is a wildcard matching any single AST node. Short flags \-p, \-l and \-r work the same way.
+
+#### Is ast-grep good?
+
+It depends on the task. For finding and rewriting a code shape across a large codebase it is well suited, and the README describes it as lightweight static analysis. It cannot resolve which symbol a wildcard refers to, so type-aware checks belong elsewhere.
+
+#### How does ast-grep differ from ripgrep?
+
+ripgrep matches regular expressions against lines of text, so it will fire inside comments and strings and can miss a call split across lines. ast-grep parses the file into a tree-sitter AST first and matches nodes, which costs more per file and requires a grammar for the language.
+
+### Official sources
+
+1. [ast-grep/ast-grep on GitHub](https://github.com/ast-grep/ast-grep)
+
+2. [License: MIT](https://github.com/ast-grep/ast-grep/blob/main/LICENSE)
+
+3. [Project website](https://ast-grep.github.io/)
+
+4. [README](https://github.com/ast-grep/ast-grep/blob/main/README.md)
+
+5. [Releases](https://github.com/ast-grep/ast-grep/releases)
+
+Add this badge to your README
+
+Was this useful?
+
+[](#comments "Comments")
+
+Submit comment
+
+### Classification
+
+[Systems & Infrastructure](/categories/systems-infrastructure)
+
+### Precise tags
+
+[\#Command line](/tags/cli)[\#Rust](/tags/rust)[\#MIT License](/tags/mit-license)[\#Established](/tags/established)
+
+### Organization
+
+ast-grepMaintain this project? Add its feed
+
+### Source freshness
+
+GitHub facts on this page were read from the repository on November 27, 2026\.
+
+## Keep exploring
+
+### Concepts
+
+- [**What is a Permissive license?**](/learn/permissive-license)
+
+### Free browser tools
+
+- [**JSON formatter and validator**Pretty-print, minify and validate JSON, with the depth and node count.](/tools/json-formatter)
+
+- [**.gitignore generator**Combine GitHub's official .gitignore templates — Node, Python, Go, Unity, macOS, JetBrains and more — into one file.](/tools/gitignore-generator)
+
+### Similar projects
+
+- [**sxyazi/yazi**💥 Blazing fast terminal file manager written in Rust, based on async I/O.](/projects/sxyazi-yazi)43,653 stars · Rust
+
+- [**uutils/coreutils**Cross-platform Rust rewrite of the GNU coreutils](/projects/uutils-coreutils)24,452 stars · Rust
+
+- [**ClementTsang/bottom**Yet another cross-platform graphical process/system monitor.](/projects/clementtsang-bottom)14,321 stars · Rust
+
+- [**ducaale/xh**Friendly and fast tool for sending HTTP requests. Usage Run xh help or man xh for more detailed information.](/projects/ducaale-xh)8,247 stars · Rust
+
+- [**librespot-org/librespot**Open Source Spotify client library](/projects/librespot-org-librespot)7,411 stars · Rust
+
+- [**crossterm-rs/crossterm**Cross platform terminal library rust. It supports all UNIX and Windows terminals down to Windows 7 (not all terminals are tested, see Tested Terminals for more info).](/projects/crossterm-rs-crossterm)4,279 stars · Rust
+
+- [**jfecher/ante**A safe, easy systems language. These tests have commands in them which the goldentests library uses to run the ante compiler and check its output for each file against the expected output contained within comments of that file.](/projects/jfecher-ante)2,377 stars · Rust
+
+- [**ubugeeei-prod/vize**Blazing fast Vue.js Toolchain. Compiler, Linter, Type Checker, Formatter, LSP, Story System, Editor Extensions. This already passed 10k+ test suites, includes real world E2E.](/projects/ubugeeei-prod-vize)951 stars · Rust
+
+- [**justjavac/dvm**Deno Version Manager \- Easy way to manage multiple active deno versions.](/projects/justjavac-dvm)713 stars · Rust
+
+- [**fallow-rs/fallow**Codebase intelligence for TypeScript and JavaScript. Free static analysis of code and styles: unused code, duplication, circular deps, complexity hotspots, architecture boundaries, design-system drift. Optional paid runtime layer (Fallow Runtime): hot-path review and cold-path deletion evidence from real production traffic.](/projects/fallow-rs-fallow)5,420 stars · Rust
+
+- [**wasm-bindgen/wasm-bindgen**Facilitating high-level interactions between Wasm modules and JavaScript](/projects/wasm-bindgen-wasm-bindgen)9,236 stars · Rust
+
+- [**fujiapple852/trippy**A network diagnostic tool](/projects/fujiapple852-trippy) 8,212 stars · Rust
+
+- [**facebook/sapling**A Scalable, User-Friendly Source Control System.](/projects/facebook-sapling)7,273 stars · Rust
+
+- [**alacritty/alacritty**A cross-platform, OpenGL terminal emulator. Alacritty \- A fast, cross-platform, OpenGL terminal emulator About Alacritty is a modern terminal emulator that comes with sensible defaults, but allows for extensive configuration.](/projects/alacritty-alacritty)66,337 stars · Rust
+
+- [**sharkdp/bat**A cat(1) clone with wings. If you are looking for more support for git and diff operations, check out delta.](/projects/sharkdp-bat)61,536 stars · Rust
+
+- [**FuelLabs/sway**Empowering everyone to build reliable and efficient smart contracts.](/projects/fuellabs-sway)61,324 stars · Rust
+
+- [**eval-exec/neomacs**NEO Emacs (WIP): GPU powered Emacs written in Rust with a modern display engine. Aiming for modern design & multi-threaded Elisp, 10x performance, zero-pause concurrent GC and 100% Emacs compatibility.](/projects/eval-exec-neomacs)1,836 stars · Rust
+
+Open source and AI, explained and discussed.
+
+**Explore**[Projects](/projects)[Guides](/guides)[Course](/course)[AI](/ai)[Questions](/questions)[Show](/show)[Meta](/meta)[Trending](/trending)[Weekly Top 10](/weekly)[Newsletter](/newsletter)[Categories](/categories)[Tags](/tags)[Developer API](/developers)[Pricing](/pricing)[AI Tools](/ai-tools)
+
+**Editorial**[Methodology](/ranking-methodology)[Collections](/collections)[Editorial policy](/editorial-policy)[Advertising](/advertising-disclosure)[Advertise with us](/advertise)[Authors](/authors)
+
+**Legal**[Privacy](/privacy)[Cookies](/cookies)Cookie settings[Terms](/terms)[About](/about)[Contact](/contact)
+
+© 2026 Hysen Labs

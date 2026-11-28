@@ -1,0 +1,7 @@
+{
+  "arm": "samber",
+  "task": "selection/simpleqa-0002",
+  "status": "excluded",
+  "reason": "The report cites 36 source URL(s), but the run fetched 19 of them; the ledger cannot carry a quote for a page the run never fetched.",
+  "evidence": "report.md cites 36 URL(s); the fetch log carries 41 URL(s). Missing snapshots: https://web.archive.org/web/20250524195659/https://www.britannica.com/topic/Radcliffe-College, https://www.simmons.edu/why-simmons, https://web.archive.org/web/20160814145557/https://www.mtholyoke.edu/about/seven_sisters.html, https://www.mtholyoke.edu/why-mount-holyoke/glance, https://www.wellesley.edu/about-us, https://www.smith.edu/discover-smith."
+}

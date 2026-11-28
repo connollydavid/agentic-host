@@ -1,0 +1,251 @@
+[ Docs.rs](/)
+
+- [ globset-0.4.22](# "Cross platform single glob and glob set matching. Glob set matching is the process of matching one or more glob patterns against a single candidate path simultaneously, and returning all of the globs that matched.")
+
+  - globset 0\.4.22
+
+  - [ Permalink](/globset/0.4.22/globset/ "Get a link to this specific version")
+
+  - [ Docs.rs crate page](/crate/globset/latest "See globset in docs.rs")
+
+  - [Unlicense](https://spdx.org/licenses/Unlicense) OR [MIT](https://spdx.org/licenses/MIT)
+
+  - 22 November 2026
+
+  - Links
+
+  - [ Repository](https://github.com/BurntSushi/ripgrep/tree/master/crates/globset)
+
+  - [ crates.io](https://crates.io/crates/globset "See globset in crates.io")
+
+  - [ Source](/crate/globset/latest/source/ "Browse source of globset-0.4.22")
+
+  - Owners
+
+  - [ BurntSushi](https://crates.io/users/BurntSushi)
+
+  - Dependencies
+
+  -
+
+    - [ aho-corasick ^1.1.1 *normal*](/aho-corasick/^1.1.1/)
+
+    - [ arbitrary ^1.3.2 *normal* *optional*](/arbitrary/^1.3.2/)
+
+    - [ bstr ^1.6.2 *normal*](/bstr/^1.6.2/)
+
+    - [ log ^0.4.20 *normal* *optional*](/log/^0.4.20/)
+
+    - [ regex-automata ^0.4.18 *normal*](/regex-automata/^0.4.18/)
+
+    - [ regex-syntax ^0.8.0 *normal*](/regex-syntax/^0.8.0/)
+
+    - [ serde ^1.0.188 *normal* *optional*](/serde/^1.0.188/)
+
+    - [ glob ^0.3.1 *dev*](/glob/^0.3.1/)
+
+    - [ serde\_json ^1.0.107 *dev*](/serde_json/^1.0.107/)
+
+  - Versions
+
+  -
+
+  - [ **100%** of the crate is documented](/crate/globset/latest)
+
+- [ Platform](#)
+
+  - [x86\_64-unknown-linux-gnu](/crate/globset/latest/target-redirect/globset/)
+
+- [ Feature flags](/crate/globset/latest/features "Browse available feature flags of globset-0.4.22")
+
+-
+
+- [docs.rs](#)
+
+  - [ About docs.rs](/about)
+
+  - [ Badges](/about/badges)
+
+  - [ Builds](/about/builds)
+
+  - [ Metadata](/about/metadata)
+
+  - [ Shorthand URLs](/about/redirections)
+
+  - [ Download](/about/download)
+
+  - [ Rustdoc JSON](/about/rustdoc-json)
+
+  - [ Build queue](/releases/queue)
+
+  - [ Privacy policy](https://foundation.rust-lang.org/policies/privacy-policy/#docs.rs)
+
+- [Rust](#)
+
+  - [Rust website](https://www.rust-lang.org/)
+
+  - [The Book](https://doc.rust-lang.org/book/)
+
+  - [Standard Library API Reference](https://doc.rust-lang.org/std/)
+
+  - [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+
+  - [The Cargo Guide](https://doc.rust-lang.org/cargo/guide/)
+
+  - [Clippy Documentation](https://doc.rust-lang.org/nightly/clippy)
+
+[Skip to main content](#main-content)
+
+## [Crate globset](#)
+
+## [globset](../globset/index.html)0\.4.22
+
+- [All Items](all.html)
+
+### [Sections](#)
+
+- [Example: one glob](#example-one-glob "Example: one glob")
+
+- [Example: configuring a glob matcher](#example-configuring-a-glob-matcher "Example: configuring a glob matcher")
+
+- [Example: match multiple globs at once](#example-match-multiple-globs-at-once "Example: match multiple globs at once")
+
+- [Syntax](#syntax "Syntax")
+
+- [Crate Features](#crate-features "Crate Features")
+
+### [Crate Items](#structs)
+
+- [Structs](#structs "Structs")
+
+- [Enums](#enums "Enums")
+
+- [Functions](#functions "Functions")
+
+# Crate globset Copy item path
+
+[Source](../src/globset/lib.rs.html#1-1462)
+
+Expand description
+
+The globset crate provides cross platform single glob and glob set matching.
+
+Glob set matching is the process of matching one or more glob patterns against a single candidate path simultaneously, and returning all of the globs that matched. For example, given this set of globs:
+
+- `*.rs`
+
+- `src/lib.rs`
+
+- `src/**/foo.rs`
+
+and a path `src/bar/baz/foo.rs`, then the set would report the first and third globs as matching.
+
+## [§](#example-one-glob)Example: one glob
+
+This example shows how to match a single glob against a single file path.
+
+```
+use globset::Glob;
+
+let glob = Glob::new("*.rs")?.compile_matcher();
+
+assert!(glob.is_match("foo.rs"));
+assert!(glob.is_match("foo/bar.rs"));
+assert!(!glob.is_match("Cargo.toml"));
+```
+
+## [§](#example-configuring-a-glob-matcher)Example: configuring a glob matcher
+
+This example shows how to use a `GlobBuilder` to configure aspects of match semantics. In this example, we prevent wildcards from matching path separators.
+
+```
+use globset::GlobBuilder;
+
+let glob = GlobBuilder::new("*.rs")
+    .literal_separator(true).build()?.compile_matcher();
+
+assert!(glob.is_match("foo.rs"));
+assert!(!glob.is_match("foo/bar.rs")); // no longer matches
+assert!(!glob.is_match("Cargo.toml"));
+```
+
+## [§](#example-match-multiple-globs-at-once)Example: match multiple globs at once
+
+This example shows how to match multiple glob patterns at once.
+
+```
+use globset::{Glob, GlobSetBuilder};
+
+let mut builder = GlobSetBuilder::new();
+// A GlobBuilder can be used to configure each glob's match semantics
+// independently.
+builder.add(Glob::new("*.rs")?);
+builder.add(Glob::new("src/lib.rs")?);
+builder.add(Glob::new("src/**/foo.rs")?);
+let set = builder.build()?;
+
+assert_eq!(set.matches("src/bar/baz/foo.rs"), vec![0, 2]);
+```
+
+## [§](#syntax)Syntax
+
+Standard Unix-style glob syntax is supported:
+
+- `?` matches any single character. (If the `literal_separator` option is enabled, then `?` can never match a path separator.)
+
+- `*` matches zero or more characters. (If the `literal_separator` option is enabled, then `*` can never match a path separator.)
+
+- `**` recursively matches directories but are only legal in three situations. First, if the glob starts with `**/`, then it matches all directories. For example, `**/foo` matches `foo` and `bar/foo` but not `foo/bar`. Secondly, if the glob ends with `/**`, then it matches all sub-entries. For example, `foo/**` matches `foo/a` and `foo/a/b`, but not `foo`. Thirdly, if the glob contains `/**/` anywhere within the pattern, then it matches zero or more directories. Using `**` anywhere else is illegal (N.B. the glob `**` is allowed and means “match everything”).
+
+- `{a,b}` matches `a` or `b` where `a` and `b` are arbitrary glob patterns. (N.B. Nesting `{...}` is allowed.)
+
+- `[ab]` matches `a` or `b` where `a` and `b` are characters. Use `[!ab]` to match any character except for `a` and `b`.
+
+- `[[:alpha:]]`, `[[:digit:]]`, `[[:space:]]` etc. match POSIX character classes using ASCII-only definitions. Supported classes: `alnum`, `alpha`, `blank`, `cntrl`, `digit`, `graph`, `lower`, `print`, `punct`, `space`, `upper`, `xdigit`. These can be combined with regular ranges, e.g., `[[:digit:]a-f]` matches hexadecimal digits.
+
+- Metacharacters such as `*` and `?` can be escaped with character class notation. e.g., `[*]` matches `*`.
+
+- When backslash escapes are enabled, a backslash (`\`) will escape all meta characters in a glob. If it precedes a non-meta character, then the slash is ignored. A `\\` will match a literal `\\`. Note that this mode is only enabled on Unix platforms by default, but can be enabled on any platform via the `backslash_escape` setting on `Glob`.
+
+A `GlobBuilder` can be used to prevent wildcards from matching path separators, or to enable case insensitive matching.
+
+## [§](#crate-features)Crate Features
+
+This crate includes optional features that can be enabled if necessary. These features are not required but may be useful depending on the use case.
+
+The following features are available:
+
+- **arbitrary** \- Enabling this feature introduces a public dependency on the [`arbitrary`](https://crates.io/crates/arbitrary) crate. Namely, it implements the `Arbitrary` trait from that crate for the [`Glob`](struct.Glob.html "struct globset::Glob") type. This feature is disabled by default.
+
+## Structs[§](#structs)
+
+**[Candidate](struct.Candidate.html "struct globset::Candidate")**
+: A candidate path for matching.
+
+**[Error](struct.Error.html "struct globset::Error")**
+: Represents an error that can occur when parsing a glob pattern.
+
+**[Glob](struct.Glob.html "struct globset::Glob")**
+: Glob represents a successfully parsed shell glob pattern.
+
+**[GlobBuilder](struct.GlobBuilder.html "struct globset::GlobBuilder")**
+: A builder for a pattern.
+
+**[GlobMatcher](struct.GlobMatcher.html "struct globset::GlobMatcher")**
+: A matcher for a single pattern.
+
+**[GlobSet](struct.GlobSet.html "struct globset::GlobSet")**
+: GlobSet represents a group of globs that can be matched together in a single pass.
+
+**[GlobSetBuilder](struct.GlobSetBuilder.html "struct globset::GlobSetBuilder")**
+: GlobSetBuilder builds a group of patterns that can be used to simultaneously match a file path.
+
+## Enums[§](#enums)
+
+**[ErrorKind](enum.ErrorKind.html "enum globset::ErrorKind")**
+: The kind of error that can occur when parsing a glob pattern.
+
+## Functions[§](#functions)
+
+**[escape](fn.escape.html "fn globset::escape")**
+: Escape meta-characters within the given glob pattern.

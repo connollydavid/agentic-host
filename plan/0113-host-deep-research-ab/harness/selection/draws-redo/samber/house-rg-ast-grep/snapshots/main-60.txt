@@ -1,0 +1,212 @@
+[ Docs.rs](/)
+
+- [ ignore-0.4.35](# "A fast library for efficiently matching ignore files such as `.gitignore` against file paths.")
+
+  - ignore 0\.4.35
+
+  - [ Permalink](/ignore/0.4.35/ignore/ "Get a link to this specific version")
+
+  - [ Docs.rs crate page](/crate/ignore/latest "See ignore in docs.rs")
+
+  - [Unlicense](https://spdx.org/licenses/Unlicense) OR [MIT](https://spdx.org/licenses/MIT)
+
+  - 22 November 2026
+
+  - Links
+
+  - [ Repository](https://github.com/BurntSushi/ripgrep/tree/master/crates/ignore)
+
+  - [ crates.io](https://crates.io/crates/ignore "See ignore in crates.io")
+
+  - [ Source](/crate/ignore/latest/source/ "Browse source of ignore-0.4.35")
+
+  - Owners
+
+  - [ BurntSushi](https://crates.io/users/BurntSushi)
+
+  - Dependencies
+
+  -
+
+    - [ crossbeam-deque ^0.8.3 *normal*](/crossbeam-deque/^0.8.3/)
+
+    - [ globset ^0.4.22 *normal*](/globset/^0.4.22/)
+
+    - [ log ^0.4.20 *normal*](/log/^0.4.20/)
+
+    - [ memchr ^2.6.3 *normal*](/memchr/^2.6.3/)
+
+    - [ regex-automata ^0.4.18 *normal*](/regex-automata/^0.4.18/)
+
+    - [ same-file ^1.0.6 *normal*](/same-file/^1.0.6/)
+
+    - [ walkdir ^2.4.0 *normal*](/walkdir/^2.4.0/)
+
+    - [ bstr ^1.6.2 *dev*](/bstr/^1.6.2/)
+
+    - [ crossbeam-channel ^0.5.15 *dev*](/crossbeam-channel/^0.5.15/)
+
+    - [ winapi-util ^0.1.2 *normal*](/winapi-util/^0.1.2/)
+
+  - Versions
+
+  -
+
+  - [ **100%** of the crate is documented](/crate/ignore/latest)
+
+- [ Platform](#)
+
+  - [x86\_64-unknown-linux-gnu](/crate/ignore/latest/target-redirect/ignore/)
+
+- [ Feature flags](/crate/ignore/latest/features "Browse available feature flags of ignore-0.4.35")
+
+-
+
+- [docs.rs](#)
+
+  - [ About docs.rs](/about)
+
+  - [ Badges](/about/badges)
+
+  - [ Builds](/about/builds)
+
+  - [ Metadata](/about/metadata)
+
+  - [ Shorthand URLs](/about/redirections)
+
+  - [ Download](/about/download)
+
+  - [ Rustdoc JSON](/about/rustdoc-json)
+
+  - [ Build queue](/releases/queue)
+
+  - [ Privacy policy](https://foundation.rust-lang.org/policies/privacy-policy/#docs.rs)
+
+- [Rust](#)
+
+  - [Rust website](https://www.rust-lang.org/)
+
+  - [The Book](https://doc.rust-lang.org/book/)
+
+  - [Standard Library API Reference](https://doc.rust-lang.org/std/)
+
+  - [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+
+  - [The Cargo Guide](https://doc.rust-lang.org/cargo/guide/)
+
+  - [Clippy Documentation](https://doc.rust-lang.org/nightly/clippy)
+
+[Skip to main content](#main-content)
+
+## [Crate ignore](#)
+
+## [ignore](../ignore/index.html)0\.4.35
+
+- [All Items](all.html)
+
+### [Sections](#)
+
+- [Example](#example "Example")
+
+- [Example: advanced](#example-advanced "Example: advanced")
+
+### [Crate Items](#modules)
+
+- [Modules](#modules "Modules")
+
+- [Structs](#structs "Structs")
+
+- [Enums](#enums "Enums")
+
+- [Traits](#traits "Traits")
+
+# Crate ignore Copy item path
+
+[Source](../src/ignore/lib.rs.html#1-541)
+
+Expand description
+
+The ignore crate provides a fast recursive directory iterator that respects various filters such as globs, file types and `.gitignore` files. The precise matching rules and precedence is explained in the documentation for `WalkBuilder`.
+
+Secondarily, this crate exposes gitignore and file type matchers for use cases that demand more fine-grained control.
+
+## [§](#example)Example
+
+This example shows the most basic usage of this crate. This code will recursively traverse the current directory while automatically filtering out files and directories according to ignore globs found in files like `.ignore` and `.gitignore`:
+
+```
+use ignore::Walk;
+
+for result in Walk::new("./") {
+    // Each item yielded by the iterator is either a directory entry or an
+    // error, so either print the path or the error.
+    match result {
+        Ok(entry) => println!("{}", entry.path().display()),
+        Err(err) => println!("ERROR: {}", err),
+    }
+}
+```
+
+## [§](#example-advanced)Example: advanced
+
+By default, the recursive directory iterator will ignore hidden files and directories. This can be disabled by building the iterator with `WalkBuilder`:
+
+```
+use ignore::WalkBuilder;
+
+for result in WalkBuilder::new("./").hidden(false).build() {
+    println!("{:?}", result);
+}
+```
+
+See the documentation for `WalkBuilder` for many other options.
+
+## Modules[§](#modules)
+
+**[gitignore](gitignore/index.html "mod ignore::gitignore")**
+: The gitignore module provides a way to match globs from a gitignore file against file paths.
+
+**[overrides](overrides/index.html "mod ignore::overrides")**
+: The overrides module provides a way to specify a set of override globs.
+
+**[types](types/index.html "mod ignore::types")**
+: The types module provides a way of associating globs on file names to file types.
+
+## Structs[§](#structs)
+
+**[DirEntry](struct.DirEntry.html "struct ignore::DirEntry")**
+: A directory entry with a possible error attached.
+
+**[IncrementalIgnore](struct.IncrementalIgnore.html "struct ignore::IncrementalIgnore")**
+: A cached matcher for checking paths against hierarchical ignore files.
+
+**[IncrementalMatch](struct.IncrementalMatch.html "struct ignore::IncrementalMatch")**
+: The result of an incremental match.
+
+**[Walk](struct.Walk.html "struct ignore::Walk")**
+: Walk is a recursive directory iterator over file paths in one or more directories.
+
+**[WalkBuilder](struct.WalkBuilder.html "struct ignore::WalkBuilder")**
+: WalkBuilder builds a recursive directory iterator.
+
+**[WalkParallel](struct.WalkParallel.html "struct ignore::WalkParallel")**
+: WalkParallel is a parallel recursive directory iterator over files paths in one or more directories.
+
+## Enums[§](#enums)
+
+**[Error](enum.Error.html "enum ignore::Error")**
+: Represents an error that can occur when parsing a gitignore file.
+
+**[Match](enum.Match.html "enum ignore::Match")**
+: The result of a glob match.
+
+**[WalkState](enum.WalkState.html "enum ignore::WalkState")**
+: WalkState is used in the parallel recursive directory iterator to indicate whether walking should continue as normal, skip descending into a particular directory or quit the walk entirely.
+
+## Traits[§](#traits)
+
+**[ParallelVisitor](trait.ParallelVisitor.html "trait ignore::ParallelVisitor")**
+: Receives files and directories for the current thread.
+
+**[ParallelVisitorBuilder](trait.ParallelVisitorBuilder.html "trait ignore::ParallelVisitorBuilder")**
+: A builder for constructing a visitor when using [`WalkParallel::visit`](struct.WalkParallel.html#method.visit "method ignore::WalkParallel::visit"). The builder will be called for each thread started by `WalkParallel`. The visitor returned from each builder is then called for every directory entry.

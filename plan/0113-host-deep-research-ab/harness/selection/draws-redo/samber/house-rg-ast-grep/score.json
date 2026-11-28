@@ -1,0 +1,32 @@
+{
+  "arm": "samber",
+  "task": "selection/house-rg-ast-grep",
+  "draw": "house-rg-ast-grep",
+  "adapter": "samber",
+  "adapter_result": "excluded",
+  "excluded": false,
+  "reused": false,
+  "rerun_of": "",
+  "break_class": "budget",
+  "exit_code": 124,
+  "timed_out": true,
+  "wall_seconds": 10800.0,
+  "prompt_tokens": 360280,
+  "completion_tokens": 20495,
+  "tool_calls": 23,
+  "search_provider": "exa",
+  "native_search": [],
+  "websearch_calls": 44,
+  "search_engine_fetches": [],
+  "replies": 178,
+  "model_preflight": "ok",
+  "native_files": 11,
+  "contract_ok": false,
+  "contract_reason": "budget exhausted: prompt_tokens 360280 > 300000, wall_seconds 10800.0 reached 10800",
+  "rubric": {
+    "status": "void",
+    "reason": "budget exhausted: prompt_tokens 360280 > 300000, wall_seconds 10800.0 reached 10800"
+  },
+  "valid": false,
+  "score": 0
+}

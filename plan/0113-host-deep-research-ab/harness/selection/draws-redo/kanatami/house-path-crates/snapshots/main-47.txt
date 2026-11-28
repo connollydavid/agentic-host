@@ -1,0 +1,726 @@
+[Skip to content](#start-of-content)
+
+## Navigation Menu
+
+[](/)
+
+[Sign in](/login?return_to=https%3A%2F%2Fgithub.com%2Frust-lang%2Frust%2Fissues%2F111544)
+
+-
+
+  Products
+
+  -
+
+    Platform
+
+    - [GitHubRepository hosting, code review, and collaboration](https://github.com/platform)
+
+    - [CopilotAI coding agent for tasks, projects, and automated work](https://github.com/features/copilot)
+
+  -
+
+    Build & Ship
+
+    - [ActionsCI/CD and automation](https://github.com/features/actions)
+
+    - [Code QualityQuality analysis, fixes, and enforcement](https://github.com/features/code-quality)
+
+    - [CodespacesCloud development environments](https://github.com/features/codespaces)
+
+  -
+
+    Secure
+
+    - [Code SecurityVulnerability detection and remediation](https://github.com/security/advanced-security/code-security)
+
+    - [Secret ProtectionSecret scanning and leak prevention](https://github.com/security/advanced-security/secret-protection)
+
+  [All Features](https://github.com/features)
+
+-
+
+  Developers
+
+  -
+
+    Learn
+
+    - [Documentation](https://docs.github.com/en)
+
+    - [Training](https://learn.github.com/skills)
+
+    - [Certifications](https://learn.github.com/credentials)
+
+  -
+
+    Build
+
+    - [Build with Copilot](https://github.com/features/ai)
+
+    - [Customize Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-copilot-overview)
+
+    - [Integrations](https://github.com/marketplace)
+
+  -
+
+    Explore
+
+    - [Trending repos](https://github.com/trending)
+
+    - [GitHub Sponsors](https://github.com/open-source/sponsors)
+
+    - [Developer articles](https://github.com/resources/articles)
+
+  -
+
+    Changelog
+
+    - [ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.](https://github.blog/changelog/)
+
+-
+
+  Businesses
+
+  -
+
+    By Stage
+
+    - [Enterprises](https://github.com/enterprise)
+
+    - [Team](https://github.com/team)
+
+    - [Startups](https://github.com/enterprise/startups)
+
+    - [Nonprofits](https://github.com/solutions/industry/nonprofits)
+
+  -
+
+    By Industry
+
+    - [Healthcare](https://github.com/solutions/industry/healthcare)
+
+    - [Financial services](https://github.com/solutions/industry/financial-services)
+
+    - [Manufacturing](https://github.com/solutions/industry/manufacturing)
+
+    - [Government](https://github.com/solutions/industry/government)
+
+    - [See all industries](https://github.com/solutions/industry)
+
+  -
+
+    Evaluate GitHub
+
+    - [Why GitHub](https://github.com/why-github)
+
+    - [Customer Stories](https://github.com/customer-stories)
+
+    - [Business insights](https://github.com/solutions/executive-insights)
+
+    - [Trust Center](https://github.com/trust-center)
+
+  -
+
+    Add-ons
+
+    - [GitHub Advanced SecurityEnterprise-grade code security](https://github.com/security/advanced-security)
+
+    - [Copilot for businessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+
+    - [Premium SupportEnterprise-grade 24/7 support](https://github.com/enterprise/premium-support)
+
+-
+
+  Resources
+
+  -
+
+    Learn & Connect
+
+    - [Documentation](https://docs.github.com/en)
+
+    - [Resource center](https://github.com/resources)
+
+    - [Blog](https://github.blog/)
+
+    - [Events & webinars](https://github.com/resources/events)
+
+    - [Community Forum](https://github.com/orgs/community/discussions)
+
+    - [Customer Stories](https://github.com/customer-stories)
+
+    - [Integrations](https://github.com/marketplace)
+
+  -
+
+    Support
+
+    - [Customer support](https://help.github.com/)
+
+    - [Training](https://learn.github.com/skills)
+
+    - [GitHub Status](https://www.githubstatus.com/)
+
+  -
+
+    Company
+
+    - [About](https://github.com/about)
+
+    - [Partners](https://github.com/partners)
+
+    - [Changelog](https://github.blog/changelog/)
+
+  -
+
+    GitHub Universe
+
+    - [GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.](https://githubuniverse.com/)
+
+- [Pricing](https://github.com/pricing)
+
+Search
+
+[Sign in](/login?return_to=https%3A%2F%2Fgithub.com%2Frust-lang%2Frust%2Fissues%2F111544)
+
+[Sign up](/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E%2Fvoltron%2Fissues_fragments%2Fissue_layout&source=header-repo&source_repo=rust-lang%2Frust)
+
+1. [rust-lang](/rust-lang)
+
+2. [rust](/rust-lang/rust)
+
+## Repository navigation
+
+- [Code](/rust-lang/rust)
+
+- [Issues (5k+)](/rust-lang/rust/issues)
+
+- [Pull requests (1\.5k)](/rust-lang/rust/pulls)
+
+- [Actions](/rust-lang/rust/actions)
+
+- [Projects](/rust-lang/rust/projects)
+
+- [Security and quality (6)](/rust-lang/rust/security)
+
+- [Insights](/rust-lang/rust/insights)
+
+More items
+
+# Tracking Issue for os\_str\_bytes \#111544
+
+[New issue](/login?return_to=https://github.com/rust-lang/rust/issues/111544)
+
+[New issue](/login?return_to=https://github.com/rust-lang/rust/issues/111544)
+
+Closed
+
+[\#115443](https://github.com/rust-lang/rust/pull/115443)
+
+Closed
+
+[Tracking Issue for os\_str\_bytes](/rust-lang/rust/issues/111544#top)\#111544
+
+[\#115443](https://github.com/rust-lang/rust/pull/115443)
+
+Labels
+
+[C-tracking-issue](https://github.com/rust-lang/rust/issues?q=state%3Aopen%20label%3A%22C-tracking-issue%22)[T-libs-api](https://github.com/rust-lang/rust/issues?q=state%3Aopen%20label%3A%22T-libs-api%22)[disposition-merge](https://github.com/rust-lang/rust/issues?q=state%3Aopen%20label%3A%22disposition-merge%22)[finished-final-comment-period](https://github.com/rust-lang/rust/issues?q=state%3Aopen%20label%3A%22finished-final-comment-period%22)
+
+## Description
+
+[![@epage](https://avatars.githubusercontent.com/u/60961?u=967a9ccc3f7dba0d5d3acd694e3cf81893defe96&v=4&size=48)](https://github.com/epage)
+
+[epage](https://github.com/epage)
+
+opened [on May 13, 2023](https://github.com/rust-lang/rust/issues/111544#issue-1708731704)
+
+Feature gate: `#![feature(os_str_bytes)]`
+
+This is a tracking issue for cross-platform access to the underling bytes (`&[u8]`) for `&OsStr` by defining it as an unspecified superset of UTF-8.
+
+Assumptions:
+
+- Owned variants of this API are not a blocker for stablization
+
+- Panicking and erroring variants of `from_os_str_bytes_unchecked` are not a blocker for stablization
+
+### Public API
+
+```
+impl OsStr {
+    pub unsafe fn from_os_str_bytes_unchecked(bytes: &[u8]) -> &Self;
+    pub fn as_os_str_bytes(&self) -> &[u8];
+}
+
+impl OsString {
+    pub unsafe fn from_os_str_bytes_unchecked(bytes: Vec<u8>) -> Self;
+    pub fn into_os_str_bytes(self) -> Vec<u8>;
+}
+```
+
+### Steps / History
+
+- Implementation: [Allow limited access to `OsStr` bytes #109698](https://github.com/rust-lang/rust/pull/109698), [Allow limited access to `OsString` bytes #113442](https://github.com/rust-lang/rust/pull/113442)
+
+- Final comment period (FCP)[1](#user-content-fn-1-a09a02ddae8f07c8daf5d9e01123e3bc)
+
+- Stabilization PR
+
+### Unresolved Questions
+
+- What should we refer to this as?
+
+  - Currently `os_str_bytes`
+
+  - `encoded_bytes` was another name that was brought up
+
+## Footnotes
+
+1. [https://std-dev-guide.rust-lang.org/feature-lifecycle/stabilization.html](https://std-dev-guide.rust-lang.org/feature-lifecycle/stabilization.html) [↩](#user-content-fnref-1-a09a02ddae8f07c8daf5d9e01123e3bc)
+
+👍React with 👍4Reacted by zjp-CN, luaneko, Tux3 and sprock
+
+## Activity
+
+1.
+
+   [![](https://avatars.githubusercontent.com/u/60961?s=64&u=967a9ccc3f7dba0d5d3acd694e3cf81893defe96&v=4)epage](/epage)
+
+   added
+
+   [T-libs-api](/rust-lang/rust/issues?q=state%3Aopen%20label%3A%22T-libs-api%22)
+
+   [C-tracking-issue](/rust-lang/rust/issues?q=state%3Aopen%20label%3A%22C-tracking-issue%22)
+
+   [on May 13, 2023](https://github.com/rust-lang/rust/issues/111544#event-9239163019)
+
+2.
+
+   [![](https://avatars.githubusercontent.com/u/99973273?s=64&u=368aca3864bef7e4f319b04aad9e33e3aafaf75a&v=4)Dylan-DPC](/Dylan-DPC)
+
+   added a commit that references this issue [on May 30, 2023](https://github.com/rust-lang/rust/issues/111544#event-9381921666)
+
+   [](https://github.com/Dylan-DPC/rust/commit/e898e7c872e94e034dad8170fbf7189e05670ac2)
+
+   Rollup merge of [rust-lang#109698](https://github.com/rust-lang/rust/pull/109698) \- epage:wtf, r=Amanieu
+
+   ...
+
+   [e898e7c](https://github.com/Dylan-DPC/rust/commit/e898e7c872e94e034dad8170fbf7189e05670ac2)
+
+3.
+
+   [![](https://avatars.githubusercontent.com/u/3372342?s=64&v=4)bors](/bors)
+
+   added 2 commits that reference this issue [on May 30, 2023](https://github.com/rust-lang/rust/issues/111544#event-9383142794)
+
+   [](https://github.com/rust-lang-ci/rust/commit/9610dfe5a9a731ced1ea4923ecbd0c57fe367898)
+
+   Auto merge of [rust-lang#109698](https://github.com/rust-lang/rust/pull/109698) \- epage:wtf, r=Amanieu
+
+   ...
+
+   [9610dfe](https://github.com/rust-lang-ci/rust/commit/9610dfe5a9a731ced1ea4923ecbd0c57fe367898)
+
+   [](https://github.com/rust-lang/miri/commit/949b1dcacab5553793a8ea2c4d3c6baf39fc03cf)
+
+   Auto merge of [\#2915](https://github.com/rust-lang/miri/pull/2915) \- RalfJung:as\_os\_str\_bytes, r=RalfJung
+
+   ...
+
+   [949b1dc](https://github.com/rust-lang/miri/commit/949b1dcacab5553793a8ea2c4d3c6baf39fc03cf)
+
+4.
+
+   ### epage commented on Jun 27, 2023
+
+   [![@epage](https://avatars.githubusercontent.com/u/60961?u=967a9ccc3f7dba0d5d3acd694e3cf81893defe96&v=4&size=48)](/epage)
+
+   [epage](/epage)
+
+   [on Jun 27, 2023](https://github.com/rust-lang/rust/issues/111544#issuecomment-1608665258)
+
+   ContributorAuthor
+
+   [@RalfJung](https://github.com/RalfJung) since you are one of the few to have used this in practice, any feedback? Any thoughts on how well the name works?
+
+5.
+
+   ### RalfJung commented on Jun 27, 2023
+
+   [![@RalfJung](https://avatars.githubusercontent.com/u/330628?u=562ead6e5c8da9a02015f73a9aefdb6c82d4e2cf&v=4&size=48)](/RalfJung)
+
+   [RalfJung](/RalfJung)
+
+   [on Jun 27, 2023](https://github.com/rust-lang/rust/issues/111544#issuecomment-1609297684)
+
+   Member
+
+   🤷 no strong opinion on the name. It would have been nice to also have a safe function in the other direction; Miri still needs `cfg` to convert bytes to `OsStr`. Having the function return `Option` is fine as long as it guarantees that it will always succeed on slices produced by `as_os_str_bytes` and on valid UTF-8. Having only one direction safely feels asymmetrical.
+
+6.
+
+   ### marcospb19 commented on Jun 27, 2023
+
+   [![@marcospb19](https://avatars.githubusercontent.com/u/38900226?u=8c8b462696be1e1eae3a35f314881374387486b4&v=4&size=48)](/marcospb19)
+
+   [marcospb19](/marcospb19)
+
+   [on Jun 27, 2023](https://github.com/rust-lang/rust/issues/111544#issuecomment-1610359845)
+
+   Last edited by marcospb19
+
+   Contributor
+
+   About naming, I opened [\#113106](https://github.com/rust-lang/rust/pull/113106) and it contains this snippet:
+
+```
+let self_len = self.as_os_str().len();
+let self_bytes = self.as_os_str().as_os_str_bytes();
+```
+
+   Having the type name inside of the method usually leads to repetition, I'd suggest `.as_slice()` and `.from_slice_unchecked` since there's no such thing as "os\_str\_bytes", but I'm not convinced it's better, it reminds me of `Vec::as_slice`.
+
+   Well, assuming that `.as_os_str_bytes` should deprecate `std::os::unix::ffi::OsStrExt::as_bytes` anyways, can't we take the breaking change and call this `.as_bytes()`? If not, I'm also fine with the current name :).
+
+   ---
+
+   I agree with [@RalfJung](https://github.com/RalfJung), a `from_os_str_bytes -> Option<_>` here would be very convenient, compared with the unsafe version.
+
+7.
+
+   ### epage commented on Jun 28, 2023
+
+   [![@epage](https://avatars.githubusercontent.com/u/60961?u=967a9ccc3f7dba0d5d3acd694e3cf81893defe96&v=4&size=48)](/epage)
+
+   [epage](/epage)
+
+   [on Jun 28, 2023](https://github.com/rust-lang/rust/issues/111544#issuecomment-1610392816)
+
+   ContributorAuthor
+
+>    Having the type name inside of the method usually leads to repetition, I'd suggest .as\_slice() and .from\_slice\_unchecked since there's no such thing as "os\_str\_bytes", but I'm not convinced it's better, it reminds me of Vec::as\_slice.
+
+   The intention is to specify the encoding within the function name, much like utf8 and utf16 functions have the encoding in their name. The main difference is the encoding is opaque. One idea was `as_encoded_bytes`.
+
+>    Well, assuming that .as\_os\_str\_bytes should deprecate std::os::unix::ffi::OsStrExt::as\_bytes anyways, can't we take the breaking change and call this \`.as\_bytes()´? If not, I'm also fine with the current name :).
+
+   We can't take breaking changes :). Unnsure if there are workarounds to avoid it being a breaking change.
+
+   However, we would want things to be parallel with both directions.
+
+>    I agree with [@RalfJung](https://github.com/RalfJung), a from\_os\_str\_bytes \-\> Option\<\_\> here would be very convenient, compared with the unsafe version.
+
+   The question is if stabilization of what exists should be blocked on this?
+
+   First, we'd need the ability to validating WTF-8 encoding which I don't think we have atm.
+
+   Second, we'd have to decide on what the error strategy is, whether `None` or something more like the error from encoding UTF8.
+
+8.
+
+   ### programmerjake commented on Jun 28, 2023
+
+   [![@programmerjake](https://avatars.githubusercontent.com/u/4584340?v=4&size=48)](/programmerjake)
+
+   [programmerjake](/programmerjake)
+
+   [on Jun 28, 2023](https://github.com/rust-lang/rust/issues/111544#issuecomment-1610396843)
+
+   Member
+
+> >    Well, assuming that .as\_os\_str\_bytes should deprecate std::os::unix::ffi::OsStrExt::as\_bytes anyways, can't we take the breaking change and call this \`.as\_bytes()´? If not, I'm also fine with the current name :).
+>
+>    We can't take breaking changes :). Unnsure if there are workarounds to avoid it being a breaking change.
+
+   is it actually a breaking change if code calls a different function but with the exact same signature and the exact same effect? seems to me that it wouldn't be breaking since code won't behave differently at all.
+
+9.
+
+   ### marcospb19 commented on Jun 28, 2023
+
+   [![@marcospb19](https://avatars.githubusercontent.com/u/38900226?u=8c8b462696be1e1eae3a35f314881374387486b4&v=4&size=48)](/marcospb19)
+
+   [marcospb19](/marcospb19)
+
+   [on Jun 28, 2023](https://github.com/rust-lang/rust/issues/111544#issuecomment-1610641678)
+
+   Contributor
+
+>    The question is if stabilization of what exists should be blocked on this?
+
+   I vote for not blocking because I'd love to see this stabilized, and the checked encoding would certainly delay it.
+
+10.
+
+    [![](https://avatars.githubusercontent.com/u/330628?s=64&u=562ead6e5c8da9a02015f73a9aefdb6c82d4e2cf&v=4)RalfJung](/RalfJung)
+
+    added a commit that references this issue [on Jun 29, 2023](https://github.com/rust-lang/rust/issues/111544#event-9673229127)
+
+    [](https://github.com/RalfJung/rust/commit/c1a7783a149d4bbee1ae203af1e88a436bdc2ec9)
+
+    Auto merge of [rust-lang#2915](https://github.com/rust-lang/rust/issues/2915) \- RalfJung:as\_os\_str\_bytes, r=RalfJung
+
+    ...
+
+    [c1a7783](https://github.com/RalfJung/rust/commit/c1a7783a149d4bbee1ae203af1e88a436bdc2ec9)
+
+11.
+
+    ### dylni commented on Jul 4, 2023
+
+    [![@dylni](https://avatars.githubusercontent.com/u/46035563?u=d2e216558f79cb4125540b57742b172bffd3d35c&v=4&size=48)](/dylni)
+
+    [dylni](/dylni)
+
+    [on Jul 4, 2023](https://github.com/rust-lang/rust/issues/111544#issuecomment-1620308630)
+
+    Last edited by dylni
+
+    Contributor
+
+    Based on my work to integrate this into the "os\_str\_bytes" crate, these are my observations:
+
+    - Equivalents for `OsString` and `Vec<u8>` would be helpful for efficiency.
+
+    - I don't see anything that guarantees [`OsStr::as_os_str_bytes`](https://doc.rust-lang.org/nightly/std/ffi/struct.OsStr.html#method.as_os_str_bytes) and [`OsStr::as_bytes`](https://doc.rust-lang.org/std/os/unix/ffi/trait.OsStrExt.html#tymethod.as_bytes) will return the same value, so it's unclear if differentiating them is required for correctness.
+
+    - As mentioned in earlier comments, error detection isn't possible. However, [the standard](https://simonsapin.github.io/wtf-8/#decoding-wtf-8) explicitly doesn't define it, so this may be debatable. I don't think it's required for stabilization, since the unchecked methods should exist anyway.
+
+      - However, "os\_str\_bytes" has assertion methods for safe conversions, so something similar would clearly my preference. 😃
+
+12.
+
+    [![](https://avatars.githubusercontent.com/u/60961?s=64&u=967a9ccc3f7dba0d5d3acd694e3cf81893defe96&v=4)epage](/epage)
+
+    added a commit that references this issue [on Jul 7, 2023](https://github.com/rust-lang/rust/issues/111544#event-9756302424)
+
+    [](https://github.com/epage/rust/commit/ee604fccd9d91b8f4cf9b4cad5bafdf698dd0335)
+
+    Allow limited access to \`OsString\` bytes
+
+    ...
+
+    [ee604fc](https://github.com/epage/rust/commit/ee604fccd9d91b8f4cf9b4cad5bafdf698dd0335)
+
+13.
+
+    ### 21 remaining items
+
+    Load more
+
+14.
+
+    [![](https://avatars.githubusercontent.com/u/20760818?s=64&u=e5bdb9e7defd5a912ee0ca4bab7516b538396ba7&v=4)rfcbot](/rfcbot)
+
+    added
+
+    [disposition-merge](/rust-lang/rust/issues?q=state%3Aopen%20label%3A%22disposition-merge%22)
+
+    [on Aug 9, 2023](https://github.com/rust-lang/rust/issues/111544#event-10052199806)
+
+15.
+
+    [![](https://avatars.githubusercontent.com/u/278509?s=64&u=f17ebaaae490d5f66760b62f162c2f142c7fc37d&v=4)Amanieu](/Amanieu)
+
+    removed
+
+    [I-libs-api-nominated](/rust-lang/rust/issues?q=state%3Aopen%20label%3A%22I-libs-api-nominated%22)
+
+    [on Aug 9, 2023](https://github.com/rust-lang/rust/issues/111544#event-10053236724)
+
+16.
+
+    [![](https://avatars.githubusercontent.com/u/20760818?s=64&u=e5bdb9e7defd5a912ee0ca4bab7516b538396ba7&v=4)rfcbot](/rfcbot)
+
+    added
+
+    [final-comment-period](/rust-lang/rust/issues?q=state%3Aopen%20label%3A%22final-comment-period%22)
+
+    and removed
+
+    [proposed-final-comment-period](/rust-lang/rust/issues?q=state%3Aopen%20label%3A%22proposed-final-comment-period%22)
+
+    [on Aug 22, 2023](https://github.com/rust-lang/rust/issues/111544#event-10158586663)
+
+17.
+
+    ### rfcbot commented on Aug 22, 2023
+
+    [![@rfcbot](https://avatars.githubusercontent.com/u/20760818?u=e5bdb9e7defd5a912ee0ca4bab7516b538396ba7&v=4&size=48)](/rfcbot)
+
+    [rfcbot](/rfcbot)
+
+    [on Aug 22, 2023](https://github.com/rust-lang/rust/issues/111544#issuecomment-1688184205)
+
+    🔔 **This is now entering its final comment period**, as per the [review above](https://github.com/rust-lang/rust/issues/111544#issuecomment-1672144724). 🔔
+
+18.
+
+    [![](https://avatars.githubusercontent.com/u/20760818?s=64&u=e5bdb9e7defd5a912ee0ca4bab7516b538396ba7&v=4)rfcbot](/rfcbot)
+
+    added
+
+    [finished-final-comment-period](/rust-lang/rust/issues?q=state%3Aopen%20label%3A%22finished-final-comment-period%22)
+
+    and removed
+
+    [final-comment-period](/rust-lang/rust/issues?q=state%3Aopen%20label%3A%22final-comment-period%22)
+
+    [on Sep 1, 2023](https://github.com/rust-lang/rust/issues/111544#event-10257340807)
+
+19.
+
+    ### rfcbot commented on Sep 1, 2023
+
+    [![@rfcbot](https://avatars.githubusercontent.com/u/20760818?u=e5bdb9e7defd5a912ee0ca4bab7516b538396ba7&v=4&size=48)](/rfcbot)
+
+    [rfcbot](/rfcbot)
+
+    [on Sep 1, 2023](https://github.com/rust-lang/rust/issues/111544#issuecomment-1702752160)
+
+    The final comment period, with a disposition to **merge**, as per the [review above](https://github.com/rust-lang/rust/issues/111544#issuecomment-1672144724), is now **complete**.
+
+    As the automated representative of the governance process, I would like to thank the author for their work and everyone else who contributed.
+
+    This will be merged soon.
+
+    🚀React with 🚀3Reacted by Erich Gubler, sprock and Ltrlg
+
+20.
+
+    [![](https://avatars.githubusercontent.com/u/20760818?s=64&u=e5bdb9e7defd5a912ee0ca4bab7516b538396ba7&v=4)rfcbot](/rfcbot)
+
+    added
+
+    [to-announce](/rust-lang/rust/issues?q=state%3Aopen%20label%3A%22to-announce%22)
+
+    [on Sep 1, 2023](https://github.com/rust-lang/rust/issues/111544#event-10257341373)
+
+21.
+
+    [![](https://avatars.githubusercontent.com/u/60961?s=64&u=967a9ccc3f7dba0d5d3acd694e3cf81893defe96&v=4)epage](/epage)
+
+    added a commit that references this issue [on Sep 1, 2023](https://github.com/rust-lang/rust/issues/111544#event-10259093722)
+
+    [](https://github.com/epage/rust/commit/9aee1de612e55f03b24ab292e6c00c3b896b8493)
+
+    feat(std): Stabilize 'os\_str\_bytes' feature
+
+    ...
+
+    [](https://docs.github.com/articles/closing-issues-via-commit-messages)
+
+    [9aee1de](https://github.com/epage/rust/commit/9aee1de612e55f03b24ab292e6c00c3b896b8493)
+
+22.
+
+    [![](https://avatars.githubusercontent.com/u/14913065?s=64&u=97077634970fe5f88528c153c4cff7e1bc006249&v=4)fmease](/fmease)
+
+    added a commit that references this issue [on Sep 2, 2023](https://github.com/rust-lang/rust/issues/111544#event-10262577697)
+
+    [](https://github.com/fmease/rust/commit/333684d49de381994b041b31950b83ce53773723)
+
+    Rollup merge of [rust-lang#115443](https://github.com/rust-lang/rust/pull/115443) \- epage:os\_str, r=cuviper
+
+    ...
+
+    [](https://docs.github.com/articles/closing-issues-via-commit-messages)
+
+    [333684d](https://github.com/fmease/rust/commit/333684d49de381994b041b31950b83ce53773723)
+
+23.
+
+    [![](https://avatars.githubusercontent.com/u/476013?s=64&v=4)matthiaskrgr](/matthiaskrgr)
+
+    added a commit that references this issue [on Sep 2, 2023](https://github.com/rust-lang/rust/issues/111544#event-10263061766)
+
+    [](https://github.com/matthiaskrgr/rust/commit/43e15613d137bb885f1ca7944633577be2463888)
+
+    Rollup merge of [rust-lang#115443](https://github.com/rust-lang/rust/pull/115443) \- epage:os\_str, r=cuviper
+
+    ...
+
+    [](https://docs.github.com/articles/closing-issues-via-commit-messages)
+
+    [43e1561](https://github.com/matthiaskrgr/rust/commit/43e15613d137bb885f1ca7944633577be2463888)
+
+24.
+
+    [![](https://avatars.githubusercontent.com/u/3372342?s=64&v=4)bors](/bors)
+
+    closed this as [completed](/rust-lang/rust/issues?q=is%3Aissue%20state%3Aclosed%20archived%3Afalse%20reason%3Acompleted)in [9aee1de](https://github.com/rust-lang/rust/commit/9aee1de612e55f03b24ab292e6c00c3b896b8493)[on Sep 2, 2023](https://github.com/rust-lang/rust/issues/111544#event-10263563266)
+
+25.
+
+    [![](https://avatars.githubusercontent.com/u/6098822?s=64&u=1964c37125958790bd7aab6c2012f855cacfd47f&v=4)apiraino](/apiraino)
+
+    removed
+
+    [to-announce](/rust-lang/rust/issues?q=state%3Aopen%20label%3A%22to-announce%22)
+
+    [on Sep 7, 2023](https://github.com/rust-lang/rust/issues/111544#event-10307935953)
+
+[Sign up for free](/signup?return_to=https://github.com/rust-lang/rust/issues/111544) **to join this conversation on GitHub.** Already have an account? [Sign in to comment](/login?return_to=https://github.com/rust-lang/rust/issues/111544)
+
+## Metadata
+
+## Metadata
+
+### Assignees
+
+No one assigned
+
+### Labels
+
+[C-tracking-issue](https://github.com/rust-lang/rust/issues?q=state%3Aopen%20label%3A%22C-tracking-issue%22)[T-libs-api](https://github.com/rust-lang/rust/issues?q=state%3Aopen%20label%3A%22T-libs-api%22)[disposition-merge](https://github.com/rust-lang/rust/issues?q=state%3Aopen%20label%3A%22disposition-merge%22)[finished-final-comment-period](https://github.com/rust-lang/rust/issues?q=state%3Aopen%20label%3A%22finished-final-comment-period%22)
+
+### Type
+
+No type
+
+### Projects
+
+No projects
+
+### Milestone
+
+No milestone
+
+### Relationships
+
+None yet
+
+### Development
+
+No branches or pull requests
+
+## Issue actions
+
+- ![](https://github.githubassets.com/assets/github-copilot-app-light-15ad5534265eeacd.svg)Open in GitHub Copilot app
+
+## Footer
+
+[](https://github.com) © 2026 GitHub, Inc.
+
+### Footer navigation
+
+- [Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
+
+- [Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
+
+- [Security](https://github.com/security)
+
+- [Status](https://www.githubstatus.com/)
+
+- [Community](https://github.community/)
+
+- [Docs](https://docs.github.com/)
+
+- [Contact](https://support.github.com?tags=dotcom-footer)
+
+- Manage cookies
+
+- Do not share my personal information

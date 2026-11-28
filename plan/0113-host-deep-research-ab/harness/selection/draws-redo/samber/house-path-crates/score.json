@@ -1,0 +1,36 @@
+{
+  "arm": "samber",
+  "task": "selection/house-path-crates",
+  "draw": "house-path-crates",
+  "adapter": "samber",
+  "adapter_result": "excluded",
+  "excluded": false,
+  "reused": false,
+  "rerun_of": "",
+  "break_class": "budget",
+  "exit_code": 124,
+  "timed_out": true,
+  "wall_seconds": 10800.0,
+  "prompt_tokens": 406586,
+  "completion_tokens": 29526,
+  "tool_calls": 27,
+  "search_provider": "exa",
+  "native_search": [
+    "html.duckduckgo.com"
+  ],
+  "websearch_calls": 14,
+  "search_engine_fetches": [
+    "https://html.duckduckgo.com/html/?q=%22os_str_bytes%22+maintainer+OR+maintenance+site%3Agithub.com"
+  ],
+  "replies": 345,
+  "model_preflight": "ok",
+  "native_files": 9,
+  "contract_ok": false,
+  "contract_reason": "budget exhausted: prompt_tokens 406586 > 300000, wall_seconds 10800.0 reached 10800",
+  "rubric": {
+    "status": "void",
+    "reason": "budget exhausted: prompt_tokens 406586 > 300000, wall_seconds 10800.0 reached 10800"
+  },
+  "valid": false,
+  "score": 0
+}

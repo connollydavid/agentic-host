@@ -1,0 +1,538 @@
+command `sg` is in the process of deprecation · Issue #56 · ast-grep/ast-grep · GitHub
+
+
+
+  
+  
+  
+  
+
+    
+  
+
+
+  
+
+
+    
+
+
+  
+  
+
+  
+  
+
+    
+
+
+
+
+
+
+
+  
+
+  
+
+
+
+
+    
+
+  
+
+    
+
+    
+
+      
+
+      
+
+    
+    
+    
+
+      
+  
+  
+
+
+
+      
+
+
+
+        
+
+
+  
+  
+  
+  
+
+  
+
+      
+  
+
+  
+  
+
+
+
+      
+
+
+    
+  
+
+
+  
+
+
+  
+
+  
+  
+
+  
+  
+  
+
+
+
+
+
+  
+
+  
+
+  
+    
+      
+      
+
+    
+      Skip to content
+
+      
+    
+      
+      
+
+
+
+  
+  
+  
+
+
+
+
+
+
+      
+
+        
+            
+
+
+
+  
+  
+  
+
+
+
+            
+
+                
+
+
+
+
+
+
+
+  
+  
+  Navigation MenuSign inProductsPlatformGitHubRepository hosting, code review, and collaborationCopilotAI coding agent for tasks, projects, and automated workBuild & ShipActionsCI/CD and automationCode QualityQuality analysis, fixes, and enforcementCodespacesCloud development environmentsSecureCode SecurityVulnerability detection and remediationSecret ProtectionSecret scanning and leak preventionAll FeaturesDevelopersLearnDocumentationTrainingCertificationsBuildBuild with CopilotCustomize CopilotIntegrationsExploreTrending reposGitHub SponsorsDeveloper articlesChangelogChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.BusinessesBy StageEnterprisesTeamStartupsNonprofitsBy IndustryHealthcareFinancial servicesManufacturingGovernmentSee all industriesEvaluate GitHubWhy GitHubCustomer StoriesBusiness insightsTrust CenterAdd-onsGitHub Advanced SecurityEnterprise-grade code securityCopilot for businessEnterprise-grade AI featuresPremium SupportEnterprise-grade 24/7 supportResourcesLearn & ConnectDocumentationResource centerBlogEvents & webinarsCommunity ForumCustomer StoriesIntegrationsSupportCustomer supportTrainingGitHub StatusCompanyAboutPartnersChangelogGitHub UniverseGitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.PricingSearch/Sign inSign upAppearance settings
+
+
+
+
+
+      
+        
+  
+          
+    
+
+          You signed in with another tab or window. Reload to refresh your session.
+          You signed out in another tab or window. Reload to refresh your session.
+          You switched accounts on another tab or window. Reload to refresh your session.
+
+      
+    
+
+Dismiss alert
+
+
+  
+
+    
+
+  
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+  
+    
+
+  
+    
+      
+    
+
+    
+    
+      
+      {{ message }}
+
+    
+  
+
+  
+
+
+
+    
+
+
+
+
+
+
+  
+        
+    
+      
+      
+    
+
+
+    
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  ast-grepast-grepRepository navigationCodeIssues37 (37)Pull requests5 (5)DiscussionsActionsProjectsWikiSecurity and quality3 (3)InsightsMore items
+
+
+
+  
+
+
+
+
+    
+    
+
+
+
+    
+      
+    
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+  
+  
+  command sg is in the process of deprecation #56New issueCopy linkNew issueCopy linkOpenOpencommand sg is in the process of deprecation#56Copy linkDescriptionbodograumannopened on Sep 23, 2022Issue body actionscommand sg is in the process of deprecation
+sg is causing more issues. And the deprecation process has been started.
+
+Orignal Issue
+The cli command name sg is already taken by a shadow tools command
+
+NAME
+sg - execute command as different group ID
+
+Cf. https://github.com/shadow-maint/shadow
+It is installed by default in /usr/bin/sg at least on arch-linux.
+Weirdly npm install -g @ast-grep/cli didn’t even install the cli in ~/.local/bin for me (I have prefix=~/.local configured for npm). Maybe that is also due to the name collision.
+I actually like the pattern of .g for grep commands. Pitty that ag is already taken.
+How about cg for code-grep?👍React with 👍20Reacted by Thomas G Henry, Eric Crosson, Felipe S. S. Schneider, Audrius Karosevicius, James McMurray, splitDEV, cyrozap, Turadg Aleahmad, 依云, ZHAO Jin-Xiang and 10 moreActivityHerringtonDarkholme commented on Sep 24, 2022 HerringtonDarkholmeon Sep 24, 2022MemberMore actionsRenaming the command will involve rebranding which I would want to avoid.
+However, I can add a tip in README for renaming the command.👍React with 👍2Reacted by Thomas G Henry and Felipe S. S. SchneidersplitDEV commented on May 12, 2023 splitDEVon May 12, 2023More actionsThank you for your awesome tool. I'm testing it right know and already liking it.
+But I get the name clash on Linux as well. Always writing ~/.cargo/bin/sg is tedious. And changing PATH order (~/cargo/bin before /usr/bin) is not an option as it is really dangerous.
+As the tool is relative new, I would strongly consider renaming it now. It hurts, sure, but renaming will get harder and harder in the future when it has gained more traction (which it will/has already).
+Renaming it will always be a question/request and could become a necessity for wider adoption/less complaints.
+Maybe seg or smg? Maybe just create a link to sg or create a second binary with a new name?👍React with 👍2Reacted by cyrozap and Herrington Darkholmecyrozap commented on May 12, 2023 cyrozapon May 12, 2023More actions+1 to renaming the tool and re-branding sooner rather than later. Judging by the commit history, this project seems to be less than a year old, so changing the name now will be so, so much less painful than it will be to do so later. The original sg is at least 16 years old and seems to be required as part of the base system on Debian and Arch Linux (and possibly others as well, but I haven't checked), so it's only a matter of time until the name conflict starts causing problems for people.
+Maybe it could be renamed to astg? Or maybe it could be called by the full name, ast-grep, and if users want a shorter name they could rename or symlink the binary or add a shell alias to whatever name they like.👍React with 👍5Reacted by Herrington Darkholme, Vinícius Lourenço, Kay Gosho, 极速蜗牛 and Volodymyr LisivkaHerringtonDarkholme commented on May 12, 2023 HerringtonDarkholmeon May 12, 2023MemberMore actionsGood advice! I will try to ship two commands in the installation, one is sg and another is ast-grep.
+This backward-compatible way should solve the pain point for Linux users!👍React with 👍2Reacted by Bodo Graumann and splitDEVHerringtonDarkholmepinned this issue on May 12, 2023HerringtonDarkholme commented on May 12, 2023 HerringtonDarkholmeon May 12, 2023Last edited by HerringtonDarkholmeMemberMore actionsThank you for your suggestion! ast-grep v5 now adds both ast-grep and sg as binary names!🎉React with 🎉4Reacted by Herrington Darkholme, splitDEV, Bodo Graumann and ZHAO Jin-XiangsplitDEV commented on May 12, 2023 splitDEVon May 12, 2023More actionsThis is awesome, thank you very much!👍React with 👍1Reacted by splitDEVHerringtonDarkholmeunpinned this issue on May 14, 2023HerringtonDarkholmepinned this issue on May 14, 2023HerringtonDarkholmeclosed this as completedon May 14, 2023HerringtonDarkholmechanged the title [-]Command name collission[/-] [+]Command name alias: ast-grep and sg[/+] on May 26, 2023HerringtonDarkholme commented on Dec 13, 2024 HerringtonDarkholmeon Dec 13, 2024MemberMore actionsNeed Your Voice! Please Reaction and Leave Comment
+More Linux users have feedbacks that ast-grep should drop the sg command. To understand the issue better, ast-grep welcomes Linux users' voice!
+Please share your experience to us. A recommended outline:
+
+What device are you installing ast-grep?: Personal device, Server, User's computer as a dependency
+How are you using sg the shadow-utils?
+How sg the ast-grep command impact you?: Break your workflow/server script? ast-grep is overridden by shadow-utils? Or because it is a bad practice?
+
+If we have > 10 user share their stories or > 20 upvote reactions, ast-grep will consider the deprecation process.👍React with 👍9Reacted by finger, Jonathan Bluett-Duncan, ZHAO Jin-Xiang, Bodo Graumann, Jorenar, Adrian Sieber, MinecrackTyler, Nikita Moshkalov and doctorcolossusHerringtonDarkholmereopened this on Dec 13, 2024lilydjwg commented on Dec 29, 2024 lilydjwgon Dec 29, 2024More actionsI'm installing ast-grep on my personal computer. I don't use the sg command from shadow-utils, but the existence of it is enough to prevent installing ast-grep as sg as a system package. Instead, the AUR package installs an asg symlink instead. It would be better to have a common short name everywhere than different packagers figure out one themselves.
+I therefore use the ast-grep command instead. It works well, except that I find people are talking about the sg command afterwards.
+BTW the Cargo.toml builds two binaries that are the same. It wastes CPU time. And if I use pyproject.toml to build, it additionally wastes about 90s of my time because maturin doesn't build them in parallel.👍React with 👍2Reacted by Bodo Graumann and doctorcolossusHerringtonDarkholme commented on Jan 23, 2025 HerringtonDarkholmeon Jan 23, 2025MemberMore actions@lilydjwg with #1760 ast-grep now compiles only one true binary and the other one is a proxy now👍React with 👍1Reacted by 依云HerringtonDarkholme commented on Jan 27, 2025 HerringtonDarkholmeon Jan 27, 2025MemberMore actionsWe have the first sub-effect case of removing the command name. #1773HerringtonDarkholmeadded a commit that references this issue on Mar 22, 2025ast-grep: change binary name...5c97486HerringtonDarkholmeadded a commit that references this issue on Mar 30, 2025ast-grep: change binary name...ae8ac6bqcho commented on Mar 31, 2026 qchoon Mar 31, 2026Last edited by qchoMore actionsHi, imho would just drop sg completely.
+Love the short command (don't get me wrong). If sg is taken by actual linux command i don't think there is much to do but leave it.
+I am on mac, installing via nix. I've installed the ast-grep package. Didn't even know what sg was until I started to get problems such as:
+
+AI generating code with sg command I did not have installed and failed.
+Had to configure ast-grep and suddenly it's config file it's named sgconfig.yml
+
+At first I though It generates a lot of unnecessary problems having two ways to call the tool. But then I remembered similar ripgrep is also aliased to rg and I don't have issues with it. The real problem is the lack of consistency. rg is always there next to ripgrep.
+Maybe a third option is possible and we can alias the tool to tg for Tree Grep. The next possible letter of the name. ast => a is taken by ag; s is taken by sg; t does not seem to be taken by any core command.
+This way we can keep a two letter quick finger (t next to g in the keyboard) alias to do ast-greps fast by hand via CLI and ship it always next to ast-grep so it is consistent.👍React with 👍3Reacted by Jan Christoph Uhde, KrisN and doctorcolossusObiWahn commented on Apr 14, 2026 ObiWahnon Apr 14, 2026Last edited by ObiWahnMore actionsPeople can still link it to ag or whatever they like, just having ast-grep is sufficient.👍React with 👍1Reacted by doctorcolossusdoctorcolossus commented on Jun 23, 2026 doctorcolossuson Jun 23, 2026Last edited by doctorcolossusMore actionsI also experienced this conflict with sg from the shadow package and some resulting confusion.
+I don't really get the name sg in the first place and am surprised that no one else seems to have really wondered about this, beyond just proposing more sensible aliases like astg. What is the 's' even supposed to stand for? It doesn't seem connected to the full project name. I just find it confusing.HerringtonDarkholme commented on Jul 23, 2026 HerringtonDarkholmeon Jul 23, 2026MemberMore actionsI decided to kick off sg deprecation process. This will last about 6months to 1 year. From a soft deprecation note on stderr, then a big red ascii red alert, then a stub with only error reporting, and finally the removal of the binary.👍React with 👍2Reacted by Qcho and Bodo GraumannHerringtonDarkholmechanged the title [-]Command name alias: ast-grep and sg[/-] [+]command `sg` is in the process of deprecation[/+] on Aug 7, 2026andrius-puksta-sensmetry commented on Aug 20, 2026 andrius-puksta-sensmetryon Aug 20, 2026More actionsIMO it would be fine to take the ag name. The original ag seems abandoned (had its last commit in 2020), and rg is a good replacement for it. Though the big issue that would remain for years is search confusion.👍React with 👍1Reacted by Jan Christoph UhdeSign up for free to join this conversation on GitHub. Already have an account? Sign in to commentMetadataMetadataAssigneesNo one assignedLabelsNo labelsNo labelsTypeNo typeProjectsNo projectsMilestoneNo milestoneRelationshipsNone yetDevelopmentNo branches or pull requestsIssue actionsOpen in GitHub Copilot app
+
+
+
+
+
+
+  
+
+
+
+    
+  
+
+  
+
+  
+            
+  Footer
+
+  
+
+
+  
+    
+      
+        
+    
+
+
+      
+        © 2026 GitHub, Inc.
+      
+    
+
+    
+      Footer navigation
+
+      
+
+
+          
+            Terms
+          
+
+          
+            Privacy
+          
+
+
+            
+              Security
+            
+
+            
+              Status
+            
+
+          
+            Community
+          
+
+          
+            Docs
+          
+
+          
+            Contact
+          
+
+          
+
+  
+    
+      Manage cookies
+    
+  
+
+
+  
+    
+      
+        Do not share my personal information
+      
+    
+  
+
+      
+    
+  
+
+
+
+
+    
+
+
+
+
+  
+    
+    
+
+    
+      
+    
+
+    
+    You can’t perform that action at this time.

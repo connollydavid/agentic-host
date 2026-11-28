@@ -1,0 +1,31 @@
+{
+  "manufacturer": "Canon Inc. (announcement issued in North America by its U.S. subsidiary Canon U.S.A., Inc., Melville, N.Y.)",
+  "product_category": "2/3-inch portable broadcast zoom lenses for 4K UHD (UHDgc series, ENG/EFP handheld/shoulder-mount class)",
+  "model_names": "Two models: Canon CJ18ex28B (18x super-zoom, with 2.0x built-in extender) and Canon CJ15ex8.5B (15x with Vari-Angle Prism image stabilization). Offered in servo/drive configurations such as CJ18ex28B IASE S and CJ15ex8.5B KRSE-V S / KASE-V S.",
+  "lens_format": "2/3-inch sensor format — both lenses are compatible with 4K UHD broadcast cameras using 2/3-inch sensors; they are Canon CJ-series portable ENG/EFP broadcast zoom lenses with the industry-standard B4-type bayonet mount (mount standard cited in Canon's general 2/3-inch broadcast lens literature rather than in the announcement press release itself).",
+  "announcement_day": 2,
+  "announcement_month": "April",
+  "announcement_year": 2019,
+  "full_announcement_date": "2 April 2019",
+  "announcement_context": "Press release 'Canon Introduces Two New UHDgc 2/3-inch Portable Zoom Lenses Designed for 4K UHD Broadcast Cameras' (sub-headline: 'Two New Lenses Deliver Key Features for the Broadcast Industry: High Image Quality and Mobility'), datelined MELVILLE, N.Y., April 2, 2019, issued by Canon U.S.A., Inc. via PR Newswire at 09:19 ET; also mirrored on Canon U.S.A.'s newsroom (usa.canon.com/newsroom/2019/20190402-lens) and by Canon Canada (Brampton, April 2, 2019). The lenses made their public debut at the NAB Show 2019 in Las Vegas, April 8-11, 2019, in the Canon booth (C4425), and were scheduled to be available in the beginning of Summer 2019. The quote was given by Kazuto Ogawa, president and chief operating officer, Canon U.S.A., Inc. These two models expanded the UHDgc series that Canon U.S.A. had launched with three lenses (CJ24ex7.5B, CJ18ex7.6B, CJ14ex4.3B) in a separate press release also dated April 2 (2018), so the 'two new lenses' announcement is the 2019 one.",
+  "uhdgc_technology": "UHDgc is Canon's series designation/optics standard for more affordable 4K UHD-capable 2/3-inch broadcast lenses, introduced in 2018 alongside (and positioned below) Canon's premium UHDxs line. UHDgc lenses use Canon's proprietary optical design technology with special glass such as fluorite and Ultra-Low Dispersion (UD) elements to sustain 4K UHD resolving power and contrast across the whole zoom range, and they carry in-lens correction data for the wide colour gamut of the ITU-R BT.2020 UHD broadcasting standard, which is essential for HDR imaging. (Canon does not spell out the 'UHDgc' acronym in its press releases.)",
+  "zoom_ratio_and_focal_range": "CJ18ex28B: 18x zoom ratio, 28-500mm focal range; 56-1000mm with the built-in 2.0x extender (max aperture 1:2.8 / 1:4.9 without extender; MOD 2.2m; approx. 2.76kg). CJ15ex8.5B: 15x zoom ratio, 8.5-128mm focal range (no built-in extender, 1.0x; max aperture 1:2.5 / 1:4.7; MOD 0.8m; approx. 2.03kg) and it is the first Canon UHD portable broadcast lens with Vari-Angle Prism (VAP) image stabilization.",
+  "target_application": "4K UHD broadcast cameras with 2/3-inch sensors — portable/shoulder-mounted ENG/EFP field production such as news, sports, live events, documentary and wildlife/nature shooting, at a price point aimed at the broader broadcast market.",
+  "primary_source_url": "https://www.prnewswire.com/news-releases/canon-introduces-two-new-uhdgc-23-inch-portable-zoom-lenses-designed-for-4k-uhd-broadcast-cameras-300822905.html",
+  "secondary_source_urls": [
+    "https://www.usa.canon.com/newsroom/2019/20190402-lens",
+    "https://www.canon.ca/en/About-Canon/News/Press-Releases/Press-Releases-2019/2019-APR-02-BROADCAST-LENSES",
+    "https://www.canon.com.au/about-canon/news-and-press-releases/canon-expands-its-uhdgc-series-with-two-world-first-portable-zoom-lenses",
+    "https://www.nasdaq.com/press-release/canon-introduces-two-new-uhdgc-23-inch-portable-zoom-lenses-designed-4k-uhd-broadcast",
+    "https://www.canonrumors.com/canon-introduces-two-new-uhdgc-2-3-inch-portable-zoom-lenses-designed-for-4k-uhd-broadcast-cameras/",
+    "https://www.newsshooter.com/2019-04-02/canond-4k-broadcast-zoom-lenses/",
+    "https://www.provideocoalition.com/canons-uhdgc-cj18ex28b-built-in-2x-extender-achieves-1000mm-focal-length/",
+    "https://nofilmschool.com/Canon-Broadcast-Zoom-Lenses-4K",
+    "https://asia.canon/en/business/cj15ex8-5b/main/specification",
+    "https://asia.canon/en/business/cj18ex28b/main/specification",
+    "https://www.canon-europe.com/lenses/cj15ex8-5b/",
+    "https://www.canon-europe.com/lenses/cj18ex28b/",
+    "https://www.prnewswire.com/news-releases/canon-introduces-new-uhdgc-series-of-23-inch-portable-zoom-lenses-for-4k-uhd-broadcast-cameras-300622663.html"
+  ],
+  "uncertain": []
+}

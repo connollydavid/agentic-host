@@ -1,0 +1,329 @@
+[](/)
+
+rg
+
+[ripgrep](/)
+
+[ Features](/features/) [ Download](/download/) [ Docs](/docs/) [ Benchmarks](/benchmarks/) [ Resources](/resources/)
+
+[](https://github.com/BurntSushi/ripgrep) [ Download](/download/)
+
+[ Features](/features/) [ Download](/download/) [ Docs](/docs/) [ Benchmarks](/benchmarks/) [ Resources](/resources/)
+
+[ Download](/download/)
+
+Documentation
+
+- [ Overview](/docs/)
+
+- [ Getting Started](/docs/getting-started/)
+
+- [ User Guide](/docs/guide/)
+
+- [ FAQ](/docs/faq/)
+
+- [ Regex Syntax](/docs/regex/)
+
+[ Official GitHub ↗](https://github.com/BurntSushi/ripgrep)
+
+# User Guide
+
+This guide covers ripgrep's features in depth. It is adapted from the official [GUIDE.md](https://github.com/BurntSushi/ripgrep/blob/master/GUIDE.md) in the ripgrep repository.
+
+On this page
+
+1. [Recursive search](#recursive-search)
+
+2. [Automatic filtering](#automatic-filtering)
+
+3. [Manual filtering: globs](#manual-filtering-globs)
+
+4. [Manual filtering: file types](#manual-filtering-types)
+
+5. [Replacements](#replacements)
+
+6. [File encoding](#encoding)
+
+7. [Binary data](#binary-data)
+
+8. [Searching compressed files](#compressed-files)
+
+9. [Preprocessors](#preprocessor)
+
+10. [Configuration files](#configuration)
+
+## Recursive search
+
+By default, ripgrep searches the current directory recursively. You can also specify one or more paths explicitly:
+
+```bash
+# Search current directory
+rg 'pattern'
+
+# Search a specific directory
+rg 'pattern' src/
+
+# Search specific files
+rg 'pattern' src/main.rs src/lib.rs
+
+# Search stdin
+echo "hello world" | rg 'hello'
+```
+
+Copy
+
+ripgrep does not follow symlinks by default. To follow them, use `-L / --follow`. To set a maximum search depth, use `--max-depth`:
+
+```bash
+# Only search 2 levels deep
+rg 'pattern' --max-depth 2
+```
+
+Copy
+
+## Automatic filtering
+
+Out of the box, ripgrep respects several ignore rules so you almost never search files you do not care about:
+
+- **.gitignore** — respects rules from your project's git ignore file
+
+- **.ignore** — same syntax as .gitignore, honoured even outside git repos
+
+- **.rgignore** — ripgrep-specific ignore file, takes precedence over .ignore
+
+- **Hidden files** — files and directories beginning with `.` are skipped
+
+- **Binary files** — files detected as binary (containing NUL bytes) are skipped
+
+You can selectively disable these filters:
+
+```bash
+# Include hidden files and directories
+rg -. 'pattern'
+
+# Do not respect .gitignore (but still skip hidden/binary)
+rg --no-ignore 'pattern'
+
+# Disable ALL filtering, including hidden and binary files
+rg -uuu 'pattern'
+
+# Show which files would be searched without actually searching
+rg --files
+```
+
+Copy
+
+## Manual filtering: globs
+
+Use `-g / --glob` to include or exclude files by glob pattern. Prefix with `!` to negate (exclude).
+
+```bash
+# Only search .ts files
+rg 'interface' -g '*.ts'
+
+# Exclude test files
+rg 'TODO' -g '!*.test.*'
+
+# Multiple globs
+rg 'import' -g '*.ts' -g '!*.d.ts'
+
+# Exclude a directory
+rg 'console.log' -g '!dist/**'
+```
+
+Copy
+
+## Manual filtering: file types
+
+File type aliases are a convenient shorthand for common glob patterns. Use `-t` to include a type and `-T` to exclude it.
+
+```bash
+# Show all built-in file types
+rg --type-list
+
+# Only Python files
+rg 'def ' -t py
+
+# Everything except Markdown files
+rg 'TODO' -T md
+
+# Define a custom type and use it
+rg --type-add 'web:*.{html,css,js,ts}' -t web 'className'
+```
+
+Copy
+
+## Replacements
+
+The `-r / --replace` flag substitutes all matches in the printed output (it does not modify files). Use capture groups with `$1`, `$2`, or named groups with `$name`.
+
+```bash
+# Replace matches in output
+rg 'fn (\w+)' -r 'function $1'
+
+# Swap date format YYYY-MM-DD → DD/MM/YYYY
+rg '(\d{4})-(\d{2})-(\d{2})' -r '$3/$2/$1'
+
+# Named capture groups
+rg '(?P<last>\w+), (?P<first>\w+)' -r '$first $last'
+
+# To write changes back to a file, keep every line with --passthru,
+# then save with sponge (from moreutils):
+rg --passthru 'old_name' -r 'new_name' src/main.rs | sponge src/main.rs
+```
+
+Copy
+
+## File encoding
+
+ripgrep searches files as UTF-8 by default. It automatically detects UTF-16 via BOM. For other encodings, use `-E / --encoding`.
+
+```bash
+# Force Latin-1 (ISO-8859-1) encoding
+rg -E latin1 'pattern' legacy.txt
+
+# Force Shift-JIS (Japanese)
+rg -E shift-jis 'パターン' file.txt
+
+# Common encoding labels:
+# utf-8, utf-16, latin1, ascii, gbk, euc-jp, euc-kr, ...
+```
+
+Copy
+
+## Binary data
+
+By default, ripgrep skips binary files (files containing NUL bytes). You can override this with `-a / --text` to treat all files as text:
+
+```bash
+# Treat binary files as text
+rg -a 'pattern'
+
+# Explicitly search a binary file
+rg -a 'pattern' binary-file.bin
+```
+
+Copy
+
+## Searching compressed files
+
+With `-z / --search-zip`, ripgrep decompresses files on the fly before searching. Supported formats: gzip, bzip2, xz, LZ4, Brotli, Zstandard, LZMA. The decompression tools (such as `gzip`) must be on your `PATH`, and archives like tar or zip are not searched as directory trees.
+
+```bash
+# Search inside .gz log files
+rg -z 'ERROR' /var/log/app.log.gz
+
+# Search all compressed logs in a directory
+rg -z 'WARN' /var/log/nginx/
+
+# Combine with type filter
+rg -z 'pattern' -g '*.gz'
+```
+
+Copy
+
+## Preprocessors
+
+The `--pre` flag specifies a command to run on each file before searching. ripgrep passes the file path as the only argument, sends the file's contents to stdin, and searches the command's stdout. This enables searching non-text formats like PDFs. Most tools need a small wrapper script to fit this interface.
+
+```bash
+# Create a wrapper for pdftotext (from poppler) that reads stdin and writes stdout
+cat > preprocess <<'EOF'
+#!/bin/sh
+
+exec pdftotext - -
+EOF
+chmod +x preprocess
+
+# Search a PDF
+rg --pre ./preprocess 'keyword' report.pdf
+
+# Only preprocess specific file types
+rg --pre ./preprocess --pre-glob '*.pdf' 'keyword' .
+```
+
+Copy
+
+## Configuration files
+
+ripgrep can read default flags from a configuration file, but only if the `RIPGREP_CONFIG_PATH` environment variable points to it. ripgrep does not look in any predetermined location, so a `~/.ripgreprc` file does nothing until you set that variable. The file name and location are up to you.
+
+\~/.ripgreprc bash
+
+```bash
+# Always use smart-case (case-insensitive unless pattern has uppercase)
+--smart-case
+
+# Always search hidden files
+--hidden
+
+# Always show line numbers (rg already does this in terminals, but useful for pipes)
+--line-number
+
+# Set a custom colors
+--colors=match:fg:yellow
+
+# Ignore some directories globally
+--glob=!.git/
+--glob=!node_modules/
+--glob=!.venv/
+```
+
+Copy
+
+```bash
+# Point to a config file explicitly
+RIPGREP_CONFIG_PATH=~/.ripgreprc rg 'pattern'
+
+# Or export it in your shell profile
+export RIPGREP_CONFIG_PATH="$HOME/.ripgreprc"
+
+# PowerShell
+$env:RIPGREP_CONFIG_PATH = "$HOME\.ripgreprc"
+```
+
+Copy
+
+[← Getting Started](/docs/getting-started/) [FAQ →](/docs/faq/)
+
+[](/)
+
+rg
+
+[ripgrep](/)
+
+Lightning-fast search tool for developers. Significantly faster than grep.
+
+[ BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)
+
+### Quick Links
+
+- [ Features](/features/)
+
+- [ Download](/download/)
+
+- [ Documentation](/docs/)
+
+- [ Benchmarks](/benchmarks/)
+
+### Resources
+
+- [ Resources](/resources/)
+
+- [ Comparisons](/vs/)
+
+- [ Changelog](/changelog/)
+
+- [ GitHub ↗](https://github.com/BurntSushi/ripgrep)
+
+### Legal
+
+- [ About](/about/)
+
+- [ Contact](/contact/)
+
+- [ Privacy Policy](/privacy/)
+
+- [ Terms of Service](/terms/)
+
+© 2026 ripgrep.dev — Unofficial site. Not affiliated with the official ripgrep project or Andrew Gallant.

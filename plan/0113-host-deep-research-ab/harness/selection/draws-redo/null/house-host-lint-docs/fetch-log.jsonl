@@ -1,0 +1,7 @@
+{"url": "https://api.github.com/search/repositories?q=host-lint&per_page=20", "status": 200, "snapshot": "snapshots/main-1.txt"}
+{"url": "https://api.github.com/repos/connollydavid/host-lint/releases?per_page=100", "status": 200, "snapshot": "snapshots/main-2.txt"}
+{"url": "https://api.github.com/repos/connollydavid/host-lint/releases/tags/v0.8.0", "status": 200, "snapshot": "snapshots/main-3.txt"}
+{"url": "https://api.github.com/repos/connollydavid/host-lint/contents/", "status": 200, "snapshot": "snapshots/main-4.txt"}
+{"url": "https://raw.githubusercontent.com/connollydavid/host-lint/main/README.md", "status": 200, "snapshot": "snapshots/main-5.txt"}
+{"url": "https://api.github.com/repos/connollydavid/host-lint/compare/v0.7.0...v0.8.0", "status": 200, "snapshot": "snapshots/main-6.txt"}
+{"url": "https://raw.githubusercontent.com/connollydavid/host-lint/main/VOCABULARY.md", "status": 200, "snapshot": "snapshots/main-7.txt"}

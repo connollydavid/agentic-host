@@ -1,0 +1,1354 @@
+[ Docs.rs](/)
+
+- [ bstr-1.14.0](# "A string type that is not required to be valid UTF-8.")
+
+  - bstr 1\.14.0
+
+  - [ Permalink](/bstr/1.14.0/bstr/struct.BStr.html "Get a link to this specific version")
+
+  - [ Docs.rs crate page](/crate/bstr/latest "See bstr in docs.rs")
+
+  - [MIT](https://spdx.org/licenses/MIT) OR [Apache-2.0](https://spdx.org/licenses/Apache-2.0)
+
+  - 18 November 2026
+
+  - Links
+
+  - [ Repository](https://github.com/BurntSushi/bstr)
+
+  - [ crates.io](https://crates.io/crates/bstr "See bstr in crates.io")
+
+  - [ Source](/crate/bstr/latest/source/ "Browse source of bstr-1.14.0")
+
+  - Owners
+
+  - [ BurntSushi](https://crates.io/users/BurntSushi)
+
+  - Dependencies
+
+  -
+
+    - [ memchr ^2.7.1 *normal*](/memchr/^2.7.1/)
+
+    - [ regex-automata ^0.4.1 *normal* *optional*](/regex-automata/^0.4.1/)
+
+    - [ serde\_core ^1.0.85 *normal* *optional*](/serde_core/^1.0.85/)
+
+    - [ quickcheck ^1 *dev*](/quickcheck/^1/)
+
+    - [ ucd-parse ^0.1.3 *dev*](/ucd-parse/^0.1.3/)
+
+    - [ unicode-segmentation ^1.2.1 *dev*](/unicode-segmentation/^1.2.1/)
+
+  - Versions
+
+  -
+
+  - [ **100%** of the crate is documented](/crate/bstr/latest)
+
+- [ Platform](#)
+
+  - [x86\_64-unknown-linux-gnu](/crate/bstr/latest/target-redirect/bstr/struct.BStr.html)
+
+- [ Feature flags](/crate/bstr/latest/features "Browse available feature flags of bstr-1.14.0")
+
+-
+
+- [docs.rs](#)
+
+  - [ About docs.rs](/about)
+
+  - [ Badges](/about/badges)
+
+  - [ Builds](/about/builds)
+
+  - [ Metadata](/about/metadata)
+
+  - [ Shorthand URLs](/about/redirections)
+
+  - [ Download](/about/download)
+
+  - [ Rustdoc JSON](/about/rustdoc-json)
+
+  - [ Build queue](/releases/queue)
+
+  - [ Privacy policy](https://foundation.rust-lang.org/policies/privacy-policy/#docs.rs)
+
+- [Rust](#)
+
+  - [Rust website](https://www.rust-lang.org/)
+
+  - [The Book](https://doc.rust-lang.org/book/)
+
+  - [Standard Library API Reference](https://doc.rust-lang.org/std/)
+
+  - [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+
+  - [The Cargo Guide](https://doc.rust-lang.org/cargo/guide/)
+
+  - [Clippy Documentation](https://doc.rust-lang.org/nightly/clippy)
+
+[Skip to main content](#main-content)
+
+## [BStr](#)
+
+## [bstr](../bstr/index.html)1\.14.0
+
+## [BStr](#)
+
+### [Sections](#)
+
+- [Representation](#representation "Representation")
+
+- [Trait implementations](#trait-implementations-1 "Trait implementations")
+
+### [Associated Functions](#implementations)
+
+- [new](#method.new "new")
+
+### [Methods from Deref\<Target=\[u8\]\>](#deref-methods-%5Bu8%5D)
+
+- [align\_to](#method.align_to "align_to")
+
+- [align\_to\_mut](#method.align_to_mut "align_to_mut")
+
+- [array\_windows](#method.array_windows "array_windows")
+
+- [as\_array](#method.as_array "as_array")
+
+- [as\_ascii](#method.as_ascii "as_ascii")
+
+- [as\_ascii\_unchecked](#method.as_ascii_unchecked "as_ascii_unchecked")
+
+- [as\_chunks](#method.as_chunks "as_chunks")
+
+- [as\_chunks\_mut](#method.as_chunks_mut "as_chunks_mut")
+
+- [as\_chunks\_unchecked](#method.as_chunks_unchecked "as_chunks_unchecked")
+
+- [as\_chunks\_unchecked\_mut](#method.as_chunks_unchecked_mut "as_chunks_unchecked_mut")
+
+- [as\_mut\_array](#method.as_mut_array "as_mut_array")
+
+- [as\_mut\_ptr](#method.as_mut_ptr "as_mut_ptr")
+
+- [as\_mut\_ptr\_range](#method.as_mut_ptr_range "as_mut_ptr_range")
+
+- [as\_mut\_slice](#method.as_mut_slice "as_mut_slice")
+
+- [as\_ptr](#method.as_ptr "as_ptr")
+
+- [as\_ptr\_range](#method.as_ptr_range "as_ptr_range")
+
+- [as\_rchunks](#method.as_rchunks "as_rchunks")
+
+- [as\_rchunks\_mut](#method.as_rchunks_mut "as_rchunks_mut")
+
+- [as\_simd](#method.as_simd "as_simd")
+
+- [as\_simd\_mut](#method.as_simd_mut "as_simd_mut")
+
+- [as\_slice](#method.as_slice "as_slice")
+
+- [binary\_search](#method.binary_search "binary_search")
+
+- [binary\_search\_by](#method.binary_search_by "binary_search_by")
+
+- [binary\_search\_by\_key](#method.binary_search_by_key "binary_search_by_key")
+
+- [chunk\_by](#method.chunk_by "chunk_by")
+
+- [chunk\_by\_mut](#method.chunk_by_mut "chunk_by_mut")
+
+- [chunks](#method.chunks "chunks")
+
+- [chunks\_exact](#method.chunks_exact "chunks_exact")
+
+- [chunks\_exact\_mut](#method.chunks_exact_mut "chunks_exact_mut")
+
+- [chunks\_mut](#method.chunks_mut "chunks_mut")
+
+- [clone\_from\_slice](#method.clone_from_slice "clone_from_slice")
+
+- [concat](#method.concat "concat")
+
+- [connect](#method.connect "connect")
+
+- [contains](#method.contains "contains")
+
+- [copy\_from\_slice](#method.copy_from_slice "copy_from_slice")
+
+- [copy\_within](#method.copy_within "copy_within")
+
+- [element\_offset](#method.element_offset "element_offset")
+
+- [ends\_with](#method.ends_with "ends_with")
+
+- [eq\_ignore\_ascii\_case](#method.eq_ignore_ascii_case "eq_ignore_ascii_case")
+
+- [escape\_ascii](#method.escape_ascii "escape_ascii")
+
+- [fill](#method.fill "fill")
+
+- [fill\_with](#method.fill_with "fill_with")
+
+- [first](#method.first "first")
+
+- [first\_chunk](#method.first_chunk "first_chunk")
+
+- [first\_chunk\_mut](#method.first_chunk_mut "first_chunk_mut")
+
+- [first\_mut](#method.first_mut "first_mut")
+
+- [get](#method.get "get")
+
+- [get\_disjoint\_mut](#method.get_disjoint_mut "get_disjoint_mut")
+
+- [get\_disjoint\_unchecked\_mut](#method.get_disjoint_unchecked_mut "get_disjoint_unchecked_mut")
+
+- [get\_mut](#method.get_mut "get_mut")
+
+- [get\_unchecked](#method.get_unchecked "get_unchecked")
+
+- [get\_unchecked\_mut](#method.get_unchecked_mut "get_unchecked_mut")
+
+- [is\_ascii](#method.is_ascii "is_ascii")
+
+- [is\_empty](#method.is_empty "is_empty")
+
+- [is\_sorted](#method.is_sorted "is_sorted")
+
+- [is\_sorted\_by](#method.is_sorted_by "is_sorted_by")
+
+- [is\_sorted\_by\_key](#method.is_sorted_by_key "is_sorted_by_key")
+
+- [iter](#method.iter "iter")
+
+- [iter\_mut](#method.iter_mut "iter_mut")
+
+- [join](#method.join "join")
+
+- [last](#method.last "last")
+
+- [last\_chunk](#method.last_chunk "last_chunk")
+
+- [last\_chunk\_mut](#method.last_chunk_mut "last_chunk_mut")
+
+- [last\_mut](#method.last_mut "last_mut")
+
+- [len](#method.len "len")
+
+- [make\_ascii\_lowercase](#method.make_ascii_lowercase "make_ascii_lowercase")
+
+- [make\_ascii\_uppercase](#method.make_ascii_uppercase "make_ascii_uppercase")
+
+- [partial\_sort\_unstable](#method.partial_sort_unstable "partial_sort_unstable")
+
+- [partial\_sort\_unstable\_by](#method.partial_sort_unstable_by "partial_sort_unstable_by")
+
+- [partial\_sort\_unstable\_by\_key](#method.partial_sort_unstable_by_key "partial_sort_unstable_by_key")
+
+- [partition\_dedup](#method.partition_dedup "partition_dedup")
+
+- [partition\_dedup\_by](#method.partition_dedup_by "partition_dedup_by")
+
+- [partition\_dedup\_by\_key](#method.partition_dedup_by_key "partition_dedup_by_key")
+
+- [partition\_point](#method.partition_point "partition_point")
+
+- [rchunks](#method.rchunks "rchunks")
+
+- [rchunks\_exact](#method.rchunks_exact "rchunks_exact")
+
+- [rchunks\_exact\_mut](#method.rchunks_exact_mut "rchunks_exact_mut")
+
+- [rchunks\_mut](#method.rchunks_mut "rchunks_mut")
+
+- [repeat](#method.repeat "repeat")
+
+- [reverse](#method.reverse "reverse")
+
+- [rotate\_left](#method.rotate_left "rotate_left")
+
+- [rotate\_right](#method.rotate_right "rotate_right")
+
+- [rsplit](#method.rsplit "rsplit")
+
+- [rsplit\_mut](#method.rsplit_mut "rsplit_mut")
+
+- [rsplit\_once](#method.rsplit_once "rsplit_once")
+
+- [rsplitn](#method.rsplitn "rsplitn")
+
+- [rsplitn\_mut](#method.rsplitn_mut "rsplitn_mut")
+
+- [select\_nth\_unstable](#method.select_nth_unstable "select_nth_unstable")
+
+- [select\_nth\_unstable\_by](#method.select_nth_unstable_by "select_nth_unstable_by")
+
+- [select\_nth\_unstable\_by\_key](#method.select_nth_unstable_by_key "select_nth_unstable_by_key")
+
+- [shift\_left](#method.shift_left "shift_left")
+
+- [shift\_right](#method.shift_right "shift_right")
+
+- [sort](#method.sort "sort")
+
+- [sort\_by](#method.sort_by "sort_by")
+
+- [sort\_by\_cached\_key](#method.sort_by_cached_key "sort_by_cached_key")
+
+- [sort\_by\_key](#method.sort_by_key "sort_by_key")
+
+- [sort\_unstable](#method.sort_unstable "sort_unstable")
+
+- [sort\_unstable\_by](#method.sort_unstable_by "sort_unstable_by")
+
+- [sort\_unstable\_by\_key](#method.sort_unstable_by_key "sort_unstable_by_key")
+
+- [split](#method.split "split")
+
+- [split\_ascii\_whitespace](#method.split_ascii_whitespace "split_ascii_whitespace")
+
+- [split\_at](#method.split_at "split_at")
+
+- [split\_at\_checked](#method.split_at_checked "split_at_checked")
+
+- [split\_at\_mut](#method.split_at_mut "split_at_mut")
+
+- [split\_at\_mut\_checked](#method.split_at_mut_checked "split_at_mut_checked")
+
+- [split\_at\_mut\_unchecked](#method.split_at_mut_unchecked "split_at_mut_unchecked")
+
+- [split\_at\_unchecked](#method.split_at_unchecked "split_at_unchecked")
+
+- [split\_first](#method.split_first "split_first")
+
+- [split\_first\_chunk](#method.split_first_chunk "split_first_chunk")
+
+- [split\_first\_chunk\_mut](#method.split_first_chunk_mut "split_first_chunk_mut")
+
+- [split\_first\_mut](#method.split_first_mut "split_first_mut")
+
+- [split\_inclusive](#method.split_inclusive "split_inclusive")
+
+- [split\_inclusive\_mut](#method.split_inclusive_mut "split_inclusive_mut")
+
+- [split\_last](#method.split_last "split_last")
+
+- [split\_last\_chunk](#method.split_last_chunk "split_last_chunk")
+
+- [split\_last\_chunk\_mut](#method.split_last_chunk_mut "split_last_chunk_mut")
+
+- [split\_last\_mut](#method.split_last_mut "split_last_mut")
+
+- [split\_mut](#method.split_mut "split_mut")
+
+- [split\_off](#method.split_off "split_off")
+
+- [split\_off\_first](#method.split_off_first "split_off_first")
+
+- [split\_off\_first\_mut](#method.split_off_first_mut "split_off_first_mut")
+
+- [split\_off\_last](#method.split_off_last "split_off_last")
+
+- [split\_off\_last\_mut](#method.split_off_last_mut "split_off_last_mut")
+
+- [split\_off\_mut](#method.split_off_mut "split_off_mut")
+
+- [split\_once](#method.split_once "split_once")
+
+- [splitn](#method.splitn "splitn")
+
+- [splitn\_mut](#method.splitn_mut "splitn_mut")
+
+- [starts\_with](#method.starts_with "starts_with")
+
+- [strip\_circumfix](#method.strip_circumfix "strip_circumfix")
+
+- [strip\_prefix](#method.strip_prefix "strip_prefix")
+
+- [strip\_suffix](#method.strip_suffix "strip_suffix")
+
+- [subslice\_range](#method.subslice_range "subslice_range")
+
+- [swap](#method.swap "swap")
+
+- [swap\_unchecked](#method.swap_unchecked "swap_unchecked")
+
+- [swap\_with\_slice](#method.swap_with_slice "swap_with_slice")
+
+- [to\_ascii\_lowercase](#method.to_ascii_lowercase "to_ascii_lowercase")
+
+- [to\_ascii\_uppercase](#method.to_ascii_uppercase "to_ascii_uppercase")
+
+- [to\_vec](#method.to_vec "to_vec")
+
+- [to\_vec\_in](#method.to_vec_in "to_vec_in")
+
+- [trim\_ascii](#method.trim_ascii "trim_ascii")
+
+- [trim\_ascii\_end](#method.trim_ascii_end "trim_ascii_end")
+
+- [trim\_ascii\_start](#method.trim_ascii_start "trim_ascii_start")
+
+- [trim\_prefix](#method.trim_prefix "trim_prefix")
+
+- [trim\_suffix](#method.trim_suffix "trim_suffix")
+
+- [utf8\_chunks](#method.utf8_chunks "utf8_chunks")
+
+- [windows](#method.windows "windows")
+
+### [Trait Implementations](#trait-implementations)
+
+- [AsMut\<BStr\>](#impl-AsMut%3CBStr%3E-for-%5Bu8%5D "AsMut<BStr>")
+
+- [AsMut\<BStr\>](#impl-AsMut%3CBStr%3E-for-BString "AsMut<BStr>")
+
+- [AsMut\<\[u8\]\>](#impl-AsMut%3C%5Bu8%5D%3E-for-BStr "AsMut<[u8]>")
+
+- [AsRef\<BStr\>](#impl-AsRef%3CBStr%3E-for-%5Bu8%5D "AsRef<BStr>")
+
+- [AsRef\<BStr\>](#impl-AsRef%3CBStr%3E-for-BStr "AsRef<BStr>")
+
+- [AsRef\<BStr\>](#impl-AsRef%3CBStr%3E-for-BString "AsRef<BStr>")
+
+- [AsRef\<BStr\>](#impl-AsRef%3CBStr%3E-for-str "AsRef<BStr>")
+
+- [AsRef\<\[u8\]\>](#impl-AsRef%3C%5Bu8%5D%3E-for-BStr "AsRef<[u8]>")
+
+- [Borrow\<BStr\>](#impl-Borrow%3CBStr%3E-for-%5Bu8%5D "Borrow<BStr>")
+
+- [Borrow\<BStr\>](#impl-Borrow%3CBStr%3E-for-BString "Borrow<BStr>")
+
+- [Borrow\<BStr\>](#impl-Borrow%3CBStr%3E-for-String "Borrow<BStr>")
+
+- [Borrow\<BStr\>](#impl-Borrow%3CBStr%3E-for-Vec%3Cu8%3E "Borrow<BStr>")
+
+- [Borrow\<BStr\>](#impl-Borrow%3CBStr%3E-for-str "Borrow<BStr>")
+
+- [Borrow\<\[u8\]\>](#impl-Borrow%3C%5Bu8%5D%3E-for-BStr "Borrow<[u8]>")
+
+- [BorrowMut\<BStr\>](#impl-BorrowMut%3CBStr%3E-for-%5Bu8%5D "BorrowMut<BStr>")
+
+- [BorrowMut\<BStr\>](#impl-BorrowMut%3CBStr%3E-for-BString "BorrowMut<BStr>")
+
+- [BorrowMut\<BStr\>](#impl-BorrowMut%3CBStr%3E-for-Vec%3Cu8%3E "BorrowMut<BStr>")
+
+- [BorrowMut\<\[u8\]\>](#impl-BorrowMut%3C%5Bu8%5D%3E-for-BStr "BorrowMut<[u8]>")
+
+- [Clone](#impl-Clone-for-Box%3CBStr%3E "Clone")
+
+- [Debug](#impl-Debug-for-BStr "Debug")
+
+- [Default](#impl-Default-for-%26BStr "Default")
+
+- [Default](#impl-Default-for-%26mut+BStr "Default")
+
+- [Default](#impl-Default-for-Box%3CBStr%3E "Default")
+
+- [Deref](#impl-Deref-for-BStr "Deref")
+
+- [DerefMut](#impl-DerefMut-for-BStr "DerefMut")
+
+- [Deserialize\<'de\>](#impl-Deserialize%3C'de%3E-for-%26BStr "Deserialize<'de>")
+
+- [Deserialize\<'de\>](#impl-Deserialize%3C'de%3E-for-Box%3CBStr%3E "Deserialize<'de>")
+
+- [Display](#impl-Display-for-BStr "Display")
+
+- [Eq](#impl-Eq-for-BStr "Eq")
+
+- [From\<&'a BStr\>](#impl-From%3C%26BStr%3E-for-%26%5Bu8%5D "From<&'a BStr>")
+
+- [From\<&'a BStr\>](#impl-From%3C%26BStr%3E-for-BString "From<&'a BStr>")
+
+- [From\<&'a BStr\>](#impl-From%3C%26BStr%3E-for-Cow%3C'a,+BStr%3E "From<&'a BStr>")
+
+- [From\<&'a \[u8; N\]\>](#impl-From%3C%26%5Bu8;+N%5D%3E-for-%26BStr "From<&'a [u8; N]>")
+
+- [From\<&'a \[u8\]\>](#impl-From%3C%26%5Bu8%5D%3E-for-%26BStr "From<&'a [u8]>")
+
+- [From\<&'a str\>](#impl-From%3C%26str%3E-for-%26BStr "From<&'a str>")
+
+- [From\<Box\<BStr\>\>](#impl-From%3CBox%3CBStr%3E%3E-for-Box%3C%5Bu8%5D%3E "From<Box<BStr>>")
+
+- [From\<Box\<\[u8\]\>\>](#impl-From%3CBox%3C%5Bu8%5D%3E%3E-for-Box%3CBStr%3E "From<Box<[u8]>>")
+
+- [FromIterator\<&'a BStr\>](#impl-FromIterator%3C%26BStr%3E-for-BString "FromIterator<&'a BStr>")
+
+- [Hash](#impl-Hash-for-BStr "Hash")
+
+- [Index\<Range\<usize\>\>](#impl-Index%3CRange%3Cusize%3E%3E-for-BStr "Index<Range<usize>>")
+
+- [Index\<RangeFrom\<usize\>\>](#impl-Index%3CRangeFrom%3Cusize%3E%3E-for-BStr "Index<RangeFrom<usize>>")
+
+- [Index\<RangeFull\>](#impl-Index%3CRangeFull%3E-for-BStr "Index<RangeFull>")
+
+- [Index\<RangeInclusive\<usize\>\>](#impl-Index%3CRangeInclusive%3Cusize%3E%3E-for-BStr "Index<RangeInclusive<usize>>")
+
+- [Index\<RangeTo\<usize\>\>](#impl-Index%3CRangeTo%3Cusize%3E%3E-for-BStr "Index<RangeTo<usize>>")
+
+- [Index\<RangeToInclusive\<usize\>\>](#impl-Index%3CRangeToInclusive%3Cusize%3E%3E-for-BStr "Index<RangeToInclusive<usize>>")
+
+- [Index\<usize\>](#impl-Index%3Cusize%3E-for-BStr "Index<usize>")
+
+- [IndexMut\<Range\<usize\>\>](#impl-IndexMut%3CRange%3Cusize%3E%3E-for-BStr "IndexMut<Range<usize>>")
+
+- [IndexMut\<RangeFrom\<usize\>\>](#impl-IndexMut%3CRangeFrom%3Cusize%3E%3E-for-BStr "IndexMut<RangeFrom<usize>>")
+
+- [IndexMut\<RangeFull\>](#impl-IndexMut%3CRangeFull%3E-for-BStr "IndexMut<RangeFull>")
+
+- [IndexMut\<RangeInclusive\<usize\>\>](#impl-IndexMut%3CRangeInclusive%3Cusize%3E%3E-for-BStr "IndexMut<RangeInclusive<usize>>")
+
+- [IndexMut\<RangeTo\<usize\>\>](#impl-IndexMut%3CRangeTo%3Cusize%3E%3E-for-BStr "IndexMut<RangeTo<usize>>")
+
+- [IndexMut\<RangeToInclusive\<usize\>\>](#impl-IndexMut%3CRangeToInclusive%3Cusize%3E%3E-for-BStr "IndexMut<RangeToInclusive<usize>>")
+
+- [IndexMut\<usize\>](#impl-IndexMut%3Cusize%3E-for-BStr "IndexMut<usize>")
+
+- [Ord](#impl-Ord-for-BStr "Ord")
+
+- [PartialEq](#impl-PartialEq-for-BStr "PartialEq")
+
+- [PartialEq\<&'a BStr\>](#impl-PartialEq%3C%26BStr%3E-for-BString "PartialEq<&'a BStr>")
+
+- [PartialEq\<&'a BStr\>](#impl-PartialEq%3C%26BStr%3E-for-Cow%3C'a,+%5Bu8%5D%3E "PartialEq<&'a BStr>")
+
+- [PartialEq\<&'a BStr\>](#impl-PartialEq%3C%26BStr%3E-for-Cow%3C'a,+BStr%3E "PartialEq<&'a BStr>")
+
+- [PartialEq\<&'a BStr\>](#impl-PartialEq%3C%26BStr%3E-for-Cow%3C'a,+str%3E "PartialEq<&'a BStr>")
+
+- [PartialEq\<&'a BStr\>](#impl-PartialEq%3C%26BStr%3E-for-String "PartialEq<&'a BStr>")
+
+- [PartialEq\<&'a BStr\>](#impl-PartialEq%3C%26BStr%3E-for-Vec%3Cu8%3E "PartialEq<&'a BStr>")
+
+- [PartialEq\<&'a \[u8; N\]\>](#impl-PartialEq%3C%26%5Bu8;+N%5D%3E-for-BStr "PartialEq<&'a [u8; N]>")
+
+- [PartialEq\<&'a \[u8\]\>](#impl-PartialEq%3C%26%5Bu8%5D%3E-for-BStr "PartialEq<&'a [u8]>")
+
+- [PartialEq\<&'a str\>](#impl-PartialEq%3C%26str%3E-for-BStr "PartialEq<&'a str>")
+
+- [PartialEq\<BStr\>](#impl-PartialEq%3CBStr%3E-for-%26%5Bu8%5D "PartialEq<BStr>")
+
+- [PartialEq\<BStr\>](#impl-PartialEq%3CBStr%3E-for-%26%5Bu8;+N%5D "PartialEq<BStr>")
+
+- [PartialEq\<BStr\>](#impl-PartialEq%3CBStr%3E-for-%26str "PartialEq<BStr>")
+
+- [PartialEq\<BStr\>](#impl-PartialEq%3CBStr%3E-for-%5Bu8%5D "PartialEq<BStr>")
+
+- [PartialEq\<BStr\>](#impl-PartialEq%3CBStr%3E-for-%5Bu8;+N%5D "PartialEq<BStr>")
+
+- [PartialEq\<BStr\>](#impl-PartialEq%3CBStr%3E-for-BString "PartialEq<BStr>")
+
+- [PartialEq\<BStr\>](#impl-PartialEq%3CBStr%3E-for-String "PartialEq<BStr>")
+
+- [PartialEq\<BStr\>](#impl-PartialEq%3CBStr%3E-for-Vec%3Cu8%3E "PartialEq<BStr>")
+
+- [PartialEq\<BStr\>](#impl-PartialEq%3CBStr%3E-for-str "PartialEq<BStr>")
+
+- [PartialEq\<BString\>](#impl-PartialEq%3CBString%3E-for-%26BStr "PartialEq<BString>")
+
+- [PartialEq\<BString\>](#impl-PartialEq%3CBString%3E-for-BStr "PartialEq<BString>")
+
+- [PartialEq\<Cow\<'a, BStr\>\>](#impl-PartialEq%3CCow%3C'a,+BStr%3E%3E-for-%26BStr "PartialEq<Cow<'a, BStr>>")
+
+- [PartialEq\<Cow\<'a, \[u8\]\>\>](#impl-PartialEq%3CCow%3C'a,+%5Bu8%5D%3E%3E-for-%26BStr "PartialEq<Cow<'a, [u8]>>")
+
+- [PartialEq\<Cow\<'a, str\>\>](#impl-PartialEq%3CCow%3C'a,+str%3E%3E-for-%26BStr "PartialEq<Cow<'a, str>>")
+
+- [PartialEq\<String\>](#impl-PartialEq%3CString%3E-for-%26BStr "PartialEq<String>")
+
+- [PartialEq\<String\>](#impl-PartialEq%3CString%3E-for-BStr "PartialEq<String>")
+
+- [PartialEq\<Vec\<u8\>\>](#impl-PartialEq%3CVec%3Cu8%3E%3E-for-%26BStr "PartialEq<Vec<u8>>")
+
+- [PartialEq\<Vec\<u8\>\>](#impl-PartialEq%3CVec%3Cu8%3E%3E-for-BStr "PartialEq<Vec<u8>>")
+
+- [PartialEq\<\[u8; N\]\>](#impl-PartialEq%3C%5Bu8;+N%5D%3E-for-BStr "PartialEq<[u8; N]>")
+
+- [PartialEq\<\[u8\]\>](#impl-PartialEq%3C%5Bu8%5D%3E-for-BStr "PartialEq<[u8]>")
+
+- [PartialEq\<str\>](#impl-PartialEq%3Cstr%3E-for-BStr "PartialEq<str>")
+
+- [PartialOrd](#impl-PartialOrd-for-BStr "PartialOrd")
+
+- [PartialOrd\<&'a BStr\>](#impl-PartialOrd%3C%26BStr%3E-for-BString "PartialOrd<&'a BStr>")
+
+- [PartialOrd\<&'a BStr\>](#impl-PartialOrd%3C%26BStr%3E-for-String "PartialOrd<&'a BStr>")
+
+- [PartialOrd\<&'a BStr\>](#impl-PartialOrd%3C%26BStr%3E-for-Vec%3Cu8%3E "PartialOrd<&'a BStr>")
+
+- [PartialOrd\<&'a \[u8; N\]\>](#impl-PartialOrd%3C%26%5Bu8;+N%5D%3E-for-BStr "PartialOrd<&'a [u8; N]>")
+
+- [PartialOrd\<&'a \[u8\]\>](#impl-PartialOrd%3C%26%5Bu8%5D%3E-for-BStr "PartialOrd<&'a [u8]>")
+
+- [PartialOrd\<&'a str\>](#impl-PartialOrd%3C%26str%3E-for-BStr "PartialOrd<&'a str>")
+
+- [PartialOrd\<BStr\>](#impl-PartialOrd%3CBStr%3E-for-%26%5Bu8%5D "PartialOrd<BStr>")
+
+- [PartialOrd\<BStr\>](#impl-PartialOrd%3CBStr%3E-for-%26%5Bu8;+N%5D "PartialOrd<BStr>")
+
+- [PartialOrd\<BStr\>](#impl-PartialOrd%3CBStr%3E-for-%26str "PartialOrd<BStr>")
+
+- [PartialOrd\<BStr\>](#impl-PartialOrd%3CBStr%3E-for-%5Bu8%5D "PartialOrd<BStr>")
+
+- [PartialOrd\<BStr\>](#impl-PartialOrd%3CBStr%3E-for-%5Bu8;+N%5D "PartialOrd<BStr>")
+
+- [PartialOrd\<BStr\>](#impl-PartialOrd%3CBStr%3E-for-BString "PartialOrd<BStr>")
+
+- [PartialOrd\<BStr\>](#impl-PartialOrd%3CBStr%3E-for-String "PartialOrd<BStr>")
+
+- [PartialOrd\<BStr\>](#impl-PartialOrd%3CBStr%3E-for-Vec%3Cu8%3E "PartialOrd<BStr>")
+
+- [PartialOrd\<BStr\>](#impl-PartialOrd%3CBStr%3E-for-str "PartialOrd<BStr>")
+
+- [PartialOrd\<BString\>](#impl-PartialOrd%3CBString%3E-for-%26BStr "PartialOrd<BString>")
+
+- [PartialOrd\<BString\>](#impl-PartialOrd%3CBString%3E-for-BStr "PartialOrd<BString>")
+
+- [PartialOrd\<String\>](#impl-PartialOrd%3CString%3E-for-%26BStr "PartialOrd<String>")
+
+- [PartialOrd\<String\>](#impl-PartialOrd%3CString%3E-for-BStr "PartialOrd<String>")
+
+- [PartialOrd\<Vec\<u8\>\>](#impl-PartialOrd%3CVec%3Cu8%3E%3E-for-%26BStr "PartialOrd<Vec<u8>>")
+
+- [PartialOrd\<Vec\<u8\>\>](#impl-PartialOrd%3CVec%3Cu8%3E%3E-for-BStr "PartialOrd<Vec<u8>>")
+
+- [PartialOrd\<\[u8; N\]\>](#impl-PartialOrd%3C%5Bu8;+N%5D%3E-for-BStr "PartialOrd<[u8; N]>")
+
+- [PartialOrd\<\[u8\]\>](#impl-PartialOrd%3C%5Bu8%5D%3E-for-BStr "PartialOrd<[u8]>")
+
+- [PartialOrd\<str\>](#impl-PartialOrd%3Cstr%3E-for-BStr "PartialOrd<str>")
+
+- [Serialize](#impl-Serialize-for-BStr "Serialize")
+
+- [ToOwned](#impl-ToOwned-for-BStr "ToOwned")
+
+- [TryFrom\<&'a BStr\>](#impl-TryFrom%3C%26BStr%3E-for-%26str "TryFrom<&'a BStr>")
+
+- [TryFrom\<&'a BStr\>](#impl-TryFrom%3C%26BStr%3E-for-String "TryFrom<&'a BStr>")
+
+### [Auto Trait Implementations](#synthetic-implementations)
+
+- [!Sized](#impl-Sized-for-BStr "!Sized")
+
+- [Forget](#impl-Forget-for-BStr "Forget")
+
+- [Freeze](#impl-Freeze-for-BStr "Freeze")
+
+- [Move](#impl-Move-for-BStr "Move")
+
+- [RefUnwindSafe](#impl-RefUnwindSafe-for-BStr "RefUnwindSafe")
+
+- [Send](#impl-Send-for-BStr "Send")
+
+- [Sync](#impl-Sync-for-BStr "Sync")
+
+- [Unpin](#impl-Unpin-for-BStr "Unpin")
+
+- [UnsafeUnpin](#impl-UnsafeUnpin-for-BStr "UnsafeUnpin")
+
+- [UnwindSafe](#impl-UnwindSafe-for-BStr "UnwindSafe")
+
+### [Blanket Implementations](#blanket-implementations)
+
+- [Any](#impl-Any-for-T "Any")
+
+- [Borrow\<T\>](#impl-Borrow%3CT%3E-for-T "Borrow<T>")
+
+- [BorrowMut\<T\>](#impl-BorrowMut%3CT%3E-for-T "BorrowMut<T>")
+
+- [Receiver](#impl-Receiver-for-P "Receiver")
+
+- [ToString](#impl-ToString-for-T "ToString")
+
+## [In crate bstr](index.html)
+
+[bstr](index.html)
+
+# Struct BStr Copy item path
+
+[Source](../src/bstr/bstr.rs.html#31-33)
+
+```
+pub struct BStr { /* private fields */ }
+```
+
+Expand description
+
+A wrapper for `&[u8]` that provides convenient string oriented trait impls.
+
+If you need ownership or a growable byte string buffer, then use [`BString`](struct.BString.html).
+
+Using a `&BStr` is just like using a `&[u8]`, since `BStr` implements `Deref` to `[u8]`. So all methods available on `[u8]` are also available on `BStr`.
+
+## [§](#representation)Representation
+
+A `&BStr` has the same representation as a `&str`. That is, a `&BStr` is a fat pointer which consists of a pointer to some bytes and a length.
+
+## [§](#trait-implementations-1)Trait implementations
+
+The `BStr` type has a number of trait implementations, and in particular, defines equality and ordinal comparisons between `&BStr`, `&str` and `&[u8]` for convenience.
+
+The `Debug` implementation for `BStr` shows its bytes as a normal string. For invalid UTF-8, hex escape sequences are used.
+
+The `Display` implementation behaves as if `BStr` were first lossily converted to a `str`. Invalid UTF-8 bytes are substituted with the Unicode replacement codepoint, which looks like this: �.
+
+## Implementations[§](#implementations)
+
+[Source](../src/bstr/bstr.rs.html#35-97)[§](#impl-BStr)
+
+### impl [BStr](struct.BStr.html "struct bstr::BStr")
+
+[Source](../src/bstr/bstr.rs.html#60-62)
+
+#### pub fn [new](#method.new)\<B: ?[Sized](https://doc.rust-lang.org/nightly/core/marker/trait.Sized.html "trait core::marker::Sized") \+ [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>\>(bytes: [&B](https://doc.rust-lang.org/nightly/std/primitive.reference.html)) \-\> &[BStr](struct.BStr.html "struct bstr::BStr")
+
+Directly creates a `BStr` slice from anything that can be converted to a byte slice.
+
+This is very similar to the [`B`](fn.B.html "fn bstr::B") function, except this returns a `&BStr` instead of a `&[u8]`.
+
+This is a cost-free conversion.
+
+##### [§](#example)Example
+
+You can create `BStr`’s from byte arrays, byte slices or even string slices:
+
+```
+use bstr::BStr;
+
+let a = BStr::new(b"abc");
+let b = BStr::new(&b"abc"[..]);
+let c = BStr::new("abc");
+
+assert_eq!(a, b);
+assert_eq!(a, c);
+```
+
+## Methods from [Deref](https://doc.rust-lang.org/nightly/core/ops/deref/trait.Deref.html "trait core::ops::deref::Deref")\<Target = \[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>[§](#deref-methods-%5Bu8%5D)
+
+1\.23.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/ascii.rs.html#24)
+
+#### pub fn [is\_ascii](#method.is_ascii)(&self) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+Checks if all bytes in this slice are within the ASCII range.
+
+An empty slice returns `true`.
+
+[Source](https://doc.rust-lang.org/nightly/src/core/slice/ascii.rs.html#33)
+
+#### pub fn [as\_ascii](#method.as_ascii)(&self) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<&\[[AsciiChar](https://doc.rust-lang.org/nightly/core/ascii/ascii_char/enum.AsciiChar.html "enum core::ascii::ascii_char::AsciiChar")\]\>
+
+🔬This is a nightly-only experimental API. (`ascii_char`)
+
+If this slice [`is_ascii`](https://doc.rust-lang.org/nightly/std/primitive.slice.html#method.is_ascii "method slice::is_ascii"), returns it as a slice of [ASCII characters](https://doc.rust-lang.org/nightly/core/ascii/ascii_char/enum.AsciiChar.html "enum core::ascii::ascii_char::AsciiChar"), otherwise returns `None`.
+
+[Source](https://doc.rust-lang.org/nightly/src/core/slice/ascii.rs.html#51)
+
+#### pub unsafe fn [as\_ascii\_unchecked](#method.as_ascii_unchecked)(&self) \-\> &\[[AsciiChar](https://doc.rust-lang.org/nightly/core/ascii/ascii_char/enum.AsciiChar.html "enum core::ascii::ascii_char::AsciiChar")\]
+
+🔬This is a nightly-only experimental API. (`ascii_char`)
+
+Converts this slice of bytes into a slice of ASCII characters, without checking whether they’re valid.
+
+##### [§](#safety)Safety
+
+Every byte in the slice must be in `0..=127`, or else this is UB.
+
+1\.23.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/ascii.rs.html#66)
+
+#### pub fn [eq\_ignore\_ascii\_case](#method.eq_ignore_ascii_case)(&self, other: &\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+Checks that two slices are an ASCII case-insensitive match.
+
+Same as `to_ascii_lowercase(a) == to_ascii_lowercase(b)`, but without allocating and copying temporaries.
+
+1\.23.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/ascii.rs.html#185)
+
+#### pub fn [make\_ascii\_uppercase](#method.make_ascii_uppercase)(&mut self)
+
+Converts this slice to its ASCII upper case equivalent in-place.
+
+ASCII letters ‘a’ to ‘z’ are mapped to ‘A’ to ‘Z’, but non-ASCII letters are unchanged.
+
+To return a new uppercased value without modifying the existing one, use [`to_ascii_uppercase`](#method.to_ascii_uppercase).
+
+1\.23.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/ascii.rs.html#207)
+
+#### pub fn [make\_ascii\_lowercase](#method.make_ascii_lowercase)(&mut self)
+
+Converts this slice to its ASCII lower case equivalent in-place.
+
+ASCII letters ‘A’ to ‘Z’ are mapped to ‘a’ to ‘z’, but non-ASCII letters are unchanged.
+
+To return a new lowercased value without modifying the existing one, use [`to_ascii_lowercase`](#method.to_ascii_lowercase).
+
+1\.60.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/ascii.rs.html#230)
+
+#### pub fn [escape\_ascii](#method.escape_ascii)(&self) \-\> [EscapeAscii](https://doc.rust-lang.org/nightly/core/slice/ascii/struct.EscapeAscii.html "struct core::slice::ascii::EscapeAscii")\<'\_\> ⓘ
+
+Returns an iterator that produces an escaped version of this slice, treating it as an ASCII string.
+
+##### [§](#examples)Examples
+
+```
+let s = b"0\t\r\n'\"\\\x9d";
+let escaped = s.escape_ascii().to_string();
+assert_eq!(escaped, "0\\t\\r\\n\\'\\\"\\\\\\x9d");
+```
+
+1\.80.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/ascii.rs.html#253)
+
+#### pub fn [trim\_ascii\_start](#method.trim_ascii_start)(&self) \-\> &\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\] ⓘ
+
+Returns a byte slice with leading ASCII whitespace bytes removed.
+
+‘Whitespace’ refers to the definition used by [`u8::is_ascii_whitespace`](https://doc.rust-lang.org/nightly/std/primitive.u8.html#method.is_ascii_whitespace "method u8::is_ascii_whitespace"). Importantly, this definition excludes the `\0x0B` byte even though it has the Unicode [`White_Space`](https://www.unicode.org/reports/tr44/#White_Space) property and is removed by [`str::trim_start`](https://doc.rust-lang.org/nightly/std/primitive.str.html#method.trim_start "method str::trim_start").
+
+##### [§](#examples-1)Examples
+
+```
+assert_eq!(b" \t hello world\n".trim_ascii_start(), b"hello world\n");
+assert_eq!(b"  ".trim_ascii_start(), b"");
+assert_eq!(b"".trim_ascii_start(), b"");
+```
+
+1\.80.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/ascii.rs.html#286)
+
+#### pub fn [trim\_ascii\_end](#method.trim_ascii_end)(&self) \-\> &\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\] ⓘ
+
+Returns a byte slice with trailing ASCII whitespace bytes removed.
+
+‘Whitespace’ refers to the definition used by [`u8::is_ascii_whitespace`](https://doc.rust-lang.org/nightly/std/primitive.u8.html#method.is_ascii_whitespace "method u8::is_ascii_whitespace"). Importantly, this definition excludes the `\0x0B` byte even though it has the Unicode [`White_Space`](https://www.unicode.org/reports/tr44/#White_Space) property and is removed by [`str::trim_end`](https://doc.rust-lang.org/nightly/std/primitive.str.html#method.trim_end "method str::trim_end").
+
+##### [§](#examples-2)Examples
+
+```
+assert_eq!(b"\r hello world\n ".trim_ascii_end(), b"\r hello world");
+assert_eq!(b"  ".trim_ascii_end(), b"");
+assert_eq!(b"".trim_ascii_end(), b"");
+```
+
+1\.80.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/ascii.rs.html#320)
+
+#### pub fn [trim\_ascii](#method.trim_ascii)(&self) \-\> &\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\] ⓘ
+
+Returns a byte slice with leading and trailing ASCII whitespace bytes removed.
+
+‘Whitespace’ refers to the definition used by [`u8::is_ascii_whitespace`](https://doc.rust-lang.org/nightly/std/primitive.u8.html#method.is_ascii_whitespace "method u8::is_ascii_whitespace"). Importantly, this definition excludes the `\0x0B` byte even though it has the Unicode [`White_Space`](https://www.unicode.org/reports/tr44/#White_Space) property and is removed by [`str::trim`](https://doc.rust-lang.org/nightly/std/primitive.str.html#method.trim "method str::trim").
+
+##### [§](#examples-3)Examples
+
+```
+assert_eq!(b"\r hello world\n ".trim_ascii(), b"hello world");
+assert_eq!(b"  ".trim_ascii(), b"");
+assert_eq!(b"".trim_ascii(), b"");
+```
+
+[Source](https://doc.rust-lang.org/nightly/src/core/slice/ascii.rs.html#376)
+
+#### pub fn [split\_ascii\_whitespace](#method.split_ascii_whitespace)(&self) \-\> [SplitAsciiWhitespace](https://doc.rust-lang.org/nightly/core/slice/ascii/struct.SplitAsciiWhitespace.html "struct core::slice::ascii::SplitAsciiWhitespace")\<'\_\> ⓘ
+
+🔬This is a nightly-only experimental API. (`u8_split_ascii_whitespace`)
+
+Splits a byte slice by ASCII whitespace.
+
+The returned iterator yields byte slices that are subslices of the original byte slice, separated by any amount of ASCII whitespace.
+
+This uses the same definition as [`u8::is_ascii_whitespace`](https://doc.rust-lang.org/nightly/std/primitive.u8.html#method.is_ascii_whitespace "method u8::is_ascii_whitespace").
+
+##### [§](#examples-4)Examples
+
+Basic usage:
+
+```
+#![feature(u8_split_ascii_whitespace)]
+
+let mut iter = b"A few words".split_ascii_whitespace();
+
+assert_eq!(Some(&b"A"[..]), iter.next());
+assert_eq!(Some(&b"few"[..]), iter.next());
+assert_eq!(Some(&b"words"[..]), iter.next());
+
+assert_eq!(None, iter.next());
+```
+
+Various kinds of ASCII whitespace are considered (see [`u8::is_ascii_whitespace`](https://doc.rust-lang.org/nightly/std/primitive.u8.html#method.is_ascii_whitespace "method u8::is_ascii_whitespace")):
+
+```
+#![feature(u8_split_ascii_whitespace)]
+
+let mut iter = b" Mary   had\ta little  \n\t lamb".split_ascii_whitespace();
+
+assert_eq!(Some(&b"Mary"[..]), iter.next());
+assert_eq!(Some(&b"had"[..]), iter.next());
+assert_eq!(Some(&b"a"[..]), iter.next());
+assert_eq!(Some(&b"little"[..]), iter.next());
+assert_eq!(Some(&b"lamb"[..]), iter.next());
+
+assert_eq!(None, iter.next());
+```
+
+If the byte slice is empty or contains only ASCII whitespace, the iterator yields no byte slices:
+
+```
+#![feature(u8_split_ascii_whitespace)]
+
+assert_eq!(b"".split_ascii_whitespace().next(), None);
+assert_eq!(b"   ".split_ascii_whitespace().next(), None);
+```
+
+1\.0.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/mod.rs.html#118)
+
+#### pub fn [len](#method.len)(&self) \-\> [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)
+
+Returns the number of elements in the slice.
+
+##### [§](#examples-5)Examples
+
+```
+let a = [1, 2, 3];
+assert_eq!(a.len(), 3);
+```
+
+1\.0.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/mod.rs.html#138)
+
+#### pub fn [is\_empty](#method.is_empty)(&self) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+Returns `true` if the slice has a length of 0\.
+
+##### [§](#examples-6)Examples
+
+```
+let a = [1, 2, 3];
+assert!(!a.is_empty());
+
+let b: &[i32] = &[];
+assert!(b.is_empty());
+```
+
+1\.0.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/mod.rs.html#157)
+
+#### pub fn [first](#method.first)(&self) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[&T](https://doc.rust-lang.org/nightly/std/primitive.reference.html)\>
+
+Returns the first element of the slice, or `None` if it is empty.
+
+##### [§](#examples-7)Examples
+
+```
+let v = [10, 40, 30];
+assert_eq!(Some(&10), v.first());
+
+let w: &[i32] = &[];
+assert_eq!(None, w.first());
+```
+
+1\.0.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/mod.rs.html#180)
+
+#### pub fn [first\_mut](#method.first_mut)(&mut self) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[&mut T](https://doc.rust-lang.org/nightly/std/primitive.reference.html)\>
+
+Returns a mutable reference to the first element of the slice, or `None` if it is empty.
+
+##### [§](#examples-8)Examples
+
+```
+let x = &mut [0, 1, 2];
+
+if let Some(first) = x.first_mut() {
+    *first = 5;
+}
+assert_eq!(x, &[5, 1, 2]);
+
+let y: &mut [i32] = &mut [];
+assert_eq!(None, y.first_mut());
+```
+
+1\.5.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/mod.rs.html#200)
+
+#### pub fn [split\_first](#method.split_first)(&self) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<([&T](https://doc.rust-lang.org/nightly/std/primitive.reference.html), &[\[T\]](https://doc.rust-lang.org/nightly/std/primitive.slice.html))\>
+
+Returns the first and all the rest of the elements of the slice, or `None` if it is empty.
+
+##### [§](#examples-9)Examples
+
+```
+let x = &[0, 1, 2];
+
+if let Some((first, elements)) = x.split_first() {
+    assert_eq!(first, &0);
+    assert_eq!(elements, &[1, 2]);
+}
+```
+
+1\.5.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/mod.rs.html#222)
+
+#### pub fn [split\_first\_mut](#method.split_first_mut)(&mut self) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<([&mut T](https://doc.rust-lang.org/nightly/std/primitive.reference.html), &mut [\[T\]](https://doc.rust-lang.org/nightly/std/primitive.slice.html))\>
+
+Returns the first and all the rest of the elements of the slice, or `None` if it is empty.
+
+##### [§](#examples-10)Examples
+
+```
+let x = &mut [0, 1, 2];
+
+if let Some((first, elements)) = x.split_first_mut() {
+    *first = 3;
+    elements[0] = 4;
+    elements[1] = 5;
+}
+assert_eq!(x, &[3, 4, 5]);
+```
+
+1\.5.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/mod.rs.html#242)
+
+#### pub fn [split\_last](#method.split_last)(&self) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<([&T](https://doc.rust-lang.org/nightly/std/primitive.reference.html), &[\[T\]](https://doc.rust-lang.org/nightly/std/primitive.slice.html))\>
+
+Returns the last and all the rest of the elements of the slice, or `None` if it is empty.
+
+##### [§](#examples-11)Examples
+
+```
+let x = &[0, 1, 2];
+
+if let Some((last, elements)) = x.split_last() {
+    assert_eq!(last, &2);
+    assert_eq!(elements, &[0, 1]);
+}
+```
+
+1\.5.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/mod.rs.html#264)
+
+#### pub fn [split\_last\_mut](#method.split_last_mut)(&mut self) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<([&mut T](https://doc.rust-lang.org/nightly/std/primitive.reference.html), &mut [\[T\]](https://doc.rust-lang.org/nightly/std/primitive.slice.html))\>
+
+Returns the last and all the rest of the elements of the slice, or `None` if it is empty.
+
+##### [§](#examples-12)Examples
+
+```
+let x = &mut [0, 1, 2];
+
+if let Some((last, elements)) = x.split_last_mut() {
+    *last = 3;
+    elements[0] = 4;
+    elements[1] = 5;
+}
+assert_eq!(x, &[4, 5, 3]);
+```
+
+1\.0.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/mod.rs.html#283)
+
+#### pub fn [last](#method.last)(&self) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[&T](https://doc.rust-lang.org/nightly/std/primitive.reference.html)\>
+
+Returns the last element of the slice, or `None` if it is empty.
+
+##### [§](#examples-13)Examples
+
+```
+let v = [10, 40, 30];
+assert_eq!(Some(&30), v.last());
+
+let w: &[i32] = &[];
+assert_eq!(None, w.last());
+```
+
+1\.0.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/mod.rs.html#306)
+
+#### pub fn [last\_mut](#method.last_mut)(&mut self) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[&mut T](https://doc.rust-lang.org/nightly/std/primitive.reference.html)\>
+
+Returns a mutable reference to the last item in the slice, or `None` if it is empty.
+
+##### [§](#examples-14)Examples
+
+```
+let x = &mut [0, 1, 2];
+
+if let Some(last) = x.last_mut() {
+    *last = 10;
+}
+assert_eq!(x, &[0, 1, 10]);
+
+let y: &mut [i32] = &mut [];
+assert_eq!(None, y.last_mut());
+```
+
+1\.77.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/mod.rs.html#329)
+
+#### pub fn [first\_chunk](#method.first_chunk)\<const N: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)\>(&self) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<&[\[T; N\]](https://doc.rust-lang.org/nightly/std/primitive.array.html)\>
+
+Returns an array reference to the first `N` items in the slice.
+
+If the slice is not at least `N` in length, this will return `None`.
+
+##### [§](#examples-15)Examples
+
+```
+let u = [10, 40, 30];
+assert_eq!(Some(&[10, 40]), u.first_chunk::<2>());
+
+let v: &[i32] = &[10];
+assert_eq!(None, v.first_chunk::<2>());
+
+let w: &[i32] = &[];
+assert_eq!(Some(&[]), w.first_chunk::<0>());
+```
+
+1\.77.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/mod.rs.html#359)
+
+#### pub fn [first\_chunk\_mut](#method.first_chunk_mut)\<const N: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)\>(&mut self) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<&mut [\[T; N\]](https://doc.rust-lang.org/nightly/std/primitive.array.html)\>
+
+Returns a mutable array reference to the first `N` items in the slice.
+
+If the slice is not at least `N` in length, this will return `None`.
+
+##### [§](#examples-16)Examples
+
+```
+let x = &mut [0, 1, 2];
+
+if let Some(first) = x.first_chunk_mut::<2>() {
+    first[0] = 5;
+    first[1] = 4;
+}
+assert_eq!(x, &[5, 4, 2]);
+
+assert_eq!(None, x.first_chunk_mut::<4>());
+```
+
+1\.77.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/mod.rs.html#389)
+
+#### pub fn [split\_first\_chunk](#method.split_first_chunk)\<const N: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)\>(&self) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<(&[\[T; N\]](https://doc.rust-lang.org/nightly/std/primitive.array.html), &[\[T\]](https://doc.rust-lang.org/nightly/std/primitive.slice.html))\>
+
+Returns an array reference to the first `N` items in the slice and the remaining slice.
+
+If the slice is not at least `N` in length, this will return `None`.
+
+##### [§](#examples-17)Examples
+
+```
+let x = &[0, 1, 2];
+
+if let Some((first, elements)) = x.split_first_chunk::<2>() {
+    assert_eq!(first, &[0, 1]);
+    assert_eq!(elements, &[2]);
+}
+
+assert_eq!(None, x.split_first_chunk::<4>());
+```
+
+1\.77.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/mod.rs.html#419-421)
+
+#### pub fn [split\_first\_chunk\_mut](#method.split_first_chunk_mut)\<const N: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)\>( &mut self, ) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<(&mut [\[T; N\]](https://doc.rust-lang.org/nightly/std/primitive.array.html), &mut [\[T\]](https://doc.rust-lang.org/nightly/std/primitive.slice.html))\>
+
+Returns a mutable array reference to the first `N` items in the slice and the remaining slice.
+
+If the slice is not at least `N` in length, this will return `None`.
+
+##### [§](#examples-18)Examples
+
+```
+let x = &mut [0, 1, 2];
+
+if let Some((first, elements)) = x.split_first_chunk_mut::<2>() {
+    first[0] = 3;
+    first[1] = 4;
+    elements[0] = 5;
+}
+assert_eq!(x, &[3, 4, 5]);
+
+assert_eq!(None, x.split_first_chunk_mut::<4>());
+```
+
+1\.77.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/mod.rs.html#449)
+
+#### pub fn [split\_last\_chunk](#method.split_last_chunk)\<const N: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)\>(&self) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<(&[\[T\]](https://doc.rust-lang.org/nightly/std/primitive.slice.html), &[\[T; N\]](https://doc.rust-lang.org/nightly/std/primitive.array.html))\>
+
+Returns an array reference to the last `N` items in the slice and the remaining slice.
+
+If the slice is not at least `N` in length, this will return `None`.
+
+##### [§](#examples-19)Examples
+
+```
+let x = &[0, 1, 2];
+
+if let Some((elements, last)) = x.split_last_chunk::<2>() {
+    assert_eq!(elements, &[0]);
+    assert_eq!(last, &[1, 2]);
+}
+
+assert_eq!(None, x.split_last_chunk::<4>());
+```
+
+1\.77.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/mod.rs.html#480-482)
+
+#### pub fn [split\_last\_chunk\_mut](#method.split_last_chunk_mut)\<const N: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)\>( &mut self, ) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<(&mut [\[T\]](https://doc.rust-lang.org/nightly/std/primitive.slice.html), &mut [\[T; N\]](https://doc.rust-lang.org/nightly/std/primitive.array.html))\>
+
+Returns a mutable array reference to the last `N` items in the slice and the remaining slice.
+
+If the slice is not at least `N` in length, this will return `None`.
+
+##### [§](#examples-20)Examples
+
+```
+let x = &mut [0, 1, 2];
+
+if let Some((elements, last)) = x.split_last_chunk_mut::<2>() {
+    last[0] = 3;
+    last[1] = 4;
+    elements[0] = 5;
+}
+assert_eq!(x, &[5, 3, 4]);
+
+assert_eq!(None, x.split_last_chunk_mut::<4>());
+```
+
+1\.77.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/mod.rs.html#511)
+
+#### pub fn [last\_chunk](#method.last_chunk)\<const N: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)\>(&self) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<&[\[T; N\]](https://doc.rust-lang.org/nightly/std/primitive.array.html)\>
+
+Returns an array reference to the last `N` items in the slice.
+
+If the slice is not at least `N` in length, this will return `None`.
+
+##### [§](#examples-21)Examples
+
+```
+let u = [10, 40, 30];
+assert_eq!(Some(&[40, 30]), u.last_chunk::<2>());
+
+let v: &[i32] = &[10];
+assert_eq!(None, v.last_chunk::<2>());
+
+let w: &[i32] = &[];
+assert_eq!(Some(&[]), w.last_chunk::<0>());
+```
+
+1\.77.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/mod.rs.html#541)
+
+#### pub fn [last\_chunk\_mut](#method.last_chunk_mut)\<const N: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)\>(&mut self) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<&mut [\[T; N\]](https://doc.rust-lang.org/nightly/std/primitive.array.html)\>
+
+Returns a mutable array reference to the last `N` items in the slice.
+
+If the slice is not at least `N` in length, this will return `None`.
+
+##### [§](#examples-22)Examples
+
+```
+let x = &mut [0, 1, 2];
+
+if let Some(last) = x.last_chunk_mut::<2>() {
+    last[0] = 10;
+    last[1] = 20;
+}
+assert_eq!(x, &[0, 10, 20]);
+
+assert_eq!(None, x.last_chunk_mut::<4>());
+```
+
+1\.0.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/mod.rs.html#574-576)
+
+#### pub fn [get](#method.get)\<I\>(&self, index: I) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<&\<I as [SliceIndex](https://doc.rust-lang.org/nightly/core/slice/index/trait.SliceIndex.html "trait core::slice::index::SliceIndex")\<[\[T\]](https://doc.rust-lang.org/nightly/std/primitive.slice.html)\>\>::[Output](https://doc.rust-lang.org/nightly/core/slice/index/trait.SliceIndex.html#associatedtype.Output "type core::slice::index::SliceIndex::Output")\>
+
+where I: [SliceIndex](https://doc.rust-lang.org/nightly/core/slice/index/trait.SliceIndex.html "trait core::slice::index::SliceIndex")\<[\[T\]](https://doc.rust-lang.org/nightly/std/primitive.slice.html)\>,
+
+Returns a reference to an element or subslice depending on the type of index.
+
+- If given a position, returns a reference to the element at that position or `None` if out of bounds.
+
+- If given a range, returns the subslice corresponding to that range, or `None` if out of bounds.
+
+##### [§](#examples-23)Examples
+
+```
+let v = [10, 40, 30];
+assert_eq!(Some(&40), v.get(1));
+assert_eq!(Some(&[10, 40][..]), v.get(0..2));
+assert_eq!(None, v.get(3));
+assert_eq!(None, v.get(0..4));
+```
+
+1\.0.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/mod.rs.html#602-604)
+
+#### pub fn [get\_mut](#method.get_mut)\<I\>( &mut self, index: I, ) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<&mut \<I as [SliceIndex](https://doc.rust-lang.org/nightly/core/slice/index/trait.SliceIndex.html "trait core::slice::index::SliceIndex")\<[\[T\]](https://doc.rust-lang.org/nightly/std/primitive.slice.html)\>\>::[Output](https://doc.rust-lang.org/nightly/core/slice/index/trait.SliceIndex.html#associatedtype.Output "type core::slice::index::SliceIndex::Output")\>
+
+where I: [SliceIndex](https://doc.rust-lang.org/nightly/core/slice/index/trait.SliceIndex.html "trait core::slice::index::SliceIndex")\<[\[T\]](https://doc.rust-lang.org/nightly/std/primitive.slice.html)\>,
+
+Returns a mutable reference to an element or subslice depending on the type of index (see [`get`](https://doc.rust-lang.org/nightly/std/primitive.slice.html#method.get "method slice::get")) or `None` if the index is out of bounds.
+
+##### [§](#examples-24)Examples
+
+```
+let x = &mut [0, 1, 2];
+
+if let Some(elem) = x.get_mut(1) {
+    *elem = 42;
+}
+assert_eq!(x, &[0, 42, 2]);
+```
+
+1\.0.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/mod.rs.html#642-644)
+
+#### pub unsafe fn [get\_unchecked](#method.get_unchecked)\<I\>( &self, index: I, ) \-\> &\<I as [SliceIndex](https://doc.rust-lang.org/nightly/core/slice/index/trait.SliceIndex.html "trait core::slice::index::SliceIndex")\<[\[T\]](https://doc.rust-lang.org/nightly/std/primitive.slice.html)\>\>::[Output](https://doc.rust-lang.org/nightly/core/slice/index/trait.SliceIndex.html#associatedtype.Output "type core::slice::index::SliceIndex::Output")
+
+where I: [SliceIndex](https://doc.rust-lang.org/nightly/core/slice/index/trait.SliceIndex.html "trait core::slice::index::SliceIndex")\<[\[T\]](https://doc.rust-lang.org/nightly/std/primitive.slice.html)\>,
+
+Returns a reference to an element or subslice, without doing bounds checking.
+
+For a safe alternative see [`get`](https://doc.rust-lang.org/nightly/std/primitive.slice.html#method.get "method slice::get").
+
+##### [§](#safety-1)Safety
+
+Calling this method with an out-of-bounds index is *[undefined behavior](https://doc.rust-lang.org/reference/behavior-considered-undefined.html)* even if the resulting reference is not used.
+
+You can think of this like `.get(index).unwrap_unchecked()`. It’s UB to call `.get_unchecked(len)`, even if you immediately convert to a pointer. And it’s UB to call `.get_unchecked(..len + 1)`, `.get_unchecked(..=len)`, or similar.
+
+##### [§](#examples-25)Examples
+
+```
+let x = &[1, 2, 4];
+
+unsafe {
+    assert_eq!(x.get_unchecked(1), &2);
+}
+```
+
+1\.0.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/mod.rs.html#688-690)
+
+#### pub unsafe fn [get\_unchecked\_mut](#method.get_unchecked_mut)\<I\>( &mut self, index: I, ) \-\> &mut \<I as [SliceIndex](https://doc.rust-lang.org/nightly/core/slice/index/trait.SliceIndex.html "trait core::slice::index::SliceIndex")\<[\[T\]](https://doc.rust-lang.org/nightly/std/primitive.slice.html)\>\>::[Output](https://doc.rust-lang.org/nightly/core/slice/index/trait.SliceIndex.html#associatedtype.Output "type core::slice::index::SliceIndex::Output")
+
+where I: [SliceIndex](https://doc.rust-lang.org/nightly/core/slice/index/trait.SliceIndex.html "trait core::slice::index::SliceIndex")\<[\[T\]](https://doc.rust-lang.org/nightly/std/primitive.slice.html)\>,
+
+Returns a mutable reference to an element or subslice, without doing bounds checking.
+
+For a safe alternative see [`get_mut`](https://doc.rust-lang.org/nightly/std/primitive.slice.html#method.get_mut "method slice::get_mut").
+
+##### [§](#safety-2)Safety
+
+Calling this method with an out-of-bounds index is *[undefined behavior](https://doc.rust-lang.org/reference/behavior-considered-undefined.html)* even if the resulting reference is not used.
+
+You can think of this like `.get_mut(index).unwrap_unchecked()`. It’s UB to call `.get_unchecked_mut(len)`, even if you immediately convert to a pointer. And it’s UB to call `.get_unchecked_mut(..len + 1)`, `.get_unchecked_mut(..=len)`, or similar.
+
+##### [§](#examples-26)Examples
+
+```
+let x = &mut [1, 2, 4];
+
+unsafe {
+    let elem = x.get_unchecked_mut(1);
+    *elem = 13;
+}
+assert_eq!(x, &[1, 13, 4]);
+```
+
+1\.0.0 · [Source](https://doc.rust-lang.org/nightly/src/core/slice/mod.rs.html#730)
+
+#### pub fn [as\_ptr](#method.as_ptr)(&self) \-\> [\*const T](https://doc.rust-lang.org/nightly/std/primitive.pointer.html)
+
+Returns a raw pointer to the slice’s buffer.
+
+The caller must ensure that the slice outlives the pointer this function returns, or else it will end up dangling.
+
+The caller must also ensure that the memory the pointer (non-transitively) points to is never written to (except inside an `UnsafeCell`) using this p
+[showing lines 1-1353 of 7002 (last line cut); full output saved to /tmp/opencode/plan0113/selection/null-house-path-crates/data/opencode/tool-output/tool_222965b99001XbkUnBJ1tBCQwv]

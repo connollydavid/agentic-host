@@ -1,0 +1,53 @@
+sgconfig.yml Reference | ast-grep
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  
+  
+    Skip to contentast-grepSearchK Main Navigation GuideReferenceCommand Line InterfaceRule ConfigRule ObjectPlayground ManualResourcesFAQRule ExamplesCustom LanguageContributingBlogMastering ast-grepPlaygroundAppearanceMenuReturn to top Sidebar Navigation GuideQuick StartPattern SyntaxRule EssentialsAtomic RuleRelational RuleComposite RuleUtility RuleProject SetupProject ConfigurationLint RuleTest Your RuleError ReportRewrite CodeTransform CodeRewriter RuleTooling OverviewOutline CodeEditor IntegrationJSON modeAPI UsageJavaScript APIPython APIWebAssembly APIPerformance TipExamplesCC++DartGoHTMLJavaKotlinPythonRubyRustTypeScriptTSXYAMLCheat SheetRule Cheat SheetConfig Cheat SheetReferenceCommand Line Interfaceast-grep runast-grep scanast-grep testast-grep newast-grep outlineProject ConfigRule ConfigfixtransformationrewriterRule ObjectESQuery Style KindOutline Extraction RulesField ReferenceAPI ReferenceLanguage ListPlayground ManualAdvanced TopicsUsing ast-grep with AIFrequently Asked QuestionsHow ast-grep WorksCore ConceptsPattern SyntaxPattern Match AlgorithmHow Rewrite WorksCustom Language SupportMulti-Language DocumentsComparison with Other ToolsContributingGuideDevelopmentAdd New LanguageLinksMastering ast-grepPlaygroundBlogVSCodeDiscordStackOverflowRedditDocs.rsCodemod StudioOn this pagesgconfig.yml Reference ​Overview ​To scan a project with multiple rules, you need to specify the root of a project by maintaining a sgconfig.yml file. The file is similar to tsconfig.json in TypeScript or .eslintrc.js in eslint. You can also create the sgconfig.yml and related file scaffoldings by the ast-grep new command.sgconfig.yml is not rule.ymlast-grep has several kinds of yaml files. sgconfig.yml is for configuring ast-grep, like how to find rule directories or to register custom languages. While rule.yml is to specify one single rule logic to find problematic code.sgconfig.yml has these options.ruleDirs ​type: Stringrequired: YesA list of string instructing where to discover ast-grep's YAML rules.Example:yamlruleDirs:
+- rules
+- anotherRuleDirNote, all items under ruleDirs are resolved relative to the location of sgconfig.yml.testConfigs ​type: List of TestConfigrequired: NoA list of object to configure ast-grep's test cases. Each object can have two fields.testDir ​type: Stringrequired: YesA string specifies where to discover test cases for ast-grep.snapshotDir ​type: Stringrequired: NoA string path relative to testDir that specifies where to store test snapshots for ast-grep. You can think it like __snapshots___ in popular test framework like jest. If this option is not specified, ast-grep will store the snapshot under the __snapshots__ folder under the testDir.Example:yamltestConfigs:
+- testDir: test
+  snapshotDir: __snapshots__
+- testDir: anotherTestDirutilDirs ​type: Stringrequired: NoA list of string instructing where to discover ast-grep's global utility rules.noIgnore ​type: List of Stringrequired: NoA list of ignore-file categories to disregard when searching. The run, scan, and outline commands use these values.Possible values:hidden: Search hidden files and directories.dot: Do not respect .ignore files. Hidden files and directories remain excluded unless hidden is also specified.exclude: Do not respect repository-specific ignore files such as .git/info/exclude.global: Do not respect global ignore sources such as Git's core.excludesFile.parent: Do not respect ignore files in parent directories.vcs: Do not respect version-control ignore files such as .gitignore. This implies parent for version-control files; .ignore files remain effective.These values apply when no command-line --no-ignore options are supplied. Supplying one or more --no-ignore options overrides the configured list.Example:yamlnoIgnore:
+  - hidden
+  - vcslanguageGlobs ​type: HashMap<String, Array<String>>required: NoA mapping to associate a language to files that have non-standard extensions or syntaxes.ast-grep uses file extensions to discover and parse files in certain languages. You can use this option to support files if their extensions are not in the default mapping.The key of this option is the language name. The values are a list of glob patterns that match the files you want to process.Note, languageGlobs takes precedence over the default language parser so you can reassign the parser for a specific file extension.Example:ymllanguageGlobs:
+  html: ['*.vue', '*.svelte', '*.astro']
+  json: ['.eslintrc']
+  cpp: ['*.c'] # override the default parsers
+  tsx: ['*.ts'] # useful for rule reuseThe above configuration tells ast-grep to treat the files with .vue, .svelte, and .astro extensions as HTML files, and the extension-less file .eslintrc as JSON files. It also overrides the default parser for C files and TS files.Similar languagesThis option can override the default language parser for a specific file extension, which is useful for rule reuse between similar languages like C/Cpp, or TS/TSX.outlineRules ​type: HashMap<String, String>required: Nodefault: no additional project outline rulesSince 0.51.3, maps built-in language names or aliases to outline extraction rule files. Keys are ASCII case-insensitive; custom language names are not accepted. Paths are resolved relative to sgconfig.yml.These rules are added to bundled extractors and load without custom language permission. --no-default-outline-rules disables only the bundled extractors; --outline-rules adds command-line files after the configured rules.See the outline guide for setup and the extraction rule reference for the file format.customLanguages ​type: HashMap<String, CustomLang>required: NoA dictionary of custom languages in the project.The key of the dictionary is the custom language name. The value of the dictionary is the custom language configuration object.Please see the guide for detailed instructions.Since 0.50.0, the CLI loads these native libraries only when explicitly allowed or when the configuration is trusted. See the custom language loading guide for setup and trust management.A custom language configuration object has the following options.libraryPath ​type: String or HashMap<String, String>required: YesThe path to the tree-sitter dynamic library of the language. The string field is interpreted as the dynamic library path relative to the sgconfig.yml.If libraryPath is a map, the key should be the target triple string and the value should be the dynamic library path. Projects supporting multiple host platforms can use object style configuration for different developers.Example:yaml# simple string is library path
+libraryPath: my-lang-parser.so
+
+# object style config
+libraryPath:
+  aarch64-apple-darwin: lang-parser-mac.so
+  x86_64-unknown-linux-gnu: lang-parser-linux.so
+# target triple list can be found below
+# https://doc.rust-lang.org/rustc/platform-support.htmlextensions ​type: Array<String>required: YesThe file extensions for this language.outlineRules ​type: Stringrequired: NoThe path to the YAML file containing outline extraction rules for this custom language. The path is resolved relative to sgconfig.yml.When this field is set and custom language loading is enabled, ast-grep outline loads the configured outline rules for the custom language. The ignore and revoke loading policies skip these files along with the native libraries. You can still pass additional --outline-rules files on the command line; rules from customLanguages are loaded before command-line outline rule files.See outline extraction rule reference for the rule file format.expandoChar ​type: Stringrequired: NoAn optional char to replace $ in your pattern.languageSymbol ​type: Stringrequired: NoThe dylib symbol to load ts-language, default is tree_sitter_{name}, e.g. tree_sitter_mojo.Example:yamlcustomLanguages:
+  mojo:
+      libraryPath: mojo.so     # path to dynamic library
+      extensions: [mojo, 🔥]   # file extensions for this language
+      outlineRules: outline/mojo.yml # optional outline extraction rules
+      expandoChar: _           # optional char to replace $ in your patternlanguageInjections Experimental ​type: List<LanguageInjection>required: Nostatus: ExperimentalA list of language injections to support embedded languages in the project like JS/CSS in HTML. This is an experimental feature.Please see the guide for detailed instructions.A language injection object has the following options.hostLanguage ​type: Stringrequired: YesThe host language name, e.g. html. This is the language of documents that contains the embedded language code.rule ​type: Rule objectrequired: YesDefines the ast-grep rule to identify the injected language region within the host language documents.injected ​type: String or List<String>required: YesThe injected language name, e.g. js. This is the language of the embedded code.It can be a static string or a list of strings. If it is a list, ast-grep will use the $LANG meta variable captured in the rule to dynamically determine the injected language. The list of strings is the candidate language names to match the $LANG meta variable.Example:This is a configuration to support styled-components in JS files with static injected language.yamllanguageInjections:
+- hostLanguage: js
+  rule:
+    pattern: styled.$TAG`$CONTENT`
+  injected: cssThis is a configuration to support CSS in JS style in JS files with dynamic injected language.yamllanguageInjections:
+- hostLanguage: js
+  rule:
+    pattern: styled.$LANG`$CONTENT`
+  injected: [css, scss, less] Edit this pageLast updated: PagerPrevious pageast-grep outlineNext pageRule ConfigMade with ❤️  with RustCopyright © 2022-present Herrington Darkholme

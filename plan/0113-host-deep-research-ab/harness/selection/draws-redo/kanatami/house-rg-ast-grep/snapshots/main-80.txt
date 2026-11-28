@@ -1,0 +1,514 @@
+ripgrep issue tree-sitter AST search BurntSushi "won't" at DuckDuckGo
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+
+
+   
+  
+    DuckDuckGo
+  
+   
+
+  
+      
+      
+      
+      
+      
+      
+
+      
+        
+          
+            All Regions
+          
+            Argentina
+          
+            Australia
+          
+            Austria
+          
+            Belgium (fr)
+          
+            Belgium (nl)
+          
+            Brazil
+          
+            Bulgaria
+          
+            Canada (en)
+          
+            Canada (fr)
+          
+            Catalonia
+          
+            Chile
+          
+            China
+          
+            Colombia
+          
+            Croatia
+          
+            Czech Republic
+          
+            Denmark
+          
+            Estonia
+          
+            Finland
+          
+            France
+          
+            Germany
+          
+            Greece
+          
+            Hong Kong
+          
+            Hungary
+          
+            Iceland
+          
+            India (en)
+          
+            Indonesia (en)
+          
+            Ireland
+          
+            Israel (en)
+          
+            Italy
+          
+            Japan
+          
+            Korea
+          
+            Latvia
+          
+            Lithuania
+          
+            Malaysia (en)
+          
+            Mexico
+          
+            Netherlands
+          
+            New Zealand
+          
+            Norway
+          
+            Pakistan (en)
+          
+            Peru
+          
+            Philippines (en)
+          
+            Poland
+          
+            Portugal
+          
+            Romania
+          
+            Russia
+          
+            Saudi Arabia
+          
+            Singapore
+          
+            Slovakia
+          
+            Slovenia
+          
+            South Africa
+          
+            Spain (ca)
+          
+            Spain (es)
+          
+            Sweden
+          
+            Switzerland (de)
+          
+            Switzerland (fr)
+          
+            Taiwan
+          
+            Thailand (en)
+          
+            Turkey
+          
+            US (English)
+          
+            US (Spanish)
+          
+            Ukraine
+          
+            United Kingdom
+          
+            Vietnam (en)
+          
+        
+
+        
+          
+            Any Time
+          
+            Past Day
+          
+            Past Week
+          
+            Past Month
+          
+            Past Year
+          
+        
+      
+  
+
+  
+     
+    
+      
+        
+          
+        
+        
+          
+            
+
+    
+    
+    
+    
+    
+    
+    
+    
+    
+        
+    
+    
+    
+      
+    
+    
+    
+    
+
+          
+        
+      
+    
+  
+
+  
+
+   
+
+  
+    
+  
+
+  
+    
+      
+      
+      
+        
+            
+              
+                
+                  
+                    1. 
+                  
+                
+                
+                  --files is listing files that won't be searched into · Issue #2820 ...
+                
+                
+            
+
+            
+              
+                
+                
+                     
+                  
+                    And even if I agreed with you that it should accept a pattern, it would be a giant breaking change. So it's a non-starter. It's not like it's just some optional thing it can ignore if it's there and be fine if it isn't. It's a positional argument. So ripgrep would have to always treat the first positional argument to --files as a ...
+                  
+                
+              
+            
+
+            
+              
+                   
+                
+                  github.com/BurntSushi/ripgrep/issues/2820
+                  
+                
+              
+            
+
+            
+               
+               
+            
+
+        
+      
+        
+            
+              
+                
+                  
+                    2. 
+                  
+                
+                
+                  0.13.0+ won't start on Windows without a C toolchain: tree-sitter ...
+                
+                
+            
+
+            
+              
+                
+                
+                     
+                  
+                    GitHub's windows-latest runners ship Visual Studio Build Tools, so tree-sitter-kotlin compiles from source there and the module loads. The failure needs a Windows machine without a compiler, which is most end users installing via npm i -g or npx.
+                  
+                
+              
+            
+
+            
+              
+                   
+                
+                  github.com/trailhq/Trail-Code/issues/323
+                  
+                
+              
+            
+
+            
+               
+               
+            
+
+        
+      
+        
+            
+              
+                
+                  
+                    3. 
+                  
+                
+                
+                  I hate that ripgrep won't let you specify an arbitrary list of filename ...
+                
+                
+            
+
+            
+              
+                
+                
+                     
+                  
+                    Basically, ripgrep's `-g` flag is supposed to match grep's `--include` flag, which also uses globs and requires the same type of ceremony. I'd like to add --include/--exclude to match grep's behavior more precisely (which is based on user complaints wanting those flags).
+                  
+                
+              
+            
+
+            
+              
+                   
+                
+                  news.ycombinator.com/item?id=15164844
+                  
+                
+              
+            
+
+            
+               
+               
+            
+
+        
+      
+        
+            
+              
+                
+                  
+                    4. 
+                  
+                
+                
+                  Text string returned by request won't ast.literal_eval to list
+                
+                
+            
+
+            
+              
+                
+                
+                     
+                  
+                    I am having trouble converting the string to a list with ast.literal_eval. I have tried many variations on response type (.text, .raw, etc.) and variations of map, str, etc. to convert the string.
+                  
+                
+              
+            
+
+            
+              
+                   
+                
+                  stackoverflow.com/questions/53972309/text-string-returned-by-request-wont-ast-literal-eval-to-list
+                  
+                
+              
+            
+
+            
+               
+               
+            
+
+        
+      
+        
+            
+              
+                
+                  
+                    5. 
+                  
+                
+                
+                  "Won't We Fix this Issue?" Qualitative ... - ScienceDirect
+                
+                
+            
+
+            
+              
+                
+                
+                     
+                  
+                    For this reason, in this paper, we empirically investigate the nature of wontfix issues and methods to facilitate issue management process.
+                  
+                
+              
+            
+
+            
+              
+                   
+                
+                  www.sciencedirect.com/science/article/pii/S0950584921001269
+                  
+                
+              
+            
+
+            
+               
+               
+            
+
+        
+      
+        
+            
+              
+                
+                  
+                    6. 
+                  
+                
+                
+                  7.0 AST rework - it WON'T be this, but what if... - Square Enix
+                
+                
+            
+
+            
+              
+                
+                
+                     
+                  
+                    And most importantly, it solve the current 2 minute RSI AST faces whilst also giving a bonafide option for healers that really don't want to be a green DPS but do want to contribute meaningfully to the group.
+                  
+                
+              
+            
+
+            
+              
+                   
+                
+                  forum.square-enix.com/ffxiv/threads/481392-7.0-AST-rework-it-WON-T-be-this-but-what-if...
+                  
+                
+              
+            
+
+            
+               
+               
+            
+
+        
+      
+        
+            
+              
+                
+                  
+                    7. 
+                  
+                
+                
+                  Just Won't Burn - Wikipedia
+                
+                
+            
+
+            
+              
+                
+                
+                     
+                  
+                    The authors of The Penguin Guide to Blues Recordings wrote that, in relation to her previous release, Just Won't Burn features songwriting that is "both more stylish... and... markedly more personal."
+                  
+                
+              
+            
+
+            
+              
+                   
+                
+                  en.wikipedia.org/wiki/Just_Won't_Burn

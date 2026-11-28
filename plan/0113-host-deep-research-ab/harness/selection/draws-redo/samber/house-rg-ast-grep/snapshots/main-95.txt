@@ -1,0 +1,381 @@
+[Skip to content](#start-of-content)
+
+## Navigation Menu
+
+[](/)
+
+[Sign in](/login?return_to=https%3A%2F%2Fgithub.com%2Fast-grep%2Fast-grep%2Fissues%2F2934)
+
+-
+
+  Products
+
+  -
+
+    Platform
+
+    - [GitHubRepository hosting, code review, and collaboration](https://github.com/platform)
+
+    - [CopilotAI coding agent for tasks, projects, and automated work](https://github.com/features/copilot)
+
+  -
+
+    Build & Ship
+
+    - [ActionsCI/CD and automation](https://github.com/features/actions)
+
+    - [Code QualityQuality analysis, fixes, and enforcement](https://github.com/features/code-quality)
+
+    - [CodespacesCloud development environments](https://github.com/features/codespaces)
+
+  -
+
+    Secure
+
+    - [Code SecurityVulnerability detection and remediation](https://github.com/security/advanced-security/code-security)
+
+    - [Secret ProtectionSecret scanning and leak prevention](https://github.com/security/advanced-security/secret-protection)
+
+  [All Features](https://github.com/features)
+
+-
+
+  Developers
+
+  -
+
+    Learn
+
+    - [Documentation](https://docs.github.com/en)
+
+    - [Training](https://learn.github.com/skills)
+
+    - [Certifications](https://learn.github.com/credentials)
+
+  -
+
+    Build
+
+    - [Build with Copilot](https://github.com/features/ai)
+
+    - [Customize Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-copilot-overview)
+
+    - [Integrations](https://github.com/marketplace)
+
+  -
+
+    Explore
+
+    - [Trending repos](https://github.com/trending)
+
+    - [GitHub Sponsors](https://github.com/open-source/sponsors)
+
+    - [Developer articles](https://github.com/resources/articles)
+
+  -
+
+    Changelog
+
+    - [ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.](https://github.blog/changelog/)
+
+-
+
+  Businesses
+
+  -
+
+    By Stage
+
+    - [Enterprises](https://github.com/enterprise)
+
+    - [Team](https://github.com/team)
+
+    - [Startups](https://github.com/enterprise/startups)
+
+    - [Nonprofits](https://github.com/solutions/industry/nonprofits)
+
+  -
+
+    By Industry
+
+    - [Healthcare](https://github.com/solutions/industry/healthcare)
+
+    - [Financial services](https://github.com/solutions/industry/financial-services)
+
+    - [Manufacturing](https://github.com/solutions/industry/manufacturing)
+
+    - [Government](https://github.com/solutions/industry/government)
+
+    - [See all industries](https://github.com/solutions/industry)
+
+  -
+
+    Evaluate GitHub
+
+    - [Why GitHub](https://github.com/why-github)
+
+    - [Customer Stories](https://github.com/customer-stories)
+
+    - [Business insights](https://github.com/solutions/executive-insights)
+
+    - [Trust Center](https://github.com/trust-center)
+
+  -
+
+    Add-ons
+
+    - [GitHub Advanced SecurityEnterprise-grade code security](https://github.com/security/advanced-security)
+
+    - [Copilot for businessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+
+    - [Premium SupportEnterprise-grade 24/7 support](https://github.com/enterprise/premium-support)
+
+-
+
+  Resources
+
+  -
+
+    Learn & Connect
+
+    - [Documentation](https://docs.github.com/en)
+
+    - [Resource center](https://github.com/resources)
+
+    - [Blog](https://github.blog/)
+
+    - [Events & webinars](https://github.com/resources/events)
+
+    - [Community Forum](https://github.com/orgs/community/discussions)
+
+    - [Customer Stories](https://github.com/customer-stories)
+
+    - [Integrations](https://github.com/marketplace)
+
+  -
+
+    Support
+
+    - [Customer support](https://help.github.com/)
+
+    - [Training](https://learn.github.com/skills)
+
+    - [GitHub Status](https://www.githubstatus.com/)
+
+  -
+
+    Company
+
+    - [About](https://github.com/about)
+
+    - [Partners](https://github.com/partners)
+
+    - [Changelog](https://github.blog/changelog/)
+
+  -
+
+    GitHub Universe
+
+    - [GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.](https://githubuniverse.com/)
+
+- [Pricing](https://github.com/pricing)
+
+Search
+
+[Sign in](/login?return_to=https%3A%2F%2Fgithub.com%2Fast-grep%2Fast-grep%2Fissues%2F2934)
+
+[Sign up](/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E%2Fvoltron%2Fissues_fragments%2Fissue_layout&source=header-repo&source_repo=ast-grep%2Fast-grep)
+
+1. [ast-grep](/ast-grep)
+
+2. [ast-grep](/ast-grep/ast-grep)
+
+## Repository navigation
+
+- [Code](/ast-grep/ast-grep)
+
+- [Issues (36)](/ast-grep/ast-grep/issues)
+
+- [Pull requests (3)](/ast-grep/ast-grep/pulls)
+
+- [Discussions](/ast-grep/ast-grep/discussions)
+
+- [Actions](/ast-grep/ast-grep/actions)
+
+- [Projects](/ast-grep/ast-grep/projects)
+
+- [Wiki](/ast-grep/ast-grep/wiki)
+
+- [Security and quality (3)](/ast-grep/ast-grep/security)
+
+- [Insights](/ast-grep/ast-grep/insights)
+
+More items
+
+# \[feature\] Register an in-process tree-sitter grammar without a dynamic library \#2934
+
+[New issue](/login?return_to=https://github.com/ast-grep/ast-grep/issues/2934)
+
+[New issue](/login?return_to=https://github.com/ast-grep/ast-grep/issues/2934)
+
+Closed
+
+Closed
+
+[\[feature\] Register an in-process tree-sitter grammar without a dynamic library](/ast-grep/ast-grep/issues/2934#top)\#2934
+
+## Description
+
+[![@srinji-kaggss](https://avatars.githubusercontent.com/u/270946262?v=4&size=48)](https://github.com/srinji-kaggss)
+
+[srinji-kaggss](https://github.com/srinji-kaggss)
+
+opened [on Sep 12, 2026](https://github.com/ast-grep/ast-grep/issues/2934#issue-5431216872)
+
+## Problem
+
+The Rust API has no way to register a tree-sitter grammar that is already linked into the process. `ast-grep-dynamic` only supports grammars loaded from a shared library: `Inner` holds a `libloading::Library` alive (`crates/dynamic/src/lib.rs`, `struct Inner { lang, name, meta_var_char, expando_char, _lib: Library }`) and `Registration` takes a `lib_path` plus a symbol name, loaded through `Library::new` in `load_ts_language`. A Rust embedder who already depends on a `tree-sitter-*` crate cannot hand that grammar to ast-grep; they have to build a `.so` for every target and ship it beside the binary. The CLI path via `sgconfig.yml` \+ `customLanguages` is fine — this is only about the library API.
+
+The core traits are already public and implementable: `ast_grep_core::Language` and `LanguageExt` are not sealed (`crates/core/src/language.rs`), and `LanguageExt::get_ts_language(&self) -> TSLanguage` is the only grammar hook. A static wrapper is small:
+
+```
+#[derive(Clone)]
+pub struct StaticLang {
+    name: &'static str,
+    grammar: TSLanguage,
+    expando: char,
+}
+
+impl ast_grep_core::Language for StaticLang {
+    fn expando_char(&self) -> char { self.expando }
+    fn kind_to_id(&self, kind: &str) -> u16 { self.grammar.id_for_node_kind(kind, true) }
+    fn field_to_id(&self, field: &str) -> Option<u16> {
+        self.grammar.field_id_for_name(field).map(|id| id.get())
+    }
+    fn build_pattern(&self, b: &PatternBuilder) -> Result<Pattern, PatternError> {
+        b.build(|src| StrDoc::try_new(src, self.clone()))
+    }
+}
+
+impl LanguageExt for StaticLang {
+    fn get_ts_language(&self) -> TSLanguage { self.grammar.clone() }
+}
+```
+
+I have this working locally against `ast-grep-core 0.45` \+ `tree-sitter 0.27`; it parses a linked `tree-sitter-sequel` grammar and refuses malformed input the same way a built-in does. The wrapper is about 15 lines, so the question is placement and API shape, not feasibility.
+
+## Why this is not a request to add a built-in language
+
+I read the add-language guide first, including the \<10 MB binary-size budget and the popularity bar, so this deliberately does not ask ast-grep to ship another grammar. Several requested languages have been closed (`#1596` clojure, `#2130` objective-c, `#2675` verilog, `#2523` HLSL, `#2902` gn), and SQL was added experimentally and removed in `#1743` / `35807eda`. In-process registration is what lets a downstream embedder keep using any of those grammars through ast-grep-core without ast-grep carrying the binary cost or maintaining the grammar. Related open discussion: `#1963` plugin system, `#1364` WASM as a custom-language parser.
+
+## Ask
+
+Is an in-process / statically linked custom language in scope? If it is, where should it live — `ast-grep-core` (so any embedder gets it without `libloading`) or `ast-grep-dynamic` alongside `DynamicLang`, for example by letting `Inner` hold either a `Library` or a `'static` grammar?
+
+I can send a PR with tests in whichever shape you prefer, and I am happy to adapt the code above rather than have you review my naming. If you would rather not add a second registration path, say so and I will keep the wrapper in my own crate and close this.
+
+## Activity
+
+1.
+
+   ### srinji-kaggss commented on Sep 12, 2026
+
+   [![@srinji-kaggss](https://avatars.githubusercontent.com/u/270946262?v=4&size=48)](/srinji-kaggss)
+
+   [srinji-kaggss](/srinji-kaggss)
+
+   [on Sep 12, 2026](https://github.com/ast-grep/ast-grep/issues/2934#issuecomment-5643640905)
+
+   Author
+
+   Two things came out of putting this wrapper into a real crate, one on the ask and one adjacent.
+
+   **On the ask.** The in-process registration from this issue is now what my multi-language parser crate uses, against `ast-grep-core 0.45` / `tree-sitter 0.27`, and it is the \~15-line `Language`/`LanguageExt` wrapper from the issue body. No new API was needed — the traits are already implementable — so the open question is still only whether and where you want a first-class type.
+
+   **Adjacent, and I can file it separately if you prefer.** While adding resource bounds around the parse, I could not bound parse work through the ergonomic path. `StrDoc::try_new` / `Root::try_new` parse through the internal thread-local `Parser` cache with no public timeout, cancellation, or node-budget parameter; `TSParseError`'s doc names `Parser::set_timeout_micros` / `set_cancellation_flag`, but nothing on that path sets them. It is reachable only by hand: `StrDoc`'s fields are public and `Root::doc` accepts a hand-built `StrDoc`, so a caller can parse with its own configured `Parser` and wrap the resulting tree — at the cost of re-implementing `parse_lang` (language assignment, parser reuse) to get the bound. If an optional parse limit on the string constructor is something you would consider, I will open its own issue rather than tack it onto this one.
+
+   Nothing here needs a reply if the registration piece is out of scope; I will keep the wrapper local and close the loop.
+
+2.
+
+   ### HerringtonDarkholme commented on Sep 13, 2026
+
+   [![@HerringtonDarkholme](https://avatars.githubusercontent.com/u/2883231?u=f4cc9a27d78043b9dade6198ba39b8f0d1a93d2a&v=4&size=48)](/HerringtonDarkholme)
+
+   [HerringtonDarkholme](/HerringtonDarkholme)
+
+   [on Sep 13, 2026](https://github.com/ast-grep/ast-grep/issues/2934#issuecomment-5657149155)
+
+   Member
+
+   if you already has ast-grep-core as dependencies you can implement Language yourself. I don't think a static struct/trait is needed
+
+3.
+
+   [![](https://avatars.githubusercontent.com/u/2883231?s=64&u=f4cc9a27d78043b9dade6198ba39b8f0d1a93d2a&v=4)HerringtonDarkholme](/HerringtonDarkholme)
+
+   closed this as [completed](/ast-grep/ast-grep/issues?q=is%3Aissue%20state%3Aclosed%20archived%3Afalse%20reason%3Acompleted)[on Nov 2, 2026](https://github.com/ast-grep/ast-grep/issues/2934#event-34879051016)
+
+[Sign up for free](/signup?return_to=https://github.com/ast-grep/ast-grep/issues/2934) **to join this conversation on GitHub.** Already have an account? [Sign in to comment](/login?return_to=https://github.com/ast-grep/ast-grep/issues/2934)
+
+## Metadata
+
+## Metadata
+
+### Assignees
+
+No one assigned
+
+### Labels
+
+No labels
+
+No labels
+
+### Type
+
+No type
+
+### Projects
+
+No projects
+
+### Milestone
+
+No milestone
+
+### Relationships
+
+None yet
+
+### Development
+
+No branches or pull requests
+
+## Issue actions
+
+- ![](https://github.githubassets.com/assets/github-copilot-app-light-15ad5534265eeacd.svg)Open in GitHub Copilot app
+
+## Footer
+
+[](https://github.com) © 2026 GitHub, Inc.
+
+### Footer navigation
+
+- [Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
+
+- [Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
+
+- [Security](https://github.com/security)
+
+- [Status](https://www.githubstatus.com/)
+
+- [Community](https://github.community/)
+
+- [Docs](https://docs.github.com/)
+
+- [Contact](https://support.github.com?tags=dotcom-footer)
+
+- Manage cookies
+
+- Do not share my personal information

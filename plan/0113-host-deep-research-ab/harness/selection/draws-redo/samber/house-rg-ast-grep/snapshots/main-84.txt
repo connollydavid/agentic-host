@@ -1,0 +1,389 @@
+[Skip to content](#start-of-content)
+
+## Navigation Menu
+
+[](/)
+
+[Sign in](/login?return_to=https%3A%2F%2Fgithub.com%2Fast-grep%2Fast-grep%2Fsecurity%2Fadvisories%2FGHSA-fj5f-4qw6-hhpg)
+
+-
+
+  Products
+
+  -
+
+    Platform
+
+    - [GitHubRepository hosting, code review, and collaboration](https://github.com/platform)
+
+    - [CopilotAI coding agent for tasks, projects, and automated work](https://github.com/features/copilot)
+
+  -
+
+    Build & Ship
+
+    - [ActionsCI/CD and automation](https://github.com/features/actions)
+
+    - [Code QualityQuality analysis, fixes, and enforcement](https://github.com/features/code-quality)
+
+    - [CodespacesCloud development environments](https://github.com/features/codespaces)
+
+  -
+
+    Secure
+
+    - [Code SecurityVulnerability detection and remediation](https://github.com/security/advanced-security/code-security)
+
+    - [Secret ProtectionSecret scanning and leak prevention](https://github.com/security/advanced-security/secret-protection)
+
+  [All Features](https://github.com/features)
+
+-
+
+  Developers
+
+  -
+
+    Learn
+
+    - [Documentation](https://docs.github.com/en)
+
+    - [Training](https://learn.github.com/skills)
+
+    - [Certifications](https://learn.github.com/credentials)
+
+  -
+
+    Build
+
+    - [Build with Copilot](https://github.com/features/ai)
+
+    - [Customize Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-copilot-overview)
+
+    - [Integrations](https://github.com/marketplace)
+
+  -
+
+    Explore
+
+    - [Trending repos](https://github.com/trending)
+
+    - [GitHub Sponsors](https://github.com/open-source/sponsors)
+
+    - [Developer articles](https://github.com/resources/articles)
+
+  -
+
+    Changelog
+
+    - [ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.](https://github.blog/changelog/)
+
+-
+
+  Businesses
+
+  -
+
+    By Stage
+
+    - [Enterprises](https://github.com/enterprise)
+
+    - [Team](https://github.com/team)
+
+    - [Startups](https://github.com/enterprise/startups)
+
+    - [Nonprofits](https://github.com/solutions/industry/nonprofits)
+
+  -
+
+    By Industry
+
+    - [Healthcare](https://github.com/solutions/industry/healthcare)
+
+    - [Financial services](https://github.com/solutions/industry/financial-services)
+
+    - [Manufacturing](https://github.com/solutions/industry/manufacturing)
+
+    - [Government](https://github.com/solutions/industry/government)
+
+    - [See all industries](https://github.com/solutions/industry)
+
+  -
+
+    Evaluate GitHub
+
+    - [Why GitHub](https://github.com/why-github)
+
+    - [Customer Stories](https://github.com/customer-stories)
+
+    - [Business insights](https://github.com/solutions/executive-insights)
+
+    - [Trust Center](https://github.com/trust-center)
+
+  -
+
+    Add-ons
+
+    - [GitHub Advanced SecurityEnterprise-grade code security](https://github.com/security/advanced-security)
+
+    - [Copilot for businessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+
+    - [Premium SupportEnterprise-grade 24/7 support](https://github.com/enterprise/premium-support)
+
+-
+
+  Resources
+
+  -
+
+    Learn & Connect
+
+    - [Documentation](https://docs.github.com/en)
+
+    - [Resource center](https://github.com/resources)
+
+    - [Blog](https://github.blog/)
+
+    - [Events & webinars](https://github.com/resources/events)
+
+    - [Community Forum](https://github.com/orgs/community/discussions)
+
+    - [Customer Stories](https://github.com/customer-stories)
+
+    - [Integrations](https://github.com/marketplace)
+
+  -
+
+    Support
+
+    - [Customer support](https://help.github.com/)
+
+    - [Training](https://learn.github.com/skills)
+
+    - [GitHub Status](https://www.githubstatus.com/)
+
+  -
+
+    Company
+
+    - [About](https://github.com/about)
+
+    - [Partners](https://github.com/partners)
+
+    - [Changelog](https://github.blog/changelog/)
+
+  -
+
+    GitHub Universe
+
+    - [GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.](https://githubuniverse.com/)
+
+- [Pricing](https://github.com/pricing)
+
+Search
+
+[Sign in](/login?return_to=https%3A%2F%2Fgithub.com%2Fast-grep%2Fast-grep%2Fsecurity%2Fadvisories%2FGHSA-fj5f-4qw6-hhpg)
+
+[Sign up](/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E%2Frepos%2Fadvisories%2Fshow&source=header-repo&source_repo=ast-grep%2Fast-grep)
+
+1. [ast-grep](/ast-grep)
+
+2. [ast-grep](/ast-grep/ast-grep)
+
+## Repository navigation
+
+- [Code](/ast-grep/ast-grep)
+
+- [Issues (36)](/ast-grep/ast-grep/issues)
+
+- [Pull requests (3)](/ast-grep/ast-grep/pulls)
+
+- [Discussions](/ast-grep/ast-grep/discussions)
+
+- [Actions](/ast-grep/ast-grep/actions)
+
+- [Projects](/ast-grep/ast-grep/projects)
+
+- [Wiki](/ast-grep/ast-grep/wiki)
+
+- [Security and quality (3)](/ast-grep/ast-grep/security)
+
+- [Insights](/ast-grep/ast-grep/insights)
+
+More items
+
+1. [ast-grep](/ast-grep/ast-grep)
+
+2. [Security](/ast-grep/ast-grep/security)
+
+3. [Advisories](/ast-grep/ast-grep/security/advisories)
+
+4. [GHSA-fj5f-4qw6-hhpg](/ast-grep/ast-grep/security/advisories/GHSA-fj5f-4qw6-hhpg)
+
+# Unsound concurrent mutation in GlobalRules can cause memory corruption
+
+This report was submitted with AI assistance
+
+Moderate
+
+[HerringtonDarkholme](/HerringtonDarkholme) published GHSA-fj5f-4qw6-hhpg Nov 8, 2026
+
+## Package
+
+cargo ast-grep-config ([Rust](/advisories?query=ecosystem%3Arust))
+
+## Affected versions
+
+0\.51.0
+
+## Patched versions
+
+0\.51.1
+
+## Description
+
+### Summary
+
+The ast-grep-config crate contains an unsound concurrency issue in Registration::write() in crates/config/src/rule/referent\_rule.rs. The method casts an Arc\<HashMap\<...\>\> pointer to a mutable reference without synchronization. GlobalRules::insert(&self, ...) uses this method to mutate the shared map.
+
+When cloned GlobalRules instances are used to insert rules concurrently, multiple threads can mutate the same HashMap without synchronization. A local multithreaded test reproduced a process abort with double free or corruption (out).
+
+**AI assistance disclosure:** AI tools were used only to assist with report writing and structuring the disclosure. The vulnerability research, technical investigation, and findings were my own.
+
+### Details
+
+`Registration<R>` stores its map inside an `Arc<HashMap<String, R>>`. Its `write()` method uses:
+
+`unsafe { &mut *(Arc::as_ptr(&self.0) as *mut HashMap<String, R>) }`
+
+This creates a mutable reference to data shared through an `Arc` without a lock or other synchronization mechanism. The safety comment assumes that writes only occur during initialization and only insert new entries, but the public `GlobalRules::insert(&self, ...)` method does not enforce single-threaded access or initialization-only use.
+
+`GlobalRules` is cloneable, and the type satisfies the `Send + Sync` compile-time assertion in the test. Consequently, cloned instances can be shared across threads, allowing concurrent calls to `insert()` to reach the unsynchronized mutation.
+
+### Proof of concept
+
+On Linux, using the `ast-grep-config` source at version `0.51.0`, add an integration test at `crates/config/tests/global_rules_race.rs`.
+
+1. Create a shared `GlobalRules::default()`.
+
+2. Clone it into eight threads.
+
+3. In each thread, insert 2,000 rules with unique identifiers using `GlobalRules::insert()`.
+
+4. Join the threads and run:
+
+`cargo test -p ast-grep-config --test global_rules_race -- --nocapture`
+
+In my test run, the compile-time `Send + Sync` test passed. During concurrent insertions, a thread panicked at `crates/config/src/rule/referent_rule.rs:65` after an `Option::unwrap()` on `None`, followed by `double free or corruption (out)` and process termination with `SIGABRT`.
+
+The failure is timing-dependent and may not occur on every run. The test uses local rule objects and does not require a remote service.
+
+### Impact
+
+Concurrent calls to `GlobalRules::insert()` can trigger undefined behavior, heap corruption, and process termination in applications that share a `GlobalRules` instance across threads and perform concurrent rule registration.
+
+The demonstrated impact is a local crash and memory-corruption symptom. Remote exploitability and arbitrary code execution have not been demonstrated. The standard CLI configuration-loading path has not been shown to trigger this condition by itself.
+
+### Severity
+
+Moderate
+
+6\.2
+
+# CVSS overall score
+
+This score calculates overall vulnerability severity from 0 to 10 and is based on the Common Vulnerability Scoring System (CVSS).
+
+/ 10
+
+#### CVSS v3 base metrics
+
+Attack vector
+
+Local
+
+Attack complexity
+
+Low
+
+Privileges required
+
+None
+
+User interaction
+
+None
+
+Scope
+
+Unchanged
+
+Confidentiality
+
+None
+
+Integrity
+
+None
+
+Availability
+
+High
+
+Learn more about base metrics
+
+# CVSS v3 base metrics
+
+Attack vector: More severe the more the remote (logically and physically) an attacker can be in order to exploit the vulnerability.
+
+Attack complexity: More severe for the least complex attacks.
+
+Privileges required: More severe if no privileges are required.
+
+User interaction: More severe when no user interaction is required.
+
+Scope: More severe when a scope change occurs, e.g. one vulnerable component impacts resources in components beyond its security scope.
+
+Confidentiality: More severe when loss of data confidentiality is highest, measuring the level of data access available to an unauthorized user.
+
+Integrity: More severe when loss of data integrity is the highest, measuring the consequence of data modification possible by an unauthorized user.
+
+Availability: More severe when the loss of impacted component availability is highest.
+
+CVSS:3.1/AV:L/AC:L/PR:N/UI:N/S:U/C:N/I:N/A:H
+
+### CVE ID
+
+No known CVE
+
+### Weaknesses
+
+Weakness CWE-362
+
+### Credits
+
+- [![@brx-zyy](https://avatars.githubusercontent.com/u/121836940?s=40&v=4)](/brx-zyy) [ brx-zyy](/brx-zyy) Reporter
+
+## Footer
+
+[](https://github.com) © 2026 GitHub, Inc.
+
+### Footer navigation
+
+- [Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
+
+- [Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
+
+- [Security](https://github.com/security)
+
+- [Status](https://www.githubstatus.com/)
+
+- [Community](https://github.community/)
+
+- [Docs](https://docs.github.com/)
+
+- [Contact](https://support.github.com?tags=dotcom-footer)
+
+- Manage cookies
+
+- Do not share my personal information

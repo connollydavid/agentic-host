@@ -1,0 +1,405 @@
+[ Docs.rs](/)
+
+- [ jwalk-0.9.0](# "Use `dua-core` instead")
+
+  - jwalk 0\.9.0
+
+  - [ Permalink](/jwalk/0.9.0/jwalk/struct.DirEntry.html "Get a link to this specific version")
+
+  - [ Docs.rs crate page](/crate/jwalk/latest "See jwalk in docs.rs")
+
+  - [MIT](https://spdx.org/licenses/MIT)
+
+  - 11 October 2026
+
+  - Links
+
+  - [ Homepage](https://github.com/Byron/jwalk)
+
+  - [ Repository](https://github.com/Byron/jwalk)
+
+  - [ crates.io](https://crates.io/crates/jwalk "See jwalk in crates.io")
+
+  - [ Source](/crate/jwalk/latest/source/ "Browse source of jwalk-0.9.0")
+
+  - Owners
+
+  - [ Byron](https://crates.io/users/Byron)
+
+  - [ jessegrosjean](https://crates.io/users/jessegrosjean)
+
+  - Dependencies
+
+  -
+
+    - [ crossbeam ^0.8 *normal*](/crossbeam/^0.8/)
+
+    - [ rayon ^1.5 *normal*](/rayon/^1.5/)
+
+    - [ bytesize ^1.3.0 *dev*](/bytesize/^1.3.0/)
+
+    - [ clap ^4.4.13 *dev*](/clap/^4.4.13/)
+
+    - [ criterion ^0.5.1 *dev*](/criterion/^0.5.1/)
+
+    - [ fs\_extra ^1.2 *dev*](/fs_extra/^1.2/)
+
+    - [ gix-testtools ^0.16.1 *dev*](/gix-testtools/^0.16.1/)
+
+    - [ ignore ^0.4 *dev*](/ignore/^0.4/)
+
+    - [ lazy\_static ^1.4 *dev*](/lazy_static/^1.4/)
+
+    - [ num\_cpus ^1.12 *dev*](/num_cpus/^1.12/)
+
+    - [ serial\_test ^3 *dev*](/serial_test/^3/)
+
+    - [ tempfile ^3.1 *dev*](/tempfile/^3.1/)
+
+    - [ walkdir ^2.3 *dev*](/walkdir/^2.3/)
+
+  - Versions
+
+  -
+
+  - [ **100%** of the crate is documented](/crate/jwalk/latest)
+
+- [ Platform](#)
+
+  - [x86\_64-unknown-linux-gnu](/crate/jwalk/latest/target-redirect/jwalk/struct.DirEntry.html)
+
+- [ Feature flags](/crate/jwalk/latest/features "Browse available feature flags of jwalk-0.9.0")
+
+-
+
+- [docs.rs](#)
+
+  - [ About docs.rs](/about)
+
+  - [ Badges](/about/badges)
+
+  - [ Builds](/about/builds)
+
+  - [ Metadata](/about/metadata)
+
+  - [ Shorthand URLs](/about/redirections)
+
+  - [ Download](/about/download)
+
+  - [ Rustdoc JSON](/about/rustdoc-json)
+
+  - [ Build queue](/releases/queue)
+
+  - [ Privacy policy](https://foundation.rust-lang.org/policies/privacy-policy/#docs.rs)
+
+- [Rust](#)
+
+  - [Rust website](https://www.rust-lang.org/)
+
+  - [The Book](https://doc.rust-lang.org/book/)
+
+  - [Standard Library API Reference](https://doc.rust-lang.org/std/)
+
+  - [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+
+  - [The Cargo Guide](https://doc.rust-lang.org/cargo/guide/)
+
+  - [Clippy Documentation](https://doc.rust-lang.org/nightly/clippy)
+
+[Skip to main content](#main-content)
+
+## [DirEntry](#)
+
+## [jwalk](../jwalk/index.html)0\.9.0
+
+## [DirEntry](#)
+
+### [Fields](#fields)
+
+- [client\_state](#structfield.client_state "client_state")
+
+- [depth](#structfield.depth "depth")
+
+- [file\_name](#structfield.file_name "file_name")
+
+- [file\_type](#structfield.file_type "file_type")
+
+- [parent\_path](#structfield.parent_path "parent_path")
+
+- [read\_children](#structfield.read_children "read_children")
+
+### [Methods](#implementations)
+
+- [depth](#method.depth "depth")
+
+- [file\_name](#method.file_name "file_name")
+
+- [file\_type](#method.file_type "file_type")
+
+- [metadata](#method.metadata "metadata")
+
+- [parent\_path](#method.parent_path "parent_path")
+
+- [path](#method.path "path")
+
+- [path\_is\_symlink](#method.path_is_symlink "path_is_symlink")
+
+### [Trait Implementations](#trait-implementations)
+
+- [Debug](#impl-Debug-for-DirEntry%3CC%3E "Debug")
+
+### [Auto Trait Implementations](#synthetic-implementations)
+
+- [!RefUnwindSafe](#impl-RefUnwindSafe-for-DirEntry%3CC%3E "!RefUnwindSafe")
+
+- [!UnwindSafe](#impl-UnwindSafe-for-DirEntry%3CC%3E "!UnwindSafe")
+
+- [Freeze](#impl-Freeze-for-DirEntry%3CC%3E "Freeze")
+
+- [Send](#impl-Send-for-DirEntry%3CC%3E "Send")
+
+- [Sync](#impl-Sync-for-DirEntry%3CC%3E "Sync")
+
+- [Unpin](#impl-Unpin-for-DirEntry%3CC%3E "Unpin")
+
+- [UnsafeUnpin](#impl-UnsafeUnpin-for-DirEntry%3CC%3E "UnsafeUnpin")
+
+### [Blanket Implementations](#blanket-implementations)
+
+- [Any](#impl-Any-for-T "Any")
+
+- [Borrow\<T\>](#impl-Borrow%3CT%3E-for-T "Borrow<T>")
+
+- [BorrowMut\<T\>](#impl-BorrowMut%3CT%3E-for-T "BorrowMut<T>")
+
+- [From\<T\>](#impl-From%3CT%3E-for-T "From<T>")
+
+- [Into\<U\>](#impl-Into%3CU%3E-for-T "Into<U>")
+
+- [Pointable](#impl-Pointable-for-T "Pointable")
+
+- [TryFrom\<U\>](#impl-TryFrom%3CU%3E-for-T "TryFrom<U>")
+
+- [TryInto\<U\>](#impl-TryInto%3CU%3E-for-T "TryInto<U>")
+
+## [In crate jwalk](index.html)
+
+[jwalk](index.html)
+
+# Struct DirEntry Copy item path
+
+[Source](../src/jwalk/core/dir_entry.rs.html#15-38)
+
+```
+pub struct DirEntry<C: ClientState> {
+    pub depth: usize,
+    pub file_name: OsString,
+    pub file_type: FileType,
+    pub client_state: C::DirEntryState,
+    pub parent_path: Arc<Path>,
+    pub read_children: Option<ReadChildren<C>>,
+    /* private fields */
+}
+```
+
+Expand description
+
+Representation of a file or directory.
+
+This representation does not wrap a `std::fs::DirEntry`. Instead it copies `file_name`, `file_type`, and optionally `metadata` out of the underlying `std::fs::DirEntry`. This allows it to quickly drop the underlying file descriptor.
+
+## Fields[§](#fields)
+
+[§](#structfield.depth)` depth:  `[`usize`](https://doc.rust-lang.org/nightly/std/primitive.usize.html)
+
+Depth of this entry relative to the root directory where the walk started.
+
+[§](#structfield.file_name)` file_name:  `[`OsString`](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsString.html "struct std::ffi::os_str::OsString")
+
+File name of this entry without leading path component.
+
+[§](#structfield.file_type)` file_type:  `[`FileType`](https://doc.rust-lang.org/nightly/std/fs/struct.FileType.html "struct std::fs::FileType")
+
+File type for the file/directory that this entry points at.
+
+[§](#structfield.client_state)`client_state: C::`[`DirEntryState`](trait.ClientState.html#associatedtype.DirEntryState "type jwalk::ClientState::DirEntryState")
+
+Field where clients can store state from within the The [`process_read_dir`](struct.WalkDirGeneric.html#method.process_read_dir) callback.
+
+[§](#structfield.parent_path)` parent_path:  `[`Arc`](https://doc.rust-lang.org/nightly/alloc/rcs/arc/struct.Arc.html "struct alloc::rcs::arc::Arc")`<`[`Path`](https://doc.rust-lang.org/nightly/std/path/struct.Path.html "struct std::path::Path")`>`
+
+Path used by this entry’s parent to read this entry.
+
+[§](#structfield.read_children)` read_children:  `[`Option`](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")`<`[`ReadChildren`](struct.ReadChildren.html "struct jwalk::ReadChildren")`<C>>`
+
+Describes how to recurse from this DirEntry. The [`process_read_dir`](struct.WalkDirGeneric.html#method.process_read_dir) callback may set this field to `None` to skip reading the contents of a particular directory.
+
+## Implementations[§](#implementations)
+
+[Source](../src/jwalk/core/dir_entry.rs.html#40-234)[§](#impl-DirEntry%3CC%3E)
+
+### impl\<C: [ClientState](trait.ClientState.html "trait jwalk::ClientState")\> [DirEntry](struct.DirEntry.html "struct jwalk::DirEntry")\<C\>
+
+[Source](../src/jwalk/core/dir_entry.rs.html#119-121)
+
+#### pub fn [file\_type](#method.file_type)(&self) \-\> [FileType](https://doc.rust-lang.org/nightly/std/fs/struct.FileType.html "struct std::fs::FileType")
+
+Return the file type for the file that this entry points to.
+
+If this is a symbolic link and [`follow_links`](struct.WalkDir.html#method.follow_links) is `true`, then this returns the type of the target.
+
+This never makes any system calls.
+
+[Source](../src/jwalk/core/dir_entry.rs.html#127-129)
+
+#### pub fn [file\_name](#method.file_name)(&self) \-\> &[OsStr](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html "struct std::ffi::os_str::OsStr")
+
+Return the file name of this entry.
+
+If this entry has no file name (e.g., `/`), then the full path is returned.
+
+[Source](../src/jwalk/core/dir_entry.rs.html#136-138)
+
+#### pub fn [depth](#method.depth)(&self) \-\> [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)
+
+Returns the depth at which this entry was created relative to the root.
+
+The smallest depth is `0` and always corresponds to the path given to the `new` function on `WalkDir`. Its direct descendants have depth `1`, and their descendants have depth `2`, and so on.
+
+[Source](../src/jwalk/core/dir_entry.rs.html#143-145)
+
+#### pub fn [path](#method.path)(&self) \-\> [PathBuf](https://doc.rust-lang.org/nightly/std/path/struct.PathBuf.html "struct std::path::PathBuf")
+
+Path to the file/directory represented by this entry.
+
+The path is created by joining `parent_path` with `file_name`.
+
+[Source](../src/jwalk/core/dir_entry.rs.html#157-159)
+
+#### pub fn [path\_is\_symlink](#method.path_is_symlink)(&self) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+Returns `true` if and only if this entry was created from a symbolic link. This is unaffected by the [`follow_links`](struct.WalkDir.html#method.follow_links) setting.
+
+When `true`, the value returned by the [`path`](struct.DirEntry.html#method.path) method is a symbolic link name. To get the full target path, you must call [`std::fs::read_link(entry.path())`](https://doc.rust-lang.org/stable/std/fs/fn.read_link.html).
+
+[Source](../src/jwalk/core/dir_entry.rs.html#183-190)
+
+#### pub fn [metadata](#method.metadata)(&self) \-\> [Result](type.Result.html "type jwalk::Result")\<[Metadata](https://doc.rust-lang.org/nightly/std/fs/struct.Metadata.html "struct std::fs::Metadata")\>
+
+Return the metadata for the file that this entry points to.
+
+This will follow symbolic links if and only if the [`WalkDir`](struct.WalkDir.html) value has [`follow_links`](struct.WalkDir.html#method.follow_links) enabled.
+
+##### [§](#platform-behavior)Platform behavior
+
+This always calls [`std::fs::symlink_metadata`](https://doc.rust-lang.org/stable/std/fs/fn.symlink_metadata.html).
+
+If this entry is a symbolic link and [`follow_links`](struct.WalkDir.html#method.follow_links) is enabled, then [`std::fs::metadata`](https://doc.rust-lang.org/std/fs/fn.metadata.html) is called instead.
+
+##### [§](#errors)Errors
+
+Similar to [`std::fs::metadata`](https://doc.rust-lang.org/std/fs/fn.metadata.html), returns errors for path values that the program does not have permissions to access or if the path does not exist.
+
+[Source](../src/jwalk/core/dir_entry.rs.html#193-195)
+
+#### pub fn [parent\_path](#method.parent_path)(&self) \-\> &[Path](https://doc.rust-lang.org/nightly/std/path/struct.Path.html "struct std::path::Path")
+
+Reference to the path of the directory containing this entry.
+
+## Trait Implementations[§](#trait-implementations)
+
+[Source](../src/jwalk/core/dir_entry.rs.html#236-240)[§](#impl-Debug-for-DirEntry%3CC%3E)
+
+### impl\<C: [ClientState](trait.ClientState.html "trait jwalk::ClientState")\> [Debug](https://doc.rust-lang.org/nightly/core/fmt/trait.Debug.html "trait core::fmt::Debug") for [DirEntry](struct.DirEntry.html "struct jwalk::DirEntry")\<C\>
+
+[Source](../src/jwalk/core/dir_entry.rs.html#237-239)[§](#method.fmt)
+
+#### fn [fmt](https://doc.rust-lang.org/nightly/core/fmt/trait.Debug.html#tymethod.fmt)(&self, f: &mut [Formatter](https://doc.rust-lang.org/nightly/core/fmt/struct.Formatter.html "struct core::fmt::Formatter")\<'\_\>) \-\> [Result](https://doc.rust-lang.org/nightly/core/fmt/type.Result.html "type core::fmt::Result")
+
+Formats the value using the given formatter. [Read more](https://doc.rust-lang.org/nightly/core/fmt/trait.Debug.html#tymethod.fmt)
+
+## Auto Trait Implementations[§](#synthetic-implementations)
+
+[§](#impl-RefUnwindSafe-for-DirEntry%3CC%3E)
+
+### impl\<C\> ![RefUnwindSafe](https://doc.rust-lang.org/nightly/core/panic/unwind_safe/trait.RefUnwindSafe.html "trait core::panic::unwind_safe::RefUnwindSafe") for [DirEntry](struct.DirEntry.html "struct jwalk::DirEntry")\<C\>
+
+[§](#impl-UnwindSafe-for-DirEntry%3CC%3E)
+
+### impl\<C\> ![UnwindSafe](https://doc.rust-lang.org/nightly/core/panic/unwind_safe/trait.UnwindSafe.html "trait core::panic::unwind_safe::UnwindSafe") for [DirEntry](struct.DirEntry.html "struct jwalk::DirEntry")\<C\>
+
+[§](#impl-Freeze-for-DirEntry%3CC%3E)
+
+### impl\<C\> [Freeze](https://doc.rust-lang.org/nightly/core/marker/trait.Freeze.html "trait core::marker::Freeze") for [DirEntry](struct.DirEntry.html "struct jwalk::DirEntry")\<C\>
+
+where \<C as [ClientState](trait.ClientState.html "trait jwalk::ClientState")\>::[DirEntryState](trait.ClientState.html#associatedtype.DirEntryState "type jwalk::ClientState::DirEntryState"): [Freeze](https://doc.rust-lang.org/nightly/core/marker/trait.Freeze.html "trait core::marker::Freeze"), [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[ReadChildren](struct.ReadChildren.html "struct jwalk::ReadChildren")\<C\>\>: [Freeze](https://doc.rust-lang.org/nightly/core/marker/trait.Freeze.html "trait core::marker::Freeze"),
+
+[§](#impl-Send-for-DirEntry%3CC%3E)
+
+### impl\<C\> [Send](https://doc.rust-lang.org/nightly/core/marker/trait.Send.html "trait core::marker::Send") for [DirEntry](struct.DirEntry.html "struct jwalk::DirEntry")\<C\>
+
+where \<C as [ClientState](trait.ClientState.html "trait jwalk::ClientState")\>::[DirEntryState](trait.ClientState.html#associatedtype.DirEntryState "type jwalk::ClientState::DirEntryState"): [Send](https://doc.rust-lang.org/nightly/core/marker/trait.Send.html "trait core::marker::Send"), [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[ReadChildren](struct.ReadChildren.html "struct jwalk::ReadChildren")\<C\>\>: [Send](https://doc.rust-lang.org/nightly/core/marker/trait.Send.html "trait core::marker::Send"),
+
+[§](#impl-Sync-for-DirEntry%3CC%3E)
+
+### impl\<C\> [Sync](https://doc.rust-lang.org/nightly/core/marker/trait.Sync.html "trait core::marker::Sync") for [DirEntry](struct.DirEntry.html "struct jwalk::DirEntry")\<C\>
+
+where \<C as [ClientState](trait.ClientState.html "trait jwalk::ClientState")\>::[DirEntryState](trait.ClientState.html#associatedtype.DirEntryState "type jwalk::ClientState::DirEntryState"): [Sync](https://doc.rust-lang.org/nightly/core/marker/trait.Sync.html "trait core::marker::Sync"), [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[ReadChildren](struct.ReadChildren.html "struct jwalk::ReadChildren")\<C\>\>: [Sync](https://doc.rust-lang.org/nightly/core/marker/trait.Sync.html "trait core::marker::Sync"),
+
+[§](#impl-Unpin-for-DirEntry%3CC%3E)
+
+### impl\<C\> [Unpin](https://doc.rust-lang.org/nightly/core/marker/trait.Unpin.html "trait core::marker::Unpin") for [DirEntry](struct.DirEntry.html "struct jwalk::DirEntry")\<C\>
+
+where \<C as [ClientState](trait.ClientState.html "trait jwalk::ClientState")\>::[DirEntryState](trait.ClientState.html#associatedtype.DirEntryState "type jwalk::ClientState::DirEntryState"): [Unpin](https://doc.rust-lang.org/nightly/core/marker/trait.Unpin.html "trait core::marker::Unpin"), [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[ReadChildren](struct.ReadChildren.html "struct jwalk::ReadChildren")\<C\>\>: [Unpin](https://doc.rust-lang.org/nightly/core/marker/trait.Unpin.html "trait core::marker::Unpin"),
+
+[§](#impl-UnsafeUnpin-for-DirEntry%3CC%3E)
+
+### impl\<C\> [UnsafeUnpin](https://doc.rust-lang.org/nightly/core/marker/trait.UnsafeUnpin.html "trait core::marker::UnsafeUnpin") for [DirEntry](struct.DirEntry.html "struct jwalk::DirEntry")\<C\>
+
+where \<C as [ClientState](trait.ClientState.html "trait jwalk::ClientState")\>::[DirEntryState](trait.ClientState.html#associatedtype.DirEntryState "type jwalk::ClientState::DirEntryState"): [UnsafeUnpin](https://doc.rust-lang.org/nightly/core/marker/trait.UnsafeUnpin.html "trait core::marker::UnsafeUnpin"), [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[ReadChildren](struct.ReadChildren.html "struct jwalk::ReadChildren")\<C\>\>: [UnsafeUnpin](https://doc.rust-lang.org/nightly/core/marker/trait.UnsafeUnpin.html "trait core::marker::UnsafeUnpin"),
+
+## Blanket Implementations[§](#blanket-implementations)
+
+[Source](https://doc.rust-lang.org/nightly/src/core/any.rs.html#142)[§](#impl-Any-for-T)
+
+### impl\<T\> [Any](https://doc.rust-lang.org/nightly/core/any/trait.Any.html "trait core::any::Any") for T
+
+where T: 'static \+ ?[Sized](https://doc.rust-lang.org/nightly/core/marker/trait.Sized.html "trait core::marker::Sized"),
+
+[Source](https://doc.rust-lang.org/nightly/src/core/borrow.rs.html#212)[§](#impl-Borrow%3CT%3E-for-T)
+
+### impl\<T\> [Borrow](https://doc.rust-lang.org/nightly/core/borrow/trait.Borrow.html "trait core::borrow::Borrow")\<T\> for T
+
+where T: ?[Sized](https://doc.rust-lang.org/nightly/core/marker/trait.Sized.html "trait core::marker::Sized"),
+
+[Source](https://doc.rust-lang.org/nightly/src/core/borrow.rs.html#221)[§](#impl-BorrowMut%3CT%3E-for-T)
+
+### impl\<T\> [BorrowMut](https://doc.rust-lang.org/nightly/core/borrow/trait.BorrowMut.html "trait core::borrow::BorrowMut")\<T\> for T
+
+where T: ?[Sized](https://doc.rust-lang.org/nightly/core/marker/trait.Sized.html "trait core::marker::Sized"),
+
+[Source](https://doc.rust-lang.org/nightly/src/core/convert/mod.rs.html#787)[§](#impl-From%3CT%3E-for-T)
+
+### impl\<T\> [From](https://doc.rust-lang.org/nightly/core/convert/trait.From.html "trait core::convert::From")\<T\> for T
+
+[Source](https://doc.rust-lang.org/nightly/src/core/convert/mod.rs.html#769-771)[§](#impl-Into%3CU%3E-for-T)
+
+### impl\<T, U\> [Into](https://doc.rust-lang.org/nightly/core/convert/trait.Into.html "trait core::convert::Into")\<U\> for T
+
+where U: [From](https://doc.rust-lang.org/nightly/core/convert/trait.From.html "trait core::convert::From")\<T\>,
+
+[Source](https://docs.rs/crossbeam-epoch/0.9.17/x86_64-unknown-linux-gnu/src/crossbeam_epoch/atomic.rs.html#194)[§](#impl-Pointable-for-T)
+
+### impl\<T\> [Pointable](https://docs.rs/crossbeam-epoch/0.9.17/x86_64-unknown-linux-gnu/crossbeam_epoch/atomic/trait.Pointable.html "trait crossbeam_epoch::atomic::Pointable") for T
+
+[Source](https://doc.rust-lang.org/nightly/src/core/convert/mod.rs.html#814-816)[§](#impl-TryFrom%3CU%3E-for-T)
+
+### impl\<T, U\> [TryFrom](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html "trait core::convert::TryFrom")\<U\> for T
+
+where U: [Into](https://doc.rust-lang.org/nightly/core/convert/trait.Into.html "trait core::convert::Into")\<T\>,
+
+[Source](https://doc.rust-lang.org/nightly/src/core/convert/mod.rs.html#798-800)[§](#impl-TryInto%3CU%3E-for-T)
+
+### impl\<T, U\> [TryInto](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html "trait core::convert::TryInto")\<U\> for T
+
+where U: [TryFrom](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html "trait core::convert::TryFrom")\<T\>,

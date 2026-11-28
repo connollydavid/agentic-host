@@ -1,0 +1,1190 @@
+BStr in bstr - Rust
+
+
+
+
+
+    
+        
+            
+
+                
+                
+                    
+                    Docs.rs
+                
+    
+            
+                
+                bstr-1.14.0
+            
+                
+                
+                    
+                        bstr 1.14.0
+                        
+                    
+                         Permalink
+                        
+                    
+                        
+                             Docs.rs crate page
+                        
+                    
+                            
+                            MIT OR Apache-2.0
+                        
+                            
+                                 18 November 2026
+                            
+                        
+
+                
+                    
+                        
+                            Links
+
+                            
+                                    
+                                         Repository
+                                    
+                                
+                                
+                                     crates.io
+                                
+                            
+
+                            
+                            
+                                
+                                     Source
+                                
+                            
+                        
+                    
+                        
+                            Owners
+                                    
+                                         BurntSushi
+                                    
+                                
+                    
+                
+
+                
+                    
+                        
+                            Dependencies
+
+                            
+                            
+                                
+                                    
+                                        
+                memchr ^2.7.1
+                
+                    normal
+                    
+                
+            
+        
+                regex-automata ^0.4.1
+                
+                    normal
+                    
+                        optional
+                    
+                
+            
+        
+                serde_core ^1.0.85
+                
+                    normal
+                    
+                        optional
+                    
+                
+            
+        
+                quickcheck ^1
+                
+                    dev
+                    
+                
+            
+        
+                ucd-parse ^0.1.3
+                
+                    dev
+                    
+                
+            
+        
+                unicode-segmentation ^1.2.1
+                
+                    dev
+                    
+                
+            
+        
+                                    
+                                
+                            
+                        
+                    
+
+                    
+                        
+                            Versions
+
+                            
+                                
+                                    
+                                
+                            
+                        
+                    
+                
+                    
+                    
+                    
+                        
+                            
+                                
+                                    
+                                        100%
+                                        of the crate is documented
+                                    
+                                
+                            
+                        
+                    
+        
+                
+                    
+                    Platform
+                
+
+                
+                
+            x86_64-unknown-linux-gnu
+        
+            
+                
+                    
+                    Feature flags
+                
+            
+        
+    
+    
+
+                
+                
+
+                
+                    
+                        docs.rs
+                         About docs.rs Badges Builds Metadata Shorthand URLs Download Rustdoc JSON Build queue Privacy policy
+                        
+                    
+                
+                
+                        Rust
+                        
+                            Rust website
+                            The Book
+
+                            Standard Library API Reference
+
+                            Rust by Example
+
+                            The Cargo Guide
+
+                            Clippy Documentation
+                        
+                    
+                
+                
+                
+                    
+                        
+                    
+
+                    
+                    
+                    
+                
+            
+        
+    
+
+
+
+
+
+
+Skip to main contentBStrbstr1.14.0BStrSectionsRepresentationTrait implementationsAssociated FunctionsnewMethods from Deref<Target=[u8]>align_toalign_to_mutarray_windowsas_arrayas_asciias_ascii_uncheckedas_chunksas_chunks_mutas_chunks_uncheckedas_chunks_unchecked_mutas_mut_arrayas_mut_ptras_mut_ptr_rangeas_mut_sliceas_ptras_ptr_rangeas_rchunksas_rchunks_mutas_simdas_simd_mutas_slicebinary_searchbinary_search_bybinary_search_by_keychunk_bychunk_by_mutchunkschunks_exactchunks_exact_mutchunks_mutclone_from_sliceconcatconnectcontainscopy_from_slicecopy_withinelement_offsetends_witheq_ignore_ascii_caseescape_asciifillfill_withfirstfirst_chunkfirst_chunk_mutfirst_mutgetget_disjoint_mutget_disjoint_unchecked_mutget_mutget_uncheckedget_unchecked_mutis_asciiis_emptyis_sortedis_sorted_byis_sorted_by_keyiteriter_mutjoinlastlast_chunklast_chunk_mutlast_mutlenmake_ascii_lowercasemake_ascii_uppercasepartial_sort_unstablepartial_sort_unstable_bypartial_sort_unstable_by_keypartition_deduppartition_dedup_bypartition_dedup_by_keypartition_pointrchunksrchunks_exactrchunks_exact_mutrchunks_mutrepeatreverserotate_leftrotate_rightrsplitrsplit_mutrsplit_oncersplitnrsplitn_mutselect_nth_unstableselect_nth_unstable_byselect_nth_unstable_by_keyshift_leftshift_rightsortsort_bysort_by_cached_keysort_by_keysort_unstablesort_unstable_bysort_unstable_by_keysplitsplit_ascii_whitespacesplit_atsplit_at_checkedsplit_at_mutsplit_at_mut_checkedsplit_at_mut_uncheckedsplit_at_uncheckedsplit_firstsplit_first_chunksplit_first_chunk_mutsplit_first_mutsplit_inclusivesplit_inclusive_mutsplit_lastsplit_last_chunksplit_last_chunk_mutsplit_last_mutsplit_mutsplit_offsplit_off_firstsplit_off_first_mutsplit_off_lastsplit_off_last_mutsplit_off_mutsplit_oncesplitnsplitn_mutstarts_withstrip_circumfixstrip_prefixstrip_suffixsubslice_rangeswapswap_uncheckedswap_with_sliceto_ascii_lowercaseto_ascii_uppercaseto_vecto_vec_intrim_asciitrim_ascii_endtrim_ascii_starttrim_prefixtrim_suffixutf8_chunkswindowsTrait ImplementationsAsMut<BStr>AsMut<BStr>AsMut<[u8]>AsRef<BStr>AsRef<BStr>AsRef<BStr>AsRef<BStr>AsRef<[u8]>Borrow<BStr>Borrow<BStr>Borrow<BStr>Borrow<BStr>Borrow<BStr>Borrow<[u8]>BorrowMut<BStr>BorrowMut<BStr>BorrowMut<BStr>BorrowMut<[u8]>CloneDebugDefaultDefaultDefaultDerefDerefMutDeserialize<'de>Deserialize<'de>DisplayEqFrom<&'a BStr>From<&'a BStr>From<&'a BStr>From<&'a [u8; N]>From<&'a [u8]>From<&'a str>From<Box<BStr>>From<Box<[u8]>>FromIterator<&'a BStr>HashIndex<Range<usize>>Index<RangeFrom<usize>>Index<RangeFull>Index<RangeInclusive<usize>>Index<RangeTo<usize>>Index<RangeToInclusive<usize>>Index<usize>IndexMut<Range<usize>>IndexMut<RangeFrom<usize>>IndexMut<RangeFull>IndexMut<RangeInclusive<usize>>IndexMut<RangeTo<usize>>IndexMut<RangeToInclusive<usize>>IndexMut<usize>OrdPartialEqPartialEq<&'a BStr>PartialEq<&'a BStr>PartialEq<&'a BStr>PartialEq<&'a BStr>PartialEq<&'a BStr>PartialEq<&'a BStr>PartialEq<&'a [u8; N]>PartialEq<&'a [u8]>PartialEq<&'a str>PartialEq<BStr>PartialEq<BStr>PartialEq<BStr>PartialEq<BStr>PartialEq<BStr>PartialEq<BStr>PartialEq<BStr>PartialEq<BStr>PartialEq<BStr>PartialEq<BString>PartialEq<BString>PartialEq<Cow<'a, BStr>>PartialEq<Cow<'a, [u8]>>PartialEq<Cow<'a, str>>PartialEq<String>PartialEq<String>PartialEq<Vec<u8>>PartialEq<Vec<u8>>PartialEq<[u8; N]>PartialEq<[u8]>PartialEq<str>PartialOrdPartialOrd<&'a BStr>PartialOrd<&'a BStr>PartialOrd<&'a BStr>PartialOrd<&'a [u8; N]>PartialOrd<&'a [u8]>PartialOrd<&'a str>PartialOrd<BStr>PartialOrd<BStr>PartialOrd<BStr>PartialOrd<BStr>PartialOrd<BStr>PartialOrd<BStr>PartialOrd<BStr>PartialOrd<BStr>PartialOrd<BStr>PartialOrd<BString>PartialOrd<BString>PartialOrd<String>PartialOrd<String>PartialOrd<Vec<u8>>PartialOrd<Vec<u8>>PartialOrd<[u8; N]>PartialOrd<[u8]>PartialOrd<str>SerializeToOwnedTryFrom<&'a BStr>TryFrom<&'a BStr>Auto Trait Implementations!SizedForgetFreezeMoveRefUnwindSafeSendSyncUnpinUnsafeUnpinUnwindSafeBlanket ImplementationsAnyBorrow<T>BorrowMut<T>ReceiverToStringIn crate bstrbstrStruct BStr Copy item pathSource pub struct BStr { /* private fields */ }Expand descriptionA wrapper for &[u8] that provides convenient string oriented trait impls.
+If you need ownership or a growable byte string buffer, then use
+BString.
+Using a &BStr is just like using a &[u8], since BStr
+implements Deref to [u8]. So all methods available on [u8]
+are also available on BStr.
+§Representation
+A &BStr has the same representation as a &str. That is, a &BStr is
+a fat pointer which consists of a pointer to some bytes and a length.
+§Trait implementations
+The BStr type has a number of trait implementations, and in particular,
+defines equality and ordinal comparisons between &BStr, &str and
+&[u8] for convenience.
+The Debug implementation for BStr shows its bytes as a normal string.
+For invalid UTF-8, hex escape sequences are used.
+The Display implementation behaves as if BStr were first lossily
+converted to a str. Invalid UTF-8 bytes are substituted with the Unicode
+replacement codepoint, which looks like this: �.
+Implementations§Source§impl BStrSourcepub fn new<B: ?Sized + AsRef<[u8]>>(bytes: &B) -> &BStrDirectly creates a BStr slice from anything that can be converted
+to a byte slice.
+This is very similar to the B function, except this
+returns a &BStr instead of a &[u8].
+This is a cost-free conversion.
+§Example
+You can create BStr’s from byte arrays, byte slices or even string
+slices:
+
+use bstr::BStr;
+
+let a = BStr::new(b"abc");
+let b = BStr::new(&b"abc"[..]);
+let c = BStr::new("abc");
+
+assert_eq!(a, b);
+assert_eq!(a, c);Methods from Deref<Target = [u8]>§1.23.0 · Sourcepub fn is_ascii(&self) -> boolChecks if all bytes in this slice are within the ASCII range.
+An empty slice returns true.
+Sourcepub fn as_ascii(&self) -> Option<&[AsciiChar]>🔬This is a nightly-only experimental API. (ascii_char)If this slice is_ascii, returns it as a slice of
+ASCII characters, otherwise returns None.
+Sourcepub unsafe fn as_ascii_unchecked(&self) -> &[AsciiChar]🔬This is a nightly-only experimental API. (ascii_char)Converts this slice of bytes into a slice of ASCII characters,
+without checking whether they’re valid.
+§Safety
+Every byte in the slice must be in 0..=127, or else this is UB.
+1.23.0 · Sourcepub fn eq_ignore_ascii_case(&self, other: &[u8]) -> boolChecks that two slices are an ASCII case-insensitive match.
+Same as to_ascii_lowercase(a) == to_ascii_lowercase(b),
+but without allocating and copying temporaries.
+1.23.0 · Sourcepub fn make_ascii_uppercase(&mut self)Converts this slice to its ASCII upper case equivalent in-place.
+ASCII letters ‘a’ to ‘z’ are mapped to ‘A’ to ‘Z’,
+but non-ASCII letters are unchanged.
+To return a new uppercased value without modifying the existing one, use
+to_ascii_uppercase.
+1.23.0 · Sourcepub fn make_ascii_lowercase(&mut self)Converts this slice to its ASCII lower case equivalent in-place.
+ASCII letters ‘A’ to ‘Z’ are mapped to ‘a’ to ‘z’,
+but non-ASCII letters are unchanged.
+To return a new lowercased value without modifying the existing one, use
+to_ascii_lowercase.
+1.60.0 · Sourcepub fn escape_ascii(&self) -> EscapeAscii<'_> ⓘReturns an iterator that produces an escaped version of this slice,
+treating it as an ASCII string.
+§Examples
+let s = b"0\t\r\n'\"\\\x9d";
+let escaped = s.escape_ascii().to_string();
+assert_eq!(escaped, "0\\t\\r\\n\\'\\\"\\\\\\x9d");1.80.0 · Sourcepub fn trim_ascii_start(&self) -> &[u8] ⓘReturns a byte slice with leading ASCII whitespace bytes removed.
+‘Whitespace’ refers to the definition used by
+u8::is_ascii_whitespace. Importantly, this definition excludes
+the \0x0B byte even though it has the Unicode White_Space property
+and is removed by str::trim_start.
+§Examples
+assert_eq!(b" \t hello world\n".trim_ascii_start(), b"hello world\n");
+assert_eq!(b"  ".trim_ascii_start(), b"");
+assert_eq!(b"".trim_ascii_start(), b"");1.80.0 · Sourcepub fn trim_ascii_end(&self) -> &[u8] ⓘReturns a byte slice with trailing ASCII whitespace bytes removed.
+‘Whitespace’ refers to the definition used by
+u8::is_ascii_whitespace. Importantly, this definition excludes
+the \0x0B byte even though it has the Unicode White_Space property
+and is removed by str::trim_end.
+§Examples
+assert_eq!(b"\r hello world\n ".trim_ascii_end(), b"\r hello world");
+assert_eq!(b"  ".trim_ascii_end(), b"");
+assert_eq!(b"".trim_ascii_end(), b"");1.80.0 · Sourcepub fn trim_ascii(&self) -> &[u8] ⓘReturns a byte slice with leading and trailing ASCII whitespace bytes
+removed.
+‘Whitespace’ refers to the definition used by
+u8::is_ascii_whitespace. Importantly, this definition excludes
+the \0x0B byte even though it has the Unicode White_Space property
+and is removed by str::trim.
+§Examples
+assert_eq!(b"\r hello world\n ".trim_ascii(), b"hello world");
+assert_eq!(b"  ".trim_ascii(), b"");
+assert_eq!(b"".trim_ascii(), b"");Sourcepub fn split_ascii_whitespace(&self) -> SplitAsciiWhitespace<'_> ⓘ🔬This is a nightly-only experimental API. (u8_split_ascii_whitespace)Splits a byte slice by ASCII whitespace.
+The returned iterator yields byte slices that are subslices of the
+original byte slice, separated by any amount of ASCII whitespace.
+This uses the same definition as u8::is_ascii_whitespace.
+§Examples
+Basic usage:
+
+#![feature(u8_split_ascii_whitespace)]
+
+let mut iter = b"A few words".split_ascii_whitespace();
+
+assert_eq!(Some(&b"A"[..]), iter.next());
+assert_eq!(Some(&b"few"[..]), iter.next());
+assert_eq!(Some(&b"words"[..]), iter.next());
+
+assert_eq!(None, iter.next());
+Various kinds of ASCII whitespace are considered
+(see u8::is_ascii_whitespace):
+
+#![feature(u8_split_ascii_whitespace)]
+
+let mut iter = b" Mary   had\ta little  \n\t lamb".split_ascii_whitespace();
+
+assert_eq!(Some(&b"Mary"[..]), iter.next());
+assert_eq!(Some(&b"had"[..]), iter.next());
+assert_eq!(Some(&b"a"[..]), iter.next());
+assert_eq!(Some(&b"little"[..]), iter.next());
+assert_eq!(Some(&b"lamb"[..]), iter.next());
+
+assert_eq!(None, iter.next());
+If the byte slice is empty or contains only ASCII whitespace, the iterator
+yields no byte slices:
+
+#![feature(u8_split_ascii_whitespace)]
+
+assert_eq!(b"".split_ascii_whitespace().next(), None);
+assert_eq!(b"   ".split_ascii_whitespace().next(), None);1.0.0 · Sourcepub fn len(&self) -> usizeReturns the number of elements in the slice.
+§Examples
+let a = [1, 2, 3];
+assert_eq!(a.len(), 3);1.0.0 · Sourcepub fn is_empty(&self) -> boolReturns true if the slice has a length of 0.
+§Examples
+let a = [1, 2, 3];
+assert!(!a.is_empty());
+
+let b: &[i32] = &[];
+assert!(b.is_empty());1.0.0 · Sourcepub fn first(&self) -> Option<&T>Returns the first element of the slice, or None if it is empty.
+§Examples
+let v = [10, 40, 30];
+assert_eq!(Some(&10), v.first());
+
+let w: &[i32] = &[];
+assert_eq!(None, w.first());1.0.0 · Sourcepub fn first_mut(&mut self) -> Option<&mut T>Returns a mutable reference to the first element of the slice, or None if it is empty.
+§Examples
+let x = &mut [0, 1, 2];
+
+if let Some(first) = x.first_mut() {
+    *first = 5;
+}
+assert_eq!(x, &[5, 1, 2]);
+
+let y: &mut [i32] = &mut [];
+assert_eq!(None, y.first_mut());1.5.0 · Sourcepub fn split_first(&self) -> Option<(&T, &[T])>Returns the first and all the rest of the elements of the slice, or None if it is empty.
+§Examples
+let x = &[0, 1, 2];
+
+if let Some((first, elements)) = x.split_first() {
+    assert_eq!(first, &0);
+    assert_eq!(elements, &[1, 2]);
+}1.5.0 · Sourcepub fn split_first_mut(&mut self) -> Option<(&mut T, &mut [T])>Returns the first and all the rest of the elements of the slice, or None if it is empty.
+§Examples
+let x = &mut [0, 1, 2];
+
+if let Some((first, elements)) = x.split_first_mut() {
+    *first = 3;
+    elements[0] = 4;
+    elements[1] = 5;
+}
+assert_eq!(x, &[3, 4, 5]);1.5.0 · Sourcepub fn split_last(&self) -> Option<(&T, &[T])>Returns the last and all the rest of the elements of the slice, or None if it is empty.
+§Examples
+let x = &[0, 1, 2];
+
+if let Some((last, elements)) = x.split_last() {
+    assert_eq!(last, &2);
+    assert_eq!(elements, &[0, 1]);
+}1.5.0 · Sourcepub fn split_last_mut(&mut self) -> Option<(&mut T, &mut [T])>Returns the last and all the rest of the elements of the slice, or None if it is empty.
+§Examples
+let x = &mut [0, 1, 2];
+
+if let Some((last, elements)) = x.split_last_mut() {
+    *last = 3;
+    elements[0] = 4;
+    elements[1] = 5;
+}
+assert_eq!(x, &[4, 5, 3]);1.0.0 · Sourcepub fn last(&self) -> Option<&T>Returns the last element of the slice, or None if it is empty.
+§Examples
+let v = [10, 40, 30];
+assert_eq!(Some(&30), v.last());
+
+let w: &[i32] = &[];
+assert_eq!(None, w.last());1.0.0 · Sourcepub fn last_mut(&mut self) -> Option<&mut T>Returns a mutable reference to the last item in the slice, or None if it is empty.
+§Examples
+let x = &mut [0, 1, 2];
+
+if let Some(last) = x.last_mut() {
+    *last = 10;
+}
+assert_eq!(x, &[0, 1, 10]);
+
+let y: &mut [i32] = &mut [];
+assert_eq!(None, y.last_mut());1.77.0 · Sourcepub fn first_chunk<const N: usize>(&self) -> Option<&[T; N]>Returns an array reference to the first N items in the slice.
+If the slice is not at least N in length, this will return None.
+§Examples
+let u = [10, 40, 30];
+assert_eq!(Some(&[10, 40]), u.first_chunk::<2>());
+
+let v: &[i32] = &[10];
+assert_eq!(None, v.first_chunk::<2>());
+
+let w: &[i32] = &[];
+assert_eq!(Some(&[]), w.first_chunk::<0>());1.77.0 · Sourcepub fn first_chunk_mut<const N: usize>(&mut self) -> Option<&mut [T; N]>Returns a mutable array reference to the first N items in the slice.
+If the slice is not at least N in length, this will return None.
+§Examples
+let x = &mut [0, 1, 2];
+
+if let Some(first) = x.first_chunk_mut::<2>() {
+    first[0] = 5;
+    first[1] = 4;
+}
+assert_eq!(x, &[5, 4, 2]);
+
+assert_eq!(None, x.first_chunk_mut::<4>());1.77.0 · Sourcepub fn split_first_chunk<const N: usize>(&self) -> Option<(&[T; N], &[T])>Returns an array reference to the first N items in the slice and the remaining slice.
+If the slice is not at least N in length, this will return None.
+§Examples
+let x = &[0, 1, 2];
+
+if let Some((first, elements)) = x.split_first_chunk::<2>() {
+    assert_eq!(first, &[0, 1]);
+    assert_eq!(elements, &[2]);
+}
+
+assert_eq!(None, x.split_first_chunk::<4>());1.77.0 · Sourcepub fn split_first_chunk_mut<const N: usize>(
+    &mut self,
+) -> Option<(&mut [T; N], &mut [T])>Returns a mutable array reference to the first N items in the slice and the remaining
+slice.
+If the slice is not at least N in length, this will return None.
+§Examples
+let x = &mut [0, 1, 2];
+
+if let Some((first, elements)) = x.split_first_chunk_mut::<2>() {
+    first[0] = 3;
+    first[1] = 4;
+    elements[0] = 5;
+}
+assert_eq!(x, &[3, 4, 5]);
+
+assert_eq!(None, x.split_first_chunk_mut::<4>());1.77.0 · Sourcepub fn split_last_chunk<const N: usize>(&self) -> Option<(&[T], &[T; N])>Returns an array reference to the last N items in the slice and the remaining slice.
+If the slice is not at least N in length, this will return None.
+§Examples
+let x = &[0, 1, 2];
+
+if let Some((elements, last)) = x.split_last_chunk::<2>() {
+    assert_eq!(elements, &[0]);
+    assert_eq!(last, &[1, 2]);
+}
+
+assert_eq!(None, x.split_last_chunk::<4>());1.77.0 · Sourcepub fn split_last_chunk_mut<const N: usize>(
+    &mut self,
+) -> Option<(&mut [T], &mut [T; N])>Returns a mutable array reference to the last N items in the slice and the remaining
+slice.
+If the slice is not at least N in length, this will return None.
+§Examples
+let x = &mut [0, 1, 2];
+
+if let Some((elements, last)) = x.split_last_chunk_mut::<2>() {
+    last[0] = 3;
+    last[1] = 4;
+    elements[0] = 5;
+}
+assert_eq!(x, &[5, 3, 4]);
+
+assert_eq!(None, x.split_last_chunk_mut::<4>());1.77.0 · Sourcepub fn last_chunk<const N: usize>(&self) -> Option<&[T; N]>Returns an array reference to the last N items in the slice.
+If the slice is not at least N in length, this will return None.
+§Examples
+let u = [10, 40, 30];
+assert_eq!(Some(&[40, 30]), u.last_chunk::<2>());
+
+let v: &[i32] = &[10];
+assert_eq!(None, v.last_chunk::<2>());
+
+let w: &[i32] = &[];
+assert_eq!(Some(&[]), w.last_chunk::<0>());1.77.0 · Sourcepub fn last_chunk_mut<const N: usize>(&mut self) -> Option<&mut [T; N]>Returns a mutable array reference to the last N items in the slice.
+If the slice is not at least N in length, this will return None.
+§Examples
+let x = &mut [0, 1, 2];
+
+if let Some(last) = x.last_chunk_mut::<2>() {
+    last[0] = 10;
+    last[1] = 20;
+}
+assert_eq!(x, &[0, 10, 20]);
+
+assert_eq!(None, x.last_chunk_mut::<4>());1.0.0 · Sourcepub fn get<I>(&self, index: I) -> Option<&<I as SliceIndex<[T]>>::Output>where
+    I: SliceIndex<[T]>,Returns a reference to an element or subslice depending on the type of
+index.
+
+If given a position, returns a reference to the element at that
+position or None if out of bounds.
+If given a range, returns the subslice corresponding to that range,
+or None if out of bounds.
+
+§Examples
+let v = [10, 40, 30];
+assert_eq!(Some(&40), v.get(1));
+assert_eq!(Some(&[10, 40][..]), v.get(0..2));
+assert_eq!(None, v.get(3));
+assert_eq!(None, v.get(0..4));1.0.0 · Sourcepub fn get_mut<I>(
+    &mut self,
+    index: I,
+) -> Option<&mut <I as SliceIndex<[T]>>::Output>where
+    I: SliceIndex<[T]>,Returns a mutable reference to an element or subslice depending on the
+type of index (see get) or None if the index is out of bounds.
+§Examples
+let x = &mut [0, 1, 2];
+
+if let Some(elem) = x.get_mut(1) {
+    *elem = 42;
+}
+assert_eq!(x, &[0, 42, 2]);1.0.0 · Sourcepub unsafe fn get_unchecked<I>(
+    &self,
+    index: I,
+) -> &<I as SliceIndex<[T]>>::Outputwhere
+    I: SliceIndex<[T]>,Returns a reference to an element or subslice, without doing bounds
+checking.
+For a safe alternative see get.
+§Safety
+Calling this method with an out-of-bounds index is undefined behavior
+even if the resulting reference is not used.
+You can think of this like .get(index).unwrap_unchecked().  It’s UB
+to call .get_unchecked(len), even if you immediately convert to a
+pointer.  And it’s UB to call .get_unchecked(..len + 1),
+.get_unchecked(..=len), or similar.
+§Examples
+let x = &[1, 2, 4];
+
+unsafe {
+    assert_eq!(x.get_unchecked(1), &2);
+}1.0.0 · Sourcepub unsafe fn get_unchecked_mut<I>(
+    &mut self,
+    index: I,
+) -> &mut <I as SliceIndex<[T]>>::Outputwhere
+    I: SliceIndex<[T]>,Returns a mutable reference to an element or subslice, without doing
+bounds checking.
+For a safe alternative see get_mut.
+§Safety
+Calling this method with an out-of-bounds index is undefined behavior
+even if the resulting reference is not used.
+You can think of this like .get_mut(index).unwrap_unchecked().  It’s
+UB to call .get_unchecked_mut(len), even if you immediately convert
+to a pointer.  And it’s UB to call .get_unchecked_mut(..len + 1),
+.get_unchecked_mut(..=len), or similar.
+§Examples
+let x = &mut [1, 2, 4];
+
+unsafe {
+    let elem = x.get_unchecked_mut(1);
+    *elem = 13;
+}
+assert_eq!(x, &[1, 13, 4]);1.0.0 · Sourcepub fn as_ptr(&self) -> *const TReturns a raw pointer to the slice’s buffer.
+The caller must ensure that the slice outlives the pointer this
+function returns, or else it will end up dangling.
+The caller must also ensure that the memory the pointer (non-transitively) points to
+is never written to (except inside an UnsafeCell) using this pointer or any pointer
+derived from it. If you need to mutate the contents of the slice, use as_mut_ptr.
+Modifying the container referenced by this slice may cause its buffer
+to be reallocated, which would also make any pointers to it invalid.
+§Examples
+let x = &[1, 2, 4];
+let x_ptr = x.as_ptr();
+
+unsafe {
+    for i in 0..x.len() {
+        assert_eq!(x.get_unchecked(i), &*x_ptr.add(i));
+    }
+}1.0.0 · Sourcepub fn as_mut_ptr(&mut self) -> *mut TReturns an unsafe mutable pointer to the slice’s buffer.
+The caller must ensure that the slice outlives the pointer this
+function returns, or else it will end up dangling.
+Modifying the container referenced by this slice may cause its buffer
+to be reallocated, which would also make any pointers to it invalid.
+§Examples
+let x = &mut [1, 2, 4];
+let x_ptr = x.as_mut_ptr();
+
+unsafe {
+    for i in 0..x.len() {
+        *x_ptr.add(i) += 2;
+    }
+}
+assert_eq!(x, &[3, 4, 6]);1.48.0 · Sourcepub fn as_ptr_range(&self) -> Range<*const T> ⓘReturns the two raw pointers spanning the slice.
+The returned range is half-open, which means that the end pointer
+points one past the last element of the slice. This way, an empty
+slice is represented by two equal pointers, and the difference between
+the two pointers represents the size of the slice.
+See as_ptr for warnings on using these pointers. The end pointer
+requires extra caution, as it does not point to a valid element in the
+slice.
+This function is useful for interacting with foreign interfaces which
+use two pointers to refer to a range of elements in memory, as is
+common in C++.
+It can also be useful to check if a pointer to an element refers to an
+element of this slice:
+
+let a = [1, 2, 3];
+let x = &a[1] as *const _;
+let y = &5 as *const _;
+
+assert!(a.as_ptr_range().contains(&x));
+assert!(!a.as_ptr_range().contains(&y));1.48.0 · Sourcepub fn as_mut_ptr_range(&mut self) -> Range<*mut T> ⓘReturns the two unsafe mutable pointers spanning the slice.
+The returned range is half-open, which means that the end pointer
+points one past the last element of the slice. This way, an empty
+slice is represented by two equal pointers, and the difference between
+the two pointers represents the size of the slice.
+See as_mut_ptr for warnings on using these pointers. The end
+pointer requires extra caution, as it does not point to a valid element
+in the slice.
+This function is useful for interacting with foreign interfaces which
+use two pointers to refer to a range of elements in memory, as is
+common in C++.
+1.93.0 · Sourcepub fn as_array<const N: usize>(&self) -> Option<&[T; N]>Gets a reference to the underlying array.
+If N is not exactly equal to the length of self, then this method returns None.
+1.93.0 · Sourcepub fn as_mut_array<const N: usize>(&mut self) -> Option<&mut [T; N]>Gets a mutable reference to the slice’s underlying array.
+If N is not exactly equal to the length of self, then this method returns None.
+1.0.0 · Sourcepub fn swap(&mut self, a: usize, b: usize)Swaps two elements in the slice.
+If a equals b, it’s guaranteed that elements won’t change value.
+§Arguments
+
+a - The index of the first element
+b - The index of the second element
+
+§Panics
+Panics if a or b are out of bounds.
+§Examples
+let mut v = ["a", "b", "c", "d", "e"];
+v.swap(2, 4);
+assert!(v == ["a", "b", "e", "d", "c"]);Sourcepub unsafe fn swap_unchecked(&mut self, a: usize, b: usize)🔬This is a nightly-only experimental API. (slice_swap_unchecked)Swaps two elements in the slice, without doing bounds checking.
+For a safe alternative see swap.
+§Arguments
+
+a - The index of the first element
+b - The index of the second element
+
+§Safety
+Calling this method with an out-of-bounds index is undefined behavior.
+The caller has to ensure that a < self.len() and b < self.len().
+§Examples
+#![feature(slice_swap_unchecked)]
+
+let mut v = ["a", "b", "c", "d"];
+// SAFETY: we know that 1 and 3 are both indices of the slice
+unsafe { v.swap_unchecked(1, 3) };
+assert!(v == ["a", "d", "c", "b"]);1.0.0 · Sourcepub fn reverse(&mut self)Reverses the order of elements in the slice, in place.
+§Examples
+let mut v = [1, 2, 3];
+v.reverse();
+assert!(v == [3, 2, 1]);1.0.0 · Sourcepub fn iter(&self) -> Iter<'_, T> ⓘReturns an iterator over the slice.
+The iterator yields all items from start to end.
+§Examples
+let x = &[1, 2, 4];
+let mut iterator = x.iter();
+
+assert_eq!(iterator.next(), Some(&1));
+assert_eq!(iterator.next(), Some(&2));
+assert_eq!(iterator.next(), Some(&4));
+assert_eq!(iterator.next(), None);1.0.0 · Sourcepub fn iter_mut(&mut self) -> IterMut<'_, T> ⓘReturns an iterator that allows modifying each value.
+The iterator yields all items from start to end.
+§Examples
+let x = &mut [1, 2, 4];
+for elem in x.iter_mut() {
+    *elem += 2;
+}
+assert_eq!(x, &[3, 4, 6]);1.0.0 · Sourcepub fn windows(&self, size: usize) -> Windows<'_, T> ⓘReturns an iterator over all contiguous windows of length
+size. The windows overlap. If the slice is shorter than
+size, the iterator returns no values.
+§Panics
+Panics if size is zero.
+§Examples
+let slice = ['l', 'o', 'r', 'e', 'm'];
+let mut iter = slice.windows(3);
+assert_eq!(iter.next().unwrap(), &['l', 'o', 'r']);
+assert_eq!(iter.next().unwrap(), &['o', 'r', 'e']);
+assert_eq!(iter.next().unwrap(), &['r', 'e', 'm']);
+assert!(iter.next().is_none());
+If the slice is shorter than size:
+
+let slice = ['f', 'o', 'o'];
+let mut iter = slice.windows(4);
+assert!(iter.next().is_none());
+Because the Iterator trait cannot represent the required lifetimes,
+there is no windows_mut analog to windows;
+[0,1,2].windows_mut(2).collect() would violate the rules of references
+(though a LendingIterator analog is possible). You can sometimes use
+Cell::as_slice_of_cells in
+conjunction with windows instead:
+
+use std::cell::Cell;
+
+let mut array = ['R', 'u', 's', 't', ' ', '2', '0', '1', '5'];
+let slice = &mut array[..];
+let slice_of_cells: &[Cell<char>] = Cell::from_mut(slice).as_slice_of_cells();
+for w in slice_of_cells.windows(3) {
+    Cell::swap(&w[0], &w[2]);
+}
+assert_eq!(array, ['s', 't', ' ', '2', '0', '1', '5', 'u', 'R']);1.0.0 · Sourcepub fn chunks(&self, chunk_size: usize) -> Chunks<'_, T> ⓘReturns an iterator over chunk_size elements of the slice at a time, starting at the
+beginning of the slice.
+The chunks are slices and do not overlap. If chunk_size does not divide the length of the
+slice, then the last chunk will not have length chunk_size.
+See chunks_exact for a variant of this iterator that returns chunks of always exactly
+chunk_size elements, and rchunks for the same iterator but starting at the end of the
+slice.
+If your chunk_size is a constant, consider using as_chunks instead, which will
+give references to arrays of exactly that length, rather than slices.
+§Panics
+Panics if chunk_size is zero.
+§Examples
+let slice = ['l', 'o', 'r', 'e', 'm'];
+let mut iter = slice.chunks(2);
+assert_eq!(iter.next().unwrap(), &['l', 'o']);
+assert_eq!(iter.next().unwrap(), &['r', 'e']);
+assert_eq!(iter.next().unwrap(), &['m']);
+assert!(iter.next().is_none());1.0.0 · Sourcepub fn chunks_mut(&mut self, chunk_size: usize) -> ChunksMut<'_, T> ⓘReturns an iterator over chunk_size elements of the slice at a time, starting at the
+beginning of the slice.
+The chunks are mutable slices, and do not overlap. If chunk_size does not divide the
+length of the slice, then the last chunk will not have length chunk_size.
+See chunks_exact_mut for a variant of this iterator that returns chunks of always
+exactly chunk_size elements, and rchunks_mut for the same iterator but starting at
+the end of the slice.
+If your chunk_size is a constant, consider using as_chunks_mut instead, which will
+give references to arrays of exactly that length, rather than slices.
+§Panics
+Panics if chunk_size is zero.
+§Examples
+let v = &mut [0, 0, 0, 0, 0];
+let mut count = 1;
+
+for chunk in v.chunks_mut(2) {
+    for elem in chunk.iter_mut() {
+        *elem += count;
+    }
+    count += 1;
+}
+assert_eq!(v, &[1, 1, 2, 2, 3]);1.31.0 · Sourcepub fn chunks_exact(&self, chunk_size: usize) -> ChunksExact<'_, T> ⓘReturns an iterator over chunk_size elements of the slice at a time, starting at the
+beginning of the slice.
+The chunks are slices and do not overlap. If chunk_size does not divide the length of the
+slice, then the last up to chunk_size-1 elements will be omitted and can be retrieved
+from the remainder function of the iterator.
+Due to each chunk having exactly chunk_size elements, the compiler can often optimize the
+resulting code better than in the case of chunks.
+See chunks for a variant of this iterator that also returns the remainder as a smaller
+chunk, and rchunks_exact for the same iterator but starting at the end of the slice.
+If your chunk_size is a constant, consider using as_chunks instead, which will
+give references to arrays of exactly that length, rather than slices.
+§Panics
+Panics if chunk_size is zero.
+§Examples
+let slice = ['l', 'o', 'r', 'e', 'm'];
+let mut iter = slice.chunks_exact(2);
+assert_eq!(iter.next().unwrap(), &['l', 'o']);
+assert_eq!(iter.next().unwrap(), &['r', 'e']);
+assert!(iter.next().is_none());
+assert_eq!(iter.remainder(), &['m']);1.31.0 · Sourcepub fn chunks_exact_mut(&mut self, chunk_size: usize) -> ChunksExactMut<'_, T> ⓘReturns an iterator over chunk_size elements of the slice at a time, starting at the
+beginning of the slice.
+The chunks are mutable slices, and do not overlap. If chunk_size does not divide the
+length of the slice, then the last up to chunk_size-1 elements will be omitted and can be
+retrieved from the into_remainder function of the iterator.
+Due to each chunk having exactly chunk_size elements, the compiler can often optimize the
+resulting code better than in the case of chunks_mut.
+See chunks_mut for a variant of this iterator that also returns the remainder as a
+smaller chunk, and rchunks_exact_mut for the same iterator but starting at the end of
+the slice.
+If your chunk_size is a constant, consider using as_chunks_mut instead, which will
+give references to arrays of exactly that length, rather than slices.
+§Panics
+Panics if chunk_size is zero.
+§Examples
+let v = &mut [0, 0, 0, 0, 0];
+let mut count = 1;
+
+for chunk in v.chunks_exact_mut(2) {
+    for elem in chunk.iter_mut() {
+        *elem += count;
+    }
+    count += 1;
+}
+assert_eq!(v, &[1, 1, 2, 2, 0]);1.88.0 · Sourcepub unsafe fn as_chunks_unchecked<const N: usize>(&self) -> &[[T; N]]Splits the slice into a slice of N-element arrays,
+assuming that there’s no remainder.
+This is the inverse operation to as_flattened.
+As this is unsafe, consider whether you could use as_chunks or
+as_rchunks instead, perhaps via something like
+if let (chunks, []) = slice.as_chunks() or
+let (chunks, []) = slice.as_chunks() else { unreachable!() };.
+§Safety
+This may only be called when
+
+The slice splits exactly into N-element chunks (aka self.len() % N == 0).
+N != 0.
+
+§Examples
+let slice: &[char] = &['l', 'o', 'r', 'e', 'm', '!'];
+let chunks: &[[char; 1]] =
+    // SAFETY: 1-element chunks never have remainder
+    unsafe { slice.as_chunks_unchecked() };
+assert_eq!(chunks, &[['l'], ['o'], ['r'], ['e'], ['m'], ['!']]);
+let chunks: &[[char; 3]] =
+    // SAFETY: The slice length (6) is a multiple of 3
+    unsafe { slice.as_chunks_unchecked() };
+assert_eq!(chunks, &[['l', 'o', 'r'], ['e', 'm', '!']]);
+
+// These would be unsound:
+// let chunks: &[[_; 5]] = slice.as_chunks_unchecked() // The slice length is not a multiple of 5
+// let chunks: &[[_; 0]] = slice.as_chunks_unchecked() // Zero-length chunks are never allowed1.88.0 · Sourcepub fn as_chunks<const N: usize>(&self) -> (&[[T; N]], &[T])Splits the slice into a slice of N-element arrays,
+starting at the beginning of the slice,
+and a remainder slice with length strictly less than N.
+The remainder is meaningful in the division sense.  Given
+let (chunks, remainder) = slice.as_chunks(), then:
+
+chunks.len() equals slice.len() / N,
+remainder.len() equals slice.len() % N, and
+slice.len() equals chunks.len() * N + remainder.len().
+
+You can flatten the chunks back into a slice-of-T with as_flattened.
+§Panics
+Panics if N is zero.
+Note that this check is against a const generic parameter, not a runtime
+value, and thus a particular monomorphization will either always panic
+or it will never panic.
+§Examples
+let slice = ['l', 'o', 'r', 'e', 'm'];
+let (chunks, remainder) = slice.as_chunks();
+assert_eq!(chunks, &[['l', 'o'], ['r', 'e']]);
+assert_eq!(remainder, &['m']);
+If you expect the slice to be an exact multiple, you can combine
+let-else with an empty slice pattern:
+
+let slice = ['R', 'u', 's', 't'];
+let (chunks, []) = slice.as_chunks::<2>() else {
+    panic!("slice didn't have even length")
+};
+assert_eq!(chunks, &[['R', 'u'], ['s', 't']]);1.88.0 · Sourcepub fn as_rchunks<const N: usize>(&self) -> (&[T], &[[T; N]])Splits the slice into a slice of N-element arrays,
+starting at the end of the slice,
+and a remainder slice with length strictly less than N.
+The remainder is meaningful in the division sense.  Given
+let (remainder, chunks) = slice.as_rchunks(), then:
+
+remainder.len() equals slice.len() % N,
+chunks.len() equals slice.len() / N, and
+slice.len() equals chunks.len() * N + remainder.len().
+
+You can flatten the chunks back into a slice-of-T with as_flattened.
+§Panics
+Panics if N is zero.
+Note that this check is against a const generic parameter, not a runtime
+value, and thus a particular monomorphization will either always panic
+or it will never panic.
+§Examples
+let slice = ['l', 'o', 'r', 'e', 'm'];
+let (remainder, chunks) = slice.as_rchunks();
+assert_eq!(remainder, &['l']);
+assert_eq!(chunks, &[['o', 'r'], ['e', 'm']]);1.88.0 · Sourcepub unsafe fn as_chunks_unchecked_mut<const N: usize>(
+    &mut self,
+) -> &mut [[T; N]]Splits the slice into a slice of N-element arrays,
+assuming that there’s no remainder.
+This is the inverse operation to as_flattened_mut.
+As this is unsafe, consider whether you could use as_chunks_mut or
+as_rchunks_mut instead, perhaps via something like
+if let (chunks, []) = slice.as_chunks_mut() or
+let (chunks, []) = slice.as_chunks_mut() else { unreachable!() };.
+§Safety
+This may only be called when
+
+The slice splits exactly into N-element chunks (aka self.len() % N == 0).
+N != 0.
+
+§Examples
+let slice: &mut [char] = &mut ['l', 'o', 'r', 'e', 'm', '!'];
+let chunks: &mut [[char; 1]] =
+    // SAFETY: 1-element chunks never have remainder
+    unsafe { slice.as_chunks_unchecked_mut() };
+chunks[0] = ['L'];
+assert_eq!(chunks, &[['L'], ['o'], ['r'], ['e'], ['m'], ['!']]);
+let chunks: &mut [[char; 3]] =
+    // SAFETY: The slice length (6) is a multiple of 3
+    unsafe { slice.as_chunks_unchecked_mut() };
+chunks[1] = ['a', 'x', '?'];
+assert_eq!(slice, &['L', 'o', 'r', 'a', 'x', '?']);
+
+// These would be unsound:
+// let chunks: &[[_; 5]] = slice.as_chunks_unchecked_mut() // The slice length is not a multiple of 5
+// let chunks: &[[_; 0]] = slice.as_chunks_unchecked_mut() // Zero-length chunks are never allowed1.88.0 · Sourcepub fn as_chunks_mut<const N: usize>(&mut self) -> (&mut [[T; N]], &mut [T])Splits the slice into a slice of N-element arrays,
+starting at the beginning of the slice,
+and a remainder slice with length strictly less than N.
+The remainder is meaningful in the division sense.  Given
+let (chunks, remainder) = slice.as_chunks_mut(), then:
+
+chunks.len() equals slice.len() / N,
+remainder.len() equals slice.len() % N, and
+slice.len() equals chunks.len() * N + remainder.len().
+
+You can flatten the chunks back into a slice-of-T with as_flattened_mut.
+§Panics
+Panics if N is zero.
+Note that this check is against a const generic parameter, not a runtime
+value, and thus a particular monomorphization will either always panic
+or it will never panic.
+§Examples
+let v = &mut [0, 0, 0, 0, 0];
+let mut count = 1;
+
+let (chunks, remainder) = v.as_chunks_mut();
+remainder[0] = 9;
+for chunk in chunks {
+    *chunk = [count; 2];
+    count += 1;
+}
+assert_eq!(v, &[1, 1, 2, 2, 9]);1.88.0 · Sourcepub fn as_rchunks_mut<const N: usize>(&mut self) -> (&mut [T], &mut [[T; N]])Splits the slice into a slice of N-element arrays,
+starting at the end of the slice,
+and a remainder slice with length strictly less than N.
+The remainder is meaningful in the division sense.  Given
+let (remainder, chunks) = slice.as_rchunks_mut(), then:
+
+remainder.len() equals slice.len() % N,
+chunks.len() equals slice.len() / N, and
+slice.len() equals chunks.len() * N + remainder.len().
+
+You can flatten the chunks back into a slice-of-T with as_flattened_mut.
+§Panics
+Panics if N is zero.
+Note that this check is against a const generic parameter, not a runtime
+value, and thus a particular monomorphization will either always panic
+or it will never panic.
+§Examples
+let v = &mut [0, 0, 0, 0, 0];
+let mut count = 1;
+
+let (remainder, chunks) = v.as_rchunks_mut();
+remainder[0] = 9;
+for chunk in chunks {
+    *chunk = [count; 2];
+    count += 1;
+}
+assert_eq!(v, &[9, 1, 1, 2, 2]);1.94.0 · Sourcepub fn array_windows<const N: usize>(&self) -> ArrayWindows<'_, T, N> ⓘReturns an iterator over overlapping windows of N elements of a slice,
+starting at the beginning of the slice.
+This is the const generic equivalent of windows.
+If N is greater than the size of the slice, it will return no windows.
+§Panics
+Panics if N is zero.
+Note that this check is against a const generic parameter, not a runtime
+value, and thus a particular monomorphization will either always panic
+or it will never panic.
+§Examples
+let slice = [0, 1, 2, 3];
+let mut iter = slice.array_windows();
+assert_eq!(iter.next().unwrap(), &[0, 1]);
+assert_eq!(iter.next().unwrap(), &[1, 2]);
+assert_eq!(iter.next().unwrap(), &[2, 3]);
+assert!(iter.next().is_none());1.31.0 · Sourcepub fn rchunks(&self, chunk_size: usize) -> RChunks<'_, T> ⓘReturns an iterator over chunk_size elements of the slice at a time, starting at the end
+of the slice.
+The chunks are slices and do not overlap. If chunk_size does not divide the length of the
+slice, then the last chunk will not have length chunk_size.
+See rchunks_exact for a variant of this iterator that returns chunks of always exactly
+chunk_size elements, and chunks for the same iterator but starting at the beginning
+of the slice.
+If your chunk_size is a constant, consider using as_rchunks instead, which will
+give references to arrays of exactly that length, rather than slices.
+§Panics
+Panics if chunk_size is zero.
+§Examples
+let slice = ['l', 'o', 'r', 'e', 'm'];
+let mut iter = slice.rchunks(2);
+assert_eq!(iter.next().unwrap(), &['e', 'm']);
+assert_eq!(iter.next().unwrap(), &['o', 'r']);
+assert_eq!(iter.next().unwrap(), &['l']);
+assert!(iter.next().is_none());1.31.0 · Sourcepub fn rchunks_mut(&mut self, chunk_size: usize) -> RChunksMut<'_, T> ⓘReturns an iterator over chunk_size elements of the slice at a time, starting at the end
+of the slice.
+The chunks are mutable slices, and do not overlap. If chunk_size does not divide the
+length of the slice, then the last chunk will not have length chunk_size.
+See rchunks_exact_mut for a variant of this iterator that returns chunks of always
+exactly chunk_size elements, and chunks_mut for the same iterator but starting at the
+beginning of the slice.
+If your chunk_size is a constant, consider using as_rchunks_mut instead, which will
+give references to arrays of exactly that length, rather than slices.
+§Panics
+Panics if chunk_size is zero.
+§Examples
+let v = &mut [0, 0, 0, 0, 0];
+let mut count = 1;
+
+for chunk in v.rchunks_mut(2) {
+    for elem in chunk.iter_mut() {
+        *elem += count;
+    }
+    count += 1;
+}
+assert_eq!(v, &[3, 2, 2, 1, 1]);1.31.0 · Sourcepub fn rchunks_exact(&self, chunk_size: usize) -> RChunksExact<'_, T> ⓘReturns an iterator over chunk_size elements of the slice at a time, starting at the
+end of the slice.
+The chunks are slices and do not overlap. If chunk_size does not divide the length of the
+slice, then the last up to chunk_size-1 elements will be omitted and can be retrieved
+from the remainder function of the iterator.
+Due to each chunk having exactly chunk_size elements, the compiler can often optimize the
+resulting code better than in the case of rchunks.
+See rchunks for a variant of this iterator that also returns the remainder as a smaller
+chunk, and chunks_exact for the same iterator but starting at the beginning of the
+slice.
+If your chunk_size is a constant, consider using as_rchunks instead, which will
+give references to arrays of exactly that length, rather than slices.
+§Panics
+Panics if chunk_size is zero.
+§Examples
+let slice = ['l', 'o', 'r', 'e', 'm'];
+let mut iter = slice.rchunks_exact(2);
+assert_eq!(iter.next().unwrap(), &['e', 'm']);
+assert_eq!(iter.next().unwrap(), &['o', 'r']);
+assert!(iter.next().is_none());
+assert_eq!(iter.remainder(), &['l']);1.31.0 · Sourcepub fn rchunks_exact_mut(&mut self, chunk_size: usize) -> RChunksExactMut<'_, T> ⓘReturns an iterator over chunk_size elements of the slice at a time, starting at the end
+of the slice.
+The chunks are mutable slices, and do not overlap. If chunk_size does not divide the
+length of the slice, then the last up to chunk_size-1 elements will be omitted and can be
+retrieved from the into_remainder function of the iterator.
+Due to each chunk having exactly chunk_size elements, the compiler can often optimize the
+resulting code better than in the case of chunks_mut.
+See rchunks_mut for a variant of this iterator that also returns the remainder as a
+smaller chunk, and chunks_exact_mut for the same iterator but starting at the beginning
+of the slice.
+If your chunk_size is a constant, consider using as_rchunks_mut instead, which will
+give references to arrays of exactly that length, rather than slices.
+§Panics
+Panics if chunk_size is zero.
+§Examples
+let v = &mut [0, 0, 0, 0, 0];
+let mut count = 1;
+
+for chunk in v.rchunks_exact_mut(2) {
+    for elem in chunk.iter_mut() {
+        *elem += count;
+    }
+    count += 1;
+}
+assert_eq!(v, &[0, 2, 2, 1, 1]);1.77.0 · Sourcepub fn chunk_by<F>(&self, pred: F) -> ChunkBy<'_, T, F> ⓘwhere
+    F: FnMut(&T, &T) -> bool,Returns an iterator over the slice producing non-overlapping runs
+of elements using the predicate to separate them.
+The predicate is called for every pair of consecutive elements,
+meaning that it is called on slice[0] and slice[1],
+followed by slice[1] and slice[2], and so on.
+§Examples
+let slice = &[1, 1, 1, 3, 3, 2, 2, 2];
+
+let mut iter = slice.chunk_by(|a, b| a == b);
+
+assert_eq!(iter.next(), Some(&[1, 1, 1][..]));
+assert_eq!(iter.next(), Some(&[3, 3][..]));
+assert_eq!(iter.next(), Some(&[2, 2, 2][..]));
+assert_eq!(iter.next(), None);
+This method can be used to extract the sorted subslices:
+
+let slice = &[1, 1, 2, 3, 2, 3, 2, 3, 4];
+
+let mut iter = slice.chunk_by(|a, b| a <= b);
+
+assert_eq!(iter.next(), Some(&[1, 1, 2, 3][..]));
+assert_eq!(iter.next(), Some(&[2, 3][..]));
+assert_eq!(iter.next(), Some(&[2, 3, 4][..]));
+assert_eq!(iter.next(), None);1.77.0 · Sourcepub fn chunk_by_mut<F>(&mut self, pred: F) -> ChunkByMut<'_, T, F> ⓘwhere
+    F: FnMut(&T, &T) -> bool,Returns an iterator over the slice producing non-overlapping mutable
+runs of elements using the predicate to separate them.
+The predicate is called for every pair of consecutive elements,
+meaning that it is called on slice[0] and slice[1],
+followed by slice[1] and slice[2], and so on.
+§Examples
+let slice = &mut [1, 1, 1, 3, 3, 2, 2, 2];
+
+let mut iter = slice.chunk_by_mut(|a, b| a == b);
+
+assert_eq!(iter.next(), Some(&mut [1, 1, 1][..]));
+assert_eq!(iter.next(), Some(&mut [3, 3][..]));
+assert_eq!(iter.next(), Some(&mut [2, 2, 2][..]));
+assert_eq!(iter.next(), None);
+This method can be used to extract the sorted subslices:
+
+let slice = &mut [1, 1, 2, 3, 2, 3, 2, 3, 4];
+
+let mut iter = slice.chunk_by_mut(|a, b| a <= b);
+
+assert_eq!(iter.next(), Some(&mut [1, 1, 2, 3][..]));
+assert_eq!(iter.next(), Some(&mut [2, 3][..]));
+assert_eq!(iter.next(), Some(&mut [2, 3, 4][..]));
+assert_eq!(iter.next(), None);1.0.0 · Sourcepub fn split_at(&self, mid: usize) -> (&[T], &[T])Divides one slice into two at an index.
+The first will contain all indices from [0, mid) (excluding
+the index mid itself) and the second will contain all
+indices from [mid, len) (excluding the index len itself).
+§Panics
+Panics if mid > len.  For a non-panicking alternative see
+split_at_checked.
+§Examples
+let v = ['a', 'b', 'c'];
+
+{
+   let (left, right) = v.split_at(0);
+   assert_eq!(left, []);
+   assert_eq!(right, ['a', 'b', 'c']);
+}
+
+{
+    let (left, right) = v.split_at(2);
+    assert_eq!(left, ['a', 'b']);
+    assert_eq!(right, ['c']);
+}
+
+{
+    let (left, right) = v.split_at(3);
+    assert_eq!(left, ['a', 'b', 'c']);
+    assert_eq!(right, []);
+}1.0.0 · Sourcepub fn split_at_mut(&mut self, mid: usize) -> (&mut [T], &mut [T])Divides one mutable slice into two at an index.
+The first will contain all indices from [0, mid) (excluding
+the index mid itself) and the second will contain all
+indices from [mid, len) (excluding the index len itself).
+§Panics
+Panics if mid > len.  For a non-panicking alternative see
+split_at_mut_checked.
+§Examples
+let mut v = [1, 0, 3, 0, 5, 6];
+let (left, right) = v.split_at_mut(2);
+assert_eq!(left, [1, 0]);
+assert_eq!(right, [3, 0, 5, 6]);
+left[1] = 2;
+right[1] = 4;
+assert_eq!(v, [1, 2, 3, 4, 5, 6]);1.79.0 · Sourcepub unsafe fn split_at_unchecked(&self, mid: usize) -> (&[T], &[T])Divides one slice into two at an index, without doing bounds checking.
+The first will contain all indices from [0, mid) (excluding
+the index mid itself) and the second will contain all
+indices from [mid, len) (excluding the index len itself).
+For a safe alternative see split_at.
+§Safety
+Calling this method with an out-of-bounds index is undefined behavior
+even if the resulting reference is not used. The caller has to ensure that
+0 <= mid <= self.len().
+§Examples
+let v = ['a', 'b', 'c'];
+
+unsafe {
+   let (left, right) = v.split_at_unchecked(0);
+   assert_eq!(left, []);
+   assert_eq!(right, ['a', 'b', 'c']);
+}
+
+unsafe {
+    let (left, right) = v.split_at_unchecked(2);
+    assert_eq!(left, ['a', 'b']);
+    assert_eq!(right, ['c']);
+}
+
+unsafe {
+    let (left, right) = v.split_at_unchecked(3);
+    assert_eq!(left, ['a', 'b', 'c']);
+    assert_eq!(right, []);
+}1.79.0 · Sourcepub unsafe fn split_at_mut_unchecked(
+    &mut self,
+    mid: usize,
+) -> (&mut [T], &mut [T])Divides one mutable slice into two at an index, without doing bounds checking.
+The first will contain all indices from [0, mid) (excluding
+the index mid itself) and the second will contain all
+indices from [mid, len) (excluding the index len itself).
+For a safe alternative see split_at_mut.
+§Safety
+Calling this method with an out-of-bounds index is undefined behavior
+even if the resulting reference is not used. The caller has to ensure that
+0 <= mid <= self.len().
+§Examples
+let mut v = [1, 0, 3, 0, 5, 6];
+// scoped to restrict the lifetime of the borrows
+unsafe {
+    let (left, right) = v.split_a
+[showing lines 1-1189 of 3101 (last line cut); full output saved to /tmp/opencode/plan0113/selection/kanatami-house-path-crates/data/opencode/tool-output/tool_22084515f0016rujUNUqVN5t42]

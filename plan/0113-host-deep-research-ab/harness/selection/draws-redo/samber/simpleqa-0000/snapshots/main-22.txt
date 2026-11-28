@@ -1,0 +1,303 @@
+[Home](https://ci.cs.tu-dortmund.de/) [Lehre](https://ci.cs.tu-dortmund.de/studium/lehrveranstaltungen/) [Beschäftigte](https://ci.cs.tu-dortmund.de/beschaeftigte/) [Kontakt](https://ci.cs.tu-dortmund.de/kontakt/)
+
+- Dr.-Ing. Dr. Sc. h.c. Hans-Paul Schwefel
+
+  ** Professor emeritus of computer science**
+
+  ** born 4 December 1940 in [Berlin](http://www.berlin.de/english/index.html)**
+
+  ** Phone: 0231/755-7703 or \-7701**
+
+  ** Fax: 0231/755-7740**
+
+  ** E-mail: hps@uDo.edu**
+
+  ** W3: http://Ls11-www.cs.uni-dortmund.de/people/schwefel
+
+  - Alumus of the TU Berlin, the Faculty for Computer Science of the TU Dortmund, and The University of Birmingham
+
+    - Education
+
+      ** 1959 matriculation, [Canisius College](http://www.canisius.de), Berlin**
+
+      ** 1965 diploma in engineering (aero- and space technology), [Technical University of Berlin](http://www.tu-berlin.de/) (TUB), title of diploma thesis: Kybernetische Evolution als Strategie der experimentellen Forschung in der Strömungstechnik (in English: Cybernetic evolution as experimental research strategy in fluid mechanics)**
+
+      ** 1975 Dr.-Ing. graduation in process engineering, TUB, title of doctoral thesis: Evolutionsstrategie und numerische Optimierung (in English: Evolutionary strategy and numerical optimization)**
+
+      ** 1985 tenured full university professor (chair of Systems Analysis), [University of Dortmund](http://www.uni-dortmund.de/web/en/index.html), [Dept. of Comp. Sci.](http://www.cs.uni-dortmund.de/index.jsp?&userLanguage=en)
+
+      - Appointments
+
+        ** 1963-1965 junior assistant at the Hermann-Föttinger Institute for Hydrodynamics (HFI), TUB
+
+        ** 1965-1966 research assistant at the HFI-TUB**
+
+        ** subject: wall shear stress measurement techniques in turbulent flows, grant from the German Research Federation (DFG)
+
+        ** 1967-1970 R&D engineer, AEG Research Centre Berlin**
+
+        ** subject: liquid metal MHD energy conversion, basic research in [flashing nozzle](http://evonet.lri.fr/CIRCUS2/node.php?node=72) flow dynamics, later on responsible for the construction of a large liquid metal test facility
+
+        ** 1970-1975 grantee of the DFG at different institutes of the TUB**
+
+        ** subject: development and analysis of experimental and numerical optimization strategies, gleaned from organic evolution
+
+        ** 1976 research consultant for a DFG project at the medical school of the University of Hanover**
+
+        ** subject: analysis of the non-genetic variance among cloned animals
+
+        ** 1976-1984 senior research fellow at the [ Nuclear Research Centre (KFA) Jülich](http://www.kfa-juelich.de/kfa-e.html), programme group of [Systems Analysis and Technological Development (STE)](http://www.fz-juelich.de/portal/oea_ste_e)**
+
+        ** subject: national and international energy system modelling for the European Communities (EC) and the German government (BMWi \- ministry of economic affairs)**
+
+        ** later on head of the department for computer aided planning methods (REPLAN)**
+
+        ** subject: development of software tools for integrated interactive data analysis, dynamic simulation, and superimposed optimization
+
+        ** 1985-2006 holder of the chair for Systems Analysis at the University of Dortmund (UniDo), Department of Computer Science (Informatik)**
+
+        ****
+
+        ** deputy dean in 1989 and dean of the faculty 1990-1992**
+
+        ****
+
+        ** 1989-2006 member of the board of trustees of the [ Informatik Centrum Dortmund (ICD)](http://www.icd.de) (president from 1989 to 2002)**
+
+        ****
+
+        ** spokesman of the Collaborative Research Center [ (SFB 531)](http://sfbci.cs.uni-dortmund.de)for Computational Intelligence 1996-2004**
+
+        ****
+
+        ** vice-rector for research and junior scientists of the [University of Dortmund](http://www.uni-dortmund.de/web/en/index.html) 1998-2000**
+
+        ****
+
+        ** 2003-2005 spokesman of the Transfer Domain [TFB 37](http://www.dfg.de/en/research_funding/coordinated_programmes/collaborative_research_centres/programme_variations/transfer_units/list/tfb_detail_37.html) Data based generation of models by means of Computational Intelligence methods for solving industrial application problems**
+
+        ** 2013-2019 ombudsman for the graduate school "Discrete optimization of technical systems under uncertainty (GRK 1855)"
+
+        ** since March 2006 professor emeritus
+
+        - Teaching activities
+
+          ** 1978-1984 lectures on Technical Optimization and Evolution Strategies at the TUB, Dept. of Process Engineering
+
+          ** 1985-2006 lectures at the UniDo
+
+          - Systems Analysis
+
+          - Programming (LISP/Scheme)
+
+          - Evolutionary Strategies in Optimization
+
+          - Qualitative Theory of Selforganization
+
+          - Technical Optimization
+
+            seminaries on
+
+            - world modelling
+
+            - systems ecology
+
+            - stochastic search processes
+
+            - models of evolution
+
+            - adaptive learning
+
+            - theory and applications of GA and ES
+
+            - computational intelligence
+
+            - metaheuristics
+
+              supervisor of
+
+              - several project groups (12 students, one year each)
+
+              - more than 170 diploma theses
+
+              - 24 dissertations, 2 habilitations (venia legendi)
+
+          **
+
+          ** guest lectures 1988-2008
+
+          - 'Systems Analysis at the Interface of Engineering and Economics', Dalian University of Technology, China
+
+          - 'Evolution Strategies', Technical University of Ilmenau, GDR
+
+          - 'Introduction to Systems Analysis', Technical University of Tianjin, China
+
+          - 'Software Tools for Instrumental Systems Analysis', University of Tehran, Iran
+
+          - 'Evolutionary Algorithms', La Trobe University, Bundoora, Victoria, Australia
+
+          - 'Evolutionary Computation', University of Patras, Greece
+
+          - 'Evolutionary Optimisation', University of Ulster Magee Campus, Derry/Londonderry, Ulster, UK
+
+          - Books and Proceedings
+
+            H.-P. Schwefel: Numerische Optimierung von Computer-Modellen, Birkhäuser, Basle, 1977 \[identical to dissertation 1974/75\]
+
+            H.-P. Schwefel: Numerical Optimization of Computer Models, Wiley, Chichester, 1981 \[translation of dissertation plus extra paragraph on correlated mutations along a research report of 1975\]
+
+            H.-M. Voigt, H. Mühlenbein, and H.-P. Schwefel (Eds.): Evolution and Optimization, Proceedings of the Wartburg workshop in 1989, Akademie-Verlag, Berlin, 1990
+
+            H.-P. Schwefel and R. Männer (Eds.): Parallel Problem Solving from Nature \- PPSN I, Proceedings of the first PPSN workshop at Dortmund in 1990, Springer-Verlag, Berlin, 1991, vol. 496 of the Lecture Notes in Computer Science
+
+            Y. Davidor, H.-P. Schwefel, and R. Männer (Eds.): [ Parallel Problem Solving from Nature, PPSN III](http://www.springer.de/cgi-bin/search_book.pl?isbn=3-540-58484-6), Proceedings of the third PPSN conference at Jerusalem in Oct. 1994, Springer-Verlag, Berlin, 1994, vol. 866 of the [Lecture Notes in Computer Science](http://www.springeronline.com/sgw/cda/frontpage/0,11855,5-164-12-72397-0,00.html)
+
+            H.-P. Schwefel: [Evolution and Optimum Seeking](http://portal.acm.org/citation.cfm?id=529401), Wiley, New York, 1995 \[revised and slightly enlarged edition of the Wiley 1981 book above\]
+
+            V. Claus, J. Hopf, and H.-P. Schwefel (Eds.): [Evolutionary Algorithms and their Application](http://www.dagstuhl.de/9613/), Dagstuhl Seminar-Report No. 140, March 1996
+
+            H.-M. Voigt, W. Ebeling, I. Rechenberg, and H.-P. Schwefel (Eds.): [ Parallel Problem Solving from Nature \- PPSN IV](http://www.springer.de/cgi-bin/search_book.pl?isbn=3-540-61723-X), Proceedings of the fourth conference at Berlin in September 1996, Springer-Verlag, Berlin, 1996, Vol. 1141 of the [Lecture Notes in Computer Science](http://www.springeronline.com/sgw/cda/frontpage/0,11855,5-164-12-72397-0,00.html)
+
+            S. Hafner, H. Kiendl, and H.-P. Schwefel (Hrsg.): Computational Intelligence \- Neuronale Netze, Evolutionäre Algorithmen, Fuzzy Control im industriellen Einsatz, VDI Berichte 1381, VDI Verlag, Düsseldorf, 1998
+
+            A.E. Eiben, Th. Bäck, M. Schoenauer, and H.-P. Schwefel (Eds.): [ Parallel Problem Solving from Nature \- PPSN V](http://www.springer.de/cgi-bin/search_book.pl?isbn=3-540-65078-4), Proceedings of the fifth conference at Amsterdam in September 1998, Springer-Verlag, Berlin, 1998, Vol. 1498 of the [Lecture Notes in Computer Science](http://www.springeronline.com/sgw/cda/frontpage/0,11855,5-164-12-72397-0,00.html)
+
+            D.B. Fogel, H.-P. Schwefel, Th. Bäck, and X. Yao (Eds.): Proceedings of the Fifth IEEE Conference on Evolutionary Computation at Anchorage AK in May 1998 (as part of the Second IEEE World Congress on Computational Intelligence (WCCI'98)), IEEE Press, Piscataway NJ, 1998
+
+            S. Hafner, H. Kiendl, R. Kruse, and H.-P. Schwefel (Hrsg.): Computational Intelligence im industriellen Einsatz, VDI Berichte 1526, VDI Verlag, Düsseldorf, 2000
+
+            M. Schoenauer, K. Deb, G. Rudolph, X. Yao, E. Lutton, J.J. Merelo, and H.-P. Schwefel (Eds.): [Parallel Problem Solving from Nature \- PPSN VI](http://www.springer.de/cgi-bin/search_book.pl?isbn=3-540-41056-2), Proceedings of the sixth conference at Paris in September 2000, Springer-Verlag, Berlin, 2000, Vol. 1917 of the [Lecture Notes in Computer Science](http://www.springeronline.com/sgw/cda/frontpage/0,11855,5-164-12-72397-0,00.html)
+
+            J.J. Merelo Guervos, P. Adamidis, H.-G. Beyer, J.-L. Fernandez-Villacanas, H.-P. Schwefel (Eds.): [Parallel Problem Solving from Nature \- PPSN VII](http://www.springer.de/cgi/svcat/search_book.pl?isbn=3-540-44139-5), Proceedings of the seventh conference at Granada in September 2002, Springer-Verlag, Berlin, 2002, Vol. 2439 of the [Lecture Notes in Computer Science](http://www.springeronline.com/sgw/cda/frontpage/0,11855,5-164-12-72397-0,00.html)
+
+            H.-P. Schwefel, I. Wegener, K. Weinert (Eds.): [Advances in Computational Intelligence \- Theory and Practice](http://www.springer.de/cgi/svcat/search_book.pl?isbn=3-540-43269-8), Springer-Verlag, Berlin, 2003, [Natural Computing Series](http://www.springeronline.com/sgw/cda/frontpage/0,11855,5-40356-69-1194772-detailsPage%253Dbookseries%257CaboutThisSeries%257CaboutThisSeries,00.html)
+
+            X. Yao, E. Burke, J.A. Lozano, J. Smith, J.J. Merelo-Guervos, J.A. Bullinaria, J. Rowe, P. Tino, A. Kaban, H.-P. Schwefel (Eds.): [ Parallel Problem Solving from Nature \- PPSN VIII](http://www.springerlink.com/openurl.asp?genre=issue&issn=0302-9743&volume=3242&issue=preprint), Proceedings of the eigth conference at Birmingham, UK, in September 2004, Springer-Verlag, Berlin, 2004, Vol. 3242 of the [Lecture Notes in Computer Science](http://www.springeronline.com/sgw/cda/frontpage/0,11855,5-164-12-72397-0,00.html)  
+
+            - Honorary / advisory conference chairs
+
+              ** 2002 Singapore, 4th Asia-Pacific Conf. on Simulated Evolution and Learning (SEAL)**
+
+              ** 2008 Londonderry, Summer School on Evolutionary Computing**
+
+              ** 2008 Dortmund, 10th Int'l Conf. on Parallel Problem Solving from Nature (PPSN X)**
+
+              ** 2010 Krakow, 11th Int'l Conf. on Parallel Problem Solving from Nature (PPSN XI)**
+
+              ** 2010 Kanpur, 10th Int'l Conf. onSimulated Evolution and Learning (SEAL)**
+
+              ** 2011 New Orleans, IEEE Congress on Evolutionary Computation (CEC)  
+
+              - Honours etc.
+
+                ** [VDI](http://www.vdi.de) (Verein Deutscher Ingenieure) prize for best students of the Technical University of Berlin (TUB), 1965**
+
+                ** co-inventor of a cooled inverse flashing nozzle, AEG, 1970**
+
+                ** grantee of the German Research Foundation (DFG), 1971-1975**
+
+                ** Doctorate 'summa cum laude', TUB, 1975**
+
+                ** elected speaker of the scientific staff, KFA-STE, 1982-1984**
+
+                ** member of the scientific council of the Nuclear Research Centre (KFA) Jülich, 1983-1984**
+
+                ** member of the German association for the advancement of the IIASA ([International Institute for Applied Systems Analysis](http://www.iiasa.ac.at) at Laxenburg, Austria \- founded by members of the Club of Rome), since 1987**
+
+                ** member of the editorial boards of the international journals and book series**
+
+                ** \- [Evolutionary Computation 1993 \- 2004](http://mitpress.mit.edu/catalog/item/default.asp?sid=C94949A7-88F3-4C88-AF35-D979E5152628&ttype=4&tid=25) (MIT Press); since 2005 member of the Advisory Board**
+
+                ** \- [BioSystems 1994 \- 2001](http://www.elsevier.com/locate/biosystems) (Elsevier)**
+
+                ** \- [Transactions on Evolutionary Computation 1997 \-](http://www.ieee-nns.org/) (IEEE)**
+
+                ** \- [Natural Computing 2002 \-](http://www.kluweronline.com/issn/1567-7818) (Kluwer Academic Publ./now Springer Science+Business Media)**
+
+                ** \- book series [Advances in Natural Computation 2004 \-](http://www.worldscibooks.com/series/anc_series.shtml) (World Scientific Publ.)**
+
+                ** member of the PPSN steering committee (conference series on Parallel Problem Solving from Nature), since foundation in 1993; honorary member since 2005**
+
+                ** lifetime achievement award from and honorary member of the [Evolutionary Programming Society](http://www.natural-selection.com/), La Jolla CA, 1995**
+
+                ** elected member of the ISGA Council (International Society for Genetic Algorithms), 1995 \- 2001**
+
+                ** advisory board member for the [Handbook of Evolutionary Computation](http://bookmark.iop.org/bookpge.htm?ID=94XPnoSrLFbH0NpnsQc53DxQ&book=386h)**
+
+                ** advisory board member for the [Leiden Center for Natural Computing](http://www.wi.leidenuniv.nl/LCNC/) (LCNC) at the Rijksuniversiteit te Leiden, The Netherlands, 1998**
+
+                ** advisory board member for the book series on [Natural Computing](http://www.springeronline.com/sgw/cda/frontpage/0,11855,5-40356-69-1194772-detailsPage%253Dbookseries%257CaboutThisSeries%257CaboutThisSeries,00.html) of the Springer-Verlag, 1999**
+
+                ** evolutionary computation pioneer award from the [IEEE Neural Networks Society (NNS) \[renamed in 2004: IEEE Computational Intelligence Society (CIS)\]](http://ieee-nns.org/), 2002**
+
+                ** member of the [Study Group Structure Evolution and Innovation](http://www.bbaw.de/forschung/sui/index.html) of the [Berlin-Brandenburgische Akademie der Wissenschaften](http://www.bbaw.de/akademie.html), since 2002**
+
+                ** member of the scientific board of [The Centre of Excellence for Research in Computational Intelligence and Applications (CERCIA)](http://www.cercia.ac.uk) at [The University of Birmingham, UK](http://www.bham.ac.uk), 2003**
+
+                ** elected senior fellow of the [International Society for Genetic and Evolutionary Computation](http://www.isgec.org) (ISGEC), 2003**
+
+                ** honorary degree of Doctor of Science from [The University of Birmingham, UK](http://www.bham.ac.uk/), December 13th, 2007**
+
+                ** [IEEE Frank Rosenblatt Award](http://www.ieee.org/about/awards/tfas/rosenblatt.html) "for pioneering contributions to evolutionary computation through the theory and application of evolution strategies" from the Institute of Electrical and Electronics Engineers (IEEE), June 7th, 2011; [laudatio](Robla.pdf)  
+
+                - Memberships
+
+                  ** [The (German) Association of Engineers (VDI)](http://www.vdi.de), since the Sixties (with a break)**
+
+                  ** [Swiss Society for Futures Research (SZF)](http://www.sagw.ch/zukunftsforschung/), 1982-2005**
+
+                  ** [German Association of High School Teachers (DHV)](http://www.hochschulverband.de), 1983-2005**
+
+                  ** [Society of the Friends of the University of Dortmund](http://www.uni-dortmund.de/UniDo/Campus/Freunde.html), since 1985**
+
+                  ** [International Society on Multiple Criteria Decision Making](http://www.terry.uga.edu/mcdm/), since 1988**
+
+                  ** [German Interest Group on Biomathematics](http://www.smb.org/) (subgroup of the [European Society for Mathematical and Theoretical Biology ESMTB)](http://www.esmtb.org/), 1989-2005**
+
+                  ** [Society for Technical Biology and Bionics (GTBB)](http://www.uni-sb.de/matfak/fb13/bi13wn/indgtbb.html), since 1990**
+
+                  ** [Working Group on Soft Computing in Northern Germany (AFN)](http://www.afn-ag.de/), 1993-2004**
+
+                  ** [VDI/VDE-GMA Special Section 5\.21 on Neural Nets and Evolutionary Algorithms \[in 2005 restructured as Special Section 5\.14 on Computational Intelligence\]](http://www.iai.fzk.de/medtech/biosignal/gma/), since 1996**
+
+                  ** [The Institute of Electrical and Electronics Engineers (IEEE)](http://www.ieee.org), since 1997, Senior Member since 2005, Fellow since 2007 "for contributions to evolutionary computation"**
+
+                  ** [Euroscience, A European Association for the Promotion of Science and Technology](http://www.euroscience.org), 1998 \- 2004**
+
+                  ** [SIGEVO \- ACM Special Interest Group for Genetic and Evolutionary Computation](http://www.sigevo.org), since 2005 \[before 2005: [International Society for Genetic and Evolutionary Computation (ISGEC)](http://www.isgec.org), since 2003\]  
+
+                  - Avocations
+
+                    evolution and optimization, parallel machine learning, collective artificial life, self-organization, evolutionary economics, theoretical ecology, cybernetics, bionics, synergetics, chaotics and fractals, epistemology, general systems science, futures research
+
+                    [Impressum](https://ci.cs.tu-dortmund.de/impressum/)
+
+                  **
+
+                **
+
+              **
+
+          **
+
+          **
+
+        **
+
+        **
+
+        **
+
+        **
+
+        **
+
+        **
+
+        **
+
+        **
+
+      **
+
+  **

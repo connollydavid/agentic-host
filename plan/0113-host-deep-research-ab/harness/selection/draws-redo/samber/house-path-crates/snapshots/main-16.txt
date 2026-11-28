@@ -1,0 +1,116 @@
+OsStrBytes — Rust data encoding library // Lib.rs
+
+[Search](/#search_q "Search")
+
+# [Lib.rs](/)
+
+› [Encoding](/encoding "Encoding and/or decoding data from one data format to another.") \| [Rust patterns](/rust-patterns "Shared solutions for particular situations specific to programming in Rust.") \| [Development tools](/development-tools "Testing, debugging, linting, performance profiling, autocompletion, formatting, and more.") › [FFI](/development-tools/ffi "Interface with other languages. Includes binding generators and helpful language constructs.")
+
+[\#osstring](/keywords/osstring) [\#byte](/keywords/byte) [\#windows](/keywords/windows) [\#path](/keywords/path) [\#osstr](/keywords/osstr)
+
+## os\_str\_bytes
+
+Lossless functionality for platform-native strings
+
+by [dylni](/~dylni "owner: dylni") and [6 contributors](https://github.com/dylni/os_str_bytes/graphs/contributors)
+
+- [Audit](/crates/os_str_bytes/audit)
+
+- [Install](/install/os_str_bytes)
+
+- [API reference](https://docs.rs/os_str_bytes)
+
+- [GitHub repo](https://github.com/dylni/os_str_bytes) ([dylni](https://github.com/dylni/os_str_bytes/tree/0edc7898e58d65df317b38b0ecbcc16a2e52f105/))
+
+### [31 stable releases](/crates/os_str_bytes/versions) (5 major)
+
+| 7\.2.1 | Jul 16, 2026 |
+| --- | --- |
+| 7\.1.1 | Jun 21, 2025 |
+| 7\.1.0 | Feb 21, 2025 |
+| 7\.0.0 | Feb 10, 2024 |
+| 0\.1.1 | ~~Nov 30, 2019~~ |
+
+\#**112** in [Encoding](/encoding "Encoding and/or decoding data from one data format to another.")
+
+Download history 1373794/week @ 2026-07-31 1303953/week @ 2026-08-07 1320671/week @ 2026-08-14 1437135/week @ 2026-08-21 1615051/week @ 2026-08-28 1505853/week @ 2026-09-04 1477836/week @ 2026-09-11 1317593/week @ 2026-09-18 1412475/week @ 2026-09-25 1347660/week @ 2026-10-02 1532184/week @ 2026-10-09 1674442/week @ 2026-10-16 1691729/week @ 2026-10-23 1610604/week @ 2026-10-30 1597933/week @ 2026-11-06 1752469/week @ 2026-11-13
+
+**7,013,588** downloads per month  
+Used in [**5,241** crates (49 directly)](/crates/os_str_bytes/rev)
+
+**MIT/Apache**
+
+125KB  
+2\.5K SLoC
+
+# OsStr Bytes[](#readme-osstr-bytes)
+
+This crate provides additional functionality for [`OsStr`](https://doc.rust-lang.org/std/ffi/struct.OsStr.html) and [`OsString`](https://doc.rust-lang.org/std/ffi/struct.OsString.html), without resorting to panics or corruption for invalid UTF-8. Thus, familiar methods from [`str`](https://doc.rust-lang.org/std/primitive.str.html) and [`String`](https://doc.rust-lang.org/std/string/struct.String.html) can be used.
+
+[![GitHub Build Status](https://img.gs/czjpqfbdkz/full/https://github.com/dylni/os_str_bytes/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/dylni/os_str_bytes/actions/workflows/build.yml?query=branch%3Amaster)
+
+## Usage[](#readme-usage)
+
+Add the following lines to your "Cargo.toml" file:
+
+```
+[dependencies]
+os_str_bytes = "7.2"
+```
+
+See the [documentation](https://docs.rs/os_str_bytes) for available functionality and examples.
+
+## Rust version support[](#readme-rust-version-support)
+
+The minimum supported Rust toolchain version depends on the platform:
+
+| Target | Target Triple | Minimum Version |
+| --- | --- | --- |
+| Fortanix | `*-fortanix-*-sgx` | nightly ([`sgx_platform`](https://doc.rust-lang.org/unstable-book/library-features/sgx-platform.html)) |
+| HermitCore | `*-*-hermit` | nightly ([`rust-toolchain.toml`](https://github.com/hermit-os/hermit-rs/blob/5f148e3f97d24e1a142d68b649c31579d8f499ba/rust-toolchain.toml#L2)) |
+| SOLID | `*-*-solid_asp3(-*)` | 1\.81.0 |
+| UEFI | `*-*-uefi` | nightly ([`uefi_std`](https://doc.rust-lang.org/unstable-book/library-features/uefi-std.html)) |
+| Unix | Unix | 1\.81.0 |
+| WASI | `*-wasi*` | 1\.81.0 |
+| WebAssembly | `wasm32-*-unknown` | 1\.81.0 |
+| Windows | `*-*-windows-*` | 1\.81.0 |
+| Xous | `*-*-xous-*` | 1\.81.0 |
+
+Minor version updates may increase these version requirements. However, the previous two Rust releases will always be supported. If the minimum Rust version must not be increased, use a tilde requirement to prevent updating this crate's minor version:
+
+```
+[dependencies]
+os_str_bytes = "~7.2"
+```
+
+## License[](#readme-license)
+
+Licensing terms are specified in [COPYRIGHT](https://github.com/dylni/os_str_bytes/blob/master/COPYRIGHT).
+
+Unless you explicitly state otherwise, any contribution submitted for inclusion in this crate, as defined in [LICENSE-APACHE](https://github.com/dylni/os_str_bytes/blob/master/LICENSE-APACHE), shall be licensed according to [COPYRIGHT](https://github.com/dylni/os_str_bytes/blob/master/COPYRIGHT), without any additional terms or conditions.
+
+#### Dependencies
+
+\~195KB  
+
+- [default](/crates/os_str_bytes/features#feature-default "default feature") [memchr](/crates/memchr "^2.3.5")
+
+- dev [fastrand](/crates/fastrand "^2.0")
+
+- dev [lazy\_static](/crates/lazy_static "new") 1\.0
+
+- dev [tempfile](/crates/tempfile "^3.8")
+
+#### [Other features](/crates/os_str_bytes/features)
+
+- [checked\_conversions](/crates/os_str_bytes/features#feature-checked_conversions)
+
+- [conversions](/crates/os_str_bytes/features#feature-conversions)
+
+- [raw\_os\_str](/crates/os_str_bytes/features#feature-raw_os_str)
+
+Related: [uniquote](/crates/uniquote), [normpath](/crates/normpath)
+
+See also: [base64](/crates/base64), [tar](/crates/tar), [rustls-native-certs](/crates/rustls-native-certs), [native-tls](/crates/native-tls), [smol\_str](/crates/smol_str), [cobs](/crates/cobs), [sap](/crates/sap), [argv](/crates/argv), [gix-path](/crates/gix-path), [utf8-width](/crates/utf8-width), [toml\_datetime](/crates/toml_datetime)
+
+[**Lib.rs**](/) is an unofficial list of Rust/Cargo crates, created by [kornelski](https://github.com/kornelski). It contains data from [multiple sources, including heuristics, and manually curated data](/data-processing). Content of this page is not necessarily endorsed by the authors of the crate. This site is not affiliated with nor endorsed by the Rust Project. If something is missing or incorrect, please [file a bug](https://gitlab.com/lib.rs/main/issues/new).

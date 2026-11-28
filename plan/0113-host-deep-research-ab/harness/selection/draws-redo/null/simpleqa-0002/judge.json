@@ -1,0 +1,13 @@
+{
+  "valid": true,
+  "route": "claude-agent/opus",
+  "model": "claude-opus-5-5",
+  "prompt_sha256": "48e05425ede142968f44447a03b9622464087910d3ced3c311accfce4136d800",
+  "reply_sha256": "71784a2f52864255fca171ec9d9c9b9b878cc9f8ef191332251e4f31814ea129",
+  "cost_usd": 0.1456566,
+  "completeness": 4,
+  "creativity": 3,
+  "score": 7,
+  "rationale": "The report gives the correct answer, Radcliffe College, in its first line. The ledger backs it directly: three independent sources (English Wikipedia, Simple English Wikipedia and a 1905 encyclopedia written while the college still operated) each name Radcliffe as the women's college in Cambridge, Massachusetts, and the Wikipedia quote matches the question's wording exactly. There are no must-cover entities, so completeness rests on the answer itself, which is fully answered and supported. For creativity, the report does more than list facts. It notices that the question uses the present tense while the college merged into Harvard in 1999, explains that the answer is therefore historical, names the successor (the Radcliffe Institute for Advanced Study), and checks that no women's college operates in Cambridge today by naming the remaining Massachusetts women's colleges and their towns. That reframing is useful to the reader. It falls short of a 4 for three reasons. The synthesis is modest for a one-fact question. Some details rest on the locator text or uncited parts of the page rather than ledger quotes: Barnard and Pembroke as counterpart coordinate colleges, and the Mount Holyoke, Smith and Wellesley list. And it does not reconcile the 1878 date in the short description with the 1879 founding date in the article text.",
+  "task": "selection/simpleqa-0002"
+}

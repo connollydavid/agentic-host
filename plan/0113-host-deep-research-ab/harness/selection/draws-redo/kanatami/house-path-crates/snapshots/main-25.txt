@@ -1,0 +1,292 @@
+clap_lex — CLI for Rust // Lib.rs
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+Search
+
+
+Lib.rs
+
+›
+
+Command-line interface
+› clap
+
+
+
+
+#arguments-parser
+#cli-parser
+#parse
+
+
+
+
+
+
+clap_lex
+Minimal, flexible command line parser
+
+
+Owned
+by
+Ed Page,
+rust-cli,
+clap-rs.
+
+
+
+Audit
+Install
+API reference
+GitHub repo
+(clap-rs)
+
+
+
+
+
+
+
+
+
+
+
+29 releases
+(5 stable)
+
+Uses new Rust 2024
+
+
+1.1.2
+
+Nov 16, 2026
+
+
+1.1.0
+
+Mar 12, 2026
+
+
+0.7.7
+
+Jan 12, 2026
+
+
+0.7.6
+
+Oct 13, 2025
+
+
+0.2.4
+
+Jun 28, 2022
+
+
+
+
+#888 in Command-line interface
+
+    Download history
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+        
+    
+    
+        15569414/week @ 2026-08-07
+    
+        15856209/week @ 2026-08-14
+    
+        16311710/week @ 2026-08-21
+    
+        17722019/week @ 2026-08-28
+    
+        17411267/week @ 2026-09-04
+    
+        17784274/week @ 2026-09-11
+    
+        18056453/week @ 2026-09-18
+    
+        19774500/week @ 2026-09-25
+    
+        20185338/week @ 2026-10-02
+    
+        20936837/week @ 2026-10-09
+    
+        21726105/week @ 2026-10-16
+    
+        22598134/week @ 2026-10-23
+    
+        23297430/week @ 2026-10-30
+    
+        23418345/week @ 2026-11-06
+    
+        26331487/week @ 2026-11-13
+    
+        21638707/week @ 2026-11-20
+    
+    
+
+
+98,469,617 downloads per month
+
+Used in 71,137 crates
+(37 directly)
+
+
+
+
+MIT/Apache
+
+
+
+33KB
+
+
+329 lines
+
+
+
+
+clap_lex
+
+Minimal, flexible command line parser
+
+
+
+
+
+Dual-licensed under Apache 2.0 or MIT.
+
+About
+API Reference
+Questions & Discussions
+CONTRIBUTING
+Sponsors
+
+About
+
+
+
+No runtime deps
+
+
+
+
+
+
+dev
+
+automod
+
+
+
+
+
+
+
+
+
+
+
+Related:
+clap,
+clap-verbosity-flag,
+clap_mangen,
+clap_complete,
+clap_builder,
+clap_complete_fig,
+clap_derive,
+clap-port-flag,
+clap-permission-flag
+
+
+See also:
+seahorse,
+owo-colors,
+crossterm,
+indicatif,
+anstyle,
+is-terminal,
+yansi,
+shell-words,
+arg,
+rust-args-parser,
+revparse
+
+Lib.rs is an unofficial list of Rust/Cargo crates, created by kornelski. It contains data from multiple sources, including heuristics, and manually curated data. Content of this page is not necessarily endorsed by the authors of the crate. This site is not affiliated with nor endorsed by the Rust Project.
+Blocks and bans are applied manually. To report or appeal,
+please file a bug.

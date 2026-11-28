@@ -1,0 +1,40 @@
+{
+  "arm": "null",
+  "task": "selection/simpleqa-1000",
+  "draw": "simpleqa-1000",
+  "adapter": "null",
+  "adapter_result": "valid",
+  "excluded": false,
+  "reused": false,
+  "rerun_of": "",
+  "break_class": "harness",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 472.5,
+  "prompt_tokens": 27946,
+  "completion_tokens": 2511,
+  "tool_calls": 13,
+  "search_provider": "exa",
+  "native_search": [
+    "duckduckgo.com",
+    "www.google.com"
+  ],
+  "websearch_calls": 3,
+  "search_engine_fetches": [
+    "https://www.google.com/search?q=Canon+Introduces+Two+New+UHDgc+2/3-inch+Portable+Zoom+Lenses+Designed+for+4K+UHD+Broadcast+Cameras",
+    "https://duckduckgo.com/html/?q=Canon+Introduces+Two+New+UHDgc+2/3-inch+Portable+Zoom+Lenses+Designed+for+4K+UHD+Broadcast+Cameras",
+    "https://www.google.com/search?q=Canon+Introduces+Two+New+UHDgc+2/3-inch+Portable+Zoom+Lenses+Designed+for+4K+UHD+Broadcast+Cameras",
+    "https://duckduckgo.com/html/?q=Canon+Introduces+Two+New+UHDgc+2/3-inch+Portable+Zoom+Lenses+Designed+for+4K+UHD+Broadcast+Cameras"
+  ],
+  "replies": 14,
+  "model_preflight": "ok",
+  "native_files": 2,
+  "contract_ok": false,
+  "contract_reason": "search-engine fetch is a foreign provider: https://www.google.com/search?q=Canon+Introduces+Two+New+UHDgc+2/3-inch+Portable+Zoom+Lenses+Designed+for+4K+UHD+Broadcast+Cameras, https://duckduckgo.com/html/?q=Canon+Introduces+Two+New+UHDgc+2/3-inch+Portable+Zoom+Lenses+Designed+for+4K+UHD+Broadcast+Cameras, https://www.google.com/search?q=Canon+Introduces+Two+New+UHDgc+2/3-inch+Portable+Zoom+Lenses+Designed+for+4K+UHD+Broadcast+Cameras",
+  "rubric": {
+    "status": "void",
+    "reason": "search-engine fetch is a foreign provider: https://www.google.com/search?q=Canon+Introduces+Two+New+UHDgc+2/3-inch+Portable+Zoom+Lenses+Designed+for+4K+UHD+Broadcast+Cameras, https://duckduckgo.com/html/?q=Canon+Introduces+Two+New+UHDgc+2/3-inch+Portable+Zoom+Lenses+Designed+for+4K+UHD+Broadcast+Cameras, https://www.google.com/search?q=Canon+Introduces+Two+New+UHDgc+2/3-inch+Portable+Zoom+Lenses+Designed+for+4K+UHD+Broadcast+Cameras"
+  },
+  "valid": false,
+  "score": 0
+}

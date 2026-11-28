@@ -1,0 +1,993 @@
+Regex engine internals as a library - Andrew Gallant's Blog
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+
+
+
+
+  
+  
+    
+      Andrew Gallant's Blog
+      
+      About
+Projects
+GitHub
+Sponsor Me
+
+
+      
+      
+    
+  
+
+
+  
+    
+      
+        Regex engine internals as a library
+        Jul 5, 2023
+        
+      
+
+      
+      Over the last several years, I’ve rewritten Rust’s regex
+crate to enable better internal composition, and to make it
+easier to add optimizations while maintaining correctness. In the course of
+this rewrite I created a new crate, regex-automata, which exposes much
+of the regex crate internals as their own APIs for others to use. To my
+knowledge, this is the first regex library to expose its internals to the
+degree done in regex-automata as a separately versioned library.
+This blog post discusses the problems that led to the rewrite, how the rewrite
+solved them and a guided tour of regex-automata’s API.
+Target audience: Rust programmers and anyone with an interest in how one
+particular finite automata regex engine is implemented. Prior experience with
+regular expressions is assumed.
+Table of Contents
+
+Brief history
+The problems
+
+Problem: composition was difficult
+Problem: testing was difficult
+Problem: requests for niche APIs
+Problem: fully compiled DFAs
+
+
+Follow along with regex-cli
+Flow of data
+Literal optimizations
+
+Motivating literal optimizations
+Literal extraction
+Searching for literals
+
+
+The NFA data type
+
+A simple NFA example
+NFA optimization: sparse states
+NFA optimization: minimal UTF-8 automata
+NFA optimization: literal trie
+NFA future work
+
+
+Regex engines
+
+Common elements among regex engines
+Engine: Pike VM
+Engine: bounded backtracker
+Engine: one-pass DFA
+Engine: DFA
+Engine: hybrid NFA/DFA
+The meta regex engine
+
+
+Differences with RE2
+Testing strategy
+Benchmarking
+Costs
+Wrap up
+
+Brief history
+In September 2012, an issue was filed on the Rust
+repository requesting that a regex library be added to the
+Rust Distribution. Graydon Hoare later commented in that thread
+that they preferred RE2. For those that don’t know, RE2 is a regex engine
+that uses finite automata to guarantee O(m * n) worst case search time
+while providing a Perl-like syntax that excludes features that are not known
+how to implement efficiently. RE2’s design is described by its author, Russ
+Cox, in a series of articles on implementing a regex engine using finite
+automata.
+In April 2014, I showed up and said I was working on a regex engine inspired
+by RE2. I treated Cox’s articles as a blueprint for how to
+build a regex library. Soon there after, I published an RFC to add a regex
+library to the “Rust Distribution.” This was before Rust 1.0
+and Cargo (the second version, not the first), and the “Rust
+Distribution” referred to rustc, std and several “supporting” libraries
+that were all bundled together. This RFC proposed adding a regex crate to
+that list of supporting libraries.
+Ten days later, the RFC was approved. The next
+day, I submitted a pull request to rust-lang/rust,
+adding it to the Rust distribution. Things moved fast back then. Notice also
+that I had originally called the crate regexp. The PR to Rust involved a
+discussion about naming that eventually resulted in it being called regex
+instead.
+Two years later in May 2016, I wrote an RFC to release regex 1.0. That took a few months to be approved, but it wasn’t
+until a couple years later in May 2018 that I actually released regex 1.0.
+Before regex 1.0 was released, I had been steadily working on a complete
+re-imagining of the crate internals. From a commit message in March
+2018:
+
+The [regex-syntax] rewrite is intended to be the first phase in an effort to
+overhaul the entire regex crate.
+
+I didn’t know exactly where I was going at that point in time, but in
+March 2020, I started work in earnest on rewriting the actual matching
+engines. A little more than three years later, regex 1.9 has been
+released with the completed rewrite.
+The problems
+What kinds of problems were facing the regex crate that warranted a full
+rewrite? And moreover, why publish the rewritten internals as its own crate?
+There are a host of things to discuss here.
+Problem: composition was difficult
+Following in the tradition of RE2, the regex crate contains a
+number of different strategies that it can use to implement a search. Sometimes
+multiple strategies are used in a single search call.
+There are generally two dimensions, often at odds with one another, to each
+strategy: performance and functionality. Faster strategies tend to be more
+limited in functionality. For example, a fast strategy might be able to report
+the start and end of a match but not the offsets for each capture group in the
+regex. Conversely, a slower strategy might be needed to report the offsets of
+each capture group.
+When I originally wrote the regex crate, I implemented a single strategy
+(the PikeVM) and didn’t do any thoughtful design work for how to incorporate
+alternative strategies. Eventually, new strategies were added organically:
+
+A BoundedBacktracker that can report capture group offsets like the
+PikeVM, but does so using a backtracking strategy. Its main limitation is the
+memory used to ensure its backtracking is bounded to O(m * n), so it can only
+be used for small haystacks/regexes. Its main upside is that its usually faster
+than the PikeVM.
+A hybrid NFA/DFA (also know as a “lazy DFA”) that can execute very quickly,
+but can only report the start and end of a match. It ignores capture groups
+completely.
+A literal strategy where a regex corresponds to a language that is both
+finite and small. Examples: foo, foo{2}, foo|bar, foo[1-3]. In this
+case, we could just use a single or multi-substring search algorithm without
+any kind of regex engine at all.
+
+(We’ll get into why these strategies have these trade offs in more detail later
+in the blog.)
+And with the above strategies came the composition of them:
+
+When the caller requests capture group offsets, it is usually faster to
+run the lazy DFA first to find the bounds of a match, and then only run the
+PikeVM or BoundedBacktracker to find the capture group offsets. In this
+way, especially for cases where matches are somewhat rare, most of the work is
+done by the much faster lazy DFA.
+When a regex begins with a prefix that corresponds to a small finite
+language, we can implement a prefilter that searches for occurrences of
+that language. Each occurrence corresponds to a candidate match for the
+overall regex. For each such candidate match, we run the full regex engine to
+confirm whether it’s an actual match or not. So for example, foo\w+ would
+look for occurrences of foo in a haystack, and then run the regex foo\w+
+at the offset at which the occurrence of foo began. If there’s a match, stop
+and report it. Otherwise, restart the search for foo after the previous
+occurrence of foo.
+
+Over time, I wanted to add both more strategies and add more ways of
+composing them. But in an organically grown infrastructure, the regex
+crate was beginning to buckle under its weight. Loosely speaking, all of the
+following were problems:
+
+Not all strategies were necessarily designed to be composed with others.
+The PikeVM, for example, was the first strategy and it suffered from this.
+Specifically, it could not deal with starting and stopping a search in a
+subsequence of a slice, which is necessary in order to compose it with the lazy
+DFA. For example, at one point, the PikeVM would say that \babc\b matched
+in abcxyz if its search started at offset 0 and ended at offset 3. But
+the trailing \b should not match after c because a x follows it.
+It was difficult to reason about which strategy would be used for any given
+regex.
+There were repeated match expressions re-implementing various logic that
+was easy to go out of sync.
+The construction of a regex did not holistically account for the fact that
+some strategies don’t need to be constructed at all. For example, I at one
+point added an optimization to the regex crate (prior to the rewrite) that
+just used Aho-Corasick for regexes like foo1|foo2|...|fooN, but it was
+extremely hacky to do that in a way that didn’t also result in a Thompson
+NFA being unnecessarily built that would never actually be used.
+
+Basically, at the very least, many of the strategies needed a makeover and the
+infrastructure that composes them probably needed to be rewritten.
+Problem: testing was difficult
+While the regex crate exposes a public interface that acts as a single regex
+engine, as we just discussed, it uses multiple strategies internally depending
+on the situation. Many of these strategies are regex engines themselves, and it
+is absolutely critical that they behave the same on the same inputs.
+As one example, a common case is when the caller requests the offsets of each
+capture group in a match. The way this usually works is to run the lazy DFA
+to find the bounds of the match, and then a slower regex engine like the
+PikeVM or the BoundedBacktracker on the bounds of the match to report the
+capture group offsets. What happens then, if the lazy DFA finds a match where
+the other engines don’t? Oops. It’s a bug.
+The problem here is that prior to regex 1.9, all of the strategies used
+internally are not part of any public API, and that makes them difficult to
+independently test. One can of course test the public API, but the logic for
+selecting which internal regex engines to use is complicated enough that there
+isn’t always a clear and obvious mapping between the pattern itself and which
+regex engine will be used internally. Moreover, that mapping can change as the
+logic evolves. So writing tests just against the public API is not something
+that gives us clear coverage over all of the internal engines. And even if one
+could do it, it would make debugging test failures more annoying than necessary
+because you have to reason through the logic for which strategies are selected.
+One approach to this is to put all tests inside the crate so that tests have
+access to internal APIs. But you really want to leverage the same tests
+across all of the engines, so doing this requires defining the tests in some
+structured format, looping over them and running them on each engine. Since the
+test infrastructure was not written with testing each individual strategy in
+mind, I ended up not going this route.
+Instead, I did some unholy hacks to make the existing test suite work:
+
+I exposed some internal APIs to make it possible
+to configure and build the internal strategies from outside the crate.
+I made it so one could actually build the main Regex type from those
+internal APIs using an undocumented From implementation.
+I wrote the tests using macros.
+I created test targets for each internal regex engine I wanted to test,
+and each test target was responsible for defining the aforementioned
+macros in a way that used the regex engine I wanted to
+test.
+
+This was overall a hacky mess and it really needed a rethink. Exposing the
+internal engines in their own public API was not strictly a requirement to
+improve the situation, but it does make it possible to run a test suite across
+all engines without either relying on undocumented APIs or putting the tests
+inside the crate itself.
+Problem: requests for niche APIs
+Over the years, there were several requests for additional APIs to the regex
+crate, but were ones I considered too niche to be worth expanding the API
+surface, or where I wasn’t totally clear on what the API ought to be.
+One of the most popular such requests was better multi-pattern support. Namely,
+the regex crate provides a RegexSet API that permits one to search for
+possibly overlapping matches of zero or more regexes. The catch is that the API
+only reports which patterns matched anywhere in the haystack. One cannot use
+the API to get either the match offsets or the offsets of capture groups. While
+useful, it isn’t as useful as it could be if it supported the full Regex API.
+As with adding multiple internal regex engines and the testing strategy, the
+RegexSet API was bolted on to the existing implementation in a fairly hacky
+way. Making it capable of reporting match offsets would require either a major
+refactoring of all existing engines or a rewrite.
+But separately from that, it wasn’t totally clear to me how to expose APIs that
+report match offsets in the context of the overlapping search done by the
+RegexSet APIs. Having more room to experiment with alternative APIs, for
+example, a RegexSet that does non-overlapping searches and reports match
+offsets, would be something that others could use without needing to complicate
+the regex crate API.
+There have been other requests for additional APIs too:
+
+The ability to execute an anchored search without needing to put a ^ in the
+pattern. This is especially useful in the context of running a regex on a
+part of the haystack that you know matches, but where you want to extract
+capture groups. It’s also useful in the context of an iterator that only
+reports adjacent matches. The regex crate could be augmented to support this,
+but there’s no easy way of extending existing APIs without either duplicating
+all of the search routines, or unnecessarily making “anchored mode” an option
+that one can pass to the regex. (Which, at that point, you might as well just
+put ^ at the beginning of the pattern.)
+The ability to run a regex search without it doing synchronization internally
+to get mutable scratch spaced used for a search. One might want to do this
+to avoid those synchronization costs in some cases. But to do it would in turn
+also require duplicating search APIs and exposing a new type that represents
+the “mutable scratch space.”
+Executing a regex on streams and/or non-contiguous
+haystacks. This is especially useful for running a regex on
+data structures like ropes, which are often found in text editors. This is a
+big topic and not a problem I’ve even attempted to approach, but my hope is
+that with more of the regex crate internals exposed, it might be tractable
+for others to more easily experiment with solutions to this problem.
+
+By publishing a new separately versioned crate that contains much of the
+regex crate internals, it provides “breathing room” for more APIs that folks
+want without needing to clutter up the general purpose regex API that services
+the vast majority of all regex use cases. Namely, by targeting the crate toward
+“expert” use cases, we make no show of trying to keep the API small and simple.
+Indeed, as we’ll see, the API of regex-automata is sprawling and complex. And
+by making it separately versioned, we can put out breaking change releases at a
+much faster cadence than what we do for the regex crate.
+This line of reasoning is not too dissimilar from the line of reasoning that
+led to the publication of the regex-syntax crate. Namely, folks (including
+myself) wanted access to a regex parser for their own projects. I certainly
+didn’t want to expose a parser in the regex crate itself because of the added
+complexity and the fact that I wanted to be able to evolve the parser and its
+data types independently of the regex crate. (That is, regex-syntax has
+breaking change releases more frequently than regex itself.) By putting it
+into a separate crate, I could simultaneously use it as an implementation
+detail of the regex crate while also making it available for others to use.
+Problem: fully compiled DFAs
+The birth of regex-automata was not actually the result of my crusade to
+rewrite the regex crate. Its birth coincided with a desire to build fully
+compiled DFAs, serialize them and then provide a barebones search runtime that
+could zero-copy deserialize those DFAs and use them for a search. I used the
+original version of regex-automata to build DFAs for implementing
+various Unicode algorithms inside of bstr.
+In the course of building the initial version of regex-automata, I realized
+that I needed to rebuild an NFA data structure and a compiler for it that was
+very similar to one found in the regex crate. At a certain point, I began
+wondering whether it might be possible to share that code since it is quite
+non-trivial and a place where a lot of interesting optimizations occur.
+I had briefly considered building a new crate like regex-nfa that both the
+regex crate and regex-automata could depend upon. But after more thought,
+it became apparent that there was more code that could be shared between
+regex-automata and regex. For example, a lot of the determinization
+process can be written generically such that it works for both fully compiled
+DFAs and for lazy DFAs.
+At that point, the right abstraction boundary seemed like it was closer to
+“regex engine” than it was “an NFA.” So I reframed regex-automata as less
+about just DFAs and more about a menagerie of regex engines. The plan at that
+point was, roughly, to put all of the regex engines in regex-automata and
+make the regex crate itself just a thin wrapper around regex-automata. By
+setting things up this way, it should reduce the friction from migrating from
+the regex crate to regex-automata if one should need access to the lower
+level APIs.
+In this way, we can build fully compiled DFAs using precisely the same code
+that the regex crate uses for its lazy DFA. And precisely the same code that
+the regex crate uses to convert the parsed representation of a regex pattern
+into an NFA. Heck, this even makes it possible to use fully compiled DFAs in
+the regex crate in some cases. (This is normally a big no-no in a general
+purpose regex engine because fully compiled DFAs are not only quite bloated,
+but they take worst case exponential time to build. That is very inappropriate
+for a regex engine you might use to compile untrusted patterns, or even in
+cases where you just need compilation time of a regex to be “reasonable.”
+Building a DFA may not be reasonable, especially when Unicode is involved.)
+Follow along with regex-cli
+regex-cli is a program maintained as part of regex crate that provides
+convenient command line access to many of the APIs exposed in regex-syntax,
+regex-automata and regex. It also includes some useful utilities, such as
+serializing fully compiled DFAs to a file and generating Rust code to read
+them.
+I will use regex-cli at points thoughout this blog post, so if you’d like to
+follow along, you can install it straight from the regex crate repository:
+$ cargo install regex-cli
+Here’s a pair of examples that shows the impact that Unicode has on the
+. regex. First, the version with Unicode enabled:
+$ regex-cli debug thompson '.' --no-table
+
+thompson::NFA(
+>000000: binary-union(2, 1)
+ 000001: \x00-\xFF => 0
+^000002: capture(pid=0, group=0, slot=0) => 10
+ 000003: \x80-\xBF => 11
+ 000004: \xA0-\xBF => 3
+ 000005: \x80-\xBF => 3
+ 000006: \x80-\x9F => 3
+ 000007: \x90-\xBF => 5
+ 000008: \x80-\xBF => 5
+ 000009: \x80-\x8F => 5
+ 000010: sparse(\x00-\t => 11, \x0B-\x7F => 11, \xC2-\xDF => 3, \xE0 => 4, \xE1-\xEC => 5, \xED => 6, \xEE-\xEF => 5, \xF0 => 7, \xF1-\xF3 => 8, \xF4 => 9)
+ 000011: capture(pid=0, group=0, slot=1) => 12
+ 000012: MATCH(0)
+
+transition equivalence classes: ByteClasses(0 => [\x00-\t], 1 => [\n], 2 => [\x0B-\x7F], 3 => [\x80-\x8F], 4 => [\x90-\x9F], 5 => [\xA0-\xBF], 6 => [\xC0-\xC1], 7 => [\xC2-\xDF], 8 => [\xE0], 9 => [\xE1-\xEC], 10 => [\xED], 11 => [\xEE-\xEF], 12 => [\xF0], 13 => [\xF1-\xF3], 14 => [\xF4], 15 => [\xF5-\xFF], 16 => [EOI])
+)
+And now the version with Unicode disabled:
+$ regex-cli debug thompson '(?-u:.)' --no-table --no-utf8-syntax
+
+thompson::NFA(
+>000000: binary-union(2, 1)
+ 000001: \x00-\xFF => 0
+^000002: capture(pid=0, group=0, slot=0) => 3
+ 000003: sparse(\x00-\t => 4, \x0B-\xFF => 4)
+ 000004: capture(pid=0, group=0, slot=1) => 5
+ 000005: MATCH(0)
+
+transition equivalence classes: ByteClasses(0 => [\x00-\t], 1 => [\n], 2 => [\x0B-\xFF], 3 => [EOI])
+)
+The output here shows the Thompson NFA compiled by regex-automata for the
+regex pattern given. The regex-cli debug command can print lots of different
+data types from the regex crate ecosystem:
+$ regex-cli debug
+Prints the debug representation of various things from regex-automata and
+regex-syntax.
+
+This is useful for ad hoc interactions with objects on the command line. In
+general, most objects support the full suite of configuration available in code
+via the crate.
+
+USAGE:
+    regex-cli debug <command> ...
+
+COMMANDS:
+    ast        Print the debug representation of an AST.
+    dense      Print the debug representation of a dense DFA.
+    hir        Print the debug representation of an HIR.
+    literal    Print the debug representation of extracted literals.
+    onepass    Print the debug representation of a one-pass DFA.
+    sparse     Print the debug representation of a sparse DFA.
+    thompson   Print the debug representation of a Thompson NFA.
+There is also a regex-cli find command that can run ad hoc searches. For
+example, to run a multi-pattern search with capture groups using the meta regex
+engine:
+$ regex-cli find capture meta \
+   -p '(?<email>[.\w]+@(?<domain>[.\w]+))' \
+   -p '(?<phone>(?<areacode>[0-9]{3})-[0-9]{3}-[0-9]{4})' \
+   -y 'foo@example.com, 111-867-5309'
+     parse time:  20.713µs
+ translate time:  22.116µs
+build meta time:  834.731µs
+    search time:  142.537µs
+  total matches:  2
+0:{ 0: 0..15/foo@example.com, 1/email: 0..15/foo@example.com, 2/domain: 4..15/example.com }
+1:{ 0: 17..29/111-867-5309, 1/phone: 17..29/111-867-5309, 2/areacode: 17..20/111 }
+See the regex-cli README for a few other examples.
+Flow of data
+Before diving into details, it’s worth pausing for a moment first to introduce
+some terms and briefly describe the flow of data through the regex engine.
+That is, when you call Regex::new with a pattern string, we’ll trace the
+transformations done on the pattern string that turn it into something that can
+search haystacks.
+
+A pattern string is first parsed into an Ast. An Ast is a structured
+representation of the pattern.
+An Ast is translated into an Hir. An Hir is another structured
+representation of the pattern, but contains a lot less detail than an Ast.
+Things like Unicode case folding and Unicode character class references are
+all expanded as part of translation.
+An Hir is then used to build two things. First is a literal sequence,
+which corresponds to a sequence of literals extracted from the pattern that
+are used to optimize regex searches in some cases. If possible, a literal
+sequence is used to build a Prefilter. Secondly, an Hir is used to
+construct an NFA.
+At this point, an NFA is used to build a variety of regex engines:
+
+A PikeVM can handle all possible regexes that are supported by parsing.
+A PikeVM can also report offsets for matching capture groups.
+A BoundedBacktracker uses backtracking but explicitly bounds itself
+to avoid repeating work. Like the PikeVM, it can report offsets for
+matching capture groups.
+A one-pass DFA that supports a very limited subset of regexes, but can
+report offsets for matching capture groups very quickly.
+A fully compiled dense DFA. It can only report the overall start and end
+of a match (when combined with a second reverse DFA), but is very fast. The
+main downside is that its construction algorithm has worst case O(2^m)
+time and space complexity.
+A lazy DFA that builds itself during a search from an NFA. In some
+cases it can be slower than a PikeVM, but in most cases is as fast as
+a fully compiled DFA and lacks the downside of O(2^m) worst case
+construction time/space.
+
+
+All of the above regex engines, including a Prefilter if one was
+constructed, are composed into a single meta regex engine.
+The regex crate itself is a thin wrapper around the meta regex engine from
+the regex-automata crate.
+
+We’ll discuss each of these things in more detail throughout the blog, but
+it’s difficult to avoid referencing some of these things before they get a
+full treatment. For that reason, the above is meant to give you a very general
+blueprint of regex crate internals.
+Literal optimizations
+In this section, we will begin our journey into the regex crate internals
+by talking about a critical optimization technique that it uses: literal
+extraction from regexes. For example, the regex (foo|bar|quux)(\s+\w+)
+describes a regular language where all elements in the language start with one
+of foo, bar or quux. That is, every match of that regex is guaranteed to
+begin with one of those three literals.
+Motivating literal optimizations
+Why does this matter? Why do we care about literals at all? We care about them
+because of the following two observations:
+
+There exist algorithms for searching for one or a small number of literals
+that are extremely fast. Speed is usually obtained by exploiting the
+“simplicity” of searching for plain literals and using vector instructions to
+process many bytes in a haystack in a single step.
+In very broad strokes, general algorithms for searching for matches of a
+regular expression cannot be accelerated easily.
+
+The key observation is that while there are certainly many different techniques
+to implementing a regex engine (which we will cover a subset of in more depth
+later), none of them can consistently be as fast as a well optimized substring
+search implementation that uses vector instructions. In practice, I’ve often
+found that the difference is at least one order of magnitude, and sometimes
+more.
+Literal extraction
+Let’s show some examples. For this, we can utilize regex-cli, as it exposes
+a regex-cli debug literal sub-command for extracting literals from regexes.
+Let’s start simple:
+$ regex-cli debug literal 'bar'
+           parse time:  13.967µs
+       translate time:  7.008µs
+      extraction time:  405ns
+    optimization time:  1.479µs
+                  len:  Some(1)
+           is finite?:  true
+            is exact?:  true
+      min literal len:  Some(3)
+      max literal len:  Some(3)
+longest common prefix:  Some("bar")
+longest common suffix:  Some("bar")
+
+E("bar")
+In the future, I’ll trim the output since there is a lot of extra information
+shown. But let’s go through them:
+
+Parse time refers to the time it takes to turn the bar pattern into a
+structured Ast value.
+Translate time refers to the time it takes to turn the Ast value into
+an Hir value.
+Extraction time refers to the time it takes to turn the Hir value into
+a literal sequence.
+Optimization time refers to the time it takes to “optimize” the literal
+sequence. This might be as simple as removing duplicate literals and as
+aggressive as shrinking the sequence in various ways based on heuristics. We’ll
+see more examples of this later.
+len is the number of literals in the sequence extracted.
+Finite refers to whether the sequence has a finite number of elements. An
+infinite sequence represents the sequence of all possible literals, and usually
+means that literal optimizations aren’t possible or aren’t believed to be
+fruitful.
+Exact refers to whether every element in the literal sequence is exact or
+not. An exact literal refers to a literal that reached a match state from the
+place where literal extraction began. Since this command extracts prefixes, an
+exact literal corresponds to an overall match of the regex. If a literal is
+not exact, then it is said to be inexact.
+Minimum literal length refers to the length, in bytes, of the shortest
+literal in the sequence.
+Maximum literal length refers to the length, in bytes, of the longest
+literal in the sequence.
+Longest common prefix represents a single literal that is a prefix of all
+elements in the sequence. Infinite sequences and finite sequences containing
+zero elements lack a common prefix. All other sequences have a common prefix of
+at least the empty string.
+Longest common suffix represents a single literal that is a suffix of all
+elements in the sequence. Infinite sequences and finite sequences containing
+zero elements lack a common suffix. All other sequences have a common suffix of
+at least the empty string.
+
+Finally, after the above meta data, the extracted sequence is shown. Since the
+regex is just the literal bar, the sequence contains a single exact element
+corresponding to bar. If bar were a strict prefix, then the sequence would
+be the same but bar will be inexact:
+$ regex-cli debug literal --no-table 'bar+'
+I("bar")
+In this case, bar is inexact because the r at the end can match one or more
+times. In fact, because of the unbounded repetition operator being applied
+to a non-empty string, the language described by this regex is infinite. It
+therefore follows that one cannot enumerate all literals and that at least some
+of them extracted must be inexact (if any are extracted at all).
+But one does not need to write a regex that describes an infinite language
+in order to get an inexact literal. Here’s an example of a regex that describes
+a finite language, but for which only inexact literals are extracted:
+$ regex-cli debug literal --no-table 'bar[a-z]'
+I("bar")
+Literal extraction could have enumerated every literal, for example,
+bara, barb, barc, …, barz. But instead it didn’t. Why? It turns out
+that literal extraction is one big heuristic. A dark art, if you will. We have
+to go back to why we’re doing literal extraction at all in the first place:
+to identify candidate matches in a haystack very quickly before using a slower
+regex engine to confirm whether a match exists at that location.
+The trick here is that the choice of what literals to search for might be
+just as important as choosing how to search for them. The algorithm with the
+highest throughput in the world isn’t going to help you if your haystack is
+1,000,000 as and your regex is just the literal a. The key here is that a
+good literal optimization achieves both of the following things:
+
+Minimizes the false positive rate of candidates. That is, most candidates it
+reports lead to a match.
+Minimizes its impact on the latency of the search. That is, when a prefilter
+is active, it ideally results in running the regex engine on only a small
+portion of the haystack. If a prefilter reports candidates frequently, then
+even if it has a 0% false positive rate, its impact on latency is likely to be
+hurting overall search times.
+
+The reason why I called literal optimizations a dark art is because it is
+impossible to know, before a search begins, how to optimally choose the above
+two things. The reason is because they both depend on the haystack itself, and
+scanning the haystack to “study” it is almost certainly going to result in a
+net negative for overall search times. Therefore, we have to guess at how to
+minimize the false positive rate while reducing our impact on latency. That’s
+why it’s a dark art.
+Thankfully, there are some guidelines we can follow that usually give us a good
+result:
+
+A smaller sequence of literals is usually better than a larger sequence,
+but not if this results in elements that are extremely short. That is, 1 or 2
+bytes in length. Short elements are likely to match much more frequently, and
+so we’d rather not have them. For example, if we had 5,000 literals that were
+all limited to lowercase ASCII letters, we could trivially shrink the number of
+literals to at most 26 by taking the first byte of each literal. But this new
+sequence of literals is likely to match a lot more frequently, and thus result
+in a higher hit to latency and a higher false positive rate. It would be better
+to shrink the sequence while retaining longer literals that are less likely to
+match.
+Longer literals are generally better than short literals, but not if it would
+result in a large sequence. Longer literals are usually more discriminative,
+that is, they lead to a lower false positive rate since they are less likely to
+match by chance. But one doesn’t want to prioritize long literals arbitrarily.
+For example, you might have a sequence containing the literals foobar,
+foobaz, fooquux, but a better sequence would probably be foo even though
+it’s shorter than all three literals in the sequence. A single element sequence
+is nice because it means we can potentially use a single-substring search
+algorithm (which is probably fast).
+
+Literal extraction tries to adhere to the above guidelines as much as possible,
+but there are some other heuristics that often come into play. For example, the
+ASCII space character, U+0020, is unusually common. If a sequence would
+otherwise contain a space, then the sequence is made infinite when optimized,
+and this effectively disables literal optimizations. For example, this regex
+has three prefix literals extracted:
+$ regex-cli debug literal --no-table '(?:foo|z|bar)[a-z]+'
+I("foo")
+I("z")
+I("bar")
+But this one doesn’t. The only difference is that the z was replaced with a
+space:
+$ regex-cli debug literal --no-table '(?:foo| |bar)[a-z]+'
+Seq[∞]
+This heuristic takes place during the “optimization” pass of a literal
+sequence. The heuristic notices that one of the literals is just a space
+character, assumes this will lead to a high false positive rate and makes the
+sequence infinite. When a sequence is infinite, it communicates that there
+is no small set of finite literals that would (likely) serve as a good
+prefilter. If we disable optimization, we can see that the space character is
+included:
+$ regex-cli debug literal --no-table --no-optimize '(?:foo| |bar)[a-z]+'
+I("foo")
+I(" ")
+I("bar")
+To make matters more complicated, if we use a different regex that leads to
+a small finite sequence of literals that are all exact, then the literal
+containing the space character doesn’t result in the overall sequence being
+made infinite:
+$ regex-cli debug literal --no-table 'foo| |bar'
+E("foo")
+E(" ")
+E("bar")
+This is useful because when all the literals are exact, the regex engine can
+be skipped completely. In this case, there doesn’t have to be any prefilter
+at all. One can just use the multi-substring algorithm directly to report
+matches. Therefore, the concern about a high false positive rate is irrelevant,
+because every match produced by searching for the literals is a real match.
+At this point, we should cover why I’m using the term literal sequence
+instead of literal set. Namely, the order of the literals extracted matters.
+It matters because the regex crate tries to simulate Perl-like semantics.
+That is, that the matches reported are done as if employing a backtracking
+search. This is also called leftmost-first matching, and in this context, the
+| operator is not commutative. For example:
+$ regex-cli debug literal --no-table 'sam|samwise'
+E("sam")
+
+$ regex-cli debug literal --no-table 'samwise|sam'
+E("samwise")
+E("sam")
+These are two different sequences. Both are minimal with respect to the
+corresponding regexes. In the first case, sam|samwise will only ever match
+sam, since sam is a prefix of samwise and comes before samwise in the
+pattern. Therefore, a literal sequence consisting of just sam is correct,
+since samwise can never match. In the second case, samwise|sam can match
+either branch. Even though sam is a prefix of samwise, since samwise
+appears first, it will be preferred when samwise is in the haystack.
+(Note: POSIX regex engines don’t implement regexes this way. Instead, they have
+leftmost-longest semantics, where the longest possible match always wins. In
+this case, | is a commutative operator. Some other regex engines, such as
+Hyperscan, implement “report all matches” or “earliest match” semantics. In
+that case, abc|a would match both a and abc in the haystack abc.)
+Our last examples show that literal extraction is somewhat intelligent. For
+example:
+$ regex-cli debug literal --no-table 'abc?de?[x-z]ghi'
+I("abcde")
+I("abcdx")
+I("abcdy")
+I("abcdz")
+I("abdex")
+I("abdey")
+I("abdez")
+I("abdxg")
+I("abdyg")
+I("abdzg")
+That is, literal extraction knows how to expand things like ? and even small
+character classes. This works as long as the literal sequence size stays
+under several different heuristic limits. (Notice also
+that literal extraction could have enumerated every element in the language
+described by this regex, in full, but optimization chose to shrink it in
+accordance with its heuristics.)
+Another example of “intelligence” is that case insensitivity, including
+Unicode awareness, is taken into account as well:
+$ regex-cli debug literal --no-table '(?i)She'
+E("SHE")
+E("SHe")
+E("ShE")
+E("She")
+E("sHE")
+E("sHe")
+E("shE")
+E("she")
+E("ſHE")
+E("ſHe")
+E("ſhE")
+E("ſhe")
+This actually isn’t a result of literal extraction implementing Unicode case
+folding, but rather due to the translation from an Ast to an Hir doing the
+case folding for us:
+$ regex-cli debug hir --no-table '(?i)She'
+Concat(
+    [
+        Class(
+            {
+                'S'..='S',
+                's'..='s',
+                'ſ'..='ſ',
+            },
+        ),
+        Class(
+            {
+                'H'..='H',
+                'h'..='h',
+            },
+        ),
+        Class(
+            {
+                'E'..='E',
+                'e'..='e',
+            },
+        ),
+    ],
+)
+That is, literal extraction sees this regex as one that is equivalent to
+[Ssſ][Hh][Ee]. All it does is expand the classes as it would any other regex.
+Searching for literals
+Once you’ve extracted some literals, you now need to figure out how to search
+for them.
+The single substring case is somewhat easy: you pick the fastest algorithm
+you can for finding a substring in a haystack. There’s not much more to it.
+You don’t need to care about the order of literals at this point since there
+is only one of them. For this case, the regex crate uses the
+memmem module from the memchr crate.
+There are several different aspects to the algorithm used in memchr::memmem:
+
+Its principal algorithm is Two-Way, which runs in O(n) worst case time
+and constant space.
+In cases where the needle and haystack are both very short, Rabin-Karp
+is used in an effort to minimize latency.
+On x86_64, a variant of the “generic SIMD” algorithm is used. Basically,
+two bytes are chosen from the needle, and occurrences for those two bytes in
+their proper positions are searched for using vector instructions. When a
+match of those two bytes is found, then a full match of the needle is checked.
+(Notice that this is just another variant of the prefilter mechanism. We pick
+an operation that can quickly find candidates and then perform a more expensive
+verification step.)
+
+For the generic SIMD algorithm, instead of always choosing the first and last
+bytes in the needle, we choose two bytes that we believe are “rare” according
+to a background frequency distribution of bytes. That is, we assume that bytes
+like Z are far less common than bytes like a. It isn’t always true, but
+we’re in heuristic-land here. It’s true commonly enough that it works well in
+practice. By choosing bytes that are probably rarely occurring from the needle,
+we hope to maximize the amount of time spent in the vector operations that
+detect candidates, and minimize the number of verifications we need to perform.
+The multi-substring case is a bit trickier. Here, we need to make sure we
+treat the literals as a sequence and prioritize matches for literals earlier
+in the sequence over literals that come later. It’s also typically true that
+multi-substring search will be slower than single-substring case, because
+there’s just generally more work to be done. Here, the principal algorithm
+employed is Teddy, which is an algorithm that I ported out of Hyperscan.
+At a high level, it uses vector instructions to detect candidates quickly and
+then a verification step to confirm those candidates as a match.
+The Aho-Corasick algorithm is also used in some cases, although usually the
+regex engine will just prefer to construct a lazy DFA since performance is
+similar. Aho-Corasick can still help as a prefilter when the lazy DFA cannot be
+used though. Aho-Corasick will also typically do better than a lazy DFA when
+the number of literals is extremely large (around tens of thousands).
+There is a lot more work I hope to do in the multi-substring case going
+forward.
+The NFA data type
+If there was a central data type inside the regex crate, it would probably be
+the NFA. More specifically, it is a Thompson NFA, which means it was built
+by an algorithm similar to Thompson’s construction. Thompson’s construction
+builds an NFA from a structured representation of a regex in O(m) time, where
+m is proportional to the size of the regex after counted repetitions have
+been expanded. (For example, a{5} is aaaaa.) The algorithm works by mapping
+each type of regex expression to a mini NFA unto itself, and then defining
+rules for composing those mini NFAs into one big NFA.
+NFAs are a central data type because they can be used directly, as-is,
+to implement a regex engine. But they can also be transformed into other
+types (such as DFAs) which are in turn used to implement different regex
+engines. Basically, at present, if you want to build a regex engine with
+regex-automata, then you have to start with a Thompson NFA.
+Before exploring NFAs in more detail, let’s look at a simple example.
+A simple NFA example
+As with literal extraction, regex-cli can be helpful here by letting us print
+a debug representation of an NFA when given a regex:
+$ regex-cli debug thompson 'a'
+        parse time:  9.856µs
+    translate time:  3.005µs
+  compile nfa time:  18.51µs
+            memory:  700
+            states:  6
+       pattern len:  1
+       capture len:  1
+        has empty?:  false
+          is utf8?:  true
+       is reverse?:  false
+   line terminator:  "\n"
+       lookset any:  ∅
+lookset prefix any:  ∅
+lookset prefix all:  ∅
+
+thompson::NFA(
+>000000: binary-union(2, 1)
+ 000001: \x00-\xFF => 0
+^000002: capture(pid=0, group=0, slot=0) => 3
+ 000003: a => 4
+ 000004: capture(pid=0, group=0, slot=1) => 5
+ 000005: MATCH(0)
+
+transition equivalence classes: ByteClasses(0 => [\x00-`], 1 => [a], 2 => [b-\xFF], 3 => [EOI])
+)
+In the future, I’ll trim the output to just the NFA itself. So let’s explain
+what the rest of the output means here:
+
+The parse and translate timings are the same as they were for literal
+extraction. That is, the time to build Ast and Hir values, respectively.
+Compilation time refers to the time it takes to compile an Hir value into
+an NFA.
+Memory refers to the number of bytes of heap memory used by the NFA.
+States is the number of states in the NFA.
+Pattern length is the number of patterns in the NFA.
+Capture length is the number of capture groups compiled into the NFA. When
+capture groups are enabled (they are by default), then there is always at least
+1 group corresponding to the overall match.
+“has empty” refers to whether the NFA can match the empty string or not.
+“is utf8” refers to whether the NFA is guaranteed to never match any
+invalid UTF-8. This includes not matching the empty string between code
+units in a UTF-8 encoded codepoint. For example, 💩 is UTF-8 encoded as
+\xF0\x9F\x92\xA9. While the empty regex will match at every position, when
+the NFA is in UTF-8 mode, the only matches it would report are immediately
+before the \xF0 and immediately after \xA9.
+“is reverse” refers to whether the NFA matches the regex in reverse. This
+means that it matches the language described by the original regex, but with the
+elements in the language reversed.
+Line terminator refers to the line terminator used for the (?m:^), (?m:$)
+and . regexes.
+“lookset any” is the set of all look-around assertions in the regex.
+“lookset prefix any” is the set of all look-around assertions that occur in
+the prefix of the regex. Every match may match zero or more of these.
+At the end, the “transition equivalence classes” refers to a partitioning of
+all possible byte values into sets of equivalence class. The rule is that each
+byte in an equivalence class can be treated as equivalent to one another with
+respect to whether a match occurs.
+
+Other than that, the main output is the NFA itself. Let’s walk through it:
+>000000: binary-union(2, 1)
+ 000001: \x00-\xFF => 0
+^000002: capture(pid=0, group=0, slot=0) => 3
+ 000003: a => 4
+ 000004: capture(pid=0, group=0, slot=1) => 5
+ 000005: MATCH(0)
+The ^ before state 2 indicates that it is the “anchored” starting state,
+while the > before state 0 indicates that it is the “unanchored” starting
+state. The former is used when running an anchored search and the latter is
+used for an unanchored search.
+An unanchored search starts with binary-union(2, 1). This indicates that
+NFA traversal should first go to state 2 (a capture state), and only if
+that path fails should it try going to state 1. In this case, state 1
+matches any byte and loops back around to state 0. In effect, states 0 and
+1 represent an implicit (?s-u:.)*? prefix at the beginning of the regex,
+effectively making it possible for it to match anywhere in the haystack.
+A capture state is an unconditional epsilon transition that only exists to
+cause a side effect: it instructs the virtual machine executing the NFA to
+store the current offset in the slot included in the capture state. If one is
+doing NFA traversal outside the context of a virtual machine (or something else
+that cares about capture groups), the capture states are effectively ignored
+by treating them as unconditional epsilon transitions with no side effects. For
+example, this is how they are handled during determinization (the process of
+converting an NFA to a DFA).
+Once at state 3, one must check whether the byte at the current position is
+equivalent to a, and if so, moves to state 4, which is another capture
+state. Traversal finally moves to state 5, which is a match state for the
+pattern with identifier 0.
+NFA optimization: sparse states
+One of the main problems with a Thompson NFA comes from the thing that makes it
+a decent choice for a general purpose regex engine: its construction time is
+worst case O(m), but this is achieved through liberal use of epsilon
+transitions. Epsilon transitions are transitions in the NFA that are taken
+without consuming any input. They are one of two ways that a search via an NFA
+simulation can wind up in multiple states simultaneously. (The other way is for
+a single NFA state to have multiple outgoing transitions for the same haystack
+symbol.)
+Why are espilon transitions a problem? Well, when performing an NFA traversal
+(whether it’s for a search or for building some other object such as a DFA), an
+epsilon transition represents an added cost you must pay whenever one is found.
+In particular, every NFA state has something called an epsilon closure, which
+is the set of states reachable via following epsilon transitions recursively.
+Depending on where it occurs in the NFA, an epsilon closure may be re-computed
+many times. The epsilon closure for a particular state may change during
+traversal because some epsilon transitions may be conditional, such as the ones
+corresponding to anchor assertions like ^, $ and \b.
+Let’s take a look at one relatively simple optimization that I made in the
+new NFA compiler. First, let’s see how regex <1.9 compiled the regex
+[A-Za-z0-9]:
+$ regex-debug compile --bytes '[A-Za-z0-9]'
+0000 Save(0) (start)
+0001 Split(2, 3)
+0002 Bytes(0, 9) (goto: 6)
+0003 Split(4, 5)
+0004 Bytes(A, Z) (goto: 6)
+0005 Bytes(a, z)
+0006 Save(1)
+0007 Match(0)
+(Note: regex-debug is an older hacky version of a command line tool for
+interacting with the regex crate. It is no longer available, although you can
+always check out an older tag in the regex crate repository and build it.)
+The Split instruction corresponds to an NFA state with two unconditional
+epsilon transitions (it’s the same as the binary-union instruction in the
+previous section). The Save instruction is for capture groups and Bytes
+is for checking whether a single byte or a contiguous ranges of bytes matches
+the current haystack symbol. In this case, the character class is implemented
+with multiple Split instructions. Notice, for example, that the epsilon
+closure of state 0 is {1, 2, 3, 4, 5}.
+Now let’s see what the new NFA compiler does:
+$ regex-cli debug thompson --no-table '[A-Za-z0-9]'
+thompson::NFA(
+>000000: binary-union(2, 1)
+ 000001: \x00-\xFF => 0
+^000002: capture(pid=0, group=0, slot=0) => 3
+ 000003: sparse(0-9 => 4, A-Z => 4, a-z => 4)
+ 000004: capture(pid=0, group=0, slot=1) => 5
+ 000005: MATCH(0)
+)
+(We can ignore states 0 and 1, the old NFA doesn’t have an equivalent
+prefix for unrelated reasons.)
+Here, instead of epsilon transitions, we just have a single sparse NFA
+state. The name sparse refers to the fact that the state contains more
+than one contiguous range of bytes, with each range potentially pointing to
+a different state. sparse is used because the representation used doesn’t
+permit a constant time determination of whether a particular haystack symbol
+has a matching transition. (i.e., One has to use a linear or binary search.)
+It accomplishes the same thing as the Split instructions in the old NFA,
+but without any explicit epsilon transitions. This results in less overhead
+because there’s no need to compute an epsilon closure through multiple Split
+instructions. There’s just one state, and finding the next transition requires
+looking up which range, if any, the current haystack symbol matches.
+The main downside of this particular optimization is that the sparse state
+(in the current representation of the NFA) uses indirection to support this. So
+it may have harmful cache effects and may result in more heap memory used in
+some cases. But the overhead of dealing with all of the epsilon transitions, in
+practice, tends to trump that. It’s possible this indirection will be removed
+in the future.
+NFA optimization: minimal UTF-8 automata
+One interesting aspect of the old NFA compiler is that it could produce two
+different kinds of NFAs: an NFA whose alphabet was defined over Unicode code
+points and an NFA whose alphabet was defined over arbitrary bytes. (Not just
+UTF-8 code units. Even bytes that can never be a valid UTF-8 code unit,
+like \xFF, are permitted in this byte oriented NFA.) The Unicode NFA is
+principally used when using an NFA regex engine (the PikeVM or the bounded
+backtracker, we’ll get to those later), where as the byte oriented NFA is
+used whenever the lazy DFA engine is used. A byte oriented NFA is required
+for use with the lazy DFA because a lazy DFA really wants its alphabet to be
+defined over bytes. Otherwise, you wind up with difficult to solve performance
+problems. (A byte oriented NFA can be used with the NFA regex engines, but this
+only occurs when the regex can match invalid UTF-8. In this case, a Unicode
+alphabet cannot be used.)
+This led to at least three problems. First is that the byte oriented NFA was
+often slower, primarily because of the epsilon transition problem we talked
+about in the previous section. That is, a byte oriented NFA usually had more
+Split instructions where as the Unicode NFA would look more like the sparse
+state in the new NFA compiler. For example:
+$ regex-debug compile '[A-Za-z0-9]'
+0000 Save(0) (start)
+0001 '0'-'9', 'A'-'Z', 'a'-'z'
+0002 Save(1)
+0003 Match(0)
+Notice that there are no Split instructions at all.
+Th
+[showing lines 1-992 of 2302 (last line cut); full output saved to /tmp/opencode/plan0113/selection/kanatami-house-rg-ast-grep/data/opencode/tool-output/tool_224012fa8001sHgD7Alh6HeLvq]

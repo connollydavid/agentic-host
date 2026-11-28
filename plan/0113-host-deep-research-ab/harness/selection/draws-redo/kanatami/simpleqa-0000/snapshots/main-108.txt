@@ -1,0 +1,283 @@
+[Michio Sugeno](/)
+
+- Biography
+
+  - [来歴](/bio/biography1.html)
+
+  - [略歴](/bio/biography2.html)
+
+  - [菅野道夫の言葉で辿る生涯](/bio/biography3.html)
+
+- Studies
+
+  - [概要](/study/summary.html)
+
+  - [ファジィ測度，ファジィ積分](/study/integral.html)
+
+  - [ファジィ制御](/study/control.html)
+
+  - [知的無人ヘリコプタ](/study/helicopter.html)
+
+  - [PMLモデル](/study/pmlmodel.html)
+
+  - [日常言語コンピューティング](/study/linguistics.html)
+
+- Publications
+
+  - [主要な論文](/work/keypaper.html)
+
+  - [和文論文](/work/ja/list.01.html)
+
+  - [欧文論文](/work/en/list.01.html)
+
+  - [著書・訳書](/work/book.html)
+
+  - [その他](/work/other/list.01.html)
+
+- Related Articles
+
+  - [関連文献](/work/related.html)
+
+  - [メディア掲載](/work/media.html)
+
+- Character
+
+  - [語録](/profile/vocabulary.html)
+
+  - [エピソード](/profile/episode1.html)
+
+  - [メッセージ](/profile/message.html)
+
+- Gallery
+
+  - [1950～1970年代](/gallery1.html)
+
+  - [1970～1990年代](/gallery2.html)
+
+  - [2000年以降](/gallery3.html)
+
+- [About](/about.html)
+
+# バイオグラフィBiography
+
+- [来歴](/bio/biography1.html)
+
+- [略歴]()
+
+- [菅野道夫の言葉で辿る生涯](/bio/biography3.html)
+
+## 略歴
+
+**1940年**
+: 横浜市出身
+
+**1958年**
+: 神奈川県立横浜翠嵐高等学校卒業
+
+**1962年**
+: 東京大学 理学部物理学科卒業
+
+**1962-1965年**
+: 三菱原子力工業 研究員
+
+**1965-1977年**
+: 東京工業大学 工学部制御工学科 助手
+
+**1975年**
+: 東京工業大学 工学博士号取得
+
+**1976年**
+: ロンドン大学 クイーン・メリー・カレッジ 客員研究員（イギリス）
+
+**1976-1977年**
+: オートメーション・システム解析研究所\* 客員研究員（トゥールーズ、フランス）  
+\* Laboratoire d'Automatique et d'Analyse des Systèmes (LAAS)
+
+**1977-1985年**
+: 東京工業大学大学院 総合理工学研究科システム科学専攻 助教授（ファジイシステム理論、システム数学）
+
+**1985-2000年**
+: 東京工業大学大学院 総合理工学研究科システム科学専攻 教授（ファジイシステム理論）
+
+**1997年**
+: マドリード工科大学 名誉博士（スペイン）
+
+**2000年**
+: 東京工業大学 名誉教授
+
+**2000-2005年**
+: 理化学研究所脳科学総合研究センター 知能アーキテクチャ研究グループ 言語知能システム研究チーム チームリーダー
+
+**2005-2010年**
+: 同志社大学 文化情報学部 文化情報学科 特別客員教授
+
+**2006-2010年**
+: ヨーロッパ・ソフトコンピューティング・センター\* 特別連携研究員（ミエレス、スペイン）  
+\* European Centre for Soft Computing (ECSC)
+
+**2010-2015年**
+: ヨーロッパ・ソフトコンピューティング・センター 名誉研究員
+
+## 学術賞歴
+
+**1986年**
+: 日本自動制御協会 椹木記念論文賞  
+（受賞論文：[「ファジィ理論の浄水場薬品注入制御への応用」](/work/paperindex.html#J1984-08) システムと制御, Vol.28, No.10, 1984）
+
+**1988年**
+: 日刊工業新聞社 技術科学図書文化賞 優秀賞  
+（受賞著書：[「ファジィ制御」](/work/book.html#J1988-01) 日刊工業新聞社, 1988）
+
+**1990年**
+: 北米ファジィ情報処理学会 優秀論文賞
+
+**1992年**
+: 日本ファジィ学会 優秀著述賞  
+（受賞論文：[「ファジィ測度論入門 I ～ VII」](/work/paperindex.html#J1990-07)（共著：室伏 俊明）日本ファジィ学会誌, Vol.2, No.2-3, 1990, Vol.3, No.2-4, 1991, Vol.4, No.1-2, 1992）
+
+**1994年**
+: 日本ファジィ学会 論文賞  
+（受賞論文：[「ファジィ理論を用いた言語指示による学習」](/work/paperindex.html#J1992-15) 日本ファジィ学会誌, Vol.4, No.6, 1992）
+
+**1994年**
+: 国際MOISIL賞
+
+**1997年**
+: 国際ファジィシステム学会 (IFSA) フェロー
+
+**1998年**
+: World Automation Congress  Lifetime Achievement賞
+
+**1999年**
+: 日本ファジィ学会 業績賞
+
+**2000年**
+: IEEE Neural Network Council ファジィシステムパイオニア賞  
+（受賞理由：For the overall quality and significance of his outstanding technical contributions to the field.）
+
+**2003年**
+: 国際ファジィシステム学会 (IFSA) Outstanding Achievement賞
+
+**2003年**
+: 日本知能情報ファジィ学会 フェロー  
+（授与理由：ファジィ測度論およびファジィ制御理論の応用と普及）
+
+**2010年**
+: IEEE Frank Rosenblatt賞  
+（受賞理由：For contributions to development and applications of the theory of fuzzy sets.）
+
+**2011年**
+: 日本知能情報ファジィ学会 名誉会員
+
+**2012年**
+: IPMU\* Kampé de Fériet賞  
+（受賞理由：For fundamental contributions in fuzzy systems modeling and control and the theory of information aggregation.）  
+\* Information Processing and Management of Uncertainty in Knowledge-Based Systems
+
+**2013年**
+: 日本機能言語学会 名誉会員
+
+**2017年**
+: IEEE SMC Lotfi A. Zadeh Pioneer賞
+
+**2017年**
+: IFSA Award  
+（受賞理由：For significant impact on fuzzy logic related research and applications.）
+
+## 委員歴
+
+**1984-1987年**
+: 国際ファジィシステム学会 (IFSA) 副会長
+
+**1989-1991年**
+: 日本ファジィ学会 副会長
+
+**1989-1991年**
+: 国際ファジィシステム学会 (IFSA) 日本支部 支部長
+
+**1989-1995年**
+: 国際ファジィ工学研究所 (LIFE) 顧問
+
+**1991-1993年**
+: 日本ファジィ学会 会長
+
+**1994-1996年**
+: IEEE SMC 東京支部 支部長
+
+**1997-1999年**
+: 国際ファジィシステム学会 (IFSA) 会長
+
+**1997-2002年**
+: 日本機能言語学会 理事
+
+**2007年**
+: SOFA\* 名誉座長  
+\* Soft Computing Applications Conferences
+
+SHARE
+
+[](https://x.com/intent/tweet?url=[url]) [](https://www.facebook.com/sharer?u=[url])
+
+© Rioja Connection All Rights Reserved.
+
+- [Home](/index.html)
+
+- バイオグラフィ　Biography
+
+  - [来歴](/bio/biography1.html)
+
+  - [略歴](/bio/biography2.html)
+
+  - [菅野道夫の言葉で辿る生涯](/bio/biography3.html)
+
+- 研究　Studies
+
+  - [概要](/study/summary.html)
+
+  - [ファジィ測度，ファジィ積分](/study/integral.html)
+
+  - [ファジィ制御](/study/control.html)
+
+  - [知的無人ヘリコプタ](/study/helicopter.html)
+
+  - [PMLモデル](/study/pmlmodel.html)
+
+  - [日常言語コンピューティング](/study/linguistics.html)
+
+- 著作　Publications
+
+  - [主要な論文](/work/keypaper.html)
+
+  - [和文論文](/work/ja/list.01.html)
+
+  - [欧文論文](/work/en/list.01.html)
+
+  - [著書・訳書](/work/book.html)
+
+  - [その他](/work/other/list.01.html)
+
+- 関連文献　Related Articles
+
+  - [関連文献](/work/related.html)
+
+  - [メディア掲載](/work/media.html)
+
+- 人物　Character
+
+  - [語録](/profile/vocabulary.html)
+
+  - [エピソード](/profile/episode1.html)
+
+  - [メッセージ](/profile/message.html)
+
+- ギャラリー　Gallery
+
+  - [1950～1970年代](/gallery1.html)
+
+  - [1970～1990年代](/gallery2.html)
+
+  - [2000年以降](/gallery3.html)
+
+- [当サイトについて　About](/about.html)
+
+[![](/Content/images/arrow-top-mini.png)![](/Content/images/nyarome_monotone_50.png)](#)

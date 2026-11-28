@@ -1,0 +1,16 @@
+{"url": "https://github.com/HerringtonDarkholme/ast-grep", "status": 200, "snapshot": "snapshots/main-1.txt"}
+{"url": "https://api.github.com/repos/HerringtonDarkholme/ast-grep", "status": 200, "snapshot": "snapshots/main-2.txt"}
+{"url": "https://ast-grep.github.io/guide/quick-start.html", "status": 200, "snapshot": "snapshots/main-3.txt"}
+{"url": "https://github.com/BurntSushi/ripgrep", "status": 200, "snapshot": "snapshots/main-4.txt"}
+{"url": "https://api.github.com/repos/ast-grep/ast-grep", "status": 200, "snapshot": "snapshots/main-5.txt"}
+{"url": "https://ast-grep.github.io/advanced/tool-comparison.html", "status": 200, "snapshot": "snapshots/main-6.txt"}
+{"url": "https://raw.githubusercontent.com/BurntSushi/ripgrep/master/CHANGELOG.md", "status": 200, "snapshot": "snapshots/main-7.txt"}
+{"url": "https://ast-grep.github.io/reference/cli/run.html", "status": 200, "snapshot": "snapshots/main-8.txt"}
+{"url": "https://ast-grep.github.io/reference/languages.html", "status": 200, "snapshot": "snapshots/main-9.txt"}
+{"url": "https://raw.githubusercontent.com/ast-grep/ast-grep/main/README.md", "status": 200, "snapshot": "snapshots/main-10.txt"}
+{"url": "https://crates.io/api/v1/crates/ast-grep", "status": 200, "snapshot": "snapshots/main-11.txt"}
+{"url": "https://ast-grep.github.io/advanced/faq.html", "status": 200, "snapshot": "snapshots/main-12.txt"}
+{"url": "https://ast-grep.github.io/reference/cli/scan.html", "status": 200, "snapshot": "snapshots/main-13.txt"}
+{"url": "https://hn.algolia.com/api/v1/search?query=ast-grep&tags=story", "status": 200, "snapshot": "snapshots/main-14.txt"}
+{"url": "https://ast-grep.github.io/reference/sgconfig.html", "status": 200, "snapshot": "snapshots/main-15.txt"}
+{"url": "https://ast-grep.github.io/guide/api-usage/performance-tip.html", "status": 200, "snapshot": "snapshots/main-16.txt"}

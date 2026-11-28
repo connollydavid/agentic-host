@@ -1,0 +1,7 @@
+{
+  "arm": "samber",
+  "task": "selection/simpleqa-0000",
+  "status": "excluded",
+  "reason": "The report cites 27 source URL(s), but the run fetched 8 of them; the ledger cannot carry a quote for a page the run never fetched.",
+  "evidence": "report.md cites 27 URL(s); the fetch log carries 19 URL(s). Missing snapshots: https://corporate-awards.ieee.org/wp-content/uploads/rosenblatt-rl.pdf, https://web.archive.org/web/20211216193822/https://www.ieee.org/content/dam/ieee-org/ieee/web/org/about/awards/recipients/rosenblatt-rl.pdf, https://web.archive.org/web/20111230144832/http://www.ieee.org/documents/rosenblatt_rl.pdf, https://web.archive.org/web/20111230144832/http://www.ieee.org/about/awards/tfas/rosenblatt.html, http://trivent.hu/2010/sofa/documents/bio_sugeno.pdf, https://web.archive.org/web/20110805044056if_/http://www.ieee.org/about/awards/tfa_recipients.pdf."
+}

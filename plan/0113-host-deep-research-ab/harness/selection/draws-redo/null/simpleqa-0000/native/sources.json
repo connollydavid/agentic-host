@@ -1,0 +1,34 @@
+{
+  "sources": [
+    {
+      "url": "https://corporate-awards.ieee.org/wp-content/uploads/rosenblatt-rl.pdf",
+      "quote": "2010 – MICHIO SUGENO\nFaculty of Culture and Information Science, Doshisha University\nKyoto, Japan\n\n“For contributions to development and applications of the theory of fuzzy sets.”",
+      "locator": "IEEE Frank Rosenblatt Award Recipients (official IEEE recipient sheet), entry \"2010 – MICHIO SUGENO\""
+    },
+    {
+      "url": "https://web.archive.org/web/20111011134616/http:/ieee-cis.org/awards/recipients/",
+      "quote": "2010: Michio Sugeno (For contributions to development and applications to the theory of fuzzy sets)",
+      "locator": "Awards Recipients page, section \"IEEE Frank Rosenblatt Award\", third list entry (between 2011 and 2009)"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/IEEE_Frank_Rosenblatt_Award",
+      "quote": "2010: Michio Sugeno",
+      "locator": "Section \"Recipients\", list entry for 2010 (between 2011: Hans-Paul Schwefel and 2009: John J. Hopfield)"
+    },
+    {
+      "url": "https://ethw.org/IEEE_Frank_Rosenblatt_Award",
+      "quote": "Michio Sugeno, 2010",
+      "locator": "Section \"Award Recipients\", fifth bullet of the list"
+    },
+    {
+      "url": "https://ieee-jp.org/hyosho/list/2010-2.html",
+      "quote": "菅野 道夫 （同志社大学） | For contributions to development and applications to the theory of fuzzy sets.",
+      "locator": "Page heading \"2010年受賞者\", table \"IEEE Technical Field Awards\", row labeled \"IEEE Frank Rosenblatt Award\""
+    },
+    {
+      "url": "https://corporate-awards.ieee.org/award/ieee-frank-rosenblatt-award/",
+      "quote": "The award consists of a bronze medal, certificate, and honorarium.",
+      "locator": "Award page, \"Prize\" subsection (page also links the recipient list under \"View Award Recipients\")"
+    }
+  ]
+}

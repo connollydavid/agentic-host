@@ -1,0 +1,40 @@
+{
+  "arm": "kanatami",
+  "task": "selection/house-host-lint-docs",
+  "draw": "house-host-lint-docs",
+  "adapter": "kanatami",
+  "adapter_result": "void",
+  "excluded": false,
+  "reused": false,
+  "rerun_of": "",
+  "break_class": "arm",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 1880.2,
+  "prompt_tokens": 85751,
+  "completion_tokens": 14036,
+  "tool_calls": 21,
+  "search_provider": "exa",
+  "native_search": [
+    "duckduckgo.com",
+    "html.duckduckgo.com",
+    "www.google.com"
+  ],
+  "websearch_calls": 24,
+  "search_engine_fetches": [
+    "https://html.duckduckgo.com/html/?q=%22host-lint%22+VOCABULARY.md+prose+rules",
+    "https://duckduckgo.com/html/?q=%22host-lint%22+--docs+prose+lane",
+    "https://www.google.com/search?q=host-lint+%220.8.0%22+release+notes"
+  ],
+  "replies": 59,
+  "model_preflight": "ok",
+  "native_files": 2,
+  "contract_ok": false,
+  "contract_reason": "the report cites https://github.com/connollydavid/host-lint/releases/tag/v0.8.0` with no worker result",
+  "rubric": {
+    "status": "void",
+    "reason": "the report cites https://github.com/connollydavid/host-lint/releases/tag/v0.8.0` with no worker result"
+  },
+  "valid": false,
+  "score": 0
+}

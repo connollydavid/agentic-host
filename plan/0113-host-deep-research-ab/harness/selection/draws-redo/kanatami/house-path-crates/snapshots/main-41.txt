@@ -1,0 +1,494 @@
+RawOsStr in os_str_bytes - Rust
+
+
+
+
+
+    
+        
+            
+
+                
+                
+                    
+                    Docs.rs
+                
+    
+            
+                
+                os_str_bytes-7.2.1
+            
+                
+                
+                    
+                        os_str_bytes 7.2.1
+                        
+                    
+                         Permalink
+                        
+                    
+                        
+                             Docs.rs crate page
+                        
+                    
+                            
+                            MIT OR Apache-2.0
+                        
+                            
+                                 22 November 2026
+                            
+                        
+
+                
+                    
+                        
+                            Links
+
+                            
+                                    
+                                         Repository
+                                    
+                                
+                                
+                                     crates.io
+                                
+                            
+
+                            
+                            
+                                
+                                     Source
+                                
+                            
+                        
+                    
+                        
+                            Owners
+                                    
+                                         dylni
+                                    
+                                
+                    
+                
+
+                
+                    
+                        
+                            Dependencies
+
+                            
+                            
+                                
+                                    
+                                        
+                memchr ^2.3.5
+                
+                    normal
+                    
+                        optional
+                    
+                
+            
+        
+                fastrand ^2.0
+                
+                    dev
+                    
+                
+            
+        
+                lazy_static ^1.0.3
+                
+                    dev
+                    
+                
+            
+        
+                tempfile ^3.8
+                
+                    dev
+                    
+                
+            
+        
+                                    
+                                
+                            
+                        
+                    
+
+                    
+                        
+                            Versions
+
+                            
+                                
+                                    
+                                
+                            
+                        
+                    
+                
+                    
+                    
+                    
+                        
+                            
+                                
+                                    
+                                        100%
+                                        of the crate is documented
+                                    
+                                
+                            
+                        
+                    
+        
+                
+                    
+                    Platform
+                
+
+                
+                
+            x86_64-unknown-linux-gnu
+        
+            
+                
+                    
+                    Feature flags
+                
+            
+        
+    
+    
+
+                
+                
+
+                
+                    
+                        docs.rs
+                         About docs.rs Badges Builds Metadata Shorthand URLs Download Rustdoc JSON Build queue Privacy policy
+                        
+                    
+                
+                
+                        Rust
+                        
+                            Rust website
+                            The Book
+
+                            Standard Library API Reference
+
+                            Rust by Example
+
+                            The Cargo Guide
+
+                            Clippy Documentation
+                        
+                    
+                
+                
+                
+                    
+                        
+                    
+
+                    
+                    
+                    
+                
+            
+        
+    
+
+
+
+
+
+
+Skip to main contentRawOsStros_str_bytes7.2.1RawOsStrAssociated Functionsassert_cow_from_raw_bytescow_from_raw_bytescow_from_raw_bytes_uncheckedfrom_encoded_bytes_uncheckedfrom_os_strfrom_strnewMethodsas_encoded_bytesas_os_strcontainsends_withends_with_osfindget_uncheckedis_emptyrepeatrfindrsplitrsplit_oncesplitsplit_atsplit_oncestarts_withstarts_with_osstrip_prefixstrip_suffixto_os_strto_raw_bytesto_strto_str_lossytrim_end_matchestrim_matchestrim_start_matchesutf8_chunksTrait ImplementationsAsRef<OsStr>AsRef<RawOsStr>AsRef<RawOsStr>AsRef<RawOsStr>AsRef<RawOsStr>AsRef<RawOsStr>AsRef<RawOsStr>Borrow<RawOsStr>DebugDefaultEqFrom<&'a RawOsStr>From<Box<RawOsStr>>From<Box<str>>From<RawOsString>HashIndex<Idx>OrdPartialEqPartialEq<&RawOsStr>PartialEq<&RawOsStr>PartialEq<&RawOsStr>PartialEq<OsStr>PartialEq<OsString>PartialEq<OsString>PartialEq<RawOsStr>PartialEq<RawOsStr>PartialEq<RawOsStr>PartialEq<RawOsStr>PartialEq<RawOsStr>PartialEq<RawOsString>PartialEq<RawOsString>PartialEq<String>PartialEq<String>PartialEq<str>PartialOrdStructuralPartialEqToOwnedAuto Trait Implementations!SizedForgetFreezeMoveRefUnwindSafeSendSyncUnpinUnsafeUnpinUnwindSafeBlanket ImplementationsAnyBorrow<T>BorrowMut<T>In crate os_str_bytesos_str_bytesStruct RawOsStr Copy item pathSource pub struct RawOsStr(/* private fields */);Available on crate feature raw_os_str only.Expand descriptionA container providing additional functionality for OsStr.
+For more information, see OsStrBytesExt.
+Implementations§Source§impl RawOsStrSourcepub fn new<S>(string: &S) -> &Selfwhere
+    S: AsRef<OsStr> + ?Sized,Wraps a platform-native string, without copying or encoding conversion.
+§Examples
+use std::env;
+
+use os_str_bytes::RawOsStr;
+
+let os_string = env::current_exe()?.into_os_string();
+println!("{:?}", RawOsStr::new(&os_string));Sourcepub fn from_os_str(string: &OsStr) -> &Self👎Deprecated since 7.0.0: use new instead
+Wraps a platform-native string, without copying or encoding conversion.
+§Examples
+use std::env;
+
+use os_str_bytes::RawOsStr;
+
+let os_string = env::current_exe()?.into_os_string();
+println!("{:?}", RawOsStr::from_os_str(&os_string));Sourcepub fn from_str(string: &str) -> &Self👎Deprecated since 7.0.0: use new instead
+Wraps a string, without copying or encoding conversion.
+§Examples
+use os_str_bytes::RawOsStr;
+
+let string = "foobar";
+let raw = RawOsStr::from_str(string);
+assert_eq!(string, raw);Sourcepub unsafe fn from_encoded_bytes_unchecked(string: &[u8]) -> &SelfEquivalent to OsStr::from_encoded_bytes_unchecked.
+§Examples
+use std::env;
+
+use os_str_bytes::RawOsStr;
+
+let os_string = env::current_exe()?.into_os_string();
+let raw = RawOsStr::new(&os_string);
+let raw_bytes = raw.as_encoded_bytes();
+assert_eq!(raw, unsafe {
+    RawOsStr::from_encoded_bytes_unchecked(raw_bytes)
+});Sourcepub fn assert_cow_from_raw_bytes(string: &[u8]) -> Cow<'_, Self>Available on crate feature conversions only.Equivalent to OsStrBytes::assert_from_raw_bytes.
+§Examples
+use std::env;
+
+use os_str_bytes::RawOsStr;
+
+let os_string = env::current_exe()?.into_os_string();
+let raw = RawOsStr::new(&os_string);
+let raw_bytes = raw.to_raw_bytes();
+assert_eq!(raw, &*RawOsStr::assert_cow_from_raw_bytes(&raw_bytes));Sourcepub fn cow_from_raw_bytes(string: &[u8]) -> Result<Cow<'_, Self>, EncodingError>Available on crate feature checked_conversions only.Equivalent to OsStrBytes::from_raw_bytes.
+§Examples
+use std::env;
+
+use os_str_bytes::RawOsStr;
+
+let os_string = env::current_exe()?.into_os_string();
+let raw = RawOsStr::new(&os_string);
+let raw_bytes = raw.to_raw_bytes();
+assert_eq!(
+    Ok(raw),
+    RawOsStr::cow_from_raw_bytes(&raw_bytes).as_deref(),
+);Sourcepub unsafe fn cow_from_raw_bytes_unchecked(string: &[u8]) -> Cow<'_, Self>👎Deprecated since 6.6.0: use assert_cow_from_raw_bytes or
+from_encoded_bytes_unchecked instead
+Available on crate feature conversions only.Converts and wraps a byte string.
+§Safety
+The string must be valid for the unspecified encoding used by
+this crate.
+§Examples
+use std::env;
+
+use os_str_bytes::RawOsStr;
+
+let os_string = env::current_exe()?.into_os_string();
+let raw = RawOsStr::new(&os_string);
+let raw_bytes = raw.to_raw_bytes();
+assert_eq!(raw, unsafe {
+    &*RawOsStr::cow_from_raw_bytes_unchecked(&raw_bytes)
+});Sourcepub fn as_encoded_bytes(&self) -> &[u8] ⓘEquivalent to OsStr::as_encoded_bytes.
+The returned string will not use the unspecified encoding. It can
+only be passed to methods accepting the internal encoding of OsStr,
+such as from_encoded_bytes_unchecked.
+§Examples
+use os_str_bytes::RawOsStr;
+
+let string = "foobar";
+let raw = RawOsStr::new(string);
+assert_eq!(string.as_bytes(), raw.as_encoded_bytes());Sourcepub fn as_os_str(&self) -> &OsStrConverts this representation back to a platform-native string, without
+copying or encoding conversion.
+§Examples
+use std::env;
+
+use os_str_bytes::RawOsStr;
+
+let os_string = env::current_exe()?.into_os_string();
+let raw = RawOsStr::new(&os_string);
+assert_eq!(os_string, raw.as_os_str());Sourcepub fn contains<P>(&self, pat: P) -> boolwhere
+    P: Pattern,Equivalent to OsStrBytesExt::contains.
+§Examples
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert!(raw.contains("oo"));
+assert!(!raw.contains("of"));Sourcepub fn ends_with<P>(&self, pat: P) -> boolwhere
+    P: Pattern,Equivalent to OsStrBytesExt::ends_with.
+§Examples
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert!(raw.ends_with("bar"));
+assert!(!raw.ends_with("foo"));Sourcepub fn ends_with_os(&self, pat: &Self) -> boolAvailable on crate feature conversions only.Equivalent to OsStrBytesExt::ends_with_os.
+§Examples
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert!(raw.ends_with_os(RawOsStr::new("bar")));
+assert!(!raw.ends_with_os(RawOsStr::new("foo")));Sourcepub fn find<P>(&self, pat: P) -> Option<usize>where
+    P: Pattern,Equivalent to OsStrBytesExt::find.
+§Examples
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert_eq!(Some(1), raw.find("o"));
+assert_eq!(None, raw.find("of"));Sourcepub unsafe fn get_unchecked<I>(&self, index: I) -> &Selfwhere
+    I: SliceIndex,Equivalent to OsStrBytesExt::get_unchecked.
+§Examples
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert_eq!("foo", unsafe { raw.get_unchecked(..3) });
+assert_eq!("bar", unsafe { raw.get_unchecked(3..) });Sourcepub fn is_empty(&self) -> boolEquivalent to OsStr::is_empty.
+§Examples
+use os_str_bytes::RawOsStr;
+
+assert!(RawOsStr::new("").is_empty());
+assert!(!RawOsStr::new("foobar").is_empty());Sourcepub fn repeat(&self, n: usize) -> RawOsStringEquivalent to OsStrBytesExt::repeat.
+§Examples
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foo");
+assert_eq!("foofoofoo", raw.repeat(3));Sourcepub fn rfind<P>(&self, pat: P) -> Option<usize>where
+    P: Pattern,Equivalent to OsStrBytesExt::rfind.
+§Examples
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert_eq!(Some(2), raw.rfind("o"));
+assert_eq!(None, raw.rfind("of"));Sourcepub fn rsplit<P>(&self, pat: P) -> RawRSplit<'_, P> ⓘwhere
+    P: Pattern,Equivalent to OsStrBytesExt::rsplit.
+§Examples
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert!(raw.rsplit("o").eq(["bar", "", "f"]));Sourcepub fn rsplit_once<P>(&self, pat: P) -> Option<(&Self, &Self)>where
+    P: Pattern,Equivalent to OsStrBytesExt::rsplit_once.
+§Examples
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert_eq!(
+    Some((RawOsStr::new("fo"), RawOsStr::new("bar"))),
+    raw.rsplit_once("o"),
+);
+assert_eq!(None, raw.rsplit_once("of"));Sourcepub fn split<P>(&self, pat: P) -> RawSplit<'_, P> ⓘwhere
+    P: Pattern,Equivalent to OsStrBytesExt::split.
+§Examples
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert!(raw.split("o").eq(["f", "", "bar"]));Sourcepub fn split_at(&self, mid: usize) -> (&Self, &Self)Equivalent to OsStrBytesExt::split_at.
+§Examples
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert_eq!(
+    (RawOsStr::new("fo"), RawOsStr::new("obar")),
+    raw.split_at(2),
+);Sourcepub fn split_once<P>(&self, pat: P) -> Option<(&Self, &Self)>where
+    P: Pattern,Equivalent to OsStrBytesExt::split_once.
+§Examples
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert_eq!(
+    Some((RawOsStr::new("f"), RawOsStr::new("obar"))),
+    raw.split_once("o"),
+);
+assert_eq!(None, raw.split_once("of"));Sourcepub fn starts_with<P>(&self, pat: P) -> boolwhere
+    P: Pattern,Equivalent to OsStrBytesExt::starts_with.
+§Examples
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert!(raw.starts_with("foo"));
+assert!(!raw.starts_with("bar"));Sourcepub fn starts_with_os(&self, pat: &Self) -> boolAvailable on crate feature conversions only.Equivalent to OsStrBytesExt::starts_with_os.
+§Examples
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert!(raw.starts_with_os(RawOsStr::new("foo")));
+assert!(!raw.starts_with_os(RawOsStr::new("bar")));Sourcepub fn strip_prefix<P>(&self, pat: P) -> Option<&Self>where
+    P: Pattern,Equivalent to OsStrBytesExt::strip_prefix.
+§Examples
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("111foo1bar111");
+assert_eq!(Some(RawOsStr::new("11foo1bar111")), raw.strip_prefix("1"));
+assert_eq!(None, raw.strip_prefix("o"));Sourcepub fn strip_suffix<P>(&self, pat: P) -> Option<&Self>where
+    P: Pattern,Equivalent to OsStrBytesExt::strip_suffix.
+§Examples
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("111foo1bar111");
+assert_eq!(Some(RawOsStr::new("111foo1bar11")), raw.strip_suffix("1"));
+assert_eq!(None, raw.strip_suffix("o"));Sourcepub fn to_os_str(&self) -> Cow<'_, OsStr>👎Deprecated since 6.6.0: use as_os_str instead
+Converts this representation back to a platform-native string.
+When possible, use RawOsStrCow::into_os_str for a more efficient
+conversion on some platforms.
+§Examples
+use std::env;
+
+use os_str_bytes::RawOsStr;
+
+let os_string = env::current_exe()?.into_os_string();
+let raw = RawOsStr::new(&os_string);
+assert_eq!(os_string, raw.to_os_str());Sourcepub fn to_raw_bytes(&self) -> Cow<'_, [u8]>Available on crate feature conversions only.Equivalent to OsStrBytes::to_raw_bytes.
+§Examples
+use os_str_bytes::RawOsStr;
+
+let string = "foobar";
+let raw = RawOsStr::new(string);
+assert_eq!(string.as_bytes(), &*raw.to_raw_bytes());Sourcepub fn to_str(&self) -> Option<&str>Equivalent to OsStr::to_str.
+§Examples
+use os_str_bytes::RawOsStr;
+
+let string = "foobar";
+let raw = RawOsStr::new(string);
+assert_eq!(Some(string), raw.to_str());Sourcepub fn to_str_lossy(&self) -> Cow<'_, str>Equivalent to OsStr::to_string_lossy.
+§Examples
+use std::env;
+
+use os_str_bytes::RawOsStr;
+
+let os_string = env::current_exe()?.into_os_string();
+let raw = RawOsStr::new(&os_string);
+println!("{}", raw.to_str_lossy());Sourcepub fn trim_end_matches<P>(&self, pat: P) -> &Selfwhere
+    P: Pattern,Equivalent to OsStrBytesExt::trim_end_matches.
+§Examples
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("111foo1bar111");
+assert_eq!("111foo1bar", raw.trim_end_matches("1"));
+assert_eq!("111foo1bar111", raw.trim_end_matches("o"));Sourcepub fn trim_matches<P>(&self, pat: P) -> &Selfwhere
+    P: Pattern,Equivalent to OsStrBytesExt::trim_matches.
+§Examples
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("111foo1bar111");
+assert_eq!("foo1bar", raw.trim_matches("1"));
+assert_eq!("111foo1bar111", raw.trim_matches("o"));Sourcepub fn trim_start_matches<P>(&self, pat: P) -> &Selfwhere
+    P: Pattern,Equivalent to OsStrBytesExt::trim_start_matches.
+§Examples
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("111foo1bar111");
+assert_eq!("foo1bar111", raw.trim_start_matches("1"));
+assert_eq!("111foo1bar111", raw.trim_start_matches("o"));Sourcepub fn utf8_chunks(&self) -> Utf8Chunks<'_> ⓘEquivalent to OsStrBytesExt::utf8_chunks.
+§Examples
+use os_str_bytes::RawOsStr;
+
+fn to_str_lossy<F>(raw: &RawOsStr, mut push: F)
+where
+    F: FnMut(&str),
+{
+    for (invalid, string) in raw.utf8_chunks() {
+        if !invalid.as_os_str().is_empty() {
+            push("\u{FFFD}");
+        }
+
+        push(string);
+    }
+}Trait Implementations§Source§impl AsRef<OsStr> for RawOsStrSource§fn as_ref(&self) -> &OsStrConverts this type into a shared reference of the (usually inferred) input type.Source§impl AsRef<RawOsStr> for RawOsStrSource§fn as_ref(&self) -> &SelfConverts this type into a shared reference of the (usually inferred) input type.Source§impl AsRef<RawOsStr> for OsStrSource§fn as_ref(&self) -> &RawOsStrConverts this type into a shared reference of the (usually inferred) input type.Source§impl AsRef<RawOsStr> for OsStringSource§fn as_ref(&self) -> &RawOsStrConverts this type into a shared reference of the (usually inferred) input type.Source§impl AsRef<RawOsStr> for strSource§fn as_ref(&self) -> &RawOsStrConverts this type into a shared reference of the (usually inferred) input type.Source§impl AsRef<RawOsStr> for StringSource§fn as_ref(&self) -> &RawOsStrConverts this type into a shared reference of the (usually inferred) input type.Source§impl AsRef<RawOsStr> for RawOsStringSource§fn as_ref(&self) -> &RawOsStrConverts this type into a shared reference of the (usually inferred) input type.Source§impl Borrow<RawOsStr> for RawOsStringSource§fn borrow(&self) -> &RawOsStrImmutably borrows from an owned value. Read moreSource§impl Debug for RawOsStrSource§fn fmt(&self, f: &mut Formatter<'_>) -> ResultFormats the value using the given formatter. Read moreSource§impl Default for &RawOsStrSource§fn default() -> SelfReturns the “default value” for a type. Read moreSource§impl Eq for RawOsStrSource§impl<'a> From<&'a RawOsStr> for Cow<'a, RawOsStr>Source§fn from(value: &'a RawOsStr) -> SelfConverts to this type from the input type.Source§impl From<Box<RawOsStr>> for RawOsStringSource§fn from(value: Box<RawOsStr>) -> SelfConverts to this type from the input type.Source§impl From<Box<str>> for Box<RawOsStr>Source§fn from(value: Box<str>) -> SelfConverts to this type from the input type.Source§impl From<RawOsString> for Box<RawOsStr>Source§fn from(value: RawOsString) -> SelfConverts to this type from the input type.Source§impl Hash for RawOsStrSource§fn hash<__H: Hasher>(&self, state: &mut __H)Feeds this value into the given Hasher. Read moreSource§impl<Idx> Index<Idx> for RawOsStrwhere
+    Idx: SliceIndex,Source§type Output = RawOsStrThe returned type after indexing.Source§fn index(&self, index: Idx) -> &Self::OutputPerforms the indexing (container[index]) operation. Read moreSource§impl Ord for RawOsStrSource§fn cmp(&self, other: &Self) -> OrderingThis method returns an Ordering between self and other. Read moreSource§impl PartialEq for RawOsStrSource§fn eq(&self, other: &Self) -> boolEquality operator ==. Read more1.0.0 (const: unstable) · Source§fn ne(&self, other: &Rhs) -> boolInequality operator !=. Read moreSource§impl PartialEq<&RawOsStr> for OsStringSource§fn eq(&self, other: &&RawOsStr) -> boolEquality operator ==. Read more1.0.0 (const: unstable) · Source§fn ne(&self, other: &Rhs) -> boolInequality operator !=. Read moreSource§impl PartialEq<&RawOsStr> for RawOsStringSource§fn eq(&self, other: &&RawOsStr) -> boolEquality operator ==. Read more1.0.0 (const: unstable) · Source§fn ne(&self, other: &Rhs) -> boolInequality operator !=. Read moreSource§impl PartialEq<&RawOsStr> for StringSource§fn eq(&self, other: &&RawOsStr) -> boolEquality operator ==. Read more1.0.0 (const: unstable) · Source§fn ne(&self, other: &Rhs) -> boolInequality operator !=. Read moreSource§impl PartialEq<OsStr> for RawOsStrSource§fn eq(&self, other: &OsStr) -> boolEquality operator ==. Read more1.0.0 (const: unstable) · Source§fn ne(&self, other: &Rhs) -> boolInequality operator !=. Read moreSource§impl PartialEq<OsString> for RawOsStrSource§fn eq(&self, other: &OsString) -> boolEquality operator ==. Read more1.0.0 (const: unstable) · Source§fn ne(&self, other: &Rhs) -> boolInequality operator !=. Read moreSource§impl PartialEq<OsString> for &RawOsStrSource§fn eq(&self, other: &OsString) -> boolEquality operator ==. Read more1.0.0 (const: unstable) · Source§fn ne(&self, other: &Rhs) -> boolInequality operator !=. Read moreSource§impl PartialEq<RawOsStr> for OsStrSource§fn eq(&self, other: &RawOsStr) -> boolEquality operator ==. Read more1.0.0 (const: unstable) · Source§fn ne(&self, other: &Rhs) -> boolInequality operator !=. Read moreSource§impl PartialEq<RawOsStr> for OsStringSource§fn eq(&self, other: &RawOsStr) -> boolEquality operator ==. Read more1.0.0 (const: unstable) · Source§fn ne(&self, other: &Rhs) -> boolInequality operator !=. Read moreSource§impl PartialEq<RawOsStr> for RawOsStringSource§fn eq(&self, other: &RawOsStr) -> boolEquality operator ==. Read more1.0.0 (const: unstable) · Source§fn ne(&self, other: &Rhs) -> boolInequality operator !=. Read moreSource§impl PartialEq<RawOsStr> for strSource§fn eq(&self, other: &RawOsStr) -> boolEquality operator ==. Read more1.0.0 (const: unstable) · Source§fn ne(&self, other: &Rhs) -> boolInequality operator !=. Read moreSource§impl PartialEq<RawOsStr> for StringSource§fn eq(&self, other: &RawOsStr) -> boolEquality operator ==. Read more1.0.0 (const: unstable) · Source§fn ne(&self, other: &Rhs) -> boolInequality operator !=. Read moreSource§impl PartialEq<RawOsString> for RawOsStrSource§fn eq(&self, other: &RawOsString) -> boolEquality operator ==. Read more1.0.0 (const: unstable) · Source§fn ne(&self, other: &Rhs) -> boolInequality operator !=. Read moreSource§impl PartialEq<RawOsString> for &RawOsStrSource§fn eq(&self, other: &RawOsString) -> boolEquality operator ==. Read more1.0.0 (const: unstable) · Source§fn ne(&self, other: &Rhs) -> boolInequality operator !=. Read moreSource§impl PartialEq<String> for RawOsStrSource§fn eq(&self, other: &String) -> boolEquality operator ==. Read more1.0.0 (const: unstable) · Source§fn ne(&self, other: &Rhs) -> boolInequality operator !=. Read moreSource§impl PartialEq<String> for &RawOsStrSource§fn eq(&self, other: &String) -> boolEquality operator ==. Read more1.0.0 (const: unstable) · Source§fn ne(&self, other: &Rhs) -> boolInequality operator !=. Read moreSource§impl PartialEq<str> for RawOsStrSource§fn eq(&self, other: &str) -> boolEquality operator ==. Read more1.0.0 (const: unstable) · Source§fn ne(&self, other: &Rhs) -> boolInequality operator !=. Read moreSource§impl PartialOrd for RawOsStrSource§fn partial_cmp(&self, other: &Self) -> Option<Ordering>This method returns an ordering between self and other values if one exists. Read more1.0.0 (const: unstable) · Source§fn lt(&self, other: &Rhs) -> boolTests less than (for self and other) and is used by the < operator. Read more1.0.0 (const: unstable) · Source§fn le(&self, other: &Rhs) -> boolTests less than or equal to (for self and other) and is used by the
+<= operator. Read more1.0.0 (const: unstable) · Source§fn gt(&self, other: &Rhs) -> boolTests greater than (for self and other) and is used by the >
+operator. Read more1.0.0 (const: unstable) · Source§fn ge(&self, other: &Rhs) -> boolTests greater than or equal to (for self and other) and is used by
+the >= operator. Read moreSource§impl StructuralPartialEq for RawOsStrSource§impl ToOwned for RawOsStrSource§type Owned = RawOsStringThe resulting type after obtaining ownership.Source§fn to_owned(&self) -> Self::OwnedCreates owned data from borrowed data, usually by cloning. Read more1.63.0 · Source§fn clone_into(&self, target: &mut Self::Owned)Uses borrowed data to replace owned data, usually by cloning. Read moreAuto Trait Implementations§§impl !Sized for RawOsStr§impl Forget for RawOsStr§impl Freeze for RawOsStr§impl Move for RawOsStr§impl RefUnwindSafe for RawOsStr§impl Send for RawOsStr§impl Sync for RawOsStr§impl Unpin for RawOsStr§impl UnsafeUnpin for RawOsStr§impl UnwindSafe for RawOsStrBlanket Implementations§Source§impl<T> Any for Twhere
+    T: 'static + ?Sized,Source§fn type_id(&self) -> TypeIdGets the TypeId of self. Read moreSource§impl<T> Borrow<T> for Twhere
+    T: ?Sized,Source§fn borrow(&self) -> &TImmutably borrows from an owned value. Read moreSource§impl<T> BorrowMut<T> for Twhere
+    T: ?Sized,Source§fn borrow_mut(&mut self) -> &mut TMutably borrows from an owned value. Read more

@@ -1,0 +1,38 @@
+{
+  "arm": "samber",
+  "task": "selection/house-host-lint-docs",
+  "draw": "house-host-lint-docs",
+  "adapter": "samber",
+  "adapter_result": "excluded",
+  "excluded": true,
+  "reused": false,
+  "rerun_of": "",
+  "break_class": "arm",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 5207.3,
+  "prompt_tokens": 128453,
+  "completion_tokens": 17686,
+  "tool_calls": 26,
+  "search_provider": "exa",
+  "native_search": [
+    "html.duckduckgo.com"
+  ],
+  "websearch_calls": 3,
+  "search_engine_fetches": [
+    "https://html.duckduckgo.com/html/?q=%22host-lint%22+%22--docs%22+prose",
+    "https://html.duckduckgo.com/html/?q=%22host-lint%22+%22--docs%22+prose"
+  ],
+  "replies": 121,
+  "model_preflight": "ok",
+  "native_files": 143,
+  "contract_ok": false,
+  "contract_reason": "The report cites 51 source URL(s), but the run fetched 15 of them; the ledger cannot carry a quote for a page the run never fetched.",
+  "rubric": {
+    "status": "excluded",
+    "reason": "The report cites 51 source URL(s), but the run fetched 15 of them; the ledger cannot carry a quote for a page the run never fetched.",
+    "max": 16
+  },
+  "valid": false,
+  "score": 0
+}

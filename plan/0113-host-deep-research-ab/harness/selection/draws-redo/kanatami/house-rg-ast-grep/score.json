@@ -1,0 +1,46 @@
+{
+  "arm": "kanatami",
+  "task": "selection/house-rg-ast-grep",
+  "draw": "house-rg-ast-grep",
+  "adapter": "kanatami",
+  "adapter_result": "void",
+  "excluded": false,
+  "reused": false,
+  "rerun_of": "",
+  "break_class": "budget",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 7574.9,
+  "prompt_tokens": 325685,
+  "completion_tokens": 44610,
+  "tool_calls": 60,
+  "search_provider": "exa",
+  "native_search": [
+    "html.duckduckgo.com",
+    "lite.duckduckgo.com"
+  ],
+  "websearch_calls": 26,
+  "search_engine_fetches": [
+    "https://html.duckduckgo.com/html/?q=ripgrep+vs+ast-grep+structural+search+comparison",
+    "https://html.duckduckgo.com/html/?q=BurntSushi+ripgrep+%22structural%22+search+tree-sitter+issue",
+    "https://lite.duckduckgo.com/lite/?q=ripgrep+issue+tree-sitter+AST+search+BurntSushi+%22won%27t%22",
+    "https://html.duckduckgo.com/html/?q=ast-grep+txt+file+not+supported+plain+text",
+    "https://html.duckduckgo.com/html/?q=ripgrep+search+markdown+docs+prose+files",
+    "https://html.duckduckgo.com/html/?q=ast-grep+only+works+on+code+not+text+files+ripgrep+which+to+use+agent",
+    "https://html.duckduckgo.com/html/?q=%22ast-grep%22+markdown+rule+docs+lint+code+fence+tree-sitter",
+    "https://html.duckduckgo.com/html/?q=ripgrep+%22-t+md%22+search+markdown+prose+notes+documentation+repo",
+    "https://html.duckduckgo.com/html/?q=%22ast-grep%22+%22ripgrep%22+markdown+%22prose%22+OR+%22plain+text%22+use+which",
+    "https://html.duckduckgo.com/html/?q=tree-sitter+plain+text+grammar+txt"
+  ],
+  "replies": 171,
+  "model_preflight": "ok",
+  "native_files": 2,
+  "contract_ok": false,
+  "contract_reason": "budget exhausted: prompt_tokens 325685 > 300000",
+  "rubric": {
+    "status": "void",
+    "reason": "budget exhausted: prompt_tokens 325685 > 300000"
+  },
+  "valid": false,
+  "score": 0
+}

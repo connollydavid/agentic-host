@@ -1,0 +1,626 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+
+<!--[if IE 6]><html class="ie6" xmlns="http://www.w3.org/1999/xhtml"><![endif]-->
+<!--[if IE 7]><html class="lt-ie8 lt-ie9" xmlns="http://www.w3.org/1999/xhtml"><![endif]-->
+<!--[if IE 8]><html class="lt-ie9" xmlns="http://www.w3.org/1999/xhtml"><![endif]-->
+<!--[if gt IE 8]><!--><html xmlns="http://www.w3.org/1999/xhtml"><!--<![endif]-->
+<head>
+  <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=3.0, user-scalable=1" />
+  <meta name="referrer" content="origin" />
+  <meta name="HandheldFriendly" content="true" />
+  <meta name="robots" content="noindex, nofollow" />
+  <title>ast-grep ripgrep structural search vs text search when to use at DuckDuckGo</title>
+  <link title="DuckDuckGo (HTML)" type="application/opensearchdescription+xml" rel="search" href="//duckduckgo.com/opensearch_html_v2.xml" />
+  <link href="//duckduckgo.com/favicon.ico" rel="shortcut icon" />
+  <link rel="icon" href="//duckduckgo.com/favicon.ico" type="image/x-icon" />
+  <link id="icon60" rel="apple-touch-icon" href="//duckduckgo.com/assets/icons/meta/DDG-iOS-icon_60x60.png?v=2"/>
+  <link id="icon76" rel="apple-touch-icon" sizes="76x76" href="//duckduckgo.com/assets/icons/meta/DDG-iOS-icon_76x76.png?v=2"/>
+  <link id="icon120" rel="apple-touch-icon" sizes="120x120" href="//duckduckgo.com/assets/icons/meta/DDG-iOS-icon_120x120.png?v=2"/>
+  <link id="icon152" rel="apple-touch-icon" sizes="152x152" href="//duckduckgo.com/assets/icons/meta/DDG-iOS-icon_152x152.png?v=2"/>
+  <link rel="image_src" href="//duckduckgo.com/assets/icons/meta/DDG-icon_256x256.png">
+  <link rel="stylesheet" media="handheld, all" href="//duckduckgo.com/dist/h.5e485425356583f3072f.css" type="text/css"/>
+</head>
+
+<body class="body--html">
+  <a name="top" id="top"></a>
+
+  <form action="/html/" method="post">
+    <input type="text" name="state_hidden" id="state_hidden" />
+  </form>
+
+  <div>
+    <div class="site-wrapper-border"></div>
+
+    <div id="header" class="header cw header--html">
+      <a title="DuckDuckGo" href="/html/" class="header__logo-wrap"></a>
+
+      <form name="x" class="header__form" action="/html/" method="post">
+        <div class="search search--header">
+          <input name="q" autocomplete="off" class="search__input" id="search_form_input_homepage" type="text" value="ast-grep ripgrep structural search vs text search when to use" />
+          <input name="b" id="search_button_homepage" class="search__button search__button--html" value="" title="Search" alt="Search" type="submit" />
+        </div>
+
+        
+        
+        
+        
+
+        <div class="frm__select">
+          <select name="kl">
+            
+              <option value="" >All Regions</option>
+            
+              <option value="ar-es" >Argentina</option>
+            
+              <option value="au-en" >Australia</option>
+            
+              <option value="at-de" >Austria</option>
+            
+              <option value="be-fr" >Belgium (fr)</option>
+            
+              <option value="be-nl" >Belgium (nl)</option>
+            
+              <option value="br-pt" >Brazil</option>
+            
+              <option value="bg-bg" >Bulgaria</option>
+            
+              <option value="ca-en" >Canada (en)</option>
+            
+              <option value="ca-fr" >Canada (fr)</option>
+            
+              <option value="ct-ca" >Catalonia</option>
+            
+              <option value="cl-es" >Chile</option>
+            
+              <option value="cn-zh" >China</option>
+            
+              <option value="co-es" >Colombia</option>
+            
+              <option value="hr-hr" >Croatia</option>
+            
+              <option value="cz-cs" >Czech Republic</option>
+            
+              <option value="dk-da" >Denmark</option>
+            
+              <option value="ee-et" >Estonia</option>
+            
+              <option value="fi-fi" >Finland</option>
+            
+              <option value="fr-fr" >France</option>
+            
+              <option value="de-de" >Germany</option>
+            
+              <option value="gr-el" >Greece</option>
+            
+              <option value="hk-tzh" >Hong Kong</option>
+            
+              <option value="hu-hu" >Hungary</option>
+            
+              <option value="is-is" >Iceland</option>
+            
+              <option value="in-en" >India (en)</option>
+            
+              <option value="id-en" >Indonesia (en)</option>
+            
+              <option value="ie-en" >Ireland</option>
+            
+              <option value="il-en" >Israel (en)</option>
+            
+              <option value="it-it" >Italy</option>
+            
+              <option value="jp-jp" >Japan</option>
+            
+              <option value="kr-kr" >Korea</option>
+            
+              <option value="lv-lv" >Latvia</option>
+            
+              <option value="lt-lt" >Lithuania</option>
+            
+              <option value="my-en" >Malaysia (en)</option>
+            
+              <option value="mx-es" >Mexico</option>
+            
+              <option value="nl-nl" >Netherlands</option>
+            
+              <option value="nz-en" >New Zealand</option>
+            
+              <option value="no-no" >Norway</option>
+            
+              <option value="pk-en" >Pakistan (en)</option>
+            
+              <option value="pe-es" >Peru</option>
+            
+              <option value="ph-en" >Philippines (en)</option>
+            
+              <option value="pl-pl" >Poland</option>
+            
+              <option value="pt-pt" >Portugal</option>
+            
+              <option value="ro-ro" >Romania</option>
+            
+              <option value="ru-ru" >Russia</option>
+            
+              <option value="xa-ar" >Saudi Arabia</option>
+            
+              <option value="sg-en" >Singapore</option>
+            
+              <option value="sk-sk" >Slovakia</option>
+            
+              <option value="sl-sl" >Slovenia</option>
+            
+              <option value="za-en" >South Africa</option>
+            
+              <option value="es-ca" >Spain (ca)</option>
+            
+              <option value="es-es" >Spain (es)</option>
+            
+              <option value="se-sv" >Sweden</option>
+            
+              <option value="ch-de" >Switzerland (de)</option>
+            
+              <option value="ch-fr" >Switzerland (fr)</option>
+            
+              <option value="tw-tzh" >Taiwan</option>
+            
+              <option value="th-en" >Thailand (en)</option>
+            
+              <option value="tr-tr" >Turkey</option>
+            
+              <option value="us-en" >US (English)</option>
+            
+              <option value="us-es" >US (Spanish)</option>
+            
+              <option value="ua-uk" >Ukraine</option>
+            
+              <option value="uk-en" >United Kingdom</option>
+            
+              <option value="vn-en" >Vietnam (en)</option>
+            
+          </select>
+        </div>
+
+        <div class="frm__select frm__select--last">
+          <select class="" name="df">
+            
+              <option value="" selected>Any Time</option>
+            
+              <option value="d" >Past Day</option>
+            
+              <option value="w" >Past Week</option>
+            
+              <option value="m" >Past Month</option>
+            
+              <option value="y" >Past Year</option>
+            
+          </select>
+        </div>
+      </form>
+    </div>
+
+    
+
+    
+      <!-- Web results are present -->
+      <div>
+        <div class="serp__results">
+          <div id="links" class="results">
+            
+
+            
+              
+                <div class="result results_links results_links_deep web-result ">
+                  <div class="links_main links_deep result__body"> <!-- This is the visible part -->
+                    
+                      <h2 class="result__title">
+                        <a rel="nofollow" class="result__a" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fceaksan.com%2Fen%2Fcode%2Dsearch%2Dfor%2Dai%2Dagents%2Dwhich%2Dtool%2Dwhen&amp;rut=2bdbd3ed2225206290aae65dd2f26ed1b44f9d6b71b99e31e3f65562bf3fe081">Code Search for AI Agents: ripgrep, ast-grep, or Semantic?</a>
+                      </h2>
+
+                    
+
+                    
+                      <div class="result__extras">
+                        <div class="result__extras__url">
+                          <span class="result__icon">
+                            <a rel="nofollow" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fceaksan.com%2Fen%2Fcode%2Dsearch%2Dfor%2Dai%2Dagents%2Dwhich%2Dtool%2Dwhen&amp;rut=2bdbd3ed2225206290aae65dd2f26ed1b44f9d6b71b99e31e3f65562bf3fe081">
+                              <img class="result__icon__img" width="16" height="16" alt="" src="//external-content.duckduckgo.com/ip3/ceaksan.com.ico" name="i15" />
+                            </a>
+                          </span>
+                          <a class="result__url" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fceaksan.com%2Fen%2Fcode%2Dsearch%2Dfor%2Dai%2Dagents%2Dwhich%2Dtool%2Dwhen&amp;rut=2bdbd3ed2225206290aae65dd2f26ed1b44f9d6b71b99e31e3f65562bf3fe081">
+                            ceaksan.com/en/code-search-for-ai-agents-which-tool-when
+                          </a>
+                          
+                        </div>
+                      </div>
+                    
+
+                    
+                      
+                        <a class="result__snippet" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fceaksan.com%2Fen%2Fcode%2Dsearch%2Dfor%2Dai%2Dagents%2Dwhich%2Dtool%2Dwhen&amp;rut=2bdbd3ed2225206290aae65dd2f26ed1b44f9d6b71b99e31e3f65562bf3fe081"><b>When</b> an AI coding agent searches a codebase, there are three layers: lexical (<b>ripgrep</b>), <b>structural</b> (<b>ast-grep</b>), and semantic (repo-map, embeddings). The right question is not which is better, but in what order.</a>
+                      
+                    
+
+                    <div class="clear"></div>
+                  </div>
+                </div>
+              
+            
+              
+                <div class="result results_links results_links_deep web-result ">
+                  <div class="links_main links_deep result__body"> <!-- This is the visible part -->
+                    
+                      <h2 class="result__title">
+                        <a rel="nofollow" class="result__a" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fceaksan.com%2Fen%2Fgrep%2Dripgrep%2Dand%2Dtext%2Dsearch%2Din%2Dthe%2Dage%2Dof%2Dai&amp;rut=c7ad09fe3277537eee71732ac53792b0eebf6a71479778c929e94e6c7870dd1a">grep, ripgrep, and AI-Powered Text Search - ceaksan.com</a>
+                      </h2>
+
+                    
+
+                    
+                      <div class="result__extras">
+                        <div class="result__extras__url">
+                          <span class="result__icon">
+                            <a rel="nofollow" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fceaksan.com%2Fen%2Fgrep%2Dripgrep%2Dand%2Dtext%2Dsearch%2Din%2Dthe%2Dage%2Dof%2Dai&amp;rut=c7ad09fe3277537eee71732ac53792b0eebf6a71479778c929e94e6c7870dd1a">
+                              <img class="result__icon__img" width="16" height="16" alt="" src="//external-content.duckduckgo.com/ip3/ceaksan.com.ico" name="i15" />
+                            </a>
+                          </span>
+                          <a class="result__url" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fceaksan.com%2Fen%2Fgrep%2Dripgrep%2Dand%2Dtext%2Dsearch%2Din%2Dthe%2Dage%2Dof%2Dai&amp;rut=c7ad09fe3277537eee71732ac53792b0eebf6a71479778c929e94e6c7870dd1a">
+                            ceaksan.com/en/grep-ripgrep-and-text-search-in-the-age-of-ai
+                          </a>
+                          
+                        </div>
+                      </div>
+                    
+
+                    
+                      
+                        <a class="result__snippet" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fceaksan.com%2Fen%2Fgrep%2Dripgrep%2Dand%2Dtext%2Dsearch%2Din%2Dthe%2Dage%2Dof%2Dai&amp;rut=c7ad09fe3277537eee71732ac53792b0eebf6a71479778c929e94e6c7870dd1a">With the rise of AI coding agents, <b>text</b> <b>search</b> tools now face new challenges such as context window management, noisy results, and <b>structural</b> code understanding. This article provides a perspective from <b>grep</b> fundamentals to next-generation tools like <b>ast-grep</b> and mgrep.</a>
+                      
+                    
+
+                    <div class="clear"></div>
+                  </div>
+                </div>
+              
+            
+              
+                <div class="result results_links results_links_deep web-result ">
+                  <div class="links_main links_deep result__body"> <!-- This is the visible part -->
+                    
+                      <h2 class="result__title">
+                        <a rel="nofollow" class="result__a" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fzzet.org%2Fgortex%2Fgrep%2Dreplacement%2Dfor%2Dai%2Dagents%2F&amp;rut=b94ee1e6ede7f037568564ccebac87f5541754abb927cf65b6a5b767ae44bfd6">Code search for AI agents: the grep replacement is three tools, not one</a>
+                      </h2>
+
+                    
+
+                    
+                      <div class="result__extras">
+                        <div class="result__extras__url">
+                          <span class="result__icon">
+                            <a rel="nofollow" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fzzet.org%2Fgortex%2Fgrep%2Dreplacement%2Dfor%2Dai%2Dagents%2F&amp;rut=b94ee1e6ede7f037568564ccebac87f5541754abb927cf65b6a5b767ae44bfd6">
+                              <img class="result__icon__img" width="16" height="16" alt="" src="//external-content.duckduckgo.com/ip3/zzet.org.ico" name="i15" />
+                            </a>
+                          </span>
+                          <a class="result__url" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fzzet.org%2Fgortex%2Fgrep%2Dreplacement%2Dfor%2Dai%2Dagents%2F&amp;rut=b94ee1e6ede7f037568564ccebac87f5541754abb927cf65b6a5b767ae44bfd6">
+                            zzet.org/gortex/grep-replacement-for-ai-agents/
+                          </a>
+                          
+                        </div>
+                      </div>
+                    
+
+                    
+                      
+                        <a class="result__snippet" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fzzet.org%2Fgortex%2Fgrep%2Dreplacement%2Dfor%2Dai%2Dagents%2F&amp;rut=b94ee1e6ede7f037568564ccebac87f5541754abb927cf65b6a5b767ae44bfd6">Code <b>search</b> for AI agents needs three modalities, not one: lexical, <b>structural</b>, and graph. A field guide to when <b>grep</b>, <b>ast-grep</b>, and a code graph each win.</a>
+                      
+                    
+
+                    <div class="clear"></div>
+                  </div>
+                </div>
+              
+            
+              
+                <div class="result results_links results_links_deep web-result ">
+                  <div class="links_main links_deep result__body"> <!-- This is the visible part -->
+                    
+                      <h2 class="result__title">
+                        <a rel="nofollow" class="result__a" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fagentmako.drhalto.com%2Fblog%2Fgrep%2Dripgrep%2Dast%2Dgrep%2Dvs%2Dtyped%2Dtools.html&amp;rut=98ac0ef164fc8a6e3793a216a711f0e763402fbe28c746daf9fd00688b6bb920">grep, ripgrep, ast-grep, and what AI coding agents actually need</a>
+                      </h2>
+
+                    
+
+                    
+                      <div class="result__extras">
+                        <div class="result__extras__url">
+                          <span class="result__icon">
+                            <a rel="nofollow" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fagentmako.drhalto.com%2Fblog%2Fgrep%2Dripgrep%2Dast%2Dgrep%2Dvs%2Dtyped%2Dtools.html&amp;rut=98ac0ef164fc8a6e3793a216a711f0e763402fbe28c746daf9fd00688b6bb920">
+                              <img class="result__icon__img" width="16" height="16" alt="" src="//external-content.duckduckgo.com/ip3/agentmako.drhalto.com.ico" name="i15" />
+                            </a>
+                          </span>
+                          <a class="result__url" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fagentmako.drhalto.com%2Fblog%2Fgrep%2Dripgrep%2Dast%2Dgrep%2Dvs%2Dtyped%2Dtools.html&amp;rut=98ac0ef164fc8a6e3793a216a711f0e763402fbe28c746daf9fd00688b6bb920">
+                            agentmako.drhalto.com/blog/grep-ripgrep-ast-grep-vs-typed-tools.html
+                          </a>
+                          
+                        </div>
+                      </div>
+                    
+
+                    
+                      
+                        <a class="result__snippet" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fagentmako.drhalto.com%2Fblog%2Fgrep%2Dripgrep%2Dast%2Dgrep%2Dvs%2Dtyped%2Dtools.html&amp;rut=98ac0ef164fc8a6e3793a216a711f0e763402fbe28c746daf9fd00688b6bb920"><b>grep</b> is excellent. <b>ripgrep</b> made it faster. <b>ast-grep</b> made it <b>structural</b>. None of them are the right primitive when an AI coding agent is doing the searching. Here&#x27;s why — and what to <b>use</b> instead.</a>
+                      
+                    
+
+                    <div class="clear"></div>
+                  </div>
+                </div>
+              
+            
+              
+                <div class="result results_links results_links_deep web-result ">
+                  <div class="links_main links_deep result__body"> <!-- This is the visible part -->
+                    
+                      <h2 class="result__title">
+                        <a rel="nofollow" class="result__a" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fxerj.org%2Fcompare%2Fast%2Dgrep%2Dvs%2Dripgrep%2Dvs%2Dugrep&amp;rut=ffa2f0c2272380d9b7340d677552a93f74ef1dae003310a055f263bf37ec41fa">ast-grep vs ripgrep vs ugrep (2026): code search for AI agents</a>
+                      </h2>
+
+                    
+
+                    
+                      <div class="result__extras">
+                        <div class="result__extras__url">
+                          <span class="result__icon">
+                            <a rel="nofollow" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fxerj.org%2Fcompare%2Fast%2Dgrep%2Dvs%2Dripgrep%2Dvs%2Dugrep&amp;rut=ffa2f0c2272380d9b7340d677552a93f74ef1dae003310a055f263bf37ec41fa">
+                              <img class="result__icon__img" width="16" height="16" alt="" src="//external-content.duckduckgo.com/ip3/xerj.org.ico" name="i15" />
+                            </a>
+                          </span>
+                          <a class="result__url" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fxerj.org%2Fcompare%2Fast%2Dgrep%2Dvs%2Dripgrep%2Dvs%2Dugrep&amp;rut=ffa2f0c2272380d9b7340d677552a93f74ef1dae003310a055f263bf37ec41fa">
+                            xerj.org/compare/ast-grep-vs-ripgrep-vs-ugrep
+                          </a>
+                          
+                        </div>
+                      </div>
+                    
+
+                    
+                      
+                        <a class="result__snippet" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fxerj.org%2Fcompare%2Fast%2Dgrep%2Dvs%2Dripgrep%2Dvs%2Dugrep&amp;rut=ffa2f0c2272380d9b7340d677552a93f74ef1dae003310a055f263bf37ec41fa">TL;DR <b>Use</b> <b>ripgrep</b> <b>to</b> find <b>text</b>, <b>ast-grep</b> <b>to</b> find or rewrite a code shape, and ugrep when you want Boolean, fuzzy or archive <b>search</b>. They answer different questions, so many agents keep two of them.</a>
+                      
+                    
+
+                    <div class="clear"></div>
+                  </div>
+                </div>
+              
+            
+              
+                <div class="result results_links results_links_deep web-result ">
+                  <div class="links_main links_deep result__body"> <!-- This is the visible part -->
+                    
+                      <h2 class="result__title">
+                        <a rel="nofollow" class="result__a" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fpulse%2Fgrep%2Dripgrep%2Dast%2Dgrep%2Dwhat%2Dai%2Dcoding%2Dagents%2Dactually%2Dneed%2Dhightower%2Due8be&amp;rut=5e2c6d33a4473651b7fd9061d49b8ca5333c8492ea6b1594076d0bc048600bb0">grep, ripgrep, ast-grep, and what AI coding agents actually need</a>
+                      </h2>
+
+                    
+
+                    
+                      <div class="result__extras">
+                        <div class="result__extras__url">
+                          <span class="result__icon">
+                            <a rel="nofollow" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fpulse%2Fgrep%2Dripgrep%2Dast%2Dgrep%2Dwhat%2Dai%2Dcoding%2Dagents%2Dactually%2Dneed%2Dhightower%2Due8be&amp;rut=5e2c6d33a4473651b7fd9061d49b8ca5333c8492ea6b1594076d0bc048600bb0">
+                              <img class="result__icon__img" width="16" height="16" alt="" src="//external-content.duckduckgo.com/ip3/www.linkedin.com.ico" name="i15" />
+                            </a>
+                          </span>
+                          <a class="result__url" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fpulse%2Fgrep%2Dripgrep%2Dast%2Dgrep%2Dwhat%2Dai%2Dcoding%2Dagents%2Dactually%2Dneed%2Dhightower%2Due8be&amp;rut=5e2c6d33a4473651b7fd9061d49b8ca5333c8492ea6b1594076d0bc048600bb0">
+                            www.linkedin.com/pulse/grep-ripgrep-ast-grep-what-ai-coding-agents-actually-need-hightower-ue8be
+                          </a>
+                          
+                        </div>
+                      </div>
+                    
+
+                    
+                      
+                        <a class="result__snippet" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fwww.linkedin.com%2Fpulse%2Fgrep%2Dripgrep%2Dast%2Dgrep%2Dwhat%2Dai%2Dcoding%2Dagents%2Dactually%2Dneed%2Dhightower%2Due8be&amp;rut=5e2c6d33a4473651b7fd9061d49b8ca5333c8492ea6b1594076d0bc048600bb0">This post is about what <b>grep</b> (and <b>ripgrep</b>, and <b>ast-grep</b>) do well, where they fall over for agents, and what to <b>use</b> instead.</a>
+                      
+                    
+
+                    <div class="clear"></div>
+                  </div>
+                </div>
+              
+            
+              
+                <div class="result results_links results_links_deep web-result ">
+                  <div class="links_main links_deep result__body"> <!-- This is the visible part -->
+                    
+                      <h2 class="result__title">
+                        <a rel="nofollow" class="result__a" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fkindatechnical.com%2Freading%2Dlarge%2Dcodebases%2Fstructural%2Dsearch%2Dwith%2Dast%2Dgrep%2Dand%2Dsemgrep.html&amp;rut=b3a24f0fe3d7650c43deda476d453ad652bfe596dfe85cc00bf69e9f94cd8d71">Structural Search and a Search Toolkit You Keep</a>
+                      </h2>
+
+                    
+
+                    
+                      <div class="result__extras">
+                        <div class="result__extras__url">
+                          <span class="result__icon">
+                            <a rel="nofollow" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fkindatechnical.com%2Freading%2Dlarge%2Dcodebases%2Fstructural%2Dsearch%2Dwith%2Dast%2Dgrep%2Dand%2Dsemgrep.html&amp;rut=b3a24f0fe3d7650c43deda476d453ad652bfe596dfe85cc00bf69e9f94cd8d71">
+                              <img class="result__icon__img" width="16" height="16" alt="" src="//external-content.duckduckgo.com/ip3/kindatechnical.com.ico" name="i15" />
+                            </a>
+                          </span>
+                          <a class="result__url" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fkindatechnical.com%2Freading%2Dlarge%2Dcodebases%2Fstructural%2Dsearch%2Dwith%2Dast%2Dgrep%2Dand%2Dsemgrep.html&amp;rut=b3a24f0fe3d7650c43deda476d453ad652bfe596dfe85cc00bf69e9f94cd8d71">
+                            kindatechnical.com/reading-large-codebases/structural-search-with-ast-grep-and-semgrep.html
+                          </a>
+                          
+                        </div>
+                      </div>
+                    
+
+                    
+                      
+                        <a class="result__snippet" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fkindatechnical.com%2Freading%2Dlarge%2Dcodebases%2Fstructural%2Dsearch%2Dwith%2Dast%2Dgrep%2Dand%2Dsemgrep.html&amp;rut=b3a24f0fe3d7650c43deda476d453ad652bfe596dfe85cc00bf69e9f94cd8d71">This lesson covers <b>ast-grep</b> and Semgrep for those questions, then turns the searches you repeat into a small toolkit you keep: a <b>ripgrep</b> configuration file, shell functions, a script or two, and an understanding of what your editor&#x27;s <b>search</b> panel is doing.</a>
+                      
+                    
+
+                    <div class="clear"></div>
+                  </div>
+                </div>
+              
+            
+              
+                <div class="result results_links results_links_deep web-result ">
+                  <div class="links_main links_deep result__body"> <!-- This is the visible part -->
+                    
+                      <h2 class="result__title">
+                        <a rel="nofollow" class="result__a" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fmcpmarket.com%2Ftools%2Fskills%2Fcode%2Dsearch%2Dstructural%2Drefactoring&amp;rut=4c6c2f09cc30dbcbc7f2bfebd7d5d579a26ec04824e87d4d907d5fd830cc2047">Code Search &amp; Refactoring: Claude Code Skill Guide</a>
+                      </h2>
+
+                    
+
+                    
+                      <div class="result__extras">
+                        <div class="result__extras__url">
+                          <span class="result__icon">
+                            <a rel="nofollow" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fmcpmarket.com%2Ftools%2Fskills%2Fcode%2Dsearch%2Dstructural%2Drefactoring&amp;rut=4c6c2f09cc30dbcbc7f2bfebd7d5d579a26ec04824e87d4d907d5fd830cc2047">
+                              <img class="result__icon__img" width="16" height="16" alt="" src="//external-content.duckduckgo.com/ip3/mcpmarket.com.ico" name="i15" />
+                            </a>
+                          </span>
+                          <a class="result__url" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fmcpmarket.com%2Ftools%2Fskills%2Fcode%2Dsearch%2Dstructural%2Drefactoring&amp;rut=4c6c2f09cc30dbcbc7f2bfebd7d5d579a26ec04824e87d4d907d5fd830cc2047">
+                            mcpmarket.com/tools/skills/code-search-structural-refactoring
+                          </a>
+                          
+                        </div>
+                      </div>
+                    
+
+                    
+                      
+                        <a class="result__snippet" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fmcpmarket.com%2Ftools%2Fskills%2Fcode%2Dsearch%2Dstructural%2Drefactoring&amp;rut=4c6c2f09cc30dbcbc7f2bfebd7d5d579a26ec04824e87d4d907d5fd830cc2047">Enhance your Claude Code workflow with advanced code <b>search</b> and refactoring patterns using <b>ast-grep</b> and <b>ripgrep</b> for safe, <b>structural</b> code transformations.</a>
+                      
+                    
+
+                    <div class="clear"></div>
+                  </div>
+                </div>
+              
+            
+              
+                <div class="result results_links results_links_deep web-result ">
+                  <div class="links_main links_deep result__body"> <!-- This is the visible part -->
+                    
+                      <h2 class="result__title">
+                        <a rel="nofollow" class="result__a" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fdev.to%2Frahulxsingh%2Fripgrep%2Dvs%2Dgrep%2Dperformance%2Dbenchmarks%2Dand%2Dwhy%2Dai%2Dagents%2Duse%2Drg%2D1716&amp;rut=85012b80586df0bcda81851ac120a0cff0defbd6a8cf191b2302502e920c6252">ripgrep vs grep: Performance Benchmarks and Why AI Agents Use rg</a>
+                      </h2>
+
+                    
+
+                    
+                      <div class="result__extras">
+                        <div class="result__extras__url">
+                          <span class="result__icon">
+                            <a rel="nofollow" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fdev.to%2Frahulxsingh%2Fripgrep%2Dvs%2Dgrep%2Dperformance%2Dbenchmarks%2Dand%2Dwhy%2Dai%2Dagents%2Duse%2Drg%2D1716&amp;rut=85012b80586df0bcda81851ac120a0cff0defbd6a8cf191b2302502e920c6252">
+                              <img class="result__icon__img" width="16" height="16" alt="" src="//external-content.duckduckgo.com/ip3/dev.to.ico" name="i15" />
+                            </a>
+                          </span>
+                          <a class="result__url" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fdev.to%2Frahulxsingh%2Fripgrep%2Dvs%2Dgrep%2Dperformance%2Dbenchmarks%2Dand%2Dwhy%2Dai%2Dagents%2Duse%2Drg%2D1716&amp;rut=85012b80586df0bcda81851ac120a0cff0defbd6a8cf191b2302502e920c6252">
+                            dev.to/rahulxsingh/ripgrep-vs-grep-performance-benchmarks-and-why-ai-agents-use-rg-1716
+                          </a>
+                          
+                        </div>
+                      </div>
+                    
+
+                    
+                      
+                        <a class="result__snippet" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fdev.to%2Frahulxsingh%2Fripgrep%2Dvs%2Dgrep%2Dperformance%2Dbenchmarks%2Dand%2Dwhy%2Dai%2Dagents%2Duse%2Drg%2D1716&amp;rut=85012b80586df0bcda81851ac120a0cff0defbd6a8cf191b2302502e920c6252">This guide breaks down the actual performance differences between <b>ripgrep</b> and <b>grep</b>, explains why AI coding agents chose <b>ripgrep</b>, and gives you practical advice on when to <b>use</b> each tool.</a>
+                      
+                    
+
+                    <div class="clear"></div>
+                  </div>
+                </div>
+              
+            
+              
+                <div class="result results_links results_links_deep web-result ">
+                  <div class="links_main links_deep result__body"> <!-- This is the visible part -->
+                    
+                      <h2 class="result__title">
+                        <a rel="nofollow" class="result__a" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fgittested.com%2Freviews%2Fast%2Dgrep%2F&amp;rut=c2167cbe97192a7fdd57b3e7bf4dc81783cf3374f877db893275ba7d4a31de80">ast-grep Review: Claude Code Search Skill — GitTested</a>
+                      </h2>
+
+                    
+
+                    
+                      <div class="result__extras">
+                        <div class="result__extras__url">
+                          <span class="result__icon">
+                            <a rel="nofollow" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fgittested.com%2Freviews%2Fast%2Dgrep%2F&amp;rut=c2167cbe97192a7fdd57b3e7bf4dc81783cf3374f877db893275ba7d4a31de80">
+                              <img class="result__icon__img" width="16" height="16" alt="" src="//external-content.duckduckgo.com/ip3/gittested.com.ico" name="i15" />
+                            </a>
+                          </span>
+                          <a class="result__url" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fgittested.com%2Freviews%2Fast%2Dgrep%2F&amp;rut=c2167cbe97192a7fdd57b3e7bf4dc81783cf3374f877db893275ba7d4a31de80">
+                            gittested.com/reviews/ast-grep/
+                          </a>
+                          
+                        </div>
+                      </div>
+                    
+
+                    
+                      
+                        <a class="result__snippet" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fgittested.com%2Freviews%2Fast%2Dgrep%2F&amp;rut=c2167cbe97192a7fdd57b3e7bf4dc81783cf3374f877db893275ba7d4a31de80">See how <b>ast-grep&#x27;s</b> Claude Code skill compares with built-in <b>search</b> and <b>ripgrep</b> for <b>structural</b> code <b>search</b> and reviewed refactors.</a>
+                      
+                    
+
+                    <div class="clear"></div>
+                  </div>
+                </div>
+              
+            
+
+            
+              
+              
+                <div class="nav-link">
+                  <form action="/html/" method="post">
+                    <input type="submit" class='btn btn--alt' value="Next" />
+                    <input type="hidden" name="q" value="ast-grep ripgrep structural search vs text search when to use" />
+                    <input type="hidden" name="s" value="10" />
+                    <input type="hidden" name="nextParams" value="" />
+                    <input type="hidden" name="v" value="l" />
+                    <input type="hidden" name="o" value="json" />
+                    <input type="hidden" name="dc" value="11" />
+                    <input type="hidden" name="api" value="d.js" />
+                    <input type="hidden" name="vqd" value="4-77836326263282704958911659427962234748" />
+
+                    
+                    
+                    
+                      <input name="kl" value="wt-wt" type="hidden" />
+                    
+                    
+                    
+                    
+                  </form>
+                </div>
+              
+            
+
+            <div class="feedback-btn">
+              <a rel="nofollow" href="//duckduckgo.com/feedback.html" target="_new">Feedback</a>
+            </div>
+            <div class="clear"></div>
+          </div>
+        </div>
+      </div> <!-- links wrapper //-->
+    
+  </div>
+
+  <div id="bottom_spacing2"></div>
+
+  
+    <img src="//duckduckgo.com/t/sl_h"/>
+  
+</body>
+</html>

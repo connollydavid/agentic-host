@@ -1,0 +1,32 @@
+{
+  "arm": "null",
+  "task": "selection/simpleqa-0000",
+  "draw": "simpleqa-0000",
+  "adapter": "null",
+  "adapter_result": "valid",
+  "excluded": false,
+  "reused": false,
+  "rerun_of": "",
+  "break_class": "arm",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 276.8,
+  "prompt_tokens": 32769,
+  "completion_tokens": 3112,
+  "tool_calls": 15,
+  "search_provider": "exa",
+  "native_search": [],
+  "websearch_calls": 2,
+  "search_engine_fetches": [],
+  "replies": 11,
+  "model_preflight": "ok",
+  "native_files": 2,
+  "contract_ok": false,
+  "contract_reason": "phantom source(s) absent from the fetch log: https://corporate-awards.ieee.org/wp-content/uploads/rosenblatt-rl.pdf",
+  "rubric": {
+    "status": "void",
+    "reason": "phantom source(s) absent from the fetch log: https://corporate-awards.ieee.org/wp-content/uploads/rosenblatt-rl.pdf"
+  },
+  "valid": false,
+  "score": 0
+}

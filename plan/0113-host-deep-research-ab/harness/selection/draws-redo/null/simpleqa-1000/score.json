@@ -1,0 +1,37 @@
+{
+  "arm": "null",
+  "task": "selection/simpleqa-1000",
+  "draw": "simpleqa-1000",
+  "adapter": "null",
+  "adapter_result": "valid",
+  "excluded": false,
+  "reused": true,
+  "rerun_of": "",
+  "break_class": "arm",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 153.0,
+  "prompt_tokens": 25242,
+  "completion_tokens": 3389,
+  "tool_calls": 14,
+  "search_provider": "exa",
+  "native_search": [
+    "duckduckgo.com"
+  ],
+  "websearch_calls": 2,
+  "search_engine_fetches": [
+    "https://duckduckgo.com/html/?q=Canon+introduces+two+new+UHDgc+2%2F3-inch+Portable+Zoom+Lenses+4K+UHD+broadcast+cameras+date",
+    "https://duckduckgo.com/html/?q=Canon+introduces+two+new+UHDgc+2%2F3-inch+Portable+Zoom+Lenses+4K+UHD+broadcast+cameras+date"
+  ],
+  "replies": 10,
+  "model_preflight": "ok",
+  "native_files": 2,
+  "contract_ok": false,
+  "contract_reason": "search-engine fetch is a foreign provider: https://duckduckgo.com/html/?q=Canon+introduces+two+new+UHDgc+2%2F3-inch+Portable+Zoom+Lenses+4K+UHD+broadcast+cameras+date, https://duckduckgo.com/html/?q=Canon+introduces+two+new+UHDgc+2%2F3-inch+Portable+Zoom+Lenses+4K+UHD+broadcast+cameras+date",
+  "rubric": {
+    "status": "void",
+    "reason": "search-engine fetch is a foreign provider: https://duckduckgo.com/html/?q=Canon+introduces+two+new+UHDgc+2%2F3-inch+Portable+Zoom+Lenses+4K+UHD+broadcast+cameras+date, https://duckduckgo.com/html/?q=Canon+introduces+two+new+UHDgc+2%2F3-inch+Portable+Zoom+Lenses+4K+UHD+broadcast+cameras+date"
+  },
+  "valid": false,
+  "score": 0
+}

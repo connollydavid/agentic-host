@@ -1,0 +1,6 @@
+{
+  "previous": "null/attempts/simpleqa-1000-1",
+  "reason": "search-engine fetch is a foreign provider: https://www.google.com/search?q=Canon+Introduces+Two+New+UHDgc+2/3-inch+Portable+Zoom+Lenses+Designed+for+4K+UHD+Broadcast+Cameras, https://duckduckgo.com/html/?q=Canon+Introduces+Two+New+UHDgc+2/3-inch+Portable+Zoom+Lenses+Designed+for+4K+UHD+Broadcast+Cameras, https://www.google.com/search?q=Canon+Introduces+Two+New+UHDgc+2/3-inch+Portable+Zoom+Lenses+Designed+for+4K+UHD+Broadcast+Cameras",
+  "break_class": "harness",
+  "recorded": "2026-11-28T22:53:16Z"
+}

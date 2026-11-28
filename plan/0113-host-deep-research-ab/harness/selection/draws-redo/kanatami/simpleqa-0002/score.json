@@ -1,0 +1,50 @@
+{
+  "arm": "kanatami",
+  "task": "selection/simpleqa-0002",
+  "draw": "simpleqa-0002",
+  "adapter": "kanatami",
+  "adapter_result": "void",
+  "excluded": false,
+  "reused": false,
+  "rerun_of": "",
+  "break_class": "budget",
+  "exit_code": 124,
+  "timed_out": true,
+  "wall_seconds": 10800.0,
+  "prompt_tokens": 391381,
+  "completion_tokens": 13565,
+  "tool_calls": 24,
+  "search_provider": "exa",
+  "native_search": [
+    "duckduckgo.com",
+    "html.duckduckgo.com"
+  ],
+  "websearch_calls": 42,
+  "search_engine_fetches": [
+    "https://html.duckduckgo.com/html/?q=women%27s+liberal+arts+college+in+Cambridge+Massachusetts",
+    "https://html.duckduckgo.com/html/?q=Cambridge+Massachusetts+women%27s+college",
+    "https://duckduckgo.com/html/?q=%22Radcliffe%20College%22%20%22women%27s%20liberal%20arts%20college%22%20Cambridge%20Massachusetts",
+    "https://duckduckgo.com/html/?q=site%3Aencyclopedia.com+%22Radcliffe+College%22+women%27s",
+    "https://duckduckgo.com/html/?q=site%3Aradcliffe.harvard.edu+%22Radcliffe+College%22+history",
+    "https://duckduckgo.com/html/?q=history.com+%22Radcliffe+College%22+this+day+in+history",
+    "https://duckduckgo.com/html/?q=site%3Aencyclopedia.com+%22Radcliffe+College%22+%22liberal+arts%22",
+    "https://duckduckgo.com/html/?q=site%3Anews.harvard.edu+OR+site%3Agazette.harvard.edu+%22Radcliffe+College%22+women",
+    "https://duckduckgo.com/html/?q=site%3Aencyclopedia.com+%22Harvard+Annex%22+OR+%22Seven+Sisters%22+Radcliffe",
+    "https://duckduckgo.com/html/?q=harvard+gazette+%22Radcliffe+College%22+%22women%27s+college%22",
+    "https://html.duckduckgo.com/html/?q=%22Radcliffe+Packing+Up+and+Going+to+Harvard%22+New+York+Times+1999",
+    "https://html.duckduckgo.com/html/?q=Radcliffe+College+merger+1999+Radcliffe+Institute+for+Advanced+Study",
+    "https://html.duckduckgo.com/html/?q=%22Radcliffe+Packing+Up%22+Harvard+nytimes",
+    "https://html.duckduckgo.com/html/?q=site%3Anews.harvard.edu+Radcliffe+Institute+1999"
+  ],
+  "replies": 106,
+  "model_preflight": "ok",
+  "native_files": 2,
+  "contract_ok": false,
+  "contract_reason": "budget exhausted: prompt_tokens 391381 > 300000, wall_seconds 10800.0 reached 10800",
+  "rubric": {
+    "status": "void",
+    "reason": "budget exhausted: prompt_tokens 391381 > 300000, wall_seconds 10800.0 reached 10800"
+  },
+  "valid": false,
+  "score": 0
+}

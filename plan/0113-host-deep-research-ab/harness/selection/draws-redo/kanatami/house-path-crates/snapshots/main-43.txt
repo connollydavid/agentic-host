@@ -1,0 +1,390 @@
+pathutil.rs - source
+
+
+
+
+
+    
+        
+            
+
+                
+                
+                    
+                    Docs.rs
+                
+    
+            
+                
+                globset-0.4.22
+            
+                
+                
+                    
+                        globset 0.4.22
+                        
+                    
+                         Permalink
+                        
+                    
+                        
+                             Docs.rs crate page
+                        
+                    
+                            
+                            Unlicense OR MIT
+                        
+                            
+                                 22 November 2026
+                            
+                        
+
+                
+                    
+                        
+                            Links
+
+                            
+                                    
+                                         Repository
+                                    
+                                
+                                
+                                     crates.io
+                                
+                            
+
+                            
+                            
+                                
+                                     Source
+                                
+                            
+                        
+                    
+                        
+                            Owners
+                                    
+                                         BurntSushi
+                                    
+                                
+                    
+                
+
+                
+                    
+                        
+                            Dependencies
+
+                            
+                            
+                                
+                                    
+                                        
+                aho-corasick ^1.1.1
+                
+                    normal
+                    
+                
+            
+        
+                arbitrary ^1.3.2
+                
+                    normal
+                    
+                        optional
+                    
+                
+            
+        
+                bstr ^1.6.2
+                
+                    normal
+                    
+                
+            
+        
+                log ^0.4.20
+                
+                    normal
+                    
+                        optional
+                    
+                
+            
+        
+                regex-automata ^0.4.18
+                
+                    normal
+                    
+                
+            
+        
+                regex-syntax ^0.8.0
+                
+                    normal
+                    
+                
+            
+        
+                serde ^1.0.188
+                
+                    normal
+                    
+                        optional
+                    
+                
+            
+        
+                glob ^0.3.1
+                
+                    dev
+                    
+                
+            
+        
+                serde_json ^1.0.107
+                
+                    dev
+                    
+                
+            
+        
+                                    
+                                
+                            
+                        
+                    
+
+                    
+                        
+                            Versions
+
+                            
+                                
+                                    
+                                
+                            
+                        
+                    
+                
+                    
+                    
+                    
+                        
+                            
+                                
+                                    
+                                        100%
+                                        of the crate is documented
+                                    
+                                
+                            
+                        
+                    
+        
+                
+                    
+                    Platform
+                
+
+                
+                
+            x86_64-unknown-linux-gnu
+        
+            
+                
+                    
+                    Feature flags
+                
+            
+        
+    
+    
+
+                
+                
+
+                
+                    
+                        docs.rs
+                         About docs.rs Badges Builds Metadata Shorthand URLs Download Rustdoc JSON Build queue Privacy policy
+                        
+                    
+                
+                
+                        Rust
+                        
+                            Rust website
+                            The Book
+
+                            Standard Library API Reference
+
+                            Rust by Example
+
+                            The Cargo Guide
+
+                            Clippy Documentation
+                        
+                    
+                
+                
+                
+                    
+                        
+                    
+
+                    
+                    
+                    
+                
+            
+        
+    
+
+
+
+
+
+
+Skip to main contentFilesglobset/pathutil.rs1use std::borrow::Cow;
+2
+3use bstr::ByteSlice;
+4
+5/// The final component of the path, if it is a normal file.
+6///
+7/// If the path terminates in `..`, or consists solely of a root of prefix,
+8/// file_name will return `None`.
+9pub(crate) fn file_name<'a>(path: &Cow<'a, [u8]>) -> Option<Cow<'a, [u8]>> {
+10    if path.is_empty() {
+11        return None;
+12    }
+13    let last_slash = path.rfind_byte(b'/').map(|i| i + 1).unwrap_or(0);
+14    let got = match *path {
+15        Cow::Borrowed(path) => Cow::Borrowed(&path[last_slash..]),
+16        Cow::Owned(ref path) => Cow::Owned(path[last_slash..].to_vec()),
+17    };
+18    if got == &b".."[..] {
+19        return None;
+20    }
+21    Some(got)
+22}
+23
+24/// Return a file extension given a path's file name.
+25///
+26/// Note that this does NOT match the semantics of std::path::Path::extension.
+27/// Namely, the extension includes the `.` and matching is otherwise more
+28/// liberal. Specifically, the extension is:
+29///
+30/// * None, if the file name given is empty;
+31/// * None, if there is no embedded `.`;
+32/// * Otherwise, the portion of the file name starting with the final `.`.
+33///
+34/// e.g., A file name of `.rs` has an extension `.rs`.
+35///
+36/// N.B. This is done to make certain glob match optimizations easier. Namely,
+37/// a pattern like `*.rs` is obviously trying to match files with a `rs`
+38/// extension, but it also matches files like `.rs`, which doesn't have an
+39/// extension according to std::path::Path::extension.
+40pub(crate) fn file_name_ext<'a>(
+41    name: &Cow<'a, [u8]>,
+42) -> Option<Cow<'a, [u8]>> {
+43    if name.is_empty() {
+44        return None;
+45    }
+46    let last_dot_at = match name.rfind_byte(b'.') {
+47        None => return None,
+48        Some(i) => i,
+49    };
+50    Some(match *name {
+51        Cow::Borrowed(name) => Cow::Borrowed(&name[last_dot_at..]),
+52        Cow::Owned(ref name) => Cow::Owned(name[last_dot_at..].to_vec()),
+53    })
+54}
+55
+56/// Normalizes a path to use `/` as a separator everywhere, even on platforms
+57/// that recognize other characters as separators.
+58#[cfg(unix)]
+59pub(crate) fn normalize_path(path: Cow<'_, [u8]>) -> Cow<'_, [u8]> {
+60    // UNIX only uses /, so we're good.
+61    path
+62}
+63
+64/// Normalizes a path to use `/` as a separator everywhere, even on platforms
+65/// that recognize other characters as separators.
+66#[cfg(not(unix))]
+67pub(crate) fn normalize_path(mut path: Cow<[u8]>) -> Cow<[u8]> {
+68    use std::path::is_separator;
+69
+70    for i in 0..path.len() {
+71        if path[i] == b'/' || !is_separator(char::from(path[i])) {
+72            continue;
+73        }
+74        path.to_mut()[i] = b'/';
+75    }
+76    path
+77}
+78
+79#[cfg(test)]
+80mod tests {
+81    use std::borrow::Cow;
+82
+83    use bstr::{B, ByteVec};
+84
+85    use super::{file_name, file_name_ext, normalize_path};
+86
+87    macro_rules! name {
+88        ($name:ident, $path:expr, $expected:expr) => {
+89            #[test]
+90            fn $name() {
+91                let bs = Vec::from($path);
+92                let got = file_name(&Cow::Owned(bs));
+93                assert_eq!($expected.map(|s| Cow::Borrowed(B(s))), got);
+94            }
+95        };
+96    }
+97
+98    name!(name1, "foo/bar", Some("bar"));
+99    name!(name2, "foo", Some("foo"));
+100    name!(name3, "foo/..", None::<&str>);
+101    name!(name4, "", None::<&str>);
+102
+103    macro_rules! ext {
+104        ($name:ident, $file_name:expr, $ext:expr) => {
+105            #[test]
+106            fn $name() {
+107                let bs = Vec::from($file_name);
+108                let got = file_name_ext(&Cow::Owned(bs));
+109                assert_eq!($ext.map(|s| Cow::Borrowed(B(s))), got);
+110            }
+111        };
+112    }
+113
+114    ext!(ext1, "foo.rs", Some(".rs"));
+115    ext!(ext2, ".rs", Some(".rs"));
+116    ext!(ext3, "..rs", Some(".rs"));
+117    ext!(ext4, "", None::<&str>);
+118    ext!(ext5, "foo", None::<&str>);
+119
+120    macro_rules! normalize {
+121        ($name:ident, $path:expr, $expected:expr) => {
+122            #[test]
+123            fn $name() {
+124                let bs = Vec::from_slice($path);
+125                let got = normalize_path(Cow::Owned(bs));
+126                assert_eq!($expected.to_vec(), got.into_owned());
+127            }
+128        };
+129    }
+130
+131    normalize!(normal1, b"foo", b"foo");
+132    normalize!(normal2, b"foo/bar", b"foo/bar");
+133    #[cfg(unix)]
+134    normalize!(normal3, b"foo\\bar", b"foo\\bar");
+135    #[cfg(not(unix))]
+136    normalize!(normal3, b"foo\\bar", b"foo/bar");
+137    #[cfg(unix)]
+138    normalize!(normal4, b"foo\\bar/baz", b"foo\\bar/baz");
+139    #[cfg(not(unix))]
+140    normalize!(normal4, b"foo\\bar/baz", b"foo/bar/baz");
+141}

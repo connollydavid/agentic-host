@@ -1,0 +1,488 @@
+"host-lint" --docs prose lane at DuckDuckGo
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+
+
+  
+
+  
+    
+  
+
+  
+    
+
+    
+      
+
+      
+        
+          
+          
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+              All Regions
+            
+              Argentina
+            
+              Australia
+            
+              Austria
+            
+              Belgium (fr)
+            
+              Belgium (nl)
+            
+              Brazil
+            
+              Bulgaria
+            
+              Canada (en)
+            
+              Canada (fr)
+            
+              Catalonia
+            
+              Chile
+            
+              China
+            
+              Colombia
+            
+              Croatia
+            
+              Czech Republic
+            
+              Denmark
+            
+              Estonia
+            
+              Finland
+            
+              France
+            
+              Germany
+            
+              Greece
+            
+              Hong Kong
+            
+              Hungary
+            
+              Iceland
+            
+              India (en)
+            
+              Indonesia (en)
+            
+              Ireland
+            
+              Israel (en)
+            
+              Italy
+            
+              Japan
+            
+              Korea
+            
+              Latvia
+            
+              Lithuania
+            
+              Malaysia (en)
+            
+              Mexico
+            
+              Netherlands
+            
+              New Zealand
+            
+              Norway
+            
+              Pakistan (en)
+            
+              Peru
+            
+              Philippines (en)
+            
+              Poland
+            
+              Portugal
+            
+              Romania
+            
+              Russia
+            
+              Saudi Arabia
+            
+              Singapore
+            
+              Slovakia
+            
+              Slovenia
+            
+              South Africa
+            
+              Spain (ca)
+            
+              Spain (es)
+            
+              Sweden
+            
+              Switzerland (de)
+            
+              Switzerland (fr)
+            
+              Taiwan
+            
+              Thailand (en)
+            
+              Turkey
+            
+              US (English)
+            
+              US (Spanish)
+            
+              Ukraine
+            
+              United Kingdom
+            
+              Vietnam (en)
+            
+          
+        
+
+        
+          
+            
+              Any Time
+            
+              Past Day
+            
+              Past Week
+            
+              Past Month
+            
+              Past Year
+            
+          
+        
+      
+    
+
+    
+
+    
+      
+      
+        
+          
+            
+
+            
+              
+                
+                   
+                    
+                      
+                        agentic-host/plan/0030-prose-hygiene-lane/README.md at main ... - GitHub
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            github.com/connollydavid/agentic-host/blob/main/plan/0030-prose-hygiene-lane/README.md
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        The 950fbd6 ledger text names host-lint --prose, written before this mode existed; the recheck uses host-lint --docs (the repo-wide mode D1 adds); the spine wording can be refreshed in a later prose-rule touch.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        plan/0030: The prose-hygiene lane: a walking docs audit (--docs), weak ...
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            connollydavid.github.io/agentic-host/plan/0030-prose-hygiene-lane/index.html
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        The 950fbd6 ledger text names host-lint --prose, written before this mode existed; the recheck uses host-lint --docs (the repo-wide mode D1 adds); the spine wording can be refreshed in a later prose-rule touch.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        agentic-host/plan/0031-fixable-prose-output/README.md at main ... - GitHub
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            github.com/connollydavid/agentic-host/blob/main/plan/0031-fixable-prose-output/README.md
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        The fix-site fork (engine vs host-lint) that this plan was opened to settle is now resolved by investigation: the defect is a host-lint localization bug, not an engine over-emission, so the whole milestone is host-lint-side (see Diagnosis).
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        plan/0045: The embedded prose engine catches up - agentic-host
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            connollydavid.github.io/agentic-host/plan/0045-shared-docs-engine/index.html
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        This milestone shares host-lint's docs engine into its library, so the binary and the embedded copy run one engine and cannot drift, then bumps host-lifecycle onto it.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        agentic-host/plan/0047-prose-scans-working-tree/README.md at main ...
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            github.com/connollydavid/agentic-host/blob/main/plan/0047-prose-scans-working-tree/README.md
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        The change is in the shared run_docs, so it cascades through a host-lint release and a host-lifecycle release with a regenerated bundle, the same shape as plan/0045.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        plan/0047: the prose lane audits the authored working tree, not just ...
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            connollydavid.github.io/agentic-host/plan/0047-prose-scans-working-tree/index.html
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        The change is in the shared run_docs, so it cascades through a host-lint release and a host-lifecycle release with a regenerated bundle, the same shape as plan/0045.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        plan/0031: Fixable prose output: one record per occurrence, a column, a ...
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            connollydavid.github.io/agentic-host/plan/0031-fixable-prose-output/index.html
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        The fix-site fork (engine vs host-lint) that this plan was opened to settle is now resolved by investigation: the defect is a host-lint localization bug, not an engine over-emission, so the whole milestone is host-lint-side (see Diagnosis).
+                      
+                    
+
+                    
+                  
+                
+              
+            
+
+            
+              
+              
+                
+                  
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                      
+                    
+                    
+                    
+                    
+                  
+                
+              
+            
+
+            
+              Feedback

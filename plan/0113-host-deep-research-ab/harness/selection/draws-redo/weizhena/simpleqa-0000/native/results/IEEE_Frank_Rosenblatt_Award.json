@@ -1,0 +1,49 @@
+{
+  "basic_info": {
+    "entity_name": "IEEE Frank Rosenblatt Award",
+    "entity_type": "award",
+    "recipient_name": "Michio Sugeno",
+    "award_name": "IEEE Frank Rosenblatt Award",
+    "awarding_body": "Institute of Electrical and Electronics Engineers (IEEE) — an IEEE-level Technical Field Award; the sponsoring society is the IEEE Computational Intelligence Society (IEEE CIS), and recipient selection is administered through the Technical Field Awards Council of the IEEE Awards Board.",
+    "award_year": "2010"
+  },
+  "technical_features": {
+    "award_citation": "2010 award as listed in the official IEEE recipients list: 2010 – MICHIO SUGENO, \"For contributions to development and applications of the theory of fuzzy sets.\" The award itself is given \"for outstanding contribution(s) to the advancement of the design, practice, techniques, or theory in biologically and linguistically motivated computational paradigms, including but not limited to neural networks, connectionist systems, evolutionary computation, fuzzy systems, and hybrid intelligent systems in which these paradigms are contained\" (official IEEE award description).",
+    "award_criteria": "Outstanding contributions to the advancement of the design, practice, techniques, or theory in biologically and linguistically motivated computational paradigms and systems — neural networks, connectionist systems, evolutionary computation, fuzzy systems, and hybrid intelligent systems containing these paradigms. May be given to an individual, multiple recipients, or a team of not more than three people. Evaluation criteria: quality of the contribution; impact on the technical field and society as demonstrated by publications, patents, or other evidence; and the quality of the nomination. Prize: bronze medal, certificate, and honorarium.",
+    "established_year": "2004 (established by the IEEE Board of Directors per the archived official IEEE award page, IEEE CIS, Wikipedia and Wikidata; the earliest recipient in the official IEEE recipients list is Lawrence J. Fogel in 2006, and no 2004 or 2005 recipients appear in any official list I could access)",
+    "award_frequency": "Annual in practice: the official IEEE recipients list names a recipient (or team) in every year from 2006 through 2027 with no gaps; the archived official IEEE award page describes a yearly cycle (nominations due 15 January, recipients typically approved at the June IEEE Board of Directors meeting). The current official award page does not state the cadence in a single explicit sentence.",
+    "recipient_affiliation": "Faculty of Culture and Information Science, Doshisha University, Kyoto, Japan (as given in the official IEEE recipients list for the 2010 award)"
+  },
+  "history": {
+    "recipient_list_nearby_years": "Per the official IEEE Frank Rosenblatt Award Recipients list (corporate-awards.ieee.org/wp-content/uploads/rosenblatt-rl.pdf; same mapping in the Dec-2021 Internet Archive snapshot of the former ieee.org copy): 2006 Lawrence J. Fogel; 2007 James C. Bezdek; 2008 Teuvo Kohonen; 2009 John J. Hopfield; 2010 Michio Sugeno; 2011 Hans-Paul Schwefel; 2012 Vladimir Vapnik; 2013 Terrence J. Sejnowski; 2014 Geoffrey E. Hinton; 2015 Marco Dorigo; 2016 Ronald R. Yager; 2017 Stephen Grossberg. Wikipedia's recipient table matches exactly for every year 2006-2027 (2027 Shun-Ichi Amari being the newest entry).",
+    "award_history_notes": "Named for Frank Rosenblatt, widely regarded as one of the founders of neural networks and creator of the perceptron. It is one of the IEEE Technical Field Awards (corporate-level, presented at IEEE honors events); selection is administered by the Technical Field Awards Council of the IEEE Awards Board. Sponsor listed on the official IEEE award page: IEEE Computational Intelligence Society. Recipients receive a bronze medal, certificate, and honorarium. The authoritative recipient list is the IEEE Awards 'rosenblatt-rl.pdf' PDF (currently hosted on corporate-awards.ieee.org; formerly under ieee.org/content/dam/.../awards/recipients/). The IEEE CIS (already under that name in a 2006 archived site snapshot) lists the award among its awards, annotated '(awarded by IEEE)'. The society is commonly reported as having evolved from the IEEE Neural Networks Council, but that predecessor-rename detail was not directly confirmed in the sources retrieved here [uncertain]. Minor discrepancy: the Wikipedia infobox says 'First award 2004' while the official IEEE recipients list begins at 2006; all sources agree the award was established in 2004."
+  },
+  "performance_metrics": {
+    "sources_count": 5,
+    "primary_source": "https://corporate-awards.ieee.org/wp-content/uploads/rosenblatt-rl.pdf",
+    "corroborating_sources": [
+      "https://corporate-awards.ieee.org/award/ieee-frank-rosenblatt-award/ (official IEEE award page: scope, prize, judging basis, link to recipients PDF)",
+      "https://web.archive.org/web/2015/http://www.ieee.org/about/awards/tfas/rosenblatt.html (archived official IEEE Technical Field Awards page: 'established in 2004', full scope text, 'Sponsor: IEEE Computational Intelligence Society', administration by the Technical Field Awards Council, PDF recipient-list link)",
+      "https://web.archive.org/web/20211216193822/https://www.ieee.org/content/dam/ieee-org/ieee/web/org/about/awards/recipients/rosenblatt-rl.pdf (Dec-2021 snapshot of the official IEEE recipients PDF; confirms 2010 – Michio Sugeno with identical citation)",
+      "https://en.wikipedia.org/wiki/IEEE_Frank_Rosenblatt_Award (recipient table: 2010 Michio Sugeno; establishment 2004; medal/certificate/honorarium; team-of-three rule)",
+      "https://www.wikidata.org/wiki/Q5970364 (inception 2004; part of IEEE technical field awards; named after Frank Rosenblatt)",
+      "https://spectrum.ieee.org/ieee-technical-field-awards-2027 (IEEE Spectrum: 'IEEE Frank Rosenblatt Award — Sponsor: IEEE Computational Intelligence Society')",
+      "https://cis.ieee.org/awards/ieee-awards (IEEE CIS awards page, verified via search-engine cached snippet: 'a Technical Field Award sponsored by the IEEE Computational Intelligence Society. The award, established in 2004...')",
+      "https://www.trivent-publishing.eu/triventconferences/sofa2018.org/speakers/Sugeno%20biography.pdf (independent conference biography: 'He also received the 2010 IEEE Frank Rosenblatt Award')",
+      "https://ieeexplore.ieee.org/author/37271220500 (IEEE Xplore author profile of Michio Sugeno: 'He was the recipient of the 2010 IEEE Frank Rosenblatt Award')"
+    ],
+    "confidence_level": "high"
+  },
+  "milestone_significance": {
+    "answer_statement": "The 2010 IEEE Frank Rosenblatt Award was given to Michio Sugeno (Faculty of Culture and Information Science, Doshisha University, Kyoto, Japan) 'For contributions to development and applications of the theory of fuzzy sets,' according to the official IEEE recipients list.",
+    "significance": "The Frank Rosenblatt Award is IEEE's highest corporate-level recognition for biologically and linguistically motivated computational paradigms (neural networks, evolutionary computation, fuzzy systems, hybrid intelligent systems), making the 2010 entry part of the canonical record of computational-intelligence history. Sugeno, co-creator of the Sugeno fuzzy model and Sugeno integral and a co-recipient (with L.A. Zadeh) of the first IEEE CIS Fuzzy Systems Pioneer Award, was one of the field's founders; his award year sits in a sequence of foundational laureates — Kohonen (2008), Hopfield (2009), Sugeno (2010), Schwefel (2011), Vapnik (2012), Hinton (2014)."
+  },
+  "competition_ecosystem": {
+    "adjacent_year_recipients": "2009: John J. Hopfield (Princeton University) 'For seminal contributions to the understanding of information processing in biological systems'; 2011: Hans-Paul Schwefel (Dortmund University of Technology) 'For pioneering contributions to evolutionary computation through the theory and application of evolution strategies'. Also available: 2008 Teuvo Kohonen; 2012 Vladimir Vapnik. Identical mapping in the official IEEE PDF (2026 current and 2021 archived versions) and Wikipedia.",
+    "conflicting_claims": "No source assigns the 2010 IEEE Frank Rosenblatt Award to anyone other than Michio Sugeno; the year-to-recipient mapping for 2008-2012 is identical across the official IEEE recipients PDF (two snapshots), Wikipedia, Sugeno's IEEE Xplore author profile and an independent conference biography. Two non-mapping caveats: (1) the Wikipedia infobox's 'First award 2004' conflicts with the official list starting at 2006, but this does not affect the 2010 entry; (2) a non-authoritative AI-evaluation page paraphrases Sugeno's citation as 'pioneering contributions to fuzzy systems, fuzzy logic, and fuzzy control', differing from the official wording 'For contributions to development and applications of the theory of fuzzy sets' — the official IEEE citation governs.",
+    "disambiguation_notes": "Year attribution anchored to the authoritative container: the official IEEE Award Recipients list PDF (rosenblatt-rl.pdf) linked from the official award page, cross-checked against its December-2021 Internet Archive snapshot, Wikipedia's table, and two independent 2010-explicit statements about Sugeno. Adjacent years (Hopfield 2009, Schwefel 2011) are consistent across all sources, ruling out year-shift. Per research scope, '2010' is taken as the award year as published by IEEE (recipients approved at the June Board of Directors meeting of the award year; presentation ceremonies may occur later)."
+  },
+  "uncertain": [
+    "award_history_notes"
+  ]
+}

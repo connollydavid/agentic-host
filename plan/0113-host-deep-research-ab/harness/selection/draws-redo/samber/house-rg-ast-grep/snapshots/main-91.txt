@@ -1,0 +1,323 @@
+[Skip to content](#start-of-content)
+
+## Navigation Menu
+
+[](/)
+
+[Sign in](/login?return_to=https%3A%2F%2Fgithub.com%2FBurntSushi%2Fripgrep%2Fdiscussions%2F2221)
+
+-
+
+  Products
+
+  -
+
+    Platform
+
+    - [GitHubRepository hosting, code review, and collaboration](https://github.com/platform)
+
+    - [CopilotAI coding agent for tasks, projects, and automated work](https://github.com/features/copilot)
+
+  -
+
+    Build & Ship
+
+    - [ActionsCI/CD and automation](https://github.com/features/actions)
+
+    - [Code QualityQuality analysis, fixes, and enforcement](https://github.com/features/code-quality)
+
+    - [CodespacesCloud development environments](https://github.com/features/codespaces)
+
+  -
+
+    Secure
+
+    - [Code SecurityVulnerability detection and remediation](https://github.com/security/advanced-security/code-security)
+
+    - [Secret ProtectionSecret scanning and leak prevention](https://github.com/security/advanced-security/secret-protection)
+
+  [All Features](https://github.com/features)
+
+-
+
+  Developers
+
+  -
+
+    Learn
+
+    - [Documentation](https://docs.github.com/en)
+
+    - [Training](https://learn.github.com/skills)
+
+    - [Certifications](https://learn.github.com/credentials)
+
+  -
+
+    Build
+
+    - [Build with Copilot](https://github.com/features/ai)
+
+    - [Customize Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-copilot-overview)
+
+    - [Integrations](https://github.com/marketplace)
+
+  -
+
+    Explore
+
+    - [Trending repos](https://github.com/trending)
+
+    - [GitHub Sponsors](https://github.com/open-source/sponsors)
+
+    - [Developer articles](https://github.com/resources/articles)
+
+  -
+
+    Changelog
+
+    - [ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.](https://github.blog/changelog/)
+
+-
+
+  Businesses
+
+  -
+
+    By Stage
+
+    - [Enterprises](https://github.com/enterprise)
+
+    - [Team](https://github.com/team)
+
+    - [Startups](https://github.com/enterprise/startups)
+
+    - [Nonprofits](https://github.com/solutions/industry/nonprofits)
+
+  -
+
+    By Industry
+
+    - [Healthcare](https://github.com/solutions/industry/healthcare)
+
+    - [Financial services](https://github.com/solutions/industry/financial-services)
+
+    - [Manufacturing](https://github.com/solutions/industry/manufacturing)
+
+    - [Government](https://github.com/solutions/industry/government)
+
+    - [See all industries](https://github.com/solutions/industry)
+
+  -
+
+    Evaluate GitHub
+
+    - [Why GitHub](https://github.com/why-github)
+
+    - [Customer Stories](https://github.com/customer-stories)
+
+    - [Business insights](https://github.com/solutions/executive-insights)
+
+    - [Trust Center](https://github.com/trust-center)
+
+  -
+
+    Add-ons
+
+    - [GitHub Advanced SecurityEnterprise-grade code security](https://github.com/security/advanced-security)
+
+    - [Copilot for businessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+
+    - [Premium SupportEnterprise-grade 24/7 support](https://github.com/enterprise/premium-support)
+
+-
+
+  Resources
+
+  -
+
+    Learn & Connect
+
+    - [Documentation](https://docs.github.com/en)
+
+    - [Resource center](https://github.com/resources)
+
+    - [Blog](https://github.blog/)
+
+    - [Events & webinars](https://github.com/resources/events)
+
+    - [Community Forum](https://github.com/orgs/community/discussions)
+
+    - [Customer Stories](https://github.com/customer-stories)
+
+    - [Integrations](https://github.com/marketplace)
+
+  -
+
+    Support
+
+    - [Customer support](https://help.github.com/)
+
+    - [Training](https://learn.github.com/skills)
+
+    - [GitHub Status](https://www.githubstatus.com/)
+
+  -
+
+    Company
+
+    - [About](https://github.com/about)
+
+    - [Partners](https://github.com/partners)
+
+    - [Changelog](https://github.blog/changelog/)
+
+  -
+
+    GitHub Universe
+
+    - [GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.](https://githubuniverse.com/)
+
+- [Pricing](https://github.com/pricing)
+
+Search
+
+[Sign in](/login?return_to=https%3A%2F%2Fgithub.com%2FBurntSushi%2Fripgrep%2Fdiscussions%2F2221)
+
+[Sign up](/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E%2Fvoltron%2Fdiscussions_fragments%2Fdiscussion_layout&source=header-repo&source_repo=BurntSushi%2Fripgrep)
+
+1. [BurntSushi](/BurntSushi)
+
+2. [ripgrep](/BurntSushi/ripgrep)
+
+## Repository navigation
+
+- [Code](/BurntSushi/ripgrep)
+
+- [Issues (77)](/BurntSushi/ripgrep/issues)
+
+- [Pull requests (5)](/BurntSushi/ripgrep/pulls)
+
+- [Discussions](/BurntSushi/ripgrep/discussions)
+
+- [Actions](/BurntSushi/ripgrep/actions)
+
+- [Security and quality](/BurntSushi/ripgrep/security)
+
+- [Insights](/BurntSushi/ripgrep/pulse)
+
+More items
+
+# why doesn't ripgrep case insensitive search work as expected with the Turkish dotless i? \#2221
+
+[ Answered](#discussioncomment-2800076) by [BurntSushi](/BurntSushi "BurntSushi")
+
+[ BurntSushi](/BurntSushi) asked this question in [Q&A](/BurntSushi/ripgrep/discussions/categories/q-a)
+
+[ why doesn't ripgrep case insensitive search work as expected with the Turkish dotless i?](#top) \#2221
+
+[ ![@BurntSushi](https://avatars.githubusercontent.com/u/456674?s=40&v=4) BurntSushi](/BurntSushi)
+
+May 22, 2022 · 1 comment
+
+[ Answered](#discussioncomment-2800076) by [BurntSushi](/BurntSushi "BurntSushi") [Return to top](#top)
+
+Discussion options
+
+edited
+
+##
+
+[](/BurntSushi)
+
+BurntSushi
+
+[ May 22, 2022](#discussion-4091209)
+
+Maintainer
+
+| Question and answer taken from: [https://news.ycombinator.com/item?id=31471112](https://news.ycombinator.com/item?id=31471112) In short: why doesn't `echo 'i' \| rg -i 'İ'` produce a match? |
+| --- |
+
+1 You must be logged in to vote
+
+Answered by [ BurntSushi](/BurntSushi) [ May 22, 2022](https://github.com/BurntSushi/ripgrep/discussions/2221#discussioncomment-2800076)
+
+The specific reason is hard to articulate precisely, but it basically boils down to "difficult to implement." The UTS#18 spec is a tortured document. I think it's better that it exists than not, but if you look at its history, it's undergone quite a bit of evolution. For example, there used to be a "level 3" of UTS#18, but it was retracted: [https://unicode.org/reports/tr18/#Tailored\_Support](https://unicode.org/reports/tr18/#Tailored_Support)
+
+And to be clear, in order to implement the Turkish dotless 'i' stuff correctly, your implementation needs to have that "level 3" support for custom tailoring based on locale. So you could actually elevate your question to the Unicode consortium itself.
+
+I'm not plugged into the Unicode consortium and it…
+
+[ View full answer](#discussioncomment-2800076)
+
+## Replies: 1 comment
+
+- [ Oldest](/BurntSushi/ripgrep/discussions/2221?sort=old)
+
+- [ Newest](/BurntSushi/ripgrep/discussions/2221?sort=new)
+
+- [ Top](/BurntSushi/ripgrep/discussions/2221?sort=top)
+
+Comment options
+
+###
+
+[](/BurntSushi)
+
+BurntSushi
+
+[ May 22, 2022](#discussioncomment-2800076)
+
+Maintainer Author
+
+| The specific reason is hard to articulate precisely, but it basically boils down to "difficult to implement." The UTS#18 spec is a tortured document. I think it's better that it exists than not, but if you look at its history, it's undergone quite a bit of evolution. For example, there used to be a "level 3" of UTS#18, but it was retracted: [https://unicode.org/reports/tr18/#Tailored\_Support](https://unicode.org/reports/tr18/#Tailored_Support) And to be clear, in order to implement the Turkish dotless 'i' stuff correctly, your implementation needs to have that "level 3" support for custom tailoring based on locale. So you could actually elevate your question to the Unicode consortium itself. I'm not plugged into the Unicode consortium and its decision making process, but based on what I've read and my experience implementing regex engines, the answer to your question is reasonably simple: it is difficult to implement. ripgrep doesn't even have "level 2" support in its regex engine, nevermind a retracted "level 3" support for custom tailoring. And indeed, most regex engines don't bother with level 2 either. Hell, many don't bother with level 1\. The specific reasoning boils down to difficulty in the implementation. OK OK, so what is this "difficulty"? The issue comes from how regex engines are implemented. And even that is hard to explain because regex engines are themselves split into two major ideas: unbounded backtracking regex engines that typically support oodles of features (think Perl and PCRE) and regex engines based on finite automata. (Hybrids exist too!) I personally don't know so much about the former, but know a lot about the latter. So that's what I'll speak to. Before the era of Unicode, most things just assumed ASCII and everything was byte oriented and things were glorious. If you wanted to implement a DFA, its alphabet was just consisted of the obvious: 255 bytes. That means your transition table had states as rows and each possible byte value as columns. Depending on how big your state pointers are, even this is quite massive! (Assuming state pointers are the size of an actual pointer, then on x86\_64 targets, just 10 states would use 10x255x8=\~20KB of memory. Yikes.) But once Unicode came along, your regex engine *really* wants to know about codepoints. For example, what does '\[^a\]' match? Does it match any byte except for 'a'? Well, that would be just horrendous on UTF-8 encoded text, because it might give you a match in the middle of a codepoint. No, '\[^a\]' wants to match "every codepoint except for 'a'." So then you think: well, now your alphabet is just the set of all Unicode codepoints. Well, that's huge. What happens to your transition table size? It's intractable, so then you switch to a sparse representation, e.g., using a hashmap to map the current state and the current codepoint to the next state. Well... Owch. A hashmap lookup for every transition when previously it was just some simple arithmetic and a pointer dereference? You're looking at a huge slowdown. Too huge to be practical. So what do you do? Well, you build UTF-8 into your automaton itself. It makes the automaton bigger, but you retain your small alphabet size. Here, I'll show you. The first example is byte oriented while the second is Unicode aware: $ regex-cli debug nfa thompson \-b '(?-u)\[^a\]' \>000000: binary-union(2, 1) 000001: \\x00-\\xFF =\> 0 ^000002: capture(0) =\> 3 000003: sparse(\\x00-\` =\> 4, b-\\xFF =\> 4) 000004: capture(1) =\> 5 000005: MATCH(0) $ regex-cli debug nfa thompson \-b '\[^a\]' \>000000: binary-union(2, 1) 000001: \\x00-\\xFF =\> 0 ^000002: capture(0) =\> 10 000003: \\x80-\\xBF =\> 11 000004: \\xA0-\\xBF =\> 3 000005: \\x80-\\xBF =\> 3 000006: \\x80-\\x9F =\> 3 000007: \\x90-\\xBF =\> 5 000008: \\x80-\\xBF =\> 5 000009: \\x80-\\x8F =\> 5 000010: sparse(\\x00-\` =\> 11, b-\\x7F =\> 11, \\xC2-\\xDF =\> 3, \\xE0 =\> 4, \\xE1-\\xEC =\> 5, \\xED =\> 6, \\xEE-\\xEF =\> 5, \\xF0 =\> 7, \\xF1-\\xF3 =\> 8, \\xF4 =\> 9) 000011: capture(1) =\> 12 000012: MATCH(0) This doesn't look like a huge increase in complexity, but that's only because '\[^a\]' is simple. Try using something like '\\w' and you need hundreds of states. But that's just codepoints. UTS#18 level 2 support requires "full" case folding, which includes the possibility of some codepoints mapping to multiple codepoints when doing caseless matching. For example, 'ß' should match 'SS', but the latter is two codepoints, not one. So that is considered part of "full" case folding. "simple" case folding, which is all that is required by UTS#18 level 1, limits itself to caseless matching for codepoints that are 1-to-1. That is, codepoints whose case folding maps to exactly one other codepoint. UTS#18 even talks about this[1](https://unicode.org/reports/tr18/#Simple_Loose_Matches), and that specifically, it is difficult for regex engines to support. Hell, it looks like even "full" case folding has been retracted from "level 2" support.[2](https://www.unicode.org/reports/tr18/tr18-19.html#Default_Loose_Matches) The reason why "full" case folding is difficult is because regex engine designs are oriented around "codepoint" as the logical units on which to match. If "full" case folding were permitted, that would mean, for example, that '(?i)\[^a\]' would actually be able to match more than one codepoint. This turns out to be exceptionally difficult to implement, at least in finite automata based regex engines. Now, I don't believe the Turkish dotless-i problem involves multiple codepoints, but it does require custom tailoring. And that means the regex engine would need to be parameterized over a locale. AFAIK, the only regex engines that even attempt this are POSIX and maybe ICU's regex engine. Otherwise, any custom tailoring that's needed is left up to the application. The bottom line is that custom tailoring and "full" case matching don't tend to matter enough to be worth implementing correctly in most regex engines. Usually the application can work around it if they care enough. For example, the application could replace dotless-i/dotted-I with dotted-i/dotless-I before running a regex query. The same thing applies for normalization.[3](https://unicode.org/reports/tr18/#Canonical_Equivalents) Regex engines never (I'm not aware of any that do) take Unicode normal forms into account. Instead, the application needs to handle that sort of stuff. So nevermind Turkish special cases, you might not find a 'é' when you search for an 'é': $ echo 'é' \| rg 'é' $ echo 'é' \| grep 'é' $ Unicode is hard. Tooling is littered with footguns. Sometimes you just have to work to find them. The Turkish dotless-i just happens to be a fan favorite example. |
+| --- |
+
+Marked as answer
+
+2 You must be logged in to vote
+
+👍 1 ❤️ 1
+
+0 replies
+
+Answer selected by [BurntSushi](/BurntSushi)
+
+[Sign up for free](/join?source=comment-repo) **to join this conversation on GitHub**. Already have an account? [Sign in to comment](/login?return_to=https%3A%2F%2Fgithub.com%2FBurntSushi%2Fripgrep%2Fdiscussions%2F2221)
+
+Category
+
+[ Q&A](/BurntSushi/ripgrep/discussions/categories/q-a)
+
+Labels
+
+None yet
+
+1 participant
+
+[ ![@BurntSushi](https://avatars.githubusercontent.com/u/456674?s=48&v=4)](/BurntSushi)
+
+## Footer
+
+[](https://github.com) © 2026 GitHub, Inc.
+
+### Footer navigation
+
+- [Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
+
+- [Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
+
+- [Security](https://github.com/security)
+
+- [Status](https://www.githubstatus.com/)
+
+- [Community](https://github.community/)
+
+- [Docs](https://docs.github.com/)
+
+- [Contact](https://support.github.com?tags=dotcom-footer)
+
+- Manage cookies
+
+- Do not share my personal information

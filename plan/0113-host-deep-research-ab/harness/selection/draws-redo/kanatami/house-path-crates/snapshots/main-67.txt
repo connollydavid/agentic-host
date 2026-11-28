@@ -1,0 +1,227 @@
+List of all items in this crate
+
+
+
+
+
+    
+        
+            
+
+                
+                
+                    
+                    Docs.rs
+                
+    
+            
+                
+                os_str_bytes-6.6.1
+            
+                
+                
+                    
+                        os_str_bytes 6.6.1
+                        
+                    
+                        
+                             Docs.rs crate page
+                        
+                    
+                            
+                            MIT OR Apache-2.0
+                        
+                            
+                                 30 November 2023
+                            
+                        
+
+                
+                    
+                        
+                            Links
+
+                            
+                                    
+                                         Repository
+                                    
+                                
+                                
+                                     crates.io
+                                
+                            
+
+                            
+                            
+                                
+                                     Source
+                                
+                            
+                        
+                    
+                        
+                            Owners
+                                    
+                                         dylni
+                                    
+                                
+                    
+                
+
+                
+                    
+                        
+                            Dependencies
+
+                            
+                            
+                                
+                                    
+                                        
+                memchr ^2.4
+                
+                    normal
+                    
+                
+            
+        
+                print_bytes ^1.0
+                
+                    normal
+                    
+                
+            
+        
+                uniquote ^3.0
+                
+                    normal
+                    
+                
+            
+        
+                fastrand ^2.0
+                
+                    dev
+                    
+                
+            
+        
+                lazy_static ^1.4
+                
+                    dev
+                    
+                
+            
+        
+                                    
+                                
+                            
+                        
+                    
+
+                    
+                        
+                            Versions
+
+                            
+                                
+                                    
+                                
+                            
+                        
+                    
+                
+                    
+                    
+                    
+                        
+                            
+                                
+                                    
+                                        100%
+                                        of the crate is documented
+                                    
+                                
+                            
+                        
+                    
+        
+        
+            
+                
+                Go to latest version
+            
+        
+                
+                    
+                    Platform
+                
+
+                
+                
+            i686-pc-windows-msvc
+        
+            i686-unknown-linux-gnu
+        
+            x86_64-apple-darwin
+        
+            x86_64-pc-windows-msvc
+        
+            x86_64-unknown-linux-gnu
+        
+            
+                
+                    
+                    Feature flags
+                
+            
+        
+    
+    
+
+                
+                
+
+                
+                    
+                        docs.rs
+                         About docs.rs Badges Builds Metadata Shorthand URLs Download Rustdoc JSON Build queue Privacy policy
+                        
+                    
+                
+                
+                        Rust
+                        
+                            Rust website
+                            The Book
+
+                            Standard Library API Reference
+
+                            Rust by Example
+
+                            The Cargo Guide
+
+                            Clippy Documentation
+                        
+                    
+                
+                
+                
+                    
+                        
+                    
+
+                    
+                    
+                    
+                
+            
+        
+    
+
+
+
+
+
+
+☰os_str_bytes6.6.1StructsTraitsType Aliases?List of all itemsStructsEncodingErrorRawOsStrRawOsStringiter::RawSplitTraitsOsStrBytesOsStrBytesExtOsStringBytesPatternRawOsStrCowType Aliasesiter::Split

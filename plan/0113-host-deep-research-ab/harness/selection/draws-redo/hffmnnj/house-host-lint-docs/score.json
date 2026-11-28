@@ -1,0 +1,32 @@
+{
+  "arm": "hffmnnj",
+  "task": "selection/house-host-lint-docs",
+  "draw": "house-host-lint-docs",
+  "adapter": "hffmnnj",
+  "adapter_result": "void",
+  "excluded": false,
+  "reused": false,
+  "rerun_of": "",
+  "break_class": "budget",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 3117.2,
+  "prompt_tokens": 300607,
+  "completion_tokens": 27188,
+  "tool_calls": 58,
+  "search_provider": "exa",
+  "native_search": [],
+  "websearch_calls": 1,
+  "search_engine_fetches": [],
+  "replies": 58,
+  "model_preflight": "ok",
+  "native_files": 8,
+  "contract_ok": false,
+  "contract_reason": "budget exhausted: prompt_tokens 300607 > 300000",
+  "rubric": {
+    "status": "void",
+    "reason": "budget exhausted: prompt_tokens 300607 > 300000"
+  },
+  "valid": false,
+  "score": 0
+}

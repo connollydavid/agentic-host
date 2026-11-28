@@ -1,0 +1,438 @@
+[Skip to content](#start-of-content)
+
+## Navigation Menu
+
+[](/)
+
+[Sign in](/login?return_to=https%3A%2F%2Fgithub.com%2Fclap-rs%2Fclap%2Fissues%2F5280)
+
+-
+
+  Products
+
+  -
+
+    Platform
+
+    - [GitHubRepository hosting, code review, and collaboration](https://github.com/platform)
+
+    - [CopilotAI coding agent for tasks, projects, and automated work](https://github.com/features/copilot)
+
+  -
+
+    Build & Ship
+
+    - [ActionsCI/CD and automation](https://github.com/features/actions)
+
+    - [Code QualityQuality analysis, fixes, and enforcement](https://github.com/features/code-quality)
+
+    - [CodespacesCloud development environments](https://github.com/features/codespaces)
+
+  -
+
+    Secure
+
+    - [Code SecurityVulnerability detection and remediation](https://github.com/security/advanced-security/code-security)
+
+    - [Secret ProtectionSecret scanning and leak prevention](https://github.com/security/advanced-security/secret-protection)
+
+  [All Features](https://github.com/features)
+
+-
+
+  Developers
+
+  -
+
+    Learn
+
+    - [Documentation](https://docs.github.com/en)
+
+    - [Training](https://learn.github.com/skills)
+
+    - [Certifications](https://learn.github.com/credentials)
+
+  -
+
+    Build
+
+    - [Build with Copilot](https://github.com/features/ai)
+
+    - [Customize Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-copilot-overview)
+
+    - [Integrations](https://github.com/marketplace)
+
+  -
+
+    Explore
+
+    - [Trending repos](https://github.com/trending)
+
+    - [GitHub Sponsors](https://github.com/open-source/sponsors)
+
+    - [Developer articles](https://github.com/resources/articles)
+
+  -
+
+    Changelog
+
+    - [ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.](https://github.blog/changelog/)
+
+-
+
+  Businesses
+
+  -
+
+    By Stage
+
+    - [Enterprises](https://github.com/enterprise)
+
+    - [Team](https://github.com/team)
+
+    - [Startups](https://github.com/enterprise/startups)
+
+    - [Nonprofits](https://github.com/solutions/industry/nonprofits)
+
+  -
+
+    By Industry
+
+    - [Healthcare](https://github.com/solutions/industry/healthcare)
+
+    - [Financial services](https://github.com/solutions/industry/financial-services)
+
+    - [Manufacturing](https://github.com/solutions/industry/manufacturing)
+
+    - [Government](https://github.com/solutions/industry/government)
+
+    - [See all industries](https://github.com/solutions/industry)
+
+  -
+
+    Evaluate GitHub
+
+    - [Why GitHub](https://github.com/why-github)
+
+    - [Customer Stories](https://github.com/customer-stories)
+
+    - [Business insights](https://github.com/solutions/executive-insights)
+
+    - [Trust Center](https://github.com/trust-center)
+
+  -
+
+    Add-ons
+
+    - [GitHub Advanced SecurityEnterprise-grade code security](https://github.com/security/advanced-security)
+
+    - [Copilot for businessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+
+    - [Premium SupportEnterprise-grade 24/7 support](https://github.com/enterprise/premium-support)
+
+-
+
+  Resources
+
+  -
+
+    Learn & Connect
+
+    - [Documentation](https://docs.github.com/en)
+
+    - [Resource center](https://github.com/resources)
+
+    - [Blog](https://github.blog/)
+
+    - [Events & webinars](https://github.com/resources/events)
+
+    - [Community Forum](https://github.com/orgs/community/discussions)
+
+    - [Customer Stories](https://github.com/customer-stories)
+
+    - [Integrations](https://github.com/marketplace)
+
+  -
+
+    Support
+
+    - [Customer support](https://help.github.com/)
+
+    - [Training](https://learn.github.com/skills)
+
+    - [GitHub Status](https://www.githubstatus.com/)
+
+  -
+
+    Company
+
+    - [About](https://github.com/about)
+
+    - [Partners](https://github.com/partners)
+
+    - [Changelog](https://github.blog/changelog/)
+
+  -
+
+    GitHub Universe
+
+    - [GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.](https://githubuniverse.com/)
+
+- [Pricing](https://github.com/pricing)
+
+Search
+
+[Sign in](/login?return_to=https%3A%2F%2Fgithub.com%2Fclap-rs%2Fclap%2Fissues%2F5280)
+
+[Sign up](/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E%2Fvoltron%2Fissues_fragments%2Fissue_layout&source=header-repo&source_repo=clap-rs%2Fclap)
+
+1. [clap-rs](/clap-rs)
+
+2. [clap](/clap-rs/clap)
+
+## Repository navigation
+
+- [Code](/clap-rs/clap)
+
+- [Issues (379)](/clap-rs/clap/issues)
+
+- [Pull requests (75)](/clap-rs/clap/pulls)
+
+- [Discussions](/clap-rs/clap/discussions)
+
+- [Actions](/clap-rs/clap/actions)
+
+- [Security and quality](/clap-rs/clap/security)
+
+- [Insights](/clap-rs/clap/insights)
+
+More items
+
+# Soundness: clap\_lex makes incorrect assumption about OsStr \#5280
+
+[New issue](/login?return_to=https://github.com/clap-rs/clap/issues/5280)
+
+[New issue](/login?return_to=https://github.com/clap-rs/clap/issues/5280)
+
+Closed
+
+[\#5344](https://github.com/clap-rs/clap/pull/5344)
+
+Closed
+
+[Soundness: clap\_lex makes incorrect assumption about OsStr](/clap-rs/clap/issues/5280#top)\#5280
+
+[\#5344](https://github.com/clap-rs/clap/pull/5344)
+
+## Description
+
+[![@Manishearth](https://avatars.githubusercontent.com/u/1617736?u=3c160b4a66ca211ea091b90c00252f4561582680&v=4&size=48)](https://github.com/Manishearth)
+
+[Manishearth](https://github.com/Manishearth)
+
+opened [on Jan 3, 2024](https://github.com/clap-rs/clap/issues/5280#issue-2063128238)
+
+[clap/clap\_lex/src/ext.rs](https://github.com/clap-rs/clap/blob/48d28aa689bfd0fb44ec025244b30ba261e2515a/clap_lex/src/ext.rs#L248-L256)
+
+Lines 248 to 256 in [48d28aa](/clap-rs/clap/commit/48d28aa689bfd0fb44ec025244b30ba261e2515a)
+
+|  | // SAFETY: |
+| --- | --- |
+|  | // \- Lifetimes are the same |
+|  | // \- Types are compatible (\`OsStr\` is effectively a transparent wrapper for \`\[u8\]\`) |
+|  | // \- The primary contract is that the encoding for invalid surrogate code points is not |
+|  | // guaranteed which isn't a problem here |
+|  | // |
+|  | // There is a proposal to support this natively (https://github.com/rust-lang/rust/pull/95290) |
+|  | // but its in limbo |
+|  | unsafe { std::mem::transmute(s) } |
+
+It's not true that `OsStr` is *stably* a transparent wrapper around `[u8]`, this code is technically unsound. It's fine as long as the Rust stdlib avoids making this change.
+
+Fortunately the soon-to-be-stabilized [`as_os_str_bytes()`](https://doc.rust-lang.org/std/ffi/struct.OsStr.html#method.as_os_str_bytes) will fix this. Opening this issue to track it.
+
+## Activity
+
+1.
+
+   ### epage commented on Jan 4, 2024
+
+   [![@epage](https://avatars.githubusercontent.com/u/60961?u=967a9ccc3f7dba0d5d3acd694e3cf81893defe96&v=4&size=48)](/epage)
+
+   [epage](/epage)
+
+   [on Jan 4, 2024](https://github.com/clap-rs/clap/issues/5280#issuecomment-1877632928)
+
+   Member
+
+   While I generally feel I'm not creative enough to play these games, when I analyzed this, I could not find a way that the language or standard library can change that would violate this assumption because of the roundtripping involved with the conversions: "ref to DST" (`&[u8]`) \-\> "ref to DST" (`&str`) \-\> "ref to DST" (`&OsStr`) \-\> "ref to DST" (`&str`) \-\> "ref to DST" (`&[u8]`). Is there something I'm missing?
+
+   I guess if the language allowed refs to DSTs to choose their representation (`(ptr, ptr)` vs `(ptr, length)`) and they chose different representations, then this could happen but (again, maybe not being creative enough) I cannot think of a situation this would actually happen.
+
+   As you said, `as_os_str_bytes` will soon be in our MSRV and we can switch to it. I'm more concerned about the perception of risk from people seeing this issue if the perception of risk doesn't match the reality of the risk.
+
+2.
+
+   ### Manishearth commented on Jan 4, 2024
+
+   [![@Manishearth](https://avatars.githubusercontent.com/u/1617736?u=3c160b4a66ca211ea091b90c00252f4561582680&v=4&size=48)](/Manishearth)
+
+   [Manishearth](/Manishearth)
+
+   [on Jan 4, 2024](https://github.com/clap-rs/clap/issues/5280#issuecomment-1877677965)
+
+   ContributorAuthor
+
+>    Is there something I'm missing?
+
+   Yes, that it's still not a documented invariant; I'm in general not comfortable relying on those in unsafe code and usually note them when performing unsafe review. I mostly filed this issue so I have something to point to in the [published unsafe audit](https://github.com/google/rust-crate-audits/blob/7345370de0faff4a4812ad02653ffd3b6f31a9cf/audits.toml#L961-L970), it's not a huge deal and this will be a non-problem in the future anyway.
+
+   DSTs changing their representation is indeed a real worry. In general it's not a huge one: so much code relies on DST repr that it's unlikely to change without major warning, but that still does make it important to track. Fortunately in this case it will be fixed before any such change can come down the pipeline.
+
+3.
+
+   [![](https://avatars.githubusercontent.com/u/60961?s=64&u=967a9ccc3f7dba0d5d3acd694e3cf81893defe96&v=4)epage](/epage)
+
+   added a commit that references this issue [on Feb 8, 2024](https://github.com/clap-rs/clap/issues/5280#event-11748016184)
+
+   [](https://github.com/epage/clap/commit/f750e577789e1dd34c6950d8c8fe16d1bfd1f49c)
+
+   fix(lex): Use new-ish OsStr API
+
+   ...
+
+   [](https://docs.github.com/articles/closing-issues-via-commit-messages)
+
+   [f750e57](https://github.com/epage/clap/commit/f750e577789e1dd34c6950d8c8fe16d1bfd1f49c)
+
+4.
+
+   ### epage commented on Feb 8, 2024
+
+   [![@epage](https://avatars.githubusercontent.com/u/60961?u=967a9ccc3f7dba0d5d3acd694e3cf81893defe96&v=4&size=48)](/epage)
+
+   [epage](/epage)
+
+   [on Feb 8, 2024](https://github.com/clap-rs/clap/issues/5280#issuecomment-1934451588)
+
+   Member
+
+>    DSTs changing their representation is indeed a real worry. In general it's not a huge one: so much code relies on DST repr that it's unlikely to change without major warning, but that still does make it important to track. Fortunately in this case it will be fixed before any such change can come down the pipeline.
+
+   While I am fixing this ([\#4344](https://github.com/clap-rs/clap/pull/4344)), I'm wanting to understand this further as I find other needs for transmuting DSTs into each other (`const` functions). Maybe I don't have a creative enough imagination but in what ways can the DST representation change where we can't transmute them between each other when the roundtripping guarantees exist like with `&str` / `&OsStr` / `&[u8]`.
+
+5.
+
+   [![](https://avatars.githubusercontent.com/u/60961?s=64&u=967a9ccc3f7dba0d5d3acd694e3cf81893defe96&v=4)epage](/epage)
+
+   closed this as [completed](/clap-rs/clap/issues?q=is%3Aissue%20state%3Aclosed%20archived%3Afalse%20reason%3Acompleted)in [\#5344](https://github.com/clap-rs/clap/pull/5344)[on Feb 8, 2024](https://github.com/clap-rs/clap/issues/5280#event-11748357870)
+
+6.
+
+   ### Manishearth commented on Feb 8, 2024
+
+   [![@Manishearth](https://avatars.githubusercontent.com/u/1617736?u=3c160b4a66ca211ea091b90c00252f4561582680&v=4&size=48)](/Manishearth)
+
+   [Manishearth](/Manishearth)
+
+   [on Feb 8, 2024](https://github.com/clap-rs/clap/issues/5280#issuecomment-1934545021)
+
+   ContributorAuthor
+
+>    Maybe I don't have a creative enough imagination but in what ways can the DST representation change where we can't transmute them between each other when the roundtripping guarantees exist like with `&str` / `&OsStr` / `&[u8]`.
+
+   The metadata order could swap. And the provenance could be weird.
+
+7.
+
+   ### epage commented on Feb 8, 2024
+
+   [![@epage](https://avatars.githubusercontent.com/u/60961?u=967a9ccc3f7dba0d5d3acd694e3cf81893defe96&v=4&size=48)](/epage)
+
+   [epage](/epage)
+
+   [on Feb 8, 2024](https://github.com/clap-rs/clap/issues/5280#issuecomment-1934553214)
+
+   Member
+
+   So two DSTs in the same rustc version could have metadata in different order? That seems odd.
+
+8.
+
+   ### Manishearth commented on Feb 8, 2024
+
+   [![@Manishearth](https://avatars.githubusercontent.com/u/1617736?u=3c160b4a66ca211ea091b90c00252f4561582680&v=4&size=48)](/Manishearth)
+
+   [Manishearth](/Manishearth)
+
+   [on Feb 8, 2024](https://github.com/clap-rs/clap/issues/5280#issuecomment-1934578721)
+
+   ContributorAuthor
+
+   Rust has `randomize-type-layout` today and in the long run the hope seems to be that correctly written Rust code will always succeed under `randomize-type-layout`. I'm not sure if that option currently randomizes DST representations, but I don't think there's any reason for it not to in the long run.
+
+   So yes, that is a potential reality.
+
+[Sign up for free](/signup?return_to=https://github.com/clap-rs/clap/issues/5280) **to join this conversation on GitHub.** Already have an account? [Sign in to comment](/login?return_to=https://github.com/clap-rs/clap/issues/5280)
+
+## Metadata
+
+## Metadata
+
+### Assignees
+
+No one assigned
+
+### Labels
+
+No labels
+
+No labels
+
+### Type
+
+No type
+
+### Projects
+
+No projects
+
+### Milestone
+
+No milestone
+
+### Relationships
+
+None yet
+
+### Development
+
+No branches or pull requests
+
+## Issue actions
+
+- ![](https://github.githubassets.com/assets/github-copilot-app-light-15ad5534265eeacd.svg)Open in GitHub Copilot app
+
+## Footer
+
+[](https://github.com) © 2026 GitHub, Inc.
+
+### Footer navigation
+
+- [Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
+
+- [Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
+
+- [Security](https://github.com/security)
+
+- [Status](https://www.githubstatus.com/)
+
+- [Community](https://github.community/)
+
+- [Docs](https://docs.github.com/)
+
+- [Contact](https://support.github.com?tags=dotcom-footer)
+
+- Manage cookies
+
+- Do not share my personal information

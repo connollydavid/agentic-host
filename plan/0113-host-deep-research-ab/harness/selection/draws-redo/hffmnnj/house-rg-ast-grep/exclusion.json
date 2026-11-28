@@ -1,0 +1,7 @@
+{
+  "arm": "hffmnnj",
+  "task": "selection/house-rg-ast-grep",
+  "status": "excluded",
+  "reason": "The native report cites no library note id; this run answered directly instead of saving the finding and source notes, so the note-based ledger cannot be populated.",
+  "evidence": "report.md is 3485 chars and cites 0 URL(s), with no [rn_...] citation; the library holds 34 note(s). The plugin's report shape cites note ids, and each note carries the source record."
+}

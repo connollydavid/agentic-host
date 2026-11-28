@@ -1,0 +1,201 @@
+os_str_bytes 7.2.1 - Docs.rs
+        
+    
+
+    
+
+    
+        
+            
+
+                
+                
+                    
+                    Docs.rs
+                
+    
+            
+                
+                os_str_bytes-7.2.1
+            
+        
+                
+                    
+                    Platform
+                
+
+                
+                
+            x86_64-unknown-linux-gnu
+        
+            
+                
+                    
+                    Feature flags
+                
+            
+        
+    
+    
+
+                
+                
+
+                
+                    
+                        docs.rs
+                         About docs.rs Badges Builds Metadata Shorthand URLs Download Rustdoc JSON Build queue Privacy policy
+                        
+                    
+                
+                
+                        Rust
+                        
+                            Rust website
+                            The Book
+
+                            Standard Library API Reference
+
+                            Rust by Example
+
+                            The Cargo Guide
+
+                            Clippy Documentation
+                        
+                    
+                
+                
+                
+                    
+                        
+                    
+
+                    
+                    
+                    
+                
+            
+        
+    
+
+
+
+
+    
+    
+        
+            
+                
+
+                
+                
+                    os_str_bytes 7.2.1
+                    
+                
+
+                
+                Lossless functionality for platform-native strings
+
+
+
+                
+                    
+                        
+                        
+                                
+                                 Crate
+                            
+                        
+
+                        
+                        
+                            
+                                
+                                 Source
+                            
+                        
+
+                        
+                        
+                            
+                                
+                                 Builds
+                            
+                        
+
+                        
+                        
+                            
+                                
+                                Feature flags
+                            
+                        
+                    
+                
+            
+                     Documentation
+                
+    
+
+    
+        
+            
+                
+                    
+                        
+                        
+                        
+                                 ..
+                            
+                                
+                                
+                                    
+                                    common
+                                
+                            
+                                
+                                
+                                    
+                                    iter
+                                
+                            
+                                
+                                
+                                    
+                                    wasm
+                                
+                            
+                                
+                                
+                                    
+                                    windows
+                                
+                            
+                                
+                                
+                                    
+                                    ext.rs
+                                
+                            
+                                
+                                
+                                    
+                                    lib.rs
+                                
+                            
+                                
+                                
+                                    
+                                    pattern.rs
+                                
+                            
+                                
+                                
+                                    
+                                    raw_str.rs
+                                
+                            
+                                
+                                
+                                    
+                                    util.rs

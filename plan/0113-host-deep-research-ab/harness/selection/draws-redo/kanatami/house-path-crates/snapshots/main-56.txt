@@ -1,0 +1,263 @@
+git_path - Rust
+
+
+
+
+
+    
+        
+            
+
+                
+                
+                    
+                    Docs.rs
+                
+    
+            
+                
+                git-path-0.5.0
+            
+                
+                
+                    
+                        git-path 0.5.0
+                        
+                    
+                        
+                             Docs.rs crate page
+                        
+                    
+                            
+                            MIT/Apache-2.0
+                        
+                            
+                                 20 September 2022
+                            
+                        
+
+                
+                    
+                        
+                            Links
+
+                            
+                                    
+                                         Repository
+                                    
+                                
+                                
+                                     crates.io
+                                
+                            
+
+                            
+                            
+                                
+                                     Source
+                                
+                            
+                        
+                    
+                        
+                            Owners
+                                    
+                                         Byron
+                                    
+                                
+                    
+                
+
+                
+                    
+                        
+                            Dependencies
+
+                            
+                            
+                                
+                                    
+                                        
+                bstr ^1.0.1
+                
+                    normal
+                    
+                
+            
+        
+                thiserror ^1.0.26
+                
+                    normal
+                    
+                
+            
+        
+                tempfile ^3.3.0
+                
+                    dev
+                    
+                
+            
+        
+                                    
+                                
+                            
+                        
+                    
+
+                    
+                        
+                            Versions
+
+                            
+                                
+                                    
+                                
+                            
+                        
+                    
+                
+                    
+                    
+                    
+                        
+                            
+                                
+                                    
+                                        100%
+                                        of the crate is documented
+                                    
+                                
+                            
+                        
+                    
+        
+        
+            
+                
+                Go to latest version
+            
+        
+                
+                    
+                    Platform
+                
+
+                
+                
+            i686-pc-windows-msvc
+        
+            i686-unknown-linux-gnu
+        
+            x86_64-apple-darwin
+        
+            x86_64-pc-windows-msvc
+        
+            x86_64-unknown-linux-gnu
+        
+            
+                
+                    
+                    Feature flags
+                
+            
+        
+    
+    
+
+                
+                
+
+                
+                    
+                        docs.rs
+                         About docs.rs Badges Builds Metadata Shorthand URLs Download Rustdoc JSON Build queue Privacy policy
+                        
+                    
+                
+                
+                        Rust
+                        
+                            Rust website
+                            The Book
+
+                            Standard Library API Reference
+
+                            Rust by Example
+
+                            The Cargo Guide
+
+                            Clippy Documentation
+                        
+                    
+                
+                
+                
+                    
+                        
+                    
+
+                    
+                    
+                    
+                
+            
+        
+    
+
+
+
+
+
+
+☰Crate git_pathVersion 0.5.0All ItemsModulesStructsFunctions?Crate git_pathsource · [−]Expand descriptionThis crate contains an assortment of utilities to deal with paths and their conversions.
+Generally git treats paths as bytes, but inherently assumes non-illformed UTF-8 as encoding on windows. Internally, it expects
+slashes to be used as path separators and paths in files must have slashes, with conversions being performed on windows accordingly.
+
+Research
+
+windows
+
+
+dirent.c contains all implementation (seemingly) of opening directories and reading their entries, along with all path conversions (UTF-16 for windows). This is done on the fly so git can work with in UTF-8.
+mingw is used for the conversion and it appears they handle surrogates during the conversion, maybe some sort of non-strict UTF-8 converter? Actually it uses WideCharToMultiByte
+under the hood which by now does fail if the UTF-8 would be invalid unicode, i.e. unicode pairs.
+OsString on windows already stores strings as WTF-8, which supports surrogate pairs,
+something that UTF-8 isn’t allowed do it for security reasons, after all it’s UTF-16 specific and exists only to extend
+the encodable code-points.
+informative reading on WTF-8 which is the encoding used by Rust
+internally that deals with surrogates and non-wellformed surrogates (those that aren’t in pairs).
+
+
+unix
+
+
+It uses opendir and readdir
+respectively. There is no encoding specified, except that these paths are null-terminated.
+
+Learnings
+Surrogate pairs are a way to extend the encodable value range in UTF-16 encodings, used primarily on windows and in Javascript.
+For a long time these codepoints used for surrogates, always to be used in pairs, were not assigned, until…they were for rare
+emojies and the likes. The unicode standard does not require surrogates to happen in pairs, even though by now unpaired surrogates
+in UTF-16 are considered ill-formed, which aren’t supposed to be converted to UTF-8 for example.
+This is the reason we have to deal with to_string_lossy(), it’s just for that quirk.
+This also means the only platform ever eligible to see conversion errors is windows, and there it’s only older pre-vista
+windows versions which incorrectly allow ill-formed UTF-16 strings. Newer versions don’t perform such conversions anymore, for
+example when going from UTF-16 to UTF-8, they will trigger an error.
+Conclusions
+Since WideCharToMultiByte by now is
+fixed (Vista onward) to produce valid UTF-8, lone surrogate codepoints will cause failure, which git
+doesn’t care about.
+We will, though, which means from now on we can just convert to UTF-8 on windows and bubble up errors where necessary,
+preventing potential mismatched surrogate pairs to ever be saved on disk by gitoxide.
+Even though the error only exists on older windows versions, we will represent it in the type system through fallible function calls.
+Callers may .expect() on the result to indicate they don’t wish to handle this special and rare case. Note that servers should not
+ever get into a code-path which does panic though.
+ModulesrealpathStructsSpecA dummy type to represent path specs and help finding all spots that take path specs once it is implemented.
+A preliminary version of a path-spec based on glances of the code.Utf8ErrorThe error type returned by into_bstr() and others may suffer from failed conversions from or to bytes.FunctionsabsolutizeResolve relative components virtually without accessing the file system, e.g. turn a/./b/c/.././.. into a,
+without keeping intermediate .. and /a/../b/.. becomes /.
+Note that we might access the current_dir if we run out of path components to pop off. If unset, we continue
+which might lead to an invalid/uninteded path.from_bstrSimilar to try_from_bstr(), but panics if malformed surrogates are encountered on windows.from_bstringSimilar to try_from_bstring(), but will panic if there is ill-formed UTF-8 in the input.from_byte_sliceSimilar to try_from_byte_slice(), but will panic if there is ill-formed UTF-8 in the input.into_bstrSimilar to try_into_bstr() but panics if malformed surrogates are encountered on windows.is_absolutereturn true if path is absolute, which depends on the platform but is always true if it starts with a slash, hence looks like
+a linux path.os_str_into_bstrLike into_bstr(), but takes OsStr as input for a lossless, but fallible, conversion.realpathCheck each component of path and see if it is a symlink. If so, resolve it.
+Do not fail for non-existing components, but assume these are as is.realpath_optsThe same as realpath(), but allow to configure max_symlinks to configure how many symbolic links we are going to follow.
+This serves to avoid running into cycles or doing unreasonable amounts of work.to_native_path_on_windowsConvert paths with slashes to backslashes on windows and do nothing on unix, but panics if malformed surrogates are encountered on windows.to_native_separatorsAssures the given bytes use the native path separator.to_unix_separatorsReplaces windows path separators with slashes, unconditionally.to_unix_separators_on_windowsReplaces windows path separators with slashes, but only do so on windows.to_windows_separatorsFind backslashes and replace them with slashes, which typically resembles a unix path, unconditionally.try_from_bstrSimilar to from_byte_slice(), but takes either borrowed or owned input.try_from_bstringSimilar to try_from_bstr(), but takes and produces owned data.try_from_byte_sliceGiven input bytes, produce a Path from them ignoring encoding entirely if on unix.try_into_bstrConvert the given path either into its raw bytes on unix or its UTF8 encoded counterpart on windows.

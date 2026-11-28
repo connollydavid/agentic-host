@@ -1,0 +1,397 @@
+[ Docs.rs](/)
+
+- [ walkdir-2.5.1](# "Recursively walk a directory.")
+
+  - walkdir 2\.5.1
+
+  - [ Permalink](/walkdir/2.5.1/walkdir/struct.DirEntry.html "Get a link to this specific version")
+
+  - [ Docs.rs crate page](/crate/walkdir/latest "See walkdir in docs.rs")
+
+  - [Unlicense](https://spdx.org/licenses/Unlicense)/[MIT](https://spdx.org/licenses/MIT)
+
+  - 21 November 2026
+
+  - Links
+
+  - [ Repository](https://github.com/BurntSushi/walkdir)
+
+  - [ crates.io](https://crates.io/crates/walkdir "See walkdir in crates.io")
+
+  - [ Source](/crate/walkdir/latest/source/ "Browse source of walkdir-2.5.1")
+
+  - Owners
+
+  - [ BurntSushi](https://crates.io/users/BurntSushi)
+
+  - Dependencies
+
+  -
+
+    - [ same-file ^1.0.1 *normal*](/same-file/^1.0.1/)
+
+    - [ doc-comment ^0.3 *dev*](/doc-comment/^0.3/)
+
+    - [ winapi-util ^0.1.1 *normal*](/winapi-util/^0.1.1/)
+
+  - Versions
+
+  -
+
+  - [ **100%** of the crate is documented](/crate/walkdir/latest)
+
+- [ Platform](#)
+
+  - [x86\_64-unknown-linux-gnu](/crate/walkdir/latest/target-redirect/walkdir/struct.DirEntry.html)
+
+- [ Feature flags](/crate/walkdir/latest/features "Browse available feature flags of walkdir-2.5.1")
+
+-
+
+- [docs.rs](#)
+
+  - [ About docs.rs](/about)
+
+  - [ Badges](/about/badges)
+
+  - [ Builds](/about/builds)
+
+  - [ Metadata](/about/metadata)
+
+  - [ Shorthand URLs](/about/redirections)
+
+  - [ Download](/about/download)
+
+  - [ Rustdoc JSON](/about/rustdoc-json)
+
+  - [ Build queue](/releases/queue)
+
+  - [ Privacy policy](https://foundation.rust-lang.org/policies/privacy-policy/#docs.rs)
+
+- [Rust](#)
+
+  - [Rust website](https://www.rust-lang.org/)
+
+  - [The Book](https://doc.rust-lang.org/book/)
+
+  - [Standard Library API Reference](https://doc.rust-lang.org/std/)
+
+  - [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+
+  - [The Cargo Guide](https://doc.rust-lang.org/cargo/guide/)
+
+  - [Clippy Documentation](https://doc.rust-lang.org/nightly/clippy)
+
+[Skip to main content](#main-content)
+
+## [DirEntry](#)
+
+## [walkdir](../walkdir/index.html)2\.5.1
+
+## [DirEntry](#)
+
+### [Sections](#)
+
+- [Differences with `std::fs::DirEntry`](#differences-with-stdfsdirentry "Differences with `std::fs::DirEntry`")
+
+### [Methods](#implementations)
+
+- [depth](#method.depth "depth")
+
+- [file\_name](#method.file_name "file_name")
+
+- [file\_type](#method.file_type "file_type")
+
+- [into\_path](#method.into_path "into_path")
+
+- [metadata](#method.metadata "metadata")
+
+- [path](#method.path "path")
+
+- [path\_is\_symlink](#method.path_is_symlink "path_is_symlink")
+
+### [Trait Implementations](#trait-implementations)
+
+- [Clone](#impl-Clone-for-DirEntry "Clone")
+
+- [Debug](#impl-Debug-for-DirEntry "Debug")
+
+- [DirEntryExt](#impl-DirEntryExt-for-DirEntry "DirEntryExt")
+
+### [Auto Trait Implementations](#synthetic-implementations)
+
+- [Forget](#impl-Forget-for-DirEntry "Forget")
+
+- [Freeze](#impl-Freeze-for-DirEntry "Freeze")
+
+- [Move](#impl-Move-for-DirEntry "Move")
+
+- [RefUnwindSafe](#impl-RefUnwindSafe-for-DirEntry "RefUnwindSafe")
+
+- [Send](#impl-Send-for-DirEntry "Send")
+
+- [Sync](#impl-Sync-for-DirEntry "Sync")
+
+- [Unpin](#impl-Unpin-for-DirEntry "Unpin")
+
+- [UnsafeUnpin](#impl-UnsafeUnpin-for-DirEntry "UnsafeUnpin")
+
+- [UnwindSafe](#impl-UnwindSafe-for-DirEntry "UnwindSafe")
+
+### [Blanket Implementations](#blanket-implementations)
+
+- [Any](#impl-Any-for-T "Any")
+
+- [Borrow\<T\>](#impl-Borrow%3CT%3E-for-T "Borrow<T>")
+
+- [BorrowMut\<T\>](#impl-BorrowMut%3CT%3E-for-T "BorrowMut<T>")
+
+- [CloneToUninit](#impl-CloneToUninit-for-T "CloneToUninit")
+
+- [From\<T\>](#impl-From%3CT%3E-for-T "From<T>")
+
+- [Into\<U\>](#impl-Into%3CU%3E-for-T "Into<U>")
+
+- [ToOwned](#impl-ToOwned-for-T "ToOwned")
+
+- [TryFrom\<U\>](#impl-TryFrom%3CU%3E-for-T "TryFrom<U>")
+
+- [TryInto\<U\>](#impl-TryInto%3CU%3E-for-T "TryInto<U>")
+
+## [In crate walkdir](index.html)
+
+[walkdir](index.html)
+
+# Struct DirEntry Copy item path
+
+[Source](../src/walkdir/dent.rs.html#35-59)
+
+```
+pub struct DirEntry { /* private fields */ }
+```
+
+Expand description
+
+A directory entry.
+
+This is the type of value that is yielded from the iterators defined in this crate.
+
+On Unix systems, this type implements the [`DirEntryExt`](trait.DirEntryExt.html) trait, which provides efficient access to the inode number of the directory entry.
+
+## [§](#differences-with-stdfsdirentry)Differences with `std::fs::DirEntry`
+
+This type mostly mirrors the type by the same name in [`std::fs`](https://doc.rust-lang.org/stable/std/fs/index.html). There are some differences however:
+
+- All recursive directory iterators must inspect the entry’s type. Therefore, the value is stored and its access is guaranteed to be cheap and successful.
+
+- [`path`](#method.path) and [`file_name`](#method.file_name) return borrowed variants.
+
+- If [`follow_links`](struct.WalkDir.html#method.follow_links) was enabled on the originating iterator, then all operations except for [`path`](#method.path) operate on the link target. Otherwise, all operations operate on the symbolic link.
+
+## Implementations[§](#implementations)
+
+[Source](../src/walkdir/dent.rs.html#61-295)[§](#impl-DirEntry)
+
+### impl [DirEntry](struct.DirEntry.html "struct walkdir::DirEntry")
+
+[Source](../src/walkdir/dent.rs.html#77-79)
+
+#### pub fn [path](#method.path)(&self) \-\> &[Path](https://doc.rust-lang.org/nightly/std/path/struct.Path.html "struct std::path::Path")
+
+The full path that this entry represents.
+
+The full path is created by joining the parents of this entry up to the root initially given to [`WalkDir::new`](struct.WalkDir.html#method.new) with the file name of this entry.
+
+Note that this *always* returns the path reported by the underlying directory entry, even when symbolic links are followed. To get the target path, use [`path_is_symlink`](struct.DirEntry.html#method.path_is_symlink) to (cheaply) check if this entry corresponds to a symbolic link, and [`std::fs::read_link`](https://doc.rust-lang.org/stable/std/fs/fn.read_link.html) to resolve the target.
+
+[Source](../src/walkdir/dent.rs.html#86-88)
+
+#### pub fn [into\_path](#method.into_path)(self) \-\> [PathBuf](https://doc.rust-lang.org/nightly/std/path/struct.PathBuf.html "struct std::path::PathBuf")
+
+The full path that this entry represents.
+
+Analogous to [`path`](struct.DirEntry.html#method.path), but moves ownership of the path.
+
+[Source](../src/walkdir/dent.rs.html#100-102)
+
+#### pub fn [path\_is\_symlink](#method.path_is_symlink)(&self) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+Returns `true` if and only if this entry was created from a symbolic link. This is unaffected by the [`follow_links`](struct.WalkDir.html#method.follow_links) setting.
+
+When `true`, the value returned by the [`path`](struct.DirEntry.html#method.path) method is a symbolic link name. To get the full target path, you must call [`std::fs::read_link(entry.path())`](https://doc.rust-lang.org/stable/std/fs/fn.read_link.html).
+
+[Source](../src/walkdir/dent.rs.html#126-128)
+
+#### pub fn [metadata](#method.metadata)(&self) \-\> [Result](type.Result.html "type walkdir::Result")\<[Metadata](https://doc.rust-lang.org/nightly/std/fs/struct.Metadata.html "struct std::fs::Metadata")\>
+
+Return the metadata for the file that this entry points to.
+
+This will follow symbolic links if and only if the [`WalkDir`](struct.WalkDir.html) value has [`follow_links`](struct.WalkDir.html#method.follow_links) enabled.
+
+##### [§](#platform-behavior)Platform behavior
+
+This always calls [`std::fs::symlink_metadata`](https://doc.rust-lang.org/stable/std/fs/fn.symlink_metadata.html).
+
+If this entry is a symbolic link and [`follow_links`](struct.WalkDir.html#method.follow_links) is enabled, then [`std::fs::metadata`](https://doc.rust-lang.org/std/fs/fn.metadata.html) is called instead.
+
+##### [§](#errors)Errors
+
+Similar to [`std::fs::metadata`](https://doc.rust-lang.org/std/fs/fn.metadata.html), returns errors for path values that the program does not have permissions to access or if the path does not exist.
+
+[Source](../src/walkdir/dent.rs.html#158-160)
+
+#### pub fn [file\_type](#method.file_type)(&self) \-\> [FileType](https://doc.rust-lang.org/nightly/std/fs/struct.FileType.html "struct std::fs::FileType")
+
+Return the file type for the file that this entry points to.
+
+If this is a symbolic link and [`follow_links`](struct.WalkDir.html#method.follow_links) is `true`, then this returns the type of the target.
+
+This never makes any system calls.
+
+[Source](../src/walkdir/dent.rs.html#166-168)
+
+#### pub fn [file\_name](#method.file_name)(&self) \-\> &[OsStr](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html "struct std::ffi::os_str::OsStr")
+
+Return the file name of this entry.
+
+If this entry has no file name (e.g., `/`), then the full path is returned.
+
+[Source](../src/walkdir/dent.rs.html#175-177)
+
+#### pub fn [depth](#method.depth)(&self) \-\> [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)
+
+Returns the depth at which this entry was created relative to the root.
+
+The smallest depth is `0` and always corresponds to the path given to the `new` function on `WalkDir`. Its direct descendents have depth `1`, and their descendents have depth `2`, and so on.
+
+## Trait Implementations[§](#trait-implementations)
+
+[Source](../src/walkdir/dent.rs.html#297-329)[§](#impl-Clone-for-DirEntry)
+
+### impl [Clone](https://doc.rust-lang.org/nightly/core/clone/trait.Clone.html "trait core::clone::Clone") for [DirEntry](struct.DirEntry.html "struct walkdir::DirEntry")
+
+[Source](../src/walkdir/dent.rs.html#310-318)[§](#method.clone)
+
+#### fn [clone](https://doc.rust-lang.org/nightly/core/clone/trait.Clone.html#tymethod.clone)(&self) \-\> [DirEntry](struct.DirEntry.html "struct walkdir::DirEntry")
+
+Returns a duplicate of the value. [Read more](https://doc.rust-lang.org/nightly/core/clone/trait.Clone.html#tymethod.clone)
+
+1\.0.0 (const: [unstable](https://github.com/rust-lang/rust/issues/142757 "Tracking issue for const_clone")) · [Source](https://doc.rust-lang.org/nightly/src/core/clone.rs.html#245-247)[§](#method.clone_from)
+
+#### fn [clone\_from](https://doc.rust-lang.org/nightly/core/clone/trait.Clone.html#method.clone_from)(&mut self, source: &Self)
+
+Performs copy-assignment from `source`. [Read more](https://doc.rust-lang.org/nightly/core/clone/trait.Clone.html#method.clone_from)
+
+[Source](../src/walkdir/dent.rs.html#331-335)[§](#impl-Debug-for-DirEntry)
+
+### impl [Debug](https://doc.rust-lang.org/nightly/core/fmt/trait.Debug.html "trait core::fmt::Debug") for [DirEntry](struct.DirEntry.html "struct walkdir::DirEntry")
+
+[Source](../src/walkdir/dent.rs.html#332-334)[§](#method.fmt)
+
+#### fn [fmt](https://doc.rust-lang.org/nightly/core/fmt/trait.Debug.html#tymethod.fmt)(&self, f: &mut [Formatter](https://doc.rust-lang.org/nightly/core/fmt/struct.Formatter.html "struct core::fmt::Formatter")\<'\_\>) \-\> [Result](https://doc.rust-lang.org/nightly/core/fmt/type.Result.html "type core::fmt::Result")
+
+Formats the value using the given formatter. [Read more](https://doc.rust-lang.org/nightly/core/fmt/trait.Debug.html#tymethod.fmt)
+
+[Source](../src/walkdir/dent.rs.html#346-352)[§](#impl-DirEntryExt-for-DirEntry)
+
+### impl [DirEntryExt](trait.DirEntryExt.html "trait walkdir::DirEntryExt") for [DirEntry](struct.DirEntry.html "struct walkdir::DirEntry")
+
+Available on **Unix** only.
+
+[Source](../src/walkdir/dent.rs.html#349-351)[§](#method.ino)
+
+#### fn [ino](trait.DirEntryExt.html#tymethod.ino)(&self) \-\> [u64](https://doc.rust-lang.org/nightly/std/primitive.u64.html)
+
+Returns the underlying `d_ino` field in the contained `dirent` structure.
+
+## Auto Trait Implementations[§](#synthetic-implementations)
+
+[§](#impl-Forget-for-DirEntry)
+
+### impl [Forget](https://doc.rust-lang.org/nightly/core/marker/trait.Forget.html "trait core::marker::Forget") for [DirEntry](struct.DirEntry.html "struct walkdir::DirEntry")
+
+[§](#impl-Freeze-for-DirEntry)
+
+### impl [Freeze](https://doc.rust-lang.org/nightly/core/marker/trait.Freeze.html "trait core::marker::Freeze") for [DirEntry](struct.DirEntry.html "struct walkdir::DirEntry")
+
+[§](#impl-Move-for-DirEntry)
+
+### impl [Move](https://doc.rust-lang.org/nightly/core/marker/trait.Move.html "trait core::marker::Move") for [DirEntry](struct.DirEntry.html "struct walkdir::DirEntry")
+
+[§](#impl-RefUnwindSafe-for-DirEntry)
+
+### impl [RefUnwindSafe](https://doc.rust-lang.org/nightly/core/panic/unwind_safe/trait.RefUnwindSafe.html "trait core::panic::unwind_safe::RefUnwindSafe") for [DirEntry](struct.DirEntry.html "struct walkdir::DirEntry")
+
+[§](#impl-Send-for-DirEntry)
+
+### impl [Send](https://doc.rust-lang.org/nightly/core/marker/trait.Send.html "trait core::marker::Send") for [DirEntry](struct.DirEntry.html "struct walkdir::DirEntry")
+
+[§](#impl-Sync-for-DirEntry)
+
+### impl [Sync](https://doc.rust-lang.org/nightly/core/marker/trait.Sync.html "trait core::marker::Sync") for [DirEntry](struct.DirEntry.html "struct walkdir::DirEntry")
+
+[§](#impl-Unpin-for-DirEntry)
+
+### impl [Unpin](https://doc.rust-lang.org/nightly/core/marker/trait.Unpin.html "trait core::marker::Unpin") for [DirEntry](struct.DirEntry.html "struct walkdir::DirEntry")
+
+[§](#impl-UnsafeUnpin-for-DirEntry)
+
+### impl [UnsafeUnpin](https://doc.rust-lang.org/nightly/core/marker/trait.UnsafeUnpin.html "trait core::marker::UnsafeUnpin") for [DirEntry](struct.DirEntry.html "struct walkdir::DirEntry")
+
+[§](#impl-UnwindSafe-for-DirEntry)
+
+### impl [UnwindSafe](https://doc.rust-lang.org/nightly/core/panic/unwind_safe/trait.UnwindSafe.html "trait core::panic::unwind_safe::UnwindSafe") for [DirEntry](struct.DirEntry.html "struct walkdir::DirEntry")
+
+## Blanket Implementations[§](#blanket-implementations)
+
+[Source](https://doc.rust-lang.org/nightly/src/core/any.rs.html#142)[§](#impl-Any-for-T)
+
+### impl\<T\> [Any](https://doc.rust-lang.org/nightly/core/any/trait.Any.html "trait core::any::Any") for T
+
+where T: 'static \+ ?[Sized](https://doc.rust-lang.org/nightly/core/marker/trait.Sized.html "trait core::marker::Sized"),
+
+[Source](https://doc.rust-lang.org/nightly/src/core/borrow.rs.html#212)[§](#impl-Borrow%3CT%3E-for-T)
+
+### impl\<T\> [Borrow](https://doc.rust-lang.org/nightly/core/borrow/trait.Borrow.html "trait core::borrow::Borrow")\<T\> for T
+
+where T: ?[Sized](https://doc.rust-lang.org/nightly/core/marker/trait.Sized.html "trait core::marker::Sized"),
+
+[Source](https://doc.rust-lang.org/nightly/src/core/borrow.rs.html#221)[§](#impl-BorrowMut%3CT%3E-for-T)
+
+### impl\<T\> [BorrowMut](https://doc.rust-lang.org/nightly/core/borrow/trait.BorrowMut.html "trait core::borrow::BorrowMut")\<T\> for T
+
+where T: ?[Sized](https://doc.rust-lang.org/nightly/core/marker/trait.Sized.html "trait core::marker::Sized"),
+
+[Source](https://doc.rust-lang.org/nightly/src/core/clone.rs.html#648)[§](#impl-CloneToUninit-for-T)
+
+### impl\<T\> [CloneToUninit](https://doc.rust-lang.org/nightly/core/clone/trait.CloneToUninit.html "trait core::clone::CloneToUninit") for T
+
+where T: [Clone](https://doc.rust-lang.org/nightly/core/clone/trait.Clone.html "trait core::clone::Clone"),
+
+[Source](https://doc.rust-lang.org/nightly/src/core/convert/mod.rs.html#787)[§](#impl-From%3CT%3E-for-T)
+
+### impl\<T\> [From](https://doc.rust-lang.org/nightly/core/convert/trait.From.html "trait core::convert::From")\<T\> for T
+
+[Source](https://doc.rust-lang.org/nightly/src/core/convert/mod.rs.html#769-771)[§](#impl-Into%3CU%3E-for-T)
+
+### impl\<T, U\> [Into](https://doc.rust-lang.org/nightly/core/convert/trait.Into.html "trait core::convert::Into")\<U\> for T
+
+where U: [From](https://doc.rust-lang.org/nightly/core/convert/trait.From.html "trait core::convert::From")\<T\>,
+
+[Source](https://doc.rust-lang.org/nightly/src/alloc/borrow.rs.html#72-74)[§](#impl-ToOwned-for-T)
+
+### impl\<T\> [ToOwned](https://doc.rust-lang.org/nightly/alloc/borrow/trait.ToOwned.html "trait alloc::borrow::ToOwned") for T
+
+where T: [Clone](https://doc.rust-lang.org/nightly/core/clone/trait.Clone.html "trait core::clone::Clone"),
+
+[Source](https://doc.rust-lang.org/nightly/src/core/convert/mod.rs.html#814-816)[§](#impl-TryFrom%3CU%3E-for-T)
+
+### impl\<T, U\> [TryFrom](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html "trait core::convert::TryFrom")\<U\> for T
+
+where U: [Into](https://doc.rust-lang.org/nightly/core/convert/trait.Into.html "trait core::convert::Into")\<T\>,
+
+[Source](https://doc.rust-lang.org/nightly/src/core/convert/mod.rs.html#798-800)[§](#impl-TryInto%3CU%3E-for-T)
+
+### impl\<T, U\> [TryInto](https://doc.rust-lang.org/nightly/core/convert/trait.TryInto.html "trait core::convert::TryInto")\<U\> for T
+
+where U: [TryFrom](https://doc.rust-lang.org/nightly/core/convert/trait.TryFrom.html "trait core::convert::TryFrom")\<T\>,

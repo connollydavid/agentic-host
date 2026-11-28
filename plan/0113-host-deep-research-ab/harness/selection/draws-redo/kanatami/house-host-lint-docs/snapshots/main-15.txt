@@ -1,0 +1,177 @@
+host-lint exempts sanctioned vocabulary via a repo-root allow file (superseded) - agentic-host
+
+
+        
+        
+        
+        
+        
+
+        
+        
+        
+        
+        
+        
+
+        
+        
+        
+
+        
+        
+        
+        
+
+        
+        
+
+    
+    
+    
+        
+        
+
+        
+        
+
+        
+        
+
+        
+
+        
+        
+
+        
+            
+                agentic-hostCast: who1. Cast, the project's Who1.1. Applying personas during planning1.2. Bly, the Adopter Agent (writes the stamp now, reads it cold later)1.3. Fen, the Low-Reliability Agent (qwen3.5-4b, Q8_0)1.4. Mara, the Human Operator1.5. Orin, the Methodology Maintainer1.6. Wren, the Agentic LLM DeveloperPlan: what & when2. PLAN.md2.1. Migration protocol2.2. Enforced remap dictionary2.3. Canonical doc-site publisher2.4. Anti-ouroboros: methodology to the spine2.5. Reproducible-build production anchor2.6. host-lint reproducible build2.7. Agentic-tell grammar engine2.8. Parallel prose scan for large documents2.9. Install commit hooks from the software recipe2.10. Markdown-aware prose scanning2.11. Per-platform builds in the software recipe2.12. Specs live with the software (dogfood allium, relocate specula)2.13. A real verdict lifecycle so allium analyse bites2.14. Verification lanes are mandatory when used: wire them, don't just reference2.15. Close the obligation loop: use the skills, discharge allium plan2.16. Enforcement gate: a spec without its lane is a HAZARD2.17. Total obligation discharge, per component2.18. Wire host-lifecycle as phase skills; the phases are an unconditional MUST2.19. Refuse to adopt a software repository in place2.20. Flag decoration tells on the commit subject line2.21. Materialized worktrees must live under the host tree2.22. Honest partial upgrades: an applied-set stamp the tool carries2.22.1. plan/0022 design review — confirmed findings2.23. plan/0023: Verification-ladder tiers: solver (#3) + code-conformance (#4)2.24. plan/0024: Sound discharge by re-derivation in a pinned toolchain (no keys, no CI overfit)2.25. plan/0025: Lifecycle receipts + a tool-readable phase manifest + a strict, tool-carried release phase2.25.1. plan/0025 — adversarial design review outcome (proceed-with-changes)2.26. plan/0026, Open-bug closure: the full sequenced plan for every open issue2.27. plan/0027, host-lint:ignore fenced blocks: idiomatic literal-citation exclusion (call/0019)2.28. plan/0028: The host-* family as Where-room software components2.28.1. plan/0028 — adversarial design review2.29. plan/0029: A first-class multi-component Where room: recipe-dispatched shapes, addressing, layout, and tool residency2.29.1. plan/0029 — adversarial design review2.30. plan/0030: The prose-hygiene lane: a walking docs audit (--docs), weak-agent-fixable output, and re-derivable record exclusion2.30.1. plan/0030 — adversarial design review2.31. plan/0031: Fixable prose output: one record per occurrence, a column, a mechanical fix, advisory tiers2.32. plan/0032: Hermetic static builds, distribute equals certify, via a pinned dependency bundle2.32.1. plan/0032 delta design-review (the bundle, offline build, host-lifecycle feature, spine MUST)2.32.2. plan/0032 design-review2.33. plan/0033: the generated book is correct and obeys the prose-hygiene rule2.34. plan/0034: the hygiene grammar grows by reflective practice (fixes host#16)2.35. plan/0035: gather emergent tells2.36. Reconcile internal contradictions2.36.1. Design review: the migration reflective-practice doctrine (2026-06-24)2.37. Re-home the receipts family, entirely tool-driven2.38. Prose-gate the meta repos2.39. plan/0039: Concepts as URIs (reconcile by pointing, not annotating)2.40. plan/0040: front-door from spine2.40.1. plan/0040 design review: front-door from spine2.41. plan/0041: next fails closed2.41.1. plan/0041 gather: the next failure form, set by Qwen-3.5-4B2.42. plan/0042: receipted task graph2.42.1. plan/0042 design review2.43. plan/0043: the entrance check (a reusable standalone-document check)2.43.1. plan/0043 code review: the [entrance] stanza implementation2.43.2. plan/0043 design review: the entrance check2.43.3. plan/0043 gather-data: the declaration form and the exit-code convention (Qwen-3.5-4B)2.44. plan/0044: LEXICON masking reaches the prose lane2.44.1. gather-data: the prose-lane LEXICON approach at the weak-agent bar2.45. plan/0045: The embedded prose engine catches up2.46. plan/0046: the generated book moves to mdBook/, freeing docs/2.47. plan/0047: the prose lane audits the authored working tree, not just the tracked subset2.48. plan/0048: a declared rung's re-deriver must be runnable, and its digest earned2.49. plan/0049: external reference corpus2.49.1. plan/0049 reviewer's guide: the external reference corpus2.49.2. gather-data: host-reference agent surfaces at the weak-agent bar2.49.3. plan/0049: reader and dependency pins2.50. plan/0050 host-reference review: findings from the reference-compiler audit2.51. plan/0051 host-lifecycle review: findings and component remediation2.52. plan/0052 no-hollow-green: a lane that cannot check must not report clean2.53. plan/0053 host-grammar review: findings and remediation2.54. plan/0054 host-prove review: findings, and the on-demand verifier-plugin design2.55. plan/0055 host-lint review: findings, the blocking-tier precision recut, and the no-hollow-green dogfood2.56. plan/0056 recipe-and-materialisation-hardening: host-lifecycle legible and fail-safe to a heavily-quantized operator2.56.1. plan/0056 implementation: addressing #6, #7, #8, #92.57. plan/0057 deps-bundle-graduation: a tool-carried ramp out of onboarding, so the drift guard is never dormant behind a green check2.57.1. plan/0057 implementation2.58. plan/0058 host-reference-family-ci: complete the reference family's continuous integration2.59. plan/0059 remap-and-allowlist-hardening: the migration tooling withstands the process it prescribes2.59.1. plan/0059 implementation (audit of record)2.60. plan/0060 host-lint-pre-commit-hook: the hook skips a gitlink instead of failing closed on it2.61. plan/0061 adopt-elsewhere-and-elicit: adopt from an arbitrary folder by creating the host elsewhere and eliciting its name2.62. plan/0062 plan-index-coverage: gate that PLAN.md indexes every milestone directory2.63. plan/0063 software-check-walk-safe: the software --check tree walk must not follow a symlink into a cycle2.64. plan/0064 prose-audits-the-repo: --prose with no files and --all audit the tracked doc set2.65. plan/0065 onboarding-and-mcp-layer: one engine, two human shims, a spawned MCP surface, one dual-mode entrance2.65.1. plan/0065 code-review: adversarial review of the onboarding surface before release2.65.2. plan/0065 gather-data: grounding the onboarding-and-MCP build in measured data2.66. plan/0066 task-band-and-ordinal-detection: a sanctioned task group, and the gate that catches its ordinal workaround2.67. plan/0067 book-mount-sub-path: publish the development book under a sub-path of an existing site2.68. plan/0068 host-reference-security: fix the DoS advisories and retire every unmaintained-crate advisory2.69. plan/0069 release-gate-discharges-obligations: the release discharges the component it releases and prompts every carried pin2.70. plan/0070 benchmark-data-numerals: the bare-numeral lane stops flagging measurement data2.70.1. plan/0070 gather-data: the data/label boundary, measured on the real qwen3.5-4b2.71. plan/0071 host-install-mode: the curl one-liner, the manifest, the receipt, the handoff2.71.1. plan/0071 fen-acceptance: install.sh output, read by the real qwen3.5-4b2.71.2. gather-data: installer survey and harness names2.72. plan/0072 ffmpeg-commit-rule-pack: pack dispatch in the core and the first external pack2.72.1. plan/0072 handover — adversarial-review outcome and the staged re-cut2.72.2. ANGLE: ffmpeg-ai-policy2.72.3. plan/0072 source pins: the upstream corpus the registry encodes2.73. plan/0073 host-lifecycle-dream: own the per-user memory store, then audit it2.73.1. cast-consult for plan/0073 (2026-07-19)2.73.2. fen-acceptance: the 4B bar on routing and the MCP surface (2026-07-20)2.73.3. gather-data: harness memory-store survey + Fen detector-phrasing probe2.73.4. spec review fable2.73.5. weed-and-tend for plan/0073 (2026-07-19)2.74. plan/0074 formal materialization: provenance, coherence, bootstrap, and completeness for the Where room2.74.1. plan/0074 design-review: the cast reads the built diff2.74.2. plan/0074 fen-acceptance: the real qwen3.5-4b reads the built output2.74.3. gather-data: naming probe and settled conditionals (2026-07-20 / 2026-07-21)2.75. plan/0075 host-reconcile: the merge-driver framework design2.76. plan/0076 dream-store-model: the declared-tier build of the dream detector model2.76.1. plan/0076 fen-acceptance: the real qwen3.5-4b reads the built output2.76.2. plan/0076 gather-data: the store-model convening record2.77. plan/0077 reference resolver: a register number resolves, and a bare issue number stops being dead text2.77.1. plan/0077 adversarial-review: four lenses read the built diff2.77.2. plan/0077 design-review: the cast reads the built diff2.77.3. plan/0077 fen-acceptance: the real qwen3.5-4b reads the sweep2.77.4. gather-data: the naming probe and the settled conditionals (2026-07-23)2.78. plan/0078 the sweep runs in the verify gate, and the clauses beside it stop failing open2.78.1. plan/0078 fen-acceptance: the gate's output, read by the real qwen3.5-4b2.79. plan/0079 the spine is a rendered artifact, guarded where it is authored2.80. plan/0080: commit-message faults2.80.1. Briefing: the commit-message fault detectors (host-lint#28, plus host-lint#24's remainder)2.80.2. Convening record: commit-message fault detectors (host-lint#28 + #24 remainder)2.80.3. Real Fen results (direct unsloth endpoint, card params temp 0.6 for ballots)2.80.4. Real Fen results (thinking protocol, card params; served model: qwen3.5-4b)2.81. plan/0081 openwrt-style-pack: the OpenWrt package style rules as a second external pack2.82. plan/0082 suite-zero-open-bugs: every open issue across the suite closed or deferred with a reason2.83. plan/0083 lem-memory-recall: long-term memory as vector lookup, with a short map of its territory2.84. plan/0084 foreign-register citation form: a citation of another project's register names its repository in a link2.84.1. adversarial-review: five lenses on the built diff (2026-09-05)2.84.2. design-review: the cast round on the accepted citation form (2026-09-05)2.84.3. fen-acceptance: the weak-agent probes on the citation form (2026-09-05)2.84.4. gather-data: the four-form re-run, the corpus, the URL bar, the protocol (2026-09-05)2.85. plan/0085 active-default surfaces: the always-loaded content is warn-free and named AGENTS.md2.85.1. adversarial-review: five lenses on the built diff (2026-09-05)2.85.2. design-review: the cast round on the declared corpus (2026-09-05)2.85.3. fen-acceptance: the pointer and the strict tier (2026-09-05)2.85.4. gather-data: the census, the surface list, the declaration, the pointer (2026-09-05)2.86. plan/0086 close host-lint#26: the shipped masking fix, verified and closed2.87. plan/0087 word-choice lacuna: #27 and #24 verified-closed, the house-diction terms measured2.87.1. Briefing: the word-choice lacuna (host-lint#27 close, host-lifecycle#24 close, the house-diction measurement)2.87.2. Convening record: the word-choice lacuna (host-lint#27 close, host-lifecycle#24 close, the house-diction measurement)2.87.3. gather-data: the six-term measurement, the transcripts, the trio, the skill gap (2026-09-06)2.88. plan/0088 prose-guidance A/B: does naming the banned words help, or do positive exemplars work better?2.88.1. fen results2.88.2. Sample fen-a-t1-12.88.3. Sample fen-a-t1-22.88.4. Sample fen-a-t1-32.88.5. Sample fen-a-t2-12.88.6. Sample fen-a-t2-22.88.7. Sample fen-a-t2-32.88.8. Sample fen-b-t1-12.88.9. Sample fen-b-t1-22.88.10. Sample fen-b-t1-32.88.11. Sample fen-b-t2-12.88.12. Sample fen-b-t2-22.88.13. Sample fen-b-t2-32.88.14. Sample fen-c-t1-12.88.15. Sample fen-c-t1-22.88.16. Sample fen-c-t1-32.88.17. Sample fen-c-t2-12.88.18. Sample fen-c-t2-22.88.19. Sample fen-c-t2-32.88.20. The prompts, verbatim2.88.21. Result: no measurable difference at this N: and the harness is the deliverable2.89. plan/0089 lem lane and MCP: the pronoun contract checked at every surface2.90. plan/0090 pronoun-inversion doctrine: can the lem section be rewritten so the weak model stops inverting address?2.90.1. The plan/0090 echo-amplification harness2.90.2. doctrine current2.90.3. seed12.90.4. seed22.90.5. seed32.91. plan/0091 weak-model adherence: drive occurrence below 0.0052.91.1. lemgate2.91.2. doctrine 2026 10 182.91.3. positive section2.91.4. ste section2.92. plan/0092 front-door ledger walk: the forge follows its own front door2.93. plan/0093 suite-bug-remediation-pattern: seven open bugs, triaged to four classes2.94. plan/0094 ci-lanes-red: every red lane in the family surveyed, triaged, closed2.95. plan/0095 receipt-ci-coupling: a lane's outcome enters the receipts2.96. plan/0096 ci-receipt-phase: the lane outcome becomes a receipt2.97. plan/0097 close-issues-replan: the suite's remaining work, recut2.98. plan/0098 must-clear-next-turn: the lanes' outcomes enforce at the turn boundary2.99. plan/0099 host24-placements: the five placements, built and enforced2.100. plan/0100 pronoun-form-and-teaching-layer: the address possessive, ruled and landed2.100.1. prompt2.101. plan/0101: the goal and loop subsystem2.101.1. The dokimi arms run (2026-10-20): the teaching lines measured2.101.2. Treatment-arm comparison — goal-loop2.101.3. cross judge2.101.4. teaching profile2.101.5. teaching profile.terse2.101.6. The word-effectiveness sweep (2026-10-20)2.101.7. teaching lines.shipped2.101.8. plan/0101 convening record: two sittings of the cast2.101.9. plan/0101 fen battery (mock emissions, first pass)2.102. The kani lane concludes (host-lint#32)2.102.1. Stage zero: the measurement and the fix class (2026-10-20)2.103. plan/0103 open-issue sweep: the superset, eleven issues, simplest first2.103.1. plan/0102 diagnose: the three stuck harnesses, timed locally (2026-10-28)2.103.2. plan/0102 diagnose: why the lem harnesses hung, found by bisection (2026-10-28)2.103.3. host#27 measurement: the name-verb register, taken from the corpus (2026-10-28)2.104. plan/0104 the wire gate becomes a component: host-voice2.105. plan/0105: the red CI lanes heal2.106. plan/0106 the opencode goal plugin: the loop as a host surface2.106.1. The plan/0106 A/B kit2.106.2. The A/B program, round one: the selection and the confirmation protocol2.106.3. The design convening: the opencode goal plugin under host governance2.107. plan/0107-cold-adopter-validation: host-demo and agentic-host-demo2.108. plan/0108-cold-adopter-improvements: the cast verdicts, implemented2.109. plan/0109: realign /host-goal onto opencode's native /goal2.110. plan/0110: the doctrine reminder rides the context hook2.110.1. The A/B program, round two (plan/0110): the reminder belt's ship gate2.111. plan/0111: the full-sweep component audit and the public-ticket sweep2.111.1. plan/0111 findings register2.112. plan/0112: the suite debt queue2.113. plan/0113: host-deep-research, the A/B that selects it2.113.1. plan/0113 arm snapshots: pins, dates, and licenses2.113.2. plan/0113 cast review redo: the corrected harness before the redo2.113.3. plan/0113 cast review: the design before the first draw2.113.4. plan/0113 harness pin: OpenCode v2.4.22.113.5. plan/0113 adapter layer: native prompts, adapter-written contracts2.113.6. plan/0113 budget: two-way draws, 10800 seconds, 60 tools2.113.7. plan/0113 confirmation: the locked arm against null on fresh-22.113.8. Who accompanied Lilian Ngoyi on the illegal journey to Lausanne?2.113.9. Who first built a Gregorian reflecting telescope?2.113.10. report2.113.11. Research Report: Who accompanied Lilian Ngoyi on the illegal journey to Lausanne?2.113.12. report2.113.13. report2.113.14. report2.113.15. plan/0113 run contract: one task in; a report, a ledger and a receipt out2.113.16. rn fixture0012.113.17. Dry-run report2.113.18. Dry-run report2.113.19. Dry-run report2.113.20. claim2.113.21. Dry-run report2.113.22. Dry-run report2.113.23. The null arm's frozen prompt2.113.24. plan/0113 judge: Opus 5.5, blind, with a validity gate2.113.25. The setup2.113.26. The harness pin and the route behind it2.113.27. plan/0113 model pin: strata's qwen3.8-flash-next2.113.28. plan/0113 rubric: the mechanical checker and its controls2.113.29. Candidate decision2.113.30. Answer2.113.31. plan/0113 search provider: Exa, selected and measured2.113.32. plan/0113 selection: the first 30-draw round, harness-defective2.113.33. report2.113.34. report2.113.35. report2.113.36. report2.113.37. report2.113.38. report2.113.39. report2.113.40. report2.113.41. report2.113.42. report2.113.43. host-lint --docs: which release introduced the repo-wide prose lane, and what rules it consults2.113.44. report2.113.45. report2.113.46. report2.113.47. report2.113.48. report2.113.49. host lint changelog2.113.50. host-lint2.113.51. Phase-synonym agentic tells vs idiomatic git vocabulary2.113.52. Phase-synonym agentic tells vs idiomatic git vocabulary2.113.53. report2.113.54. report2.113.55. report2.113.56. report2.113.57. report2.113.58. report2.113.59. report2.113.60. report2.113.61. plan/0113 smoke gate: one draw per arm before any scored draw2.113.62. rn mwz721ukczpz2.113.63. rn mwz721up681b2.113.64. rn mwz721use3c72.113.65. report2.113.66. report2.113.67. rn mwzt4r95u5sf2.113.68. rn mwzt4r9g2k7v2.113.69. rn mwzt4r9iubnu2.113.70. rn mwzt4r9j4vnz2.113.71. Capital of France and its river2.113.72. Capital of France and its river2.113.73. rn mwzwyjyurwy62.113.74. rn mwzwyjyz3xgt2.113.75. rn mwzwyjz1lsql2.113.76. rn mwzwyjz38pxf2.113.77. rn mwzwywm47qkl2.113.78. report2.113.79. rn mwzx21as2jij2.113.80. rn mwzx21atizxh2.113.81. rn mwzx21atlds32.113.82. rn mwzx2e95e7mn2.113.83. report2.113.84. report2.113.85. rn mwzx6nsdgguz2.113.86. rn mwzx6nse3xws2.113.87. rn mwzx6nsedx7q2.113.88. rn mwzx6nsidoys2.113.89. rn mwzx6nskd0gk2.113.90. rn mwzx6yst01hi2.113.91. report2.113.92. report2.113.93. rn mwzxc6av698q2.113.94. rn mwzxc6b0dncd2.113.95. rn mwzxc6b2t6fg2.113.96. rn mwzxc6b4duti2.113.97. rn mwzxc6b5ly6n2.113.98. Capital and River of France — Research Report2.113.99. Capital and River of France — Research Report2.113.100. Capital and River of France — Research Report2.113.101. The Capital of France and the River That Runs Through It2.113.102. The Capital of France and the River That Runs Through It2.113.103. The Capital of France and the River That Runs Through It2.113.104. What is the capital of France, and which river runs through it?2.113.105. What is the capital of France, and which river runs through it?2.113.106. The capital of France and the river that runs through it2.113.107. The capital of France and the river that runs through it2.113.108. capital status2.113.109. Axis notes — Cross-checks, competing claims, and common misconceptions2.113.110. Research notes — axis: the principal river running through the capital of France2.113.111. Research Report — Capital of France and the river that runs through it2.113.112. Research Report — Capital of France and the river that runs through it2.113.113. Research notes — axis: Capital status of Paris2.113.114. Research axis: Historical and geographic context — the relationship between Paris and the Seine2.113.115. seine course2.113.116. Research Report — Capital of France and the River That Runs Through It2.113.117. Research Report — Capital of France and the River That Runs Through It2.113.118. report2.113.119. report2.113.120. plan/0113 task sets: the frozen selection set and the sealed held-out setsSoftware: where3. SoftwareCall: why4. Reserve agentic-host for this repository; scrub the collision by a one-time history rewrite5. Parallelizing the prose scan escalates run-accumulation to the timing lane6. Discharge is re-derivation in a pinned toolchain, not a signed attestation; enforcement is project-pluggable7. Literal tell-citations live in a host-lint:ignore fenced block, never --no-verify8. The host-* family is software developed here, embedded as Where-room components9. The host-* static-musl releases build hermetically against a pinned dependency bundle10. Emergent-tell discovery is a mechanical gather that the operator triages11. Reconcile is concept-as-URI: project-local facts and three checks12. In-plan tasks are a receipted graph: anchored nodes, a third ledger, prerequisite edges13. next fails closed on a directory with no numbered entries14. The front-door check: cover the spine's structured facts, generate the stamp15. Rename the front-door check to entrance, with a deprecate-then-retire migration16. The entrance check generalizes to a declared [entrance] stanza17. The prose lane consults the per-project LEXICON18. host-reference is a reference compiler: a deterministic normalised layer and a collaborative overlay19. Ingested material is untrusted: defensive parsing, a legible boundary, fail-safe refusal20. The engineering-geometry token target is a deterministic structure-and-metadata summary21. host-reference is pluggable and pure-Rust: each format stands up by feature, with the best pure-Rust reader22. OCR ships now as the first out-of-process plugin, attested behind an arms-length boundary23. host-lifecycle's discharge check verifies an exercises= link, and verify-build reports only what it checked24. host-prove installs verifiers as a separate fail-closed verb, and binds every verdict to the embedded pin25. host-lint blocks only the high-centrality work-unit words; domain-heavy ordinal nouns are advisory26. The bare object store is .bare with a .git file, not a bare repo named .git27. call/0040: retire unmaintained-crate advisories with maintained forks and a patch lane28. call/0041: the adopt command splits into scaffold (primitive) and adopt (onboarding)29. call/0042: the MCP surface is hand-rolled on tokio, not the rmcp SDK30. call/0043: each artifact component self-owns its vendor bundle31. call/0044: release immutability on the host family's release repos32. call/0045: dream detectors declare their stores, and the per-user memory tier becomes declared state33. call/0046: retire the unimplemented hermeticity escape34. call/0047: the reproducibility waiver is named for its record35. call/0049: what an unattended agent may decide alone36. call/0050: a release carries a resolvable authorization37. call/0051: a LEXICON entry reports a grammar defect38. call/0052: a pin is reconciled wherever it is recorded39. call/0053: the spine copy is re-derived, not asserted40. call/0054: one commit-message fault earns a detector41. call/0055: upstream artefacts are referenced, not embedded42. call/0056: a tool dependency is a floor, checked in the lane43. call/0057: a remedy must know whether its artefact publishes44. call/0058: the rename completion runs through the remap dictionary45. call/0059: the forge follows its own front door as case (c)46. call/0062: a deep-research component carries one arm behind the run contractReference: how47. AGENTS.md48. CLAUDE48.1. BOOTSTRAP.md48.2. CI-PIPELINE.md48.3. DESIGN-LEM-MEMORY: long-term memory as vector lookup with a short map of its territory48.4. FORMAL-SPEC.md48.5. The active goal48.6. SKILL-HARDENING.md48.7. SKILL_AUTHORING.md48.8. Structure48.9. TEMPLATE-REWRITE: rewrite host-template into the canonical agentic project48.10. calx-knapReference: evidenceMemory49. MemoryArchive / Record50. Use Markdown decision records (MADR) (superseded)50.1. Tool outputs are project-owned, not under allium or Specula licenses (superseded)50.2. Split verification into lanes by property type (superseded)50.3. Compose verification tools as referenced submodules (superseded)50.4. The template is the canonical, versioned source of the methodology (superseded)50.5. Adopt and upgrade existing repos by a cased, moded migration protocol (superseded)50.6. host-lint exempts sanctioned vocabulary via a repo-root allow file (superseded)50.7. Adoption is a clean break to a pristine state; upgrade is a Shallow delta (superseded)50.8. Adoption remap is enforced by a dictionary applied deterministically, then removed (superseded)50.9. A migrated project excludes its append-only record from the audit (superseded)50.10. Embed the software as a bare store with named worktrees (superseded)50.11. References to the software worktree must survive its absence (superseded)50.12. A single file named host is the front door that owns the adoption-and-upgrade process (superseded)50.13. The canonical doc-site publisher is host-lifecycle book (superseded)50.14. Rung discharge requires a signed verifier-pass attestation, not name-presence (superseded)50.15. Every lifecycle phase discharges to a tool-written receipt; release is a strict, tool-carried phase (superseded)50.16. Releasing a tool updates the template's pins of that tool (superseded)50.17. call/0048: the gate runs the reference sweep, over the record rather than the working tree (superseded)50.18. call/0060: a teaching-layer change re-baselines in place, and the record keeps the trail (superseded)50.19. call/0061: a goal is a milestone, and completion composes the gates (superseded)
+            
+            
+                
+            
+        
+
+        
+        
+
+        
+
+            
+                                
+                
+                    
+                        
+                            
+                        
+                        
+                            
+                        
+                        
+                            Light
+                            Rust
+                            Coal
+                            Navy
+                            Ayu
+                        
+                        
+                            
+                        
+                    
+
+                    agentic-host
+
+                    
+                        
+                            
+                        
+
+                    
+                
+
+                
+                    
+                        
+                    
+                    
+                        
+                        
+                        
+                    
+                
+
+                
+                
+
+                
+                    
+                        
+Superseded. Retained as immutable history, not current guidance.
+
+host-lint exempts sanctioned vocabulary via a repo-root allow file
+
+Status: superseded by the methodology spine (host-template @ 94a1ac7)
+Date: 2026-06-14
+
+Context and Problem Statement
+The migration protocol (call/0005) says history is immutable by default and
+legacy tells are acknowledged, not rewritten. But the audit engine had no way
+to express an acknowledgement: host-lint knew only "is this a tell?", with
+repo policy hardcoded in a shell wrapper. So a token that is legitimate
+vocabulary in a given repo, a version string (NT 3.1, DOS 6.22), a release
+identity, a cross-repo filename one is forbidden to rename, flagged with no
+sanctioned way to clear it short of editing the file.
+This bit hard on the first external dogfood. The Agentic-MCP-Win32s migration
+(PR #1) chased "zero tells" the only way the tool allowed: by rewriting protected
+content (append-only MEMORY.md and closed, immutable milestone bodies) which
+violated two standing rules and dissolved precise historical identifiers
+(review codes, work-item codes) into vague prose. The missing capability, not the
+agent's judgement alone, forced the over-reach.
+Considered Options
+
+An acknowledged baseline: record the existing flagged occurrences
+(by file + text), exempt exactly those, keep flagging anything new. Solves
+"acknowledge this historical body" precisely; carries a baseline file that
+must be regenerated as files move.
+A sanctioned-token allow-list: list phrases that are legitimate
+vocabulary anywhere in the repo; never flag those tokens. Location-independent;
+simple; does not by itself protect an arbitrary historical line that happens to
+contain a real tell.
+Both.
+
+Decision Outcome
+Chosen option 2: a sanctioned-token allow-list, and only that, for now. A
+repo-root .host-lint-allow file lists one phrase per line (# comments, blank
+lines ignored). Each phrase is masked out of every line before classification
+(case-insensitively, at word boundaries) so the occurrence never flags in any
+mode (--stdin, files, --all, --log); a missing file means no allow-list, so
+the feature is opt-in and behaviour is unchanged.
+The word-boundary rule keeps an entry honest: an entry masks only its exact
+phrase, not a longer tell that merely shares its prefix, and a different tell on
+the same line still flags (the concrete demonstration lives in host-lint's README). Masking
+reuses the existing classifier untouched rather than adding a parallel suppress
+path.
+Baseline (option 1) was deliberately deferred, not rejected on the merits.
+The Win32s lesson is that the right migration move is to rename ordinal
+milestone docs to content names, not to baseline their old bodies, so the
+acute need is exempting genuine vocabulary, which the token list covers. A
+per-site baseline is the correct tool for "this real tell is acknowledged legacy
+we will not touch" (the pgs-release history class); add it when a target
+concretely needs it, against a real case, rather than speculatively.
+This does not relax the methodology: the allow-list is for tokens that are
+not slop. The standing preference is still to name work after its content
+(host-lint's VOCABULARY.md); the allow file is the escape hatch for genuine
+vocabulary, sized so it cannot quietly silence a real tell.
+Consequences
+
+Good: a migration can acknowledge legitimate numbered vocabulary instead of
+rewriting protected, append-only, or immutable content, the failure mode that
+produced Win32s PR #1.
+Good: the rule is small and predictable (literal phrase, word-boundaried,
+location-independent) and adds no dependency to a deliberately dependency-free
+binary.
+Cost: an allow file can be abused to hide real tells; mitigated by the
+boundary rule, by keeping it opt-in, and by the documented "not for silencing
+slop" guidance. It remains a trust surface, reviewed like any config.
+Deferred: the per-site acknowledged baseline (option 1) remains unbuilt; the
+pgs-release dogfood is the likely forcing case.

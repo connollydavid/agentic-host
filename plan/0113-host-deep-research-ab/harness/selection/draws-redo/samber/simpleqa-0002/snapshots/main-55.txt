@@ -1,0 +1,461 @@
+[Skip to main content](#main-content)
+
+[](https://college.harvard.edu/)
+
+## Primary Navigation
+
+- [About](/index%2ephp/about)
+
+  - [About Overview](/index%2ephp/about)
+
+  - [Mission, Vision, & History](/index%2ephp/about/mission-vision-history) Mission, Vision, & History Submenu
+
+    - [History of Financial Aid](/index%2ephp/about/mission-vision-history/history-financial-aid)
+
+  - [Alumni Resources](/index%2ephp/resources/alumni)
+
+  - [Dean Deming](/index%2ephp/about/dean-deming) Dean Deming Submenu
+
+    - [Messages to Students](https://college.harvard.edu/about/dean-harvard-college/messages-to-students)
+
+    - [Dean's Speeches](https://college.harvard.edu/about/dean-harvard-college/deans-speeches)
+
+    - [Dean's Office Staff](/index%2ephp/about/dean-deming/deans-office-staff)
+
+  - [Campus](/index%2ephp/about/campus) Campus Submenu
+
+    - [Campus Spotlights](/index%2ephp/about/campus/campus-spotlights)
+
+    - [Harvard Terms & Acronyms](https://college.harvard.edu/guides/harvard-terms-and-acronyms)
+
+    - [Información en Español](/index%2ephp/informacion-en-espanol)
+
+  - [College Offices](/index%2ephp/about/college-offices)
+
+  - [College News](/index%2ephp/about/news)
+
+- [Admissions](/index%2ephp/admissions)
+
+  - [Admissions Overview](/index%2ephp/admissions) Admissions Overview Submenu
+
+    - [Admissions Statistics](/index%2ephp/admissions/admissions-statistics)
+
+  - [Why Harvard](/index%2ephp/admissions/why-harvard) Why Harvard Submenu
+
+    - [Affordability](/index%2ephp/admissions/why-harvard/affordability)
+
+    - [Academic Environment](/index%2ephp/admissions/why-harvard/academic-environment)
+
+    - [Residential Life](/index%2ephp/admissions/why-harvard/residential-life)
+
+    - [Innovation](/index%2ephp/admissions/why-harvard/innovation)
+
+    - [Arts & Humanities](/index%2ephp/admissions/why-harvard/arts-humanities)
+
+    - [Student Activities](/index%2ephp/admissions/why-harvard/student-activities)
+
+    - [Community and Access](/index%2ephp/admissions/why-harvard/community-and-access)
+
+  - [Explore Harvard](/index%2ephp/admissions/explore-harvard) Explore Harvard Submenu
+
+    - [On-Campus Visits](https://apply.college.harvard.edu/portal/explore_harvard?tab=campus-visit)
+
+    - [Meet Us Online](/index%2ephp/admissions/explore-harvard/meet-us-online)
+
+    - [Virtual Tour](/index%2ephp/admissions/explore-harvard/virtual-tour)
+
+    - [Connect With Students](/index%2ephp/admissions/explore-harvard/connect-students)
+
+      - [Recruitment Ambassadors](https://college.harvard.edu/harvard-recruitment-ambassadors)
+
+    - [Undergraduate Viewbook](https://college.harvard.edu/sites/default/files/2025-05/Harvard_Admissions_2025_Brochure.pdf)
+
+  - [Apply](/index%2ephp/admissions/apply) Apply Submenu
+
+    - [First-Year Applicants](/index%2ephp/admissions/apply/first-year-applicants)
+
+      - [Considering a Gap Year](/index%2ephp/admissions/apply/first-year-applicants/considering-gap-year)
+
+    - [Application Requirements](/index%2ephp/admissions/apply/application-requirements)
+
+    - [Transfer Applicants](/index%2ephp/admissions/apply/transfer-applicants)
+
+    - [U.S. Military Veterans](/index%2ephp/admissions/apply/us-military-veterans)
+
+    - [Visiting Undergraduate Students](/index%2ephp/admissions/apply/visiting-undergraduate-students)
+
+    - [International Applicants](/index%2ephp/admissions/apply/international-applicants)
+
+    - [QuestBridge Application](/index%2ephp/admissions/apply/questbridge)
+
+  - [High School Counselors](https://college.harvard.edu/resources/school-counselors) High School Counselors Submenu
+
+    - [Parents & Families](https://college.harvard.edu/resources/parents)
+
+- [Financial Aid](/index%2ephp/financial-aid)
+
+  - [Financial Aid Overview](/index%2ephp/financial-aid)
+
+  - [Net Price Calculator](/index%2ephp/financial-aid/net-price-calculator) Net Price Calculator Submenu
+
+    - [Calculadora de precios netos](/index%2ephp/financial-aid/calculadora-de-precios-netos)
+
+  - [How Aid Works](/index%2ephp/financial-aid/how-aid-works) How Aid Works Submenu
+
+    - [Types of Aid](/index%2ephp/financial-aid/how-aid-works/types-aid)
+
+    - [Bills & Payments](/index%2ephp/financial-aid/how-aid-works/bills-payments)
+
+  - [Apply For Financial Aid](/index%2ephp/financial-aid/apply-financial-aid) Apply For Financial Aid Submenu
+
+    - [Prospective Students](/index%2ephp/financial-aid/apply-financial-aid/prospective-students)
+
+    - [Current Students](/index%2ephp/financial-aid/apply-financial-aid/current-students)
+
+    - [Financial Aid Forms](/index%2ephp/financial-aid/apply-financial-aid/financial-aid-forms)
+
+  - [Additional Funding & Procedures](/index%2ephp/financial-aid/additional-funding-procedures) Additional Funding & Procedures Submenu
+
+    - [Managing Your Aid](/index%2ephp/financial-aid/additional-funding-procedures/managing-your-aid)
+
+    - [Study Abroad](/index%2ephp/financial-aid/additional-funding-procedures/study-abroad)
+
+    - [Summer School](/index%2ephp/financial-aid/additional-funding-procedures/summer-school)
+
+  - [Federal Disclosures](/index%2ephp/financial-aid/federal-disclosures) Federal Disclosures Submenu
+
+    - [Harvard Financial Literacy Program](https://college.harvard.edu/harvard-financial-literacy-program)
+
+- [Academics](/index%2ephp/academics)
+
+  - [Academics Overview](/index%2ephp/academics)
+
+  - [Liberal Arts & Sciences](/index%2ephp/academics/liberal-arts-sciences) Liberal Arts & Sciences Submenu
+
+    - [Concentrations](/index%2ephp/academics/liberal-arts-sciences/concentrations)
+
+    - [Dual Programs of Study for Music](/index%2ephp/academics/liberal-arts-sciences/dual-programs-study-music)
+
+    - [Study Abroad](/index%2ephp/academics/liberal-arts-sciences/study-abroad)
+
+  - [Faculty](/index%2ephp/academics/faculty)
+
+  - [Research](/index%2ephp/academics/research)
+
+  - [Advising](/index%2ephp/academics/advising)
+
+- [Student Life](/index%2ephp/student-life)
+
+  - [Student Life Overview](/index%2ephp/student-life) Student Life Overview Submenu
+
+    - [Events](/index%2ephp/life-at-harvard/events)
+
+  - [Residential Life](/index%2ephp/student-life/residential-life) Residential Life Submenu
+
+    - [Navigating Campus](/index%2ephp/guides/navigating-campus-day-day)
+
+    - [Cambridge & Boston](/index%2ephp/student-life/residential-life/cambridge-boston)
+
+  - [Student Activities](/index%2ephp/student-life/student-activities) Student Activities Submenu
+
+    - [Leadership & Service](/index%2ephp/student-life/student-activities/leadership-service)
+
+    - [Traditions](/index%2ephp/student-life/student-activities/traditions)
+
+  - [Athletics](/index%2ephp/student-life/athletics)
+
+  - [Health & Wellbeing](/index%2ephp/student-life/health-wellbeing)
+
+  - [Student Stories](/index%2ephp/student-life/student-stories) Student Stories Submenu
+
+    - [Meet Our Students](/index%2ephp/student-life/meet-our-students)
+
+    - [Alumni Profiles](https://college.harvard.edu/alumni-spotlights)
+
+## Menu and Search
+
+- [](/about/news)
+
+  [News](/about/news)
+
+- [](https://events.college.harvard.edu)
+
+  [Events](https://events.college.harvard.edu)
+
+-
+
+  Guides
+
+-
+
+  Guides
+
+-
+
+  Search
+
+  Search
+
+## Alert: Thanksgiving Office Closure
+
+The Admissions & Financial Aid Office will be closed Wednesday, November 25 through Friday, November 27 for the Thanksgiving holiday. We will reopen with normal business hours on Monday, November 30\.
+
+ 
+
+Last Updated: November 24, 5:16pm
+
+Close Alert
+
+## Open Alert: Thanksgiving Office Closure
+
+![header image - students laughing on the steps of Widener Library](/sites/default/files/styles/page_header_mobile_xsmall/public/2019-03/17-909-harvard2017-11.jpg.webp?itok=DPXByXaC)
+
+# First-Year Applicants
+
+## Breadcrumb
+
+1. [Home](/) \-
+
+2. [Admissions](/admissions) \-
+
+3. [Apply](/admissions/apply) \-
+
+4. First-Year Applicants
+
+## On This Page:
+
+- [ Overview](#overview)
+
+- [ First-Year Application Requirements](#first-year-application-requirements)
+
+- [ Application Timeline](#application-timeline)
+
+- [ Restrictive Early Action](#restrictive-early-action)
+
+- [ Printable Application Forms](#printable-application-forms)
+
+## Overview
+
+Take the next step in your academic journey.
+
+We seek promising students who will contribute to the Harvard community during their college years, and to society throughout their lives.
+
+While academic accomplishment is important, the Admissions Committee considers many other factors—potential contributions to our community, special talents or excellences of all kinds, perspectives formed by life experiences, the willingness to respectfully engage with differing ideas and opinions, and the ability to take advantage of the breadth of Harvard’s resources and opportunities. 
+
+## First-Year Application Requirements
+
+All first-year applicants—both international and U.S. candidates—must complete the [Common Application](http://www.commonapp.org/) along with the required supplements. Visit our [QuestBridge site](https://college.harvard.edu/admissions/apply/questbridge) for more information about applying via the National College Match. 
+
+For the Common Application, you will need to submit:
+
+- Common Application which includes:
+
+  - Subsets of questions
+
+  - An activities list
+
+  - Personal essay ([Common Application prompts](https://www.commonapp.org/apply/essay-prompts))
+
+- Harvard College Questions for the Common Application. There are five required short-answer questions with 150 word limits for each
+
+- $95 fee (or [request a fee waiver](https://college.harvard.edu/resources/faq/paying-admissions-application-fee-hardship-my-family-can-i-get-waiver))
+
+- SAT or ACT \- In exceptional cases when those tests are not accessible, one of the following can meet the requirement:   
+
+  - AP exam results  
+
+  - IB Actual or Predicted Scores   
+
+  - GCSE/A-Level Actual or Predicted Results   
+
+  - National Leaving Exams Results or Predictions
+
+- AP or other examination results are not required, but may be submitted
+
+- School Report (which includes a counselor letter) and high school transcript
+
+- Teacher Recommendations (2)
+
+- Midyear School Report (after your first semester grades)
+
+- Final School Report (for admitted students only)
+
+Eligibility: 
+
+- The first year application is intended for students who have completed secondary school and are seeking their first bachelor's degree.
+
+- If you have taken college courses while still in high school (dual-enrollment or supplementary coursework), you are considered a first-year applicant.
+
+- Students who have previously enrolled at a college or university after graduating high school are not permitted to relinquish credit earned in order to restart their college experience.
+
+- If you already have a bachelor’s degree, you are not eligible for admission to Harvard College. 
+
+[View detailed application requirements](/admissions/apply/application-requirements)
+
+## Application Timeline
+
+You may apply to Harvard under either our Restrictive Early Action (REA) or our Regular Decision (RD) program, both of which allow you to compare admission and financial aid offers from other institutions and to wait until May 1 to make a final college choice.
+
+Your materials are due by the deadline for whichever round you choose; high school counselors may submit supporting materials up to a week after the deadline if necessary. Please note that standardized test scores (whether submitted directly via the testing agencies or self-reported in the application/applicant portal) are needed by the end of November for REA.  
+
+- Restrictive Early Action candidates apply by **November 1 **and receive notification by **mid-December**.
+
+- Regular Decision candidates apply by **January 1** and receive notification by the **end of March**.
+
+You are welcome to apply to Harvard using the Common Application which opens August 1\.
+
+Harvard is also a QuestBridge partner \- please visit our [QuestBridge page](https://college.harvard.edu/admissions/apply/questbridge) for the applicable timeline.   
+   
+ 
+
+### First-year Timeline Questions
+
+-
+
+  #### View detailed application timeline
+
+-
+
+  #### How and when to submit ACT or SAT scores (for students submitting standardized test scores)
+
+![Harvard banner of Veritas shield](/sites/default/files/styles/billboard_image_medium/public/2024-03/56_0.jpg.webp?h=a141e9ea&itok=gwBpU2Fx)
+
+## You can afford Harvard
+
+In just a few minutes, you can get a personalized estimate of your Harvard scholarship with our Net Price Calculator.
+
+[Net Price Calculator](/financial-aid/net-price-calculator)
+
+## Restrictive Early Action
+
+Applying to Harvard under the Restrictive Early Action program empowers you to make a college choice early. Early applicants apply by November 1 and hear from us by mid-December. 
+
+If your record and accomplishments have been consistently strong over time, Restrictive Early Action may be an attractive choice. You don’t have to commit to coming to Harvard, but you will learn earlier if it is an option for you.
+
+### Consider if Restrictive Early Action is Right for You
+
+-
+
+  #### What is Restrictive Early Action?
+
+-
+
+  #### Is it easier to be accepted if I apply Restrictive Early Action?
+
+-
+
+  #### What are the benefits of applying Regular Decision?
+
+## Printable Application Forms
+
+Applications that are received in the mail will be treated equally by the Admissions Committee. However, applications submitted online are processed faster and allow your school officials to submit their part of your application online as well. Please choose one option only: either apply online or send an application through the mail.\*
+
+###### \*All application materials sent become the property of the Office of Admissions & Financial Aid. We will not be able to return any application materials as a result. Please do not mail valuable, personal, or original materials as a part of your application if you wish to keep your work.
+
+-
+
+  #### Printable First-Year Application Forms
+
+-
+
+  #### Where to mail your application
+
+![aerial image of Harvard athletic facilities](/sites/default/files/styles/billboard_image_medium/public/2021-08/aerial.jpg.webp?h=ada05aa9&itok=bzYxV3jG)
+
+## Learn More About Harvard
+
+Join our email list to download our brochure and stay in touch.
+
+[Sign Up](https://apply.college.harvard.edu/register/?id=1b4499e4-8fd0-47f0-bb86-f17cd0fc8b32)
+
+## Related Topics
+
+[](/admissions/apply/application-requirements)
+
+[### Application Requirements](/admissions/apply/application-requirements)
+
+Here you'll find a detailed explanation of each requirement of the application, including teacher recommendations, test scores, and school reports.
+
+[](/financial-aid/apply-financial-aid)
+
+[### Apply For Financial Aid](/financial-aid/apply-financial-aid)
+
+We strive to make our financial aid application as streamlined as possible.
+
+## Site Footer
+
+### Helpful Links
+
+- [Frequently Asked Questions](/resources/faq)
+
+- [Applicant Portal](https://apply.college.harvard.edu/apply/status)
+
+- [Admitted Students](/class-2031)
+
+- [Contact Us](/contact-us)
+
+- [My.Harvard](https://my.harvard.edu)
+
+### University Resources
+
+- [Academic Calendar](https://registrar.fas.harvard.edu/harvard-college-academic-calendar)
+
+- [Campus Map](https://map.harvard.edu/)
+
+- [Dean of Students Office](https://dso.college.harvard.edu)
+
+- [Directory](https://directory.harvard.edu/)
+
+- [Office of Undergraduate Education](https://oue.fas.harvard.edu/)
+
+- [Office of Student Services](https://studentservices.fas.harvard.edu/)
+
+### Important Addresses
+
+[ ![Harvard Campus Map](/sites/default/files/portal/harvard-map_1.webp)](https://map.harvard.edu/)
+
+1.
+
+   **Harvard College**
+
+   University Hall  
+Cambridge, MA 02138
+
+2.
+
+   **Harvard College Admissions Office and Griffin Financial Aid Office**
+
+   86 Brattle Street  
+Cambridge, MA 02138
+
+### Social Links
+
+- [ TikTok](https://www.tiktok.com/@harvardadmissions)
+
+- [ Instagram](https://www.instagram.com/harvard_admissions/)
+
+- [ Youtube](https://www.youtube.com/channel/UCo1uJtIiBzu2XuyWxy12wHw)
+
+## Footer legal links
+
+- [Privacy](https://privsec.harvard.edu/harvard-university-umbrella-privacy-statement)
+
+- [Copyright Disclosure](https://dmca.harvard.edu/pages/annual-copyright-disclosure)
+
+- [Accessibility](https://accessibility.harvard.edu/)
+
+- [Digital Accessibility](https://accessibility.huit.harvard.edu/digital-accessibility-policy)
+
+Copyright © 2026 The President & Fellows of Harvard College
+
+[ Harvard College](https://college.harvard.edu/)
+
+If you are located in the European Union, Iceland, Liechtenstein or Norway (the “European Economic Area”), please read the [Additional EEA Privacy Disclosures](https://gdpr.harvard.edu/eeaprivacydisclosures) about ways that certain Harvard University Schools, Centers, units and controlled entities, including this one, may collect, use, and share information about you.
+
+ 
+
+Harvard does not discriminate against applicants or students on the basis of race, color, national origin, ancestry or any other protected classification.
+
+## Toggle Admissions Submenu
+
+[Skip to site header](#harvard-site-header) [Skip to main content](#main-content)

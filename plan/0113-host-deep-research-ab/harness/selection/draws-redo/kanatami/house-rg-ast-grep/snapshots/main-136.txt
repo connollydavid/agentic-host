@@ -1,0 +1,2001 @@
+Deprecate the sg command on all platforms by HerringtonDarkholme · Pull Request #2843 · ast-grep/ast-grep · GitHub
+
+
+
+  
+  
+  
+  
+
+    
+  
+
+
+  
+
+
+    
+
+
+  
+  
+
+  
+  
+
+    
+
+
+
+
+
+
+
+  
+
+  
+
+
+
+
+    
+
+  
+
+    
+
+    
+
+      
+
+      
+
+    
+    
+    
+
+      
+  
+  
+
+
+
+      
+
+
+
+        
+
+
+  
+  
+  
+  
+
+  
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+    
+
+  
+
+  
+  
+
+
+
+      
+
+
+    
+  
+
+
+  
+
+
+  
+
+  
+  
+
+  
+  
+  
+
+
+
+
+
+  
+
+  
+
+  
+    
+      
+      
+
+    
+      Skip to content
+
+      
+    
+      
+      
+
+
+
+  
+  
+  
+
+
+
+
+
+
+      
+
+        
+            
+
+
+
+  
+  
+  
+
+
+
+            
+
+                
+
+
+
+
+
+
+
+  
+  
+  Navigation MenuSign inProductsPlatformGitHubRepository hosting, code review, and collaborationCopilotAI coding agent for tasks, projects, and automated workBuild & ShipActionsCI/CD and automationCode QualityQuality analysis, fixes, and enforcementCodespacesCloud development environmentsSecureCode SecurityVulnerability detection and remediationSecret ProtectionSecret scanning and leak preventionAll FeaturesDevelopersLearnDocumentationTrainingCertificationsBuildBuild with CopilotCustomize CopilotIntegrationsExploreTrending reposGitHub SponsorsDeveloper articlesChangelogChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.BusinessesBy StageEnterprisesTeamStartupsNonprofitsBy IndustryHealthcareFinancial servicesManufacturingGovernmentSee all industriesEvaluate GitHubWhy GitHubCustomer StoriesBusiness insightsTrust CenterAdd-onsGitHub Advanced SecurityEnterprise-grade code securityCopilot for businessEnterprise-grade AI featuresPremium SupportEnterprise-grade 24/7 supportResourcesLearn & ConnectDocumentationResource centerBlogEvents & webinarsCommunity ForumCustomer StoriesIntegrationsSupportCustomer supportTrainingGitHub StatusCompanyAboutPartnersChangelogGitHub UniverseGitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.PricingSearch/Sign inSign upAppearance settings
+
+
+
+
+
+      
+        
+  
+          
+    
+
+          You signed in with another tab or window. Reload to refresh your session.
+          You signed out in another tab or window. Reload to refresh your session.
+          You switched accounts on another tab or window. Reload to refresh your session.
+
+      
+    
+
+Dismiss alert
+
+
+  
+
+    
+
+  
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+  
+    
+
+  
+    
+      
+    
+
+    
+    
+      
+      {{ message }}
+
+    
+  
+
+  
+
+
+
+    
+
+
+
+
+
+
+  
+        
+    
+      
+      
+    
+
+
+    
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  ast-grepast-grepRepository navigationCodeIssues37 (37)Pull requests5 (5)DiscussionsActionsProjectsWikiSecurity and quality3 (3)InsightsMore items
+
+
+
+  
+
+
+
+
+    
+    
+
+
+
+    
+      
+
+
+    
+
+
+
+
+
+
+
+
+
+  
+  
+  Deprecate the sg command on all platforms - #2843#2843MergedHerringtonDarkholme merged 1 commit intomainast-grep/ast-grep:mainfrom feat/deprecate-sgast-grep/ast-grep:feat/deprecate-sgCopy head branch name to clipboardJul 23, 2026ConversationCommits1 (1)ChecksFiles changedMergedDeprecate the sg command on all platforms#2843HerringtonDarkholme merged 1 commit intomainast-grep/ast-grep:mainfrom feat/deprecate-sgast-grep/ast-grep:feat/deprecate-sgCopy head branch name to clipboardConversation
+
+
+  
+
+  
+          
+  
+    
+      
+          
+      
+
+      
+            HerringtonDarkholme
+    
+
+      
+
+      
+
+      commented
+
+
+        Jul 23, 2026
+
+
+
+      
+  •
+
+  
+    
+      
+        
+          edited
+          
+        
+        
+    
+
+      
+    
+    
+      
+  
+        
+  
+    
+    
+    Loading
+
+
+  
+    
+  
+    
+      
+
+              Uh oh!
+
+              There was an error while loading. Please reload this page.
+
+
+  
+  
+    
+  
+
+
+    
+
+  
+
+  
+    
+      
+          
+    
+    
+
+  
+
+
+        
+            
+  
+      
+              Copy link
+
+  
+            
+  
+      
+              Copy Markdown
+
+  
+        
+      
+    
+
+    
+        
+
+  
+  Member
+
+
+        
+
+    
+  
+
+
+          
+        
+  
+  
+    
+      Print a prominent deprecation warning to stderr whenever sg is invoked and direct users to ast-grep. Package the real sg binary in every native npm platform package so npm installations receive the warning too, while preserving the same warning in the JavaScript fallback when lifecycle scripts do not run. Includes an integration test for the stderr warning. Checks: cargo fmt, targeted Rust integration tests, cargo check, clippy, JavaScript syntax checks, and package JSON validation.
+Related to #56
+
+Summary by CodeRabbit
+
+
+New Features
+
+Added support for installing and publishing the sg command across supported platforms.
+Added a deprecation warning directing users from sg to ast-grep.
+
+
+
+Bug Fixes
+
+Improved native binary installation with a fallback from hard-linking to copying when required.
+
+
+
+Tests
+
+Added coverage verifying that sg displays the deprecation warning.
+
+
+
+
+    
+  
+  
+
+
+      
+
+          
+          
+  
+  
+    
+  
+    
+    
+
+  
+  
+    
+    
+
+    Sorry, something went wrong.
+  
+
+  
+    
+  
+    
+      
+
+              Uh oh!
+
+              There was an error while loading. Please reload this page.
+
+
+  
+  
+
+
+                    
+          
+  
+    
+    
+      
+        
+            
+    All reactions
+  
+
+
+          
+          
+        
+      
+    
+
+        
+
+
+
+  
+
+
+
+    
+
+
+      
+  
+        
+  
+      
+  
+  
+    
+
+            
+  
+    
+      
+
+  
+        
+          
+  
+
+
+      
+        
+          feat: deprecate the sg command
+        
+
+      
+
+      
+        
+
+    
+    
+    
+    
+    
+
+  
+
+    
+
+
+      
+
+      
+        
+          
+
+    
+    
+    
+
+  
+
+  
+    
+  
+
+
+        
+      
+
+      
+        
+          c889def
+        
+      
+    
+  
+
+
+
+  
+
+
+
+
+
+      
+  
+          
+  
+  
+    
+
+      
+        
+              
+    
+
+
+
+        
+      
+        
+              Copilot
+AI
+
+                review requested due to automatic review settings
+
+
+          July 23, 2026 15:54          
+        
+      
+    
+
+
+
+
+
+
+      
+  
+      
+
+
+  
+  
+
+
+
+
+
+  
+
+
+    
+      
+  
+    
+      
+          
+      
+
+      
+            coderabbitai
+    Bot
+
+      
+
+      
+
+      commented
+
+
+        Jul 23, 2026
+
+
+
+      
+  •
+
+  
+    
+      
+        
+          edited
+          
+        
+        
+    
+
+      
+    
+    
+      
+  
+        
+  
+    
+    
+    Loading
+
+
+  
+    
+  
+    
+      
+
+              Uh oh!
+
+              There was an error while loading. Please reload this page.
+
+
+  
+  
+    
+  
+
+
+    
+
+  
+
+  
+    
+      
+          
+    
+    
+
+  
+
+
+        
+            
+  
+      
+              Copy link
+
+  
+            
+  
+      
+              Copy Markdown
+
+  
+        
+      
+    
+
+    
+        
+
+  
+    Contributor
+
+
+        
+
+    
+  
+
+
+
+      
+
+        
+
+
+  
+    
+      
+          
+
+
+
+
+
+📝 Walkthrough
+Walkthrough
+The sg launchers now emit deprecation warnings before delegating to ast-grep. npm platform packages publish both binaries, postinstall installs both, and CLI tests verify the warning.
+Changes
+sg deprecation and distribution
+
+
+
+Layer / File(s)
+Summary
+
+
+
+
+Native sg deprecation path  crates/cli/src/bin/alias.rs, crates/cli/tests/help_test.rs
+Native Windows and Unix launchers print the warning before execution, with a regression test covering sg --version.
+
+
+npm binary publication and installation  npm/platforms/*/package.json, npm/postinstall.js
+Platform manifests include the sg executable, and postinstall uses shared hard-link-or-copy logic for both binaries.
+
+
+npm sg deprecation entrypoint  npm/sg
+The npm sg wrapper writes the deprecation warning to stderr before loading ast-grep.
+
+
+
+Estimated code review effort: 3 (Moderate) | ~20 minutes
+Possibly related PRs
+
+ast-grep/ast-grep#1760: Updates the sg alias implementation that this change now warns from.
+ast-grep/ast-grep#2595: Previously modified the npm/sg entrypoint delegation behavior.
+ast-grep/ast-grep#2842: Adjusts the native sg launcher logic touched by this warning change.
+
+Suggested reviewers: copilot
+Poem
+
+I’m a rabbit guarding sg’s old trail,
+“Use ast-grep!” I thump without fail.
+Binaries hop in, links or copies fly,
+Warnings wave softly as commands pass by.
+The CLI burrows forward, bright-eyed and spry.
+
+
+
+
+
+🚥 Pre-merge checks | ✅ 4 | ❌ 1
+❌ Failed checks (1 warning)
+
+
+
+Check name
+Status
+Explanation
+Resolution
+
+
+
+
+Docstring Coverage
+⚠️ Warning
+Docstring coverage is 50.00% which is insufficient. The required threshold is 80.00%.
+Write docstrings for the functions missing them to satisfy the coverage threshold.
+
+
+
+
+✅ Passed checks (4 passed)
+
+
+
+Check name
+Status
+Explanation
+
+
+
+
+Linked Issues check
+✅ Passed
+Check skipped because no linked issues were found for this pull request.
+
+
+Out of Scope Changes check
+✅ Passed
+Check skipped because no linked issues were found for this pull request.
+
+
+Description Check
+✅ Passed
+Check skipped - CodeRabbit’s high-level summary is enabled.
+
+
+Title check
+✅ Passed
+The title clearly and concisely summarizes the main change: deprecating the sg command across platforms.
+
+
+
+
+
+
+
+
+✨ Finishing Touches
+
+📝 Generate docstrings
+
+  Create stacked PR
+  Commit on current branch
+
+
+
+🧪 Generate unit tests (beta)
+
+    Create PR with unit tests
+    Commit unit tests in branch feat/deprecate-sg
+
+
+
+
+
+
+Thanks for using CodeRabbit! It's free for OSS, and your support helps us grow. If you like it, consider giving us a shout-out.
+
+❤️ Share
+
+X
+Mastodon
+Reddit
+LinkedIn
+
+
+Comment @coderabbitai help to get the list of available commands.
+
+
+      
+    
+  
+
+
+
+
+        
+            
+
+            
+              
+  
+    
+      
+    
+      
+        
+            
+    All reactions
+  
+
+
+          
+          
+        
+      
+    
+
+            
+        
+      
+
+      
+            
+  
+  
+    
+  
+    
+    
+
+  
+  
+    
+    
+
+    Sorry, something went wrong.
+  
+
+  
+    
+  
+    
+      
+
+              Uh oh!
+
+              There was an error while loading. Please reload this page.
+
+
+  
+  
+
+    
+
+
+
+
+
+
+
+
+      
+  
+          
+  
+  
+    
+
+      
+      
+        
+          
+                Copilot started reviewing on behalf of 
+
+  HerringtonDarkholme 
+
+          July 23, 2026 15:54          
+        
+          
+                      
+    View session
+  
+
+
+          
+      
+    
+
+
+
+
+
+
+      
+  
+      
+
+
+  
+  
+
+
+
+
+
+  
+
+
+    
+      
+  
+    
+      
+          
+      
+
+      
+            codecov
+    Bot
+
+      
+
+      
+
+      commented
+
+
+        Jul 23, 2026
+
+
+
+      
+  •
+
+  
+    
+      
+        
+          edited
+          
+        
+        
+    
+
+      
+    
+    
+      
+  
+        
+  
+    
+    
+    Loading
+
+
+  
+    
+  
+    
+      
+
+              Uh oh!
+
+              There was an error while loading. Please reload this page.
+
+
+  
+  
+    
+  
+
+
+    
+
+  
+
+  
+    
+      
+          
+    
+    
+
+  
+
+
+        
+            
+  
+      
+              Copy link
+
+  
+            
+  
+      
+              Copy Markdown
+
+  
+        
+      
+    
+
+    
+        
+
+
+
+        
+
+    
+  
+
+
+
+      
+
+        
+
+
+  
+    
+      
+          Codecov Report
+✅ All modified and coverable lines are covered by tests.
+✅ Project coverage is 86.43%. Comparing base (64d2a26) to head (c889def).
+⚠️ Report is 1 commits behind head on main.
+Additional details and impacted files
+@@            Coverage Diff             @@
+##             main    #2843      +/-   ##
+==========================================
++ Coverage   86.39%   86.43%   +0.04%     
+==========================================
+  Files         126      126              
+  Lines       22832    22836       +4     
+==========================================
++ Hits        19726    19739      +13     
++ Misses       3106     3097       -9     
+
+☔ View full report in Codecov by Harness.
+📢 Have feedback on the report? Share it here.
+ 🚀 New features to boost your workflow: 
+
+❄️ Test Analytics: Detect flaky tests, report on failures, and find test suite problems.
+📦 JS Bundle Analysis: Save yourself from yourself by tracking and limiting bundle sizes in JS merges.
+
+
+
+      
+    
+  
+
+
+
+
+        
+            
+
+            
+              
+  
+    
+      
+    
+      
+        
+            
+    All reactions
+  
+
+
+          
+          
+        
+      
+    
+
+            
+        
+      
+
+      
+            
+  
+  
+    
+  
+    
+    
+
+  
+  
+    
+    
+
+    Sorry, something went wrong.
+  
+
+  
+    
+  
+    
+      
+
+              Uh oh!
+
+              There was an error while loading. Please reload this page.
+
+
+  
+  
+
+    
+
+
+
+
+
+
+
+
+      
+  
+        
+  
+        
+          
+            
+    
+
+          
+            
+    
+
+          
+          
+            
+              
+                  Copilot
+AI
+
+              
+
+              reviewed
+
+
+              
+                  
+                    Jul 23, 2026
+                  
+              
+              
+            
+
+            
+
+
+                  
+    View reviewed changes
+  
+
+
+            
+          
+        
+
+          
+  
+  
+                
+                      
+  
+    
+      
+          
+            
+    
+
+      
+
+      
+          Copilot
+AI
+
+      
+
+      
+
+      left a comment
+
+
+
+
+
+      
+    
+
+  
+
+  
+    
+      
+          
+    
+    
+
+  
+
+
+        
+            
+  
+      
+              Copy link
+
+  
+            
+  
+      
+              Copy Markdown
+
+  
+        
+      
+    
+
+    
+        
+
+  
+    Contributor
+
+
+        
+
+    
+  
+
+                  
+
+                      
+  
+  
+  
+    
+      
+    
+
+    
+
+    There was a problem hiding this comment.
+
+
+  
+
+ 
+  
+    
+      
+    
+
+    
+
+    Choose a reason for hiding this comment
+
+    
+      The reason will be displayed to describe this comment to others. Learn more.
+    
+
+    
+      
+        
+        Choose a reason
+        
+        Spam
+Abuse
+Off Topic
+Outdated
+Duplicate
+Resolved
+Low Quality
+      
+        
+    Hide comment
+  
+
+
+
+  
+
+
+  
+    
+      Pull request overview
+This PR deprecates the sg command by emitting a prominent warning on every invocation and directing users to ast-grep, across Rust binaries and npm-distributed shims/binaries.
+Changes:
+
+Add a deprecation warning to the npm sg JavaScript shim (stderr), preserving warnings even when lifecycle scripts don’t run.
+Update npm postinstall logic to install both ast-grep and sg native binaries from platform packages.
+Add sg to the shipped files for each native npm platform package and add an integration test asserting the warning appears on stderr.
+
+Reviewed changes
+Copilot reviewed 11 out of 11 changed files in this pull request and generated 1 comment.
+
+Show a summary per file
+
+
+
+File
+Description
+
+
+
+
+npm/sg
+Prints a deprecation warning to stderr before delegating to ast-grep.
+
+
+npm/postinstall.js
+Installs both ast-grep and sg binaries into the npm package during postinstall.
+
+
+npm/platforms/win32-x64-msvc/package.json
+Ships sg.exe alongside ast-grep.exe for this platform package.
+
+
+npm/platforms/win32-ia32-msvc/package.json
+Ships sg.exe alongside ast-grep.exe for this platform package.
+
+
+npm/platforms/win32-arm64-msvc/package.json
+Ships sg.exe alongside ast-grep.exe for this platform package.
+
+
+npm/platforms/linux-x64-gnu/package.json
+Ships sg alongside ast-grep for this platform package.
+
+
+npm/platforms/linux-arm64-gnu/package.json
+Ships sg alongside ast-grep for this platform package.
+
+
+npm/platforms/darwin-x64/package.json
+Ships sg alongside ast-grep for this platform package.
+
+
+npm/platforms/darwin-arm64/package.json
+Ships sg alongside ast-grep for this platform package.
+
+
+crates/cli/tests/help_test.rs
+Adds an integration test asserting sg prints the deprecation warning to stderr.
+
+
+crates/cli/src/bin/alias.rs
+Prints a deprecation warning when sg is invoked (Windows runs full CLI; Unix forwards).
+
+
+
+
+
+Comments suppressed due to low confidence (1)
+crates/cli/src/bin/alias.rs:28
+
+On Unix this launcher executes ast-grep by name (Command::new("ast-grep")), which relies on PATH. When sg is invoked via an absolute path (common for npm-generated wrappers executing the binary directly), PATH may not include the directory containing ast-grep, causing sg to fail to forward.
+
+Prefer resolving a sibling ast-grep next to the current sg executable (and fall back to PATH search if it’s not found).
+  print_deprecation_warning();
+  let mut child = Command::new("ast-grep")
+    .args(args().skip(1))
+    .stdin(Stdio::inherit())
+    .stdout(Stdio::inherit())
+
+
+      
+    
+  
+  
+
+
+
+                    
+                  
+  
+  
+    
+  
+    
+    
+
+  
+  
+    
+    
+
+    Sorry, something went wrong.
+  
+
+  
+    
+  
+    
+      
+
+              Uh oh!
+
+              There was an error while loading. Please reload this page.
+
+
+  
+  
+
+
+                      
+                    
+  
+    
+    
+      
+        
+            
+    All reactions
+  
+
+
+          
+          
+        
+      
+    
+
+                        
+
+
+
+
+  
+  
+  
+
+
+
+
+                  
+
+
+
+
+      
+  
+  
+              
+    
+      
+          
+    
+
+Comment thread
+
+
+        
+              npm/postinstall.js
+
+            
+              Resolved
+        
+      
+
+        
+          
+  
+            
+  
+    
+    
+
+
+  
+    
+  
+    
+      
+
+              Uh oh!
+
+              There was an error while loading. Please reload this page.
+
+
+  
+  
+        
+    
+
+
+
+
+
+
+  
+
+
+
+
+
+      
+  
+          
+  
+  
+    
+
+      
+        
+              
+
+
+        
+      
+            HerringtonDarkholme
+
+
+          added this pull request to the merge queue
+          Jul 23, 2026
+
+      
+
+    
+
+
+
+  
+   
+  
+    
+    
+
+  
+  
+
+            Hide details
+          View details
+
+    
+      
+            Merged
+          via the queue into
+          
+  
+    main
+  
+
+
+            with commit 6fc7053
+        Jul 23, 2026
+
+          
+            11 of 12 checks passed
+          
+      
+    
+
+      
+        
+  
+          
+  
+    
+    
+
+
+  
+    
+  
+    
+      
+
+              Uh oh!
+
+              There was an error while loading. Please reload this page.
+
+
+  
+  
+      
+  
+
+
+
+
+  
+  
+  
+    
+
+      
+        
+              
+
+
+        
+      
+        
+              HerringtonDarkholme
+
+
+          
+    deleted the
+    
+      
+        feat/deprecate-sg
+    
+    branch
+
+          July 23, 2026 16:04          
+        
+      
+    
+
+
+
+
+
+
+      
+  
+        
+  
+        
+  
+  
+    
+
+              
+              
+                    coderabbitai
+    Bot
+
+              
+
+              reviewed
+
+
+              
+                  
+                    Jul 23, 2026
+                  
+              
+              
+            
+
+            
+
+
+                  
+    View reviewed changes
+  
+
+
+            
+
+
+          
+  
+  
+                
+                      
+  
+    
+      
+          
+      
+
+      
+            coderabbitai
+    Bot
+
+      
+
+      
+
+      left a comment
+
+
+
+
+
+      
+    
+
+  
+
+  
+    
+      
+          
+    
+    
+
+  
+
+
+        
+            
+  
+      
+              Copy link
+
+  
+            
+  
+      
+              Copy Markdown
+
+  
+        
+      
+    
+
+    
+        
+
+  
+    Contributor
+
+
+        
+
+    
+  
+
+                  
+
+                      
+  
+  
+  
+    
+      
+    
+
+    
+
+    There was a problem hiding this comment.
+
+
+  
+
+ 
+  
+    
+      
+    
+
+    
+
+    Choose a reason for hiding this comment
+
+    
+      The reason will be displayed to describe this comment to others. Learn more.
+    
+
+    
+      
+        
+        Choose a reason
+        
+        Spam
+Abuse
+Off Topic
+Outdated
+Duplicate
+Resolved
+Low Quality
+      
+        
+    Hide comment
+  
+
+
+
+  
+
+
+  
+    
+      
+🧹 Nitpick comments (1)
+
+npm/postinstall.js (1)
+54-61: 📐 Maintainability & Code Quality | 🔵 Trivial | ⚡ Quick win
+Swallowed errors hinder install failure diagnosis.
+[showing lines 1-2000 of 2914; full output saved to /tmp/opencode/plan0113/selection/kanatami-house-rg-ast-grep/data/opencode/tool-output/tool_22444b022001fYg7X7gEj100Gc]

@@ -1,0 +1,61 @@
+{
+  "arm": "null",
+  "task": "selection/house-rg-ast-grep",
+  "draw": "house-rg-ast-grep",
+  "adapter": "null",
+  "adapter_result": "valid",
+  "excluded": false,
+  "reused": false,
+  "rerun_of": "",
+  "break_class": "none",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 990.3,
+  "prompt_tokens": 49452,
+  "completion_tokens": 4951,
+  "tool_calls": 17,
+  "search_provider": "exa",
+  "native_search": [],
+  "websearch_calls": 1,
+  "search_engine_fetches": [],
+  "replies": 12,
+  "model_preflight": "ok",
+  "native_files": 2,
+  "contract_ok": true,
+  "contract_reason": "",
+  "rubric": {
+    "status": "scored",
+    "task": "selection/house-rg-ast-grep",
+    "kind": "house",
+    "components": {
+      "citation_support": 6.0,
+      "known_answer": null,
+      "must_cover": 4.0,
+      "numerals": 3,
+      "prose": 0
+    },
+    "max": 16,
+    "score": 13.0,
+    "citation_pass": true,
+    "notes": {
+      "cited_sentences": 30,
+      "supported_sentences": 30,
+      "numerals": [
+        "2,",
+        "1",
+        "2",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "unsupported_numerals": [],
+      "prose_matches": 24
+    }
+  },
+  "valid": true,
+  "score": 13.0
+}

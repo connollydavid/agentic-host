@@ -1,0 +1,688 @@
+CIS Awards - IEEE Computational Intelligence Society
+	
+	
+	
+
+
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+	
+
+		
+  
+  
+    
+	  
+  
+  
+
+
+
+	
+  
+    
+
+
+		
+	
+		
+	
+		
+			
+				
+					
+						
+        	
+		
+			Join IEEE |
+			Donate |
+			Sign In
+		
+	
+
+
+
+
+					
+					
+				
+				
+					
+						
+							IEEE.org
+						
+						
+							IEEE Xplore®
+						
+						
+							IEEE Standards
+						
+						
+							IEEE Spectrum
+						
+												
+							More Sites
+							
+								More Sites
+								
+									
+										IEEE Xplore®
+									
+									
+										IEEE Standards
+									
+									
+										IEEE Spectrum
+									
+																		
+										More Sites
+									
+								
+							
+						
+					
+				
+
+			
+		
+	
+		
+		
+				
+        
+
+    
+
+
+ Toggle navigation    
+
+
+
+         
+
+
+
+PublicationsWelcome from the Vice President for PublicationsPublications CommitteeIEEE CIS NewsletterIEEE Computational Intelligence MagazineIEEE Transactions on Neural Networks and Learning SystemsIEEE Transactions on Evolutionary Computation IEEE Transactions on Fuzzy SystemsIEEE Transactions on Emerging Topics in Computational Intelligence IEEE Transactions on GamesIEEE Computational Intelligence Letters IEEE Transactions on Artificial IntelligenceIEEE Transactions on Cognitive and Developmental SystemsIEEE Press Book SeriesOther Co-Sponsored JournalsSocial MediaIEEE PSPB Operations ManualConferencesWelcome from the Vice President for ConferencesConference CalendarGetting Involved in Conferences and EventsTask ForcesHistory of CIS ConferencesActivitiesTechnical ActivitiesMembership ActivitiesEducational Activities Industrial & Governmental Activities AwardsIEEE CIS AwardsIEEE Awards2027 Award Recipients Past RecipientsAwards CommitteeCommittees IEEE CIS Leadership Appointments and Reappointments at WCCI 2026EXCOM-Executive CommitteeADCOM-Administrative CommitteeStrategic Planning CommitteeConstitution & Bylaws CommitteeStandards CommitteeTechnical CommitteesHistory CommitteeFinance CommitteeFellows Evaluation CommitteeOther Standing CommitteesAboutWelcome to the IEEE CISPresident's MessageMission/Vision/Field of InterestStrategic PlanWhat is Computational Intelligence? How CIS worksVolunteer ResourcesContact CISResource Center 
+
+
+
+
+
+
+        	
+		
+		Search IEEE Computational Intelligence Society
+		
+		
+			Search
+		
+	
+
+
+
+
+
+
+
+		
+		
+				
+								
+				
+										
+							IEEE Computational Intelligence Society						
+													
+		
+	
+	
+		
+			
+							
+										
+					
+						
+					
+				
+							
+								
+						
+	
+	
+	
+	
+					
+				
+			
+		
+	
+	
+    
+		
+			
+				
+					
+						Toggle navigation
+						
+						
+						
+					
+				
+				
+					
+				
+			
+		
+    
+
+		
+			
+				
+					
+						
+
+	HomeAwardsPast RecipientsCIS Awards
+
+					
+				
+			
+		
+		
+						
+																																
+	
+		
+	
+	
+	
+				
+							
+					
+
+
+    
+        
+                    
+                                    Neural Networks Pioneer Award                            
+        
+        
+        
+            
+
+    
+        
+        
+    
+        
+    2025: Klaus-Robert Muller2024: Johan Suykens2023: Donald C. Wunsch II2022: Derong Liu2021: Sepp Hochreiter2019: Yoshua Bengio2018: Lee Giles2016: Marios M. Polycarpou2016: Jürgen Schmidhuber2014: Yann LeCun2014: Jun Wang2013: Frank Lewis2011: Jose C. Principe2010: Vladimir Vapnik2009: John G. Taylor2008: Gail Carpenter2008: Kumpati S. Narendra2007: Michael Jordan2006: Erkki Oja2006: Donald Specht2005: Carver Mead2004: Andrew Barto2003: Kunihiko Fukushima2002: Terrence J. Sejnowski2001: James McClelland2001: David E. Rumelhart2000: Leon Chua1999: Robert Hecht-Nielsen1998: Geoffrey E. Hinton1997: John J. Hopfield1995: Michael A. Arbib1995: Nils J. Nilsson1995: Paul J. Werbos1994: Christoph von der Malsburg1993: Thomas M. Cover1992: Shun-Ichi Amari1992: David Willshaw1992: Walter Freeman1991: Stephen Grossberg1991: Teuvo Kohonen1991: Bernard Widrow
+    
+    
+    
+        
+				
+									
+	
+	
+	
+			
+																
+						
+				
+										
+
+
+    
+        
+                    
+                                    IEEE Awards                            
+        
+        
+        
+            
+
+    
+        
+        
+    
+        
+     IEEE Frank Rosenblatt Award
+
+Nominations for the next IEEE Frank Rosenblatt Award are due 15 January as part of the IEEE Technical Field Awards nomination cycle.
+Learn more about the IEEE Frank Rosenblatt Award | Submit a nomination
+The IEEE Frank Rosenblatt Award is a Technical Field Award sponsored by the IEEE Computational Intelligence Society.
+The award, established in 2004, is named in honor of Frank Rosenblatt, who is regarded as one of the founders of neural networks. Basing his research on study of fly vision, he developed the single-layer input layer and an output layer of neural cells. Frequent presentation of a pattern or patterns resulted in changes in the input to output connections, facilitating future recognition of these patterns, or memory. His work influenced and anticipated many modern neural network approaches.
+This award will be presented for outstanding contributions o the advancement of the design, practice, techniques or theory in biologically and linguistically motivated computational paradigms including but not limited to neural networks, connectionist systems, evolutionary computation, fuzzy systems, and hybrid intelligent systems in which these paradigms are contained.
+This award may be presented to an individual, multiple recipients, or a team of not more than three members. This award is administered by the Technical Field Awards Council of the IEEE Awards Board. Prize items include a bronze medal, certificate and honorarium.
+
+ 
+
+
+
+
+
+
+
+
+Congratulations to 2027 IEEE Frank Rosenblatt Award Recipient Shun-Ichi Amari!
+
+The IEEE Computational Intelligence Society (CIS) congratulates Shun-Ichi Amari, recipient of the 2027 IEEE Frank Rosenblatt Award, for his "foundational contributions to neural network theory and information geometry."
+Sponsored by IEEE CIS, the IEEE Frank Rosenblatt Award recognizes outstanding contributions to biologically and linguistically motivated computational paradigms and systems.
+View past IEEE Frank Rosenblatt Award Recipients (PDF)
+
+
+
+
+
+
+    
+    
+    
+        
+				
+				
+							
+														
+				
+										
+
+
+    
+        
+                    
+                                    IEEE CIS Neural Networks Pioneer Award Nomination Instructions                            
+        
+        
+        
+            
+
+    
+        
+        
+    
+        
+    Individuals interested in submitting a nomination for the IEEE Computational Intelligence Society Neural Networks Pioneer Award are invited to prepare and submit a Nomination Letter (a single PDF file) via the IEEE CIS Awards Nomination online form by April 30. The name of the file must be "surname_of_nominee-NNPioneer.pdf". Self-nominations are not allowed. 
+The Nomination Letter includes all of the following required materials:
+1. Nominator Information
+Provide:
+
+Name
+Affiliation
+Email address
+
+2. Nominee Information
+Provide:
+
+Name
+Affiliation
+Postal address
+Email address
+Webpage/URL
+
+3. Category of Nomination
+Identify the category of pioneering contribution:
+
+Fundamental understanding, or
+Engineering application
+
+Note: The total nomination package should describe how this individual contributed to the advancement of theory, technologies, and/or applications of neural networks by inventing new technologies, creating innovative technical developments, implementing new products, or managing innovative product design or production processes.
+4. Proposed Citation
+Submit a complete, correct, and concise proposed citation for the nominee.Note: The Awards Committee reserves the right to revise the citation as needed.
+5. Reference Letters
+Include up to five (5) reference letters supporting the nomination.
+Important:Incomplete submissions or missing required materials may negatively affect the evaluation of the nomination.
+ Selection/Basis for Judging
+Significance of contribution in the field of neural networks made at least 15 years prior to award date. The Pioneer Award is not a lifetime achievement award and will be judged by the following criteria:
+
+The technical contribution(s) must have occurred at least 15 years prior to the year of the Award. 
+
+
+There shall be between one three major technical contributions, which have realized impact and verifiable evidence. 
+
+
+The impact and evidence of those contributions, as well as possible spinoffs (e.g. patents or follow-up papers), might be more recent, but they must be clearly associated with the original contribution. 
+
+
+The pioneering nature of cited contribution in light of the category of nomination, the impact on the industry, economy, government, and society, and the impact on neural networks research and development from the point of view of theory, technologies, and/or applications.
+
+
+Proposed Citation: The committee will evaluate the citation submitted with the nomination for completeness, accuracy, and succinctness. The Awards Committee reserves the right to make any necessary change to the citation.
+
+
+Up to 5 reference letters supporting the nomination will be reviewed.
+
+ 
+    
+    
+    
+        
+				
+				
+							
+							
+																			
+						
+				
+										
+
+
+    
+        
+                    
+                                    IEEE CIS Fuzzy Systems Pioneer Award Nomination Instructions                            
+        
+        
+        
+            
+
+    
+        
+        
+    
+        
+    Individuals interested in submitting a nomination for the IEEE Computational Intelligence Society Fuzzy Systems Pioneer Award are invited to prepare and submit a Nomination Letter (a single PDF file) via the IEEE CIS Awards Nomination online form by April 30. The name of the file must be "surname_of_nominee-FSPioneer.pdf". Self-nominations are not allowed. 
+The Nomination Letter includes all of the following required materials:
+1. Nominator Information
+Provide:
+
+Name
+Affiliation
+Email address
+
+2. Nominee Information
+Provide:
+
+Name
+Affiliation
+Postal address
+Email address
+Webpage/URL
+
+3. Category of Nomination
+Identify the category of pioneering contribution:
+
+Fundamental understanding, or
+Engineering application
+
+Note: The total nomination package should describe how this individual contributed to the advancement of theory, technologies, and/or applications of neural networks by inventing new technologies, creating innovative technical developments, implementing new products, or managing innovative product design or production processes.
+4. Proposed Citation
+Submit a complete, correct, and concise proposed citation for the nominee.
+Note: The Awards Committee reserves the right to revise the citation as needed.
+5. Reference Letters
+Include up to five (5) reference letters supporting the nomination.
+Important:Incomplete submissions or missing required materials may negatively affect the evaluation of the nomination.
+ Selection/Basis for Judging
+Significance of contribution in the field of fuzzy systems made at least 15 years prior to award date. The Pioneer Award is not a lifetime achievement award and will be judged by the following criteria:
+
+The technical contribution(s) must have occurred at least 15 years prior to the year of the Award. 
+
+
+There shall be between one three major technical contributions, which have realized impact and verifiable evidence. 
+
+
+The impact and evidence of those contributions, as well as possible spinoffs (e.g. patents or follow-up papers), might be more recent, but they must be clearly associated with the original contribution. 
+
+
+The pioneering nature of cited contribution in light of the category of nomination, the impact on the industry, economy, government, and society, and the impact on fuzzy systems research and development from the point of view of theory, technologies, and/or applications.
+
+
+Proposed Citation: The committee will evaluate the citation submitted with the nomination for completeness, accuracy, and succinctness. The Awards Committee reserves the right to make any necessary change to the citation.
+Up to 5 reference letters supporting the nomination will be reviewed.
+
+    
+    
+    
+        
+				
+				
+							
+														
+				
+										
+
+
+    
+        
+                    
+                                    IEEE CIS Evolutionary Computation Pioneer Award Nomination Instructions                            
+        
+        
+        
+            
+
+    
+        
+        
+    
+        
+    Individuals interested in submitting a nomination for the IEEE Computational Intelligence Society Evolutionary Computation Pioneer Award are invited to prepare and submit a Nomination Letter (a single PDF file) via the IEEE CIS Awards Nomination online form by April 30. The name of the file must be "surname_of_nominee-ECPioneer.pdf". Self-nominations are not allowed. 
+The Nomination Letter includes all of the following required materials:
+1. Nominator Information
+Provide:
+
+Name
+Affiliation
+Email address
+
+2. Nominee Information
+Provide:
+
+Name
+Affiliation
+Postal address
+Email address
+Webpage/URL
+
+3. Category of Nomination
+Identify the category of pioneering contribution:
+
+Fundamental understanding, or
+Engineering application
+
+Note: The total nomination package should describe how this individual contributed to the advancement of theory, technologies, and/or applications of neural networks by inventing new technologies, creating innovative technical developments, implementing new products, or managing innovative product design or production processes.
+4. Proposed Citation
+Submit a complete, correct, and concise proposed citation for the nominee.
+Note: The Awards Committee reserves the right to revise the citation as needed.
+5. Reference Letters
+Include up to five (5) reference letters supporting the nomination.
+Important:Incomplete submissions or missing required materials may negatively affect the evaluation of the nomination.
+ Selection/Basis for Judging
+Significance of contribution in the field of evolutionary computation made at least 15 years prior to award date. The Pioneer Award is not a lifetime achievement award and will be judged by the following criteria:
+
+The technical contribution(s) must have occurred at least 15 years prior to the year of the Award. 
+
+
+There shall be between one three major technical contributions, which have realized impact and verifiable evidence. 
+
+
+The impact and evidence of those contributions, as well as possible spinoffs (e.g. patents or follow-up papers), might be more recent, but they must be clearly associated with the original contribution. 
+
+
+The pioneering nature of cited contribution in light of the category of nomination, the impact on the industry, economy, government, and society, and the impact on evolutionary computation research and development from the point of view of theory, technologies, and/or applications.
+
+
+Proposed Citation: The committee will evaluate the citation submitted with the nomination for completeness, accuracy, and succinctness. The Awards Committee reserves the right to make any necessary change to the citation.
+Up to 5 reference letters supporting the nomination will be reviewed.
+
+    
+    
+    
+        
+				
+				
+							
+							
+						
+			
+			
+
+            
+            
+                IEEE CIS Meritorious Service Award Nomination Instructions
+        
+            
+            
+                IEEE CIS Transactions on Fuzzy Systems Outstanding Paper Award Nomination Instructions
+        
+            
+            
+                IEEE CIS Transactions on Evolutionary Computation Outstanding Paper Award Nomination Instructions
+        
+            
+            
+                IEEE CIS Transactions on Autonomous Mental Development Outstanding Paper Award Nomination Instructions
+        
+    
+		
+	
+		
+
+						
+							
+							
+							 
+
+
+
+Past RecipientsIEEE CIS AwardsIEEE Awards2027 Award Recipients Past RecipientsAwards Committee
+
+
+							
+							
+							
+							
+							
+						
+																										
+					
+
+
+	   
+	
+	
+		
+			
+				
+					
+				
+			
+								
+
+    
+
+
+
+  
+  | 
+  
+  
+
+
+                
+        
+
+    
+                
+                                            
+                                            
+                        
+                        IEEE Transactions on Emerging Topics in Computational Intelligence Volume 10, Issue 6, December 2026
+                    
+                    
+                                    
+                                            
+                                            
+                        
+                        IEEE Transactions on Neural Networks and Learning Systems, Volume 37, Issue 11, November 2026
+                    
+                    
+                                    
+                                            
+                                            
+                        
+                        IEEE Transactions on Artificial Intelligence, Volume 7, Issue 11, November 2026
+                    
+                    
+                                    
+                                            
+                                            
+                        
+                        IEEE Transactions on Fuzzy Systems, Volume 34, Issue 11, November 2026
+                    
+                    
+                                    
+                                            
+                                            
+                        
+                        IEEE Transactions on Cognitive and Developmental Systems, Volume 18, Issue 5, October 2026
+                    
+                    
+                                    
+                                            
+                                            
+                        
+                        IEEE Transactions on Neural Networks and Learning Systems, Volume 37, Issue 10, October 2026
+                    
+                    
+                                    
+                                            
+                                            
+                        
+                        IEEE Transactions on Fuzzy Systems, Volume 34, Issue 10, October 2026
+                    
+                    
+                                    
+                                            
+                                            
+                        
+                        IEEE Transactions on Artificial Intelligence, Volume 7, Issue 10, October 2026
+                    
+                    
+                                    
+                                            
+                                            
+                        
+                        IEEE Transactions on Evolutionary Computation, Volume 30, Issue 5, October 2025
+                    
+                    
+                                    
+                                            
+                                            
+                        
+                        IEEE Transactions on Emerging Topics in Computational Intelligence Volume 10, Issue 6, October 2026
+                    
+                    
+                                    
+                    
+            
+    
+
+ 
+
+
+
+
+
+
+
+
+Home
+Sitemap
+Contact
+Accessibility
+Nondiscrimination Policy
+IEEE Ethics Reporting
+IEEE Privacy Policy
+Terms
+
+© Copyright 2026 IEEE – All rights reserved. A public charity, IEEE is the world's largest technical professional organization dedicated to advancing technology for the benefit of humanity.

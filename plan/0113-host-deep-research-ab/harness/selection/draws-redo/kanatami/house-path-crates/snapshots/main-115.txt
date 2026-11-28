@@ -1,0 +1,599 @@
+os_str_bytes vs bstr non-utf8 paths rust at DuckDuckGo
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+
+
+  
+
+  
+    
+  
+
+  
+    
+
+    
+      
+
+      
+        
+          
+          
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+              All Regions
+            
+              Argentina
+            
+              Australia
+            
+              Austria
+            
+              Belgium (fr)
+            
+              Belgium (nl)
+            
+              Brazil
+            
+              Bulgaria
+            
+              Canada (en)
+            
+              Canada (fr)
+            
+              Catalonia
+            
+              Chile
+            
+              China
+            
+              Colombia
+            
+              Croatia
+            
+              Czech Republic
+            
+              Denmark
+            
+              Estonia
+            
+              Finland
+            
+              France
+            
+              Germany
+            
+              Greece
+            
+              Hong Kong
+            
+              Hungary
+            
+              Iceland
+            
+              India (en)
+            
+              Indonesia (en)
+            
+              Ireland
+            
+              Israel (en)
+            
+              Italy
+            
+              Japan
+            
+              Korea
+            
+              Latvia
+            
+              Lithuania
+            
+              Malaysia (en)
+            
+              Mexico
+            
+              Netherlands
+            
+              New Zealand
+            
+              Norway
+            
+              Pakistan (en)
+            
+              Peru
+            
+              Philippines (en)
+            
+              Poland
+            
+              Portugal
+            
+              Romania
+            
+              Russia
+            
+              Saudi Arabia
+            
+              Singapore
+            
+              Slovakia
+            
+              Slovenia
+            
+              South Africa
+            
+              Spain (ca)
+            
+              Spain (es)
+            
+              Sweden
+            
+              Switzerland (de)
+            
+              Switzerland (fr)
+            
+              Taiwan
+            
+              Thailand (en)
+            
+              Turkey
+            
+              US (English)
+            
+              US (Spanish)
+            
+              Ukraine
+            
+              United Kingdom
+            
+              Vietnam (en)
+            
+          
+        
+
+        
+          
+            
+              Any Time
+            
+              Past Day
+            
+              Past Week
+            
+              Past Month
+            
+              Past Year
+            
+          
+        
+      
+    
+
+    
+
+    
+      
+      
+        
+          
+            
+
+            
+              
+                
+                   
+                    
+                      
+                        OsStr in std::ffi - Rust
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            doc.rust-lang.org/std/ffi/struct.OsStr.html
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        As discussed in the OsString introduction, OsString and OsStr store strings in a form best suited for cheap inter-conversion between native-platform and Rust string forms, which may differ significantly from both of them, including in storage size and encoding.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        Path, OsStr, and supporting non-UTF-8 paths/inputs
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            users.rust-lang.org/t/path-osstr-and-supporting-non-utf-8-paths-inputs/64826
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        To add to your String / Path problem — hardly anybody uses OsStr (ing) for file names and args_os () for path arguments. Even clap hardcoded a String assumption, and you can panic Cargo and almost every Rust tool by providing a non-Unicode path.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        bstr - Rust - Docs.rs
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            docs.rs/bstr/latest/bstr/
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Byte strings are just like standard Unicode strings with one very important difference: byte strings are only conventionally UTF-8 while Rust's standard Unicode strings are guaranteed to be valid UTF-8.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        ByteSlice in bstr - Rust
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            docs.rs/bstr/latest/bstr/trait.ByteSlice.html
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        When the underlying bytes of OS strings are accessible, then this always succeeds and is zero cost. Otherwise, this returns None if the given OS string is not valid UTF-8. (For example, when the underlying bytes are inaccessible on Windows, file paths are allowed to be a sequence of arbitrary 16-bit integers.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        OsString in std::ffi - Rust
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            doc.rust-lang.org/std/ffi/struct.OsString.html
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        As discussed in the OsString introduction, OsString and OsStr store strings in a form best suited for cheap inter-conversion between native-platform and Rust string forms, which may differ significantly from both of them, including in storage size and encoding.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        string - Whats the most direct way to convert a Path to a *c_char ...
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            stackoverflow.com/questions/38948669/whats-the-most-direct-way-to-convert-a-path-to-a-c-char
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Before you pass a path to a C function, you must determine what encoding it's expecting the string to be in, and if it doesn't match Rust's encoding, you'll have to convert it before wrapping it in a CString.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        rust - How to convert OsString into utf-8 encoded string in platform ...
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            stackoverflow.com/questions/76824839/how-to-convert-osstring-into-utf-8-encoded-string-in-platform-independent-way
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        On Unix, OsString is a Vec<u8> and can be any arbitrary bytes, expected to be UTF-8. On Windows OsString is currently in WTF-8 (source), which is a superset of UTF-8 that allows you to represent ill-formed UTF-16 in specifically-ill-formed UTF-8.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        Idiomatic way to convert non-UTF-8 vector slice to PathBuf
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            users.rust-lang.org/t/idiomatic-way-to-convert-non-utf-8-vector-slice-to-pathbuf/47737
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        The first thing I would check is that the path doesn't contain any leading or trailing whitespace characters or non-printing control characters. Instead of printing it with the " {}" formatting string, try " {:?}" (Debug formatting), which will escape any control characters.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        How to Handle Platform-Specific File Paths in Rust
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            www.rustfaq.org/en/how-to-handle-platform-specific-file-paths-in-rust/
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Handling platform-specific file paths in Rust lets your program manage file locations correctly on Windows, Linux, and macOS without writing separate code for each.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        String and Path Conversions | BurntSushi/bstr | DeepWiki
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            deepwiki.com/BurntSushi/bstr/3.4-string-and-path-conversions
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        This page documents the conversion methods on the ByteSlice trait (src/ext_slice.rs) that produce &str, String, OsStr, OsString, Path, and PathBuf values from & [u8].
+                      
+                    
+
+                    
+                  
+                
+              
+            
+
+            
+              
+              
+                
+                  
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                      
+                    
+                    
+                    
+                    
+                  
+                
+              
+            
+
+            
+              Feedback

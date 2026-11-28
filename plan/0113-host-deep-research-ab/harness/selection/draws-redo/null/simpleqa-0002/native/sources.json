@@ -1,0 +1,29 @@
+{
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Radcliffe_College",
+      "quote": "Radcliffe College was a women's liberal arts college in Cambridge, Massachusetts, that was founded in 1879. [...] In 1999, it was merged into Harvard University.",
+      "locator": "Lead section (opening paragraph, immediately after the infobox); first and last sentences of the paragraph. The article's short description line above the infobox reads \"Women's college in Cambridge, Massachusetts (1878\u20131999)\", and the infobox rows read \"Type | Private liberal arts college Women's college\" and \"Location | Cambridge, Massachusetts, U.S.\"; the sentence \"This modification of the Annex was chartered by the Commonwealth of Massachusetts as Radcliffe College in 1894.\" appears in History \u2192 19th century, and \"Under the terms of the 1999 consolidation, Radcliffe Yard and the Radcliffe Quadrangle retain the \u201cRadcliffe\u201d designation in perpetuity.\" in the final paragraph of the lead."
+    },
+    {
+      "url": "https://simple.wikipedia.org/wiki/Radcliffe_College",
+      "quote": "Radcliffe College was a women's liberal arts college in Cambridge, Massachusetts, the female college attached to Harvard University.",
+      "locator": "Lead section (opening paragraph under \"From Simple English Wikipedia, the free encyclopedia\"), first sentence; the next sentence adds \"It was also one of the Seven Sisters colleges.\""
+    },
+    {
+      "url": "https://en.wikisource.org/wiki/The_New_International_Encyclop%C3%A6dia/Radcliffe_College",
+      "quote": "RADCLIFFE COLLEGE. An institution for the higher education of women at Cambridge, Mass., founded in 1879 by the Society for the Collegiate Instruction of Women.",
+      "locator": "Body of the entry \"The New International Encyclop\u00e6dia/Radcliffe College\" (1905 edition), opening sentence of the article text"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Radcliffe_Institute_for_Advanced_Study",
+      "quote": "Founded in 1999 as the successor of Radcliffe College, originally a women's college affiliated with Harvard.",
+      "locator": "Lead section (opening paragraph), final sentence; the preceding sentence begins \"The Radcliffe Institute for Advanced Study at Harvard University, also known as the Harvard Radcliffe Institute, is an institute of Harvard University that fosters interdisciplinary research\""
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Women%27s_colleges_in_the_United_States",
+      "quote": "In 1999 Radcliffe College was dissolved and Harvard University assumed full responsibility over the affairs of female undergraduates. Radcliffe is now the Radcliffe Institute for Advanced Study at Harvard University.",
+      "locator": "Section \"20th-century\" \u2192 subsection \"Coeducation\", sentences describing the merger of the first of the two Seven Sisters colleges to change status; the same article's lead gives the current size of the category (\"There are approximately 29 active women's colleges in the United States in 2024, down from a peak of 281 such colleges in the 1960s\") and its History \u2192 Origins and types subsection names Radcliffe College among the notable 19th-century coordinate colleges"
+    }
+  ]
+}

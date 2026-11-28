@@ -1,0 +1,599 @@
+ripgrep vs ast-grep structural search comparison at DuckDuckGo
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+
+
+  
+
+  
+    
+  
+
+  
+    
+
+    
+      
+
+      
+        
+          
+          
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+              All Regions
+            
+              Argentina
+            
+              Australia
+            
+              Austria
+            
+              Belgium (fr)
+            
+              Belgium (nl)
+            
+              Brazil
+            
+              Bulgaria
+            
+              Canada (en)
+            
+              Canada (fr)
+            
+              Catalonia
+            
+              Chile
+            
+              China
+            
+              Colombia
+            
+              Croatia
+            
+              Czech Republic
+            
+              Denmark
+            
+              Estonia
+            
+              Finland
+            
+              France
+            
+              Germany
+            
+              Greece
+            
+              Hong Kong
+            
+              Hungary
+            
+              Iceland
+            
+              India (en)
+            
+              Indonesia (en)
+            
+              Ireland
+            
+              Israel (en)
+            
+              Italy
+            
+              Japan
+            
+              Korea
+            
+              Latvia
+            
+              Lithuania
+            
+              Malaysia (en)
+            
+              Mexico
+            
+              Netherlands
+            
+              New Zealand
+            
+              Norway
+            
+              Pakistan (en)
+            
+              Peru
+            
+              Philippines (en)
+            
+              Poland
+            
+              Portugal
+            
+              Romania
+            
+              Russia
+            
+              Saudi Arabia
+            
+              Singapore
+            
+              Slovakia
+            
+              Slovenia
+            
+              South Africa
+            
+              Spain (ca)
+            
+              Spain (es)
+            
+              Sweden
+            
+              Switzerland (de)
+            
+              Switzerland (fr)
+            
+              Taiwan
+            
+              Thailand (en)
+            
+              Turkey
+            
+              US (English)
+            
+              US (Spanish)
+            
+              Ukraine
+            
+              United Kingdom
+            
+              Vietnam (en)
+            
+          
+        
+
+        
+          
+            
+              Any Time
+            
+              Past Day
+            
+              Past Week
+            
+              Past Month
+            
+              Past Year
+            
+          
+        
+      
+    
+
+    
+
+    
+      
+      
+        
+          
+            
+
+            
+              
+                
+                   
+                    
+                      
+                        ast-grep vs ripgrep vs ugrep (2026): code search for AI agents
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            xerj.org/compare/ast-grep-vs-ripgrep-vs-ugrep
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        For each search you run in this repository, use ripgrep for names and regex, ast-grep for code shapes and rewrites, and ugrep for Boolean or fuzzy queries over mixed files.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        Code Search for AI Agents: ripgrep, ast-grep, or Semantic?
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            ceaksan.com/en/code-search-for-ai-agents-which-tool-when
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        When an AI coding agent searches a codebase, there are three layers: lexical (ripgrep), structural (ast-grep), and semantic (repo-map, embeddings). The right question is not which is better, but in what order.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        ripgrep vs grep: Performance Benchmarks and Why AI Agents Use rg
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            dev.to/rahulxsingh/ripgrep-vs-grep-performance-benchmarks-and-why-ai-agents-use-rg-1716
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        This guide breaks down the actual performance differences between ripgrep and grep, explains why AI coding agents chose ripgrep, and gives you practical advice on when to use each tool.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        Comparison With Other Frameworks | ast-grep
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            ast-grep.github.io/advanced/tool-comparison
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        This comparison is based on the author's personal experience and opinion, which may not be accurate or comprehensive. The author respects and appreciates all the other tools and their developers, and does not intend to criticize or endorse any of them.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        ripgrep vs grep - Complete Comparison & Migration Guide
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            ripgrep.dev/vs/grep/
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Compare ripgrep vs grep: speed benchmarks, feature comparison, command equivalents, and migration guide. Learn when to use each tool and how to switch.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        ripgrep vs ast-grep vs Zoekt vs Semgrep - menuagentic.com
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            menuagentic.com/blogs/ripgrep-vs-ast-grep-vs-zoekt-vs-semgrep/
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Now that the frontier coding agents have dropped the embedding index and search the tree directly, the search binary behind the agent's Grep tool is a product decision rather than a detail.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        ripgrep Comparisons - vs grep, ag, ack
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            ripgrep.dev/vs/
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Detailed comparisons of ripgrep against grep, ag (The Silver Searcher), and ack. Feature tables, benchmark data, command equivalents, and migration guides.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        ast-grep | structural search/rewrite tool for many languages
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            ast-grep.github.io
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        ast-grep is a versatile and flexible tool for linting code with AST patterns. You can easily add new customized rules with intuitive syntax and enjoy pretty error reporting out of box.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        grep, ripgrep, ast-grep, and what AI coding agents actually need
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            agentmako.drhalto.com/blog/grep-ripgrep-ast-grep-vs-typed-tools.html
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        grep is excellent. ripgrep made it faster. ast-grep made it structural. None of them are the right primitive when an AI coding agent is doing the searching. Here's why — and what to use instead.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        Structural Search and a Search Toolkit You Keep
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            kindatechnical.com/reading-large-codebases/structural-search-with-ast-grep-and-semgrep.html
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        This lesson covers ast-grep and Semgrep for those questions, then turns the searches you repeat into a small toolkit you keep: a ripgrep configuration file, shell functions, a script or two, and an understanding of what your editor's search panel is doing.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+
+            
+              
+              
+                
+                  
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                      
+                    
+                    
+                    
+                    
+                  
+                
+              
+            
+
+            
+              Feedback

@@ -1,0 +1,821 @@
+[Skip to content](#start-of-content)
+
+## Navigation Menu
+
+[](/)
+
+[Sign in](/login?return_to=https%3A%2F%2Fgithub.com%2FBurntSushi%2Fripgrep%2Fissues%2F176)
+
+-
+
+  Products
+
+  -
+
+    Platform
+
+    - [GitHubRepository hosting, code review, and collaboration](https://github.com/platform)
+
+    - [CopilotAI coding agent for tasks, projects, and automated work](https://github.com/features/copilot)
+
+  -
+
+    Build & Ship
+
+    - [ActionsCI/CD and automation](https://github.com/features/actions)
+
+    - [Code QualityQuality analysis, fixes, and enforcement](https://github.com/features/code-quality)
+
+    - [CodespacesCloud development environments](https://github.com/features/codespaces)
+
+  -
+
+    Secure
+
+    - [Code SecurityVulnerability detection and remediation](https://github.com/security/advanced-security/code-security)
+
+    - [Secret ProtectionSecret scanning and leak prevention](https://github.com/security/advanced-security/secret-protection)
+
+  [All Features](https://github.com/features)
+
+-
+
+  Developers
+
+  -
+
+    Learn
+
+    - [Documentation](https://docs.github.com/en)
+
+    - [Training](https://learn.github.com/skills)
+
+    - [Certifications](https://learn.github.com/credentials)
+
+  -
+
+    Build
+
+    - [Build with Copilot](https://github.com/features/ai)
+
+    - [Customize Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-copilot-overview)
+
+    - [Integrations](https://github.com/marketplace)
+
+  -
+
+    Explore
+
+    - [Trending repos](https://github.com/trending)
+
+    - [GitHub Sponsors](https://github.com/open-source/sponsors)
+
+    - [Developer articles](https://github.com/resources/articles)
+
+  -
+
+    Changelog
+
+    - [ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.](https://github.blog/changelog/)
+
+-
+
+  Businesses
+
+  -
+
+    By Stage
+
+    - [Enterprises](https://github.com/enterprise)
+
+    - [Team](https://github.com/team)
+
+    - [Startups](https://github.com/enterprise/startups)
+
+    - [Nonprofits](https://github.com/solutions/industry/nonprofits)
+
+  -
+
+    By Industry
+
+    - [Healthcare](https://github.com/solutions/industry/healthcare)
+
+    - [Financial services](https://github.com/solutions/industry/financial-services)
+
+    - [Manufacturing](https://github.com/solutions/industry/manufacturing)
+
+    - [Government](https://github.com/solutions/industry/government)
+
+    - [See all industries](https://github.com/solutions/industry)
+
+  -
+
+    Evaluate GitHub
+
+    - [Why GitHub](https://github.com/why-github)
+
+    - [Customer Stories](https://github.com/customer-stories)
+
+    - [Business insights](https://github.com/solutions/executive-insights)
+
+    - [Trust Center](https://github.com/trust-center)
+
+  -
+
+    Add-ons
+
+    - [GitHub Advanced SecurityEnterprise-grade code security](https://github.com/security/advanced-security)
+
+    - [Copilot for businessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+
+    - [Premium SupportEnterprise-grade 24/7 support](https://github.com/enterprise/premium-support)
+
+-
+
+  Resources
+
+  -
+
+    Learn & Connect
+
+    - [Documentation](https://docs.github.com/en)
+
+    - [Resource center](https://github.com/resources)
+
+    - [Blog](https://github.blog/)
+
+    - [Events & webinars](https://github.com/resources/events)
+
+    - [Community Forum](https://github.com/orgs/community/discussions)
+
+    - [Customer Stories](https://github.com/customer-stories)
+
+    - [Integrations](https://github.com/marketplace)
+
+  -
+
+    Support
+
+    - [Customer support](https://help.github.com/)
+
+    - [Training](https://learn.github.com/skills)
+
+    - [GitHub Status](https://www.githubstatus.com/)
+
+  -
+
+    Company
+
+    - [About](https://github.com/about)
+
+    - [Partners](https://github.com/partners)
+
+    - [Changelog](https://github.blog/changelog/)
+
+  -
+
+    GitHub Universe
+
+    - [GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.](https://githubuniverse.com/)
+
+- [Pricing](https://github.com/pricing)
+
+Search
+
+[Sign in](/login?return_to=https%3A%2F%2Fgithub.com%2FBurntSushi%2Fripgrep%2Fissues%2F176)
+
+[Sign up](/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E%2Fvoltron%2Fissues_fragments%2Fissue_layout&source=header-repo&source_repo=BurntSushi%2Fripgrep)
+
+1. [BurntSushi](/BurntSushi)
+
+2. [ripgrep](/BurntSushi/ripgrep)
+
+## Repository navigation
+
+- [Code](/BurntSushi/ripgrep)
+
+- [Issues (77)](/BurntSushi/ripgrep/issues)
+
+- [Pull requests (5)](/BurntSushi/ripgrep/pulls)
+
+- [Discussions](/BurntSushi/ripgrep/discussions)
+
+- [Actions](/BurntSushi/ripgrep/actions)
+
+- [Security and quality](/BurntSushi/ripgrep/security)
+
+- [Insights](/BurntSushi/ripgrep/pulse)
+
+More items
+
+# support searching across multiple lines \#176
+
+[New issue](/login?return_to=https://github.com/BurntSushi/ripgrep/issues/176)
+
+[New issue](/login?return_to=https://github.com/BurntSushi/ripgrep/issues/176)
+
+Closed
+
+[\#1017](https://github.com/BurntSushi/ripgrep/pull/1017)
+
+Closed
+
+[support searching across multiple lines](/BurntSushi/ripgrep/issues/176#top)\#176
+
+[\#1017](https://github.com/BurntSushi/ripgrep/pull/1017)
+
+Labels
+
+[enhancement](https://github.com/BurntSushi/ripgrep/issues?q=state%3Aopen%20label%3A%22enhancement%22)[libripgrep](https://github.com/BurntSushi/ripgrep/issues?q=state%3Aopen%20label%3A%22libripgrep%22)
+
+Milestone
+
+[](https://github.com/BurntSushi/ripgrep/milestone/1)
+
+libripgrep
+
+## Description
+
+[![@isobit](https://avatars.githubusercontent.com/u/3468064?u=b059770d5c27706f61a2bde735aebcb18856b8ed&v=4&size=48)](https://github.com/isobit)
+
+[isobit](https://github.com/isobit)
+
+opened [on Oct 13, 2016](https://github.com/BurntSushi/ripgrep/issues/176#issue-182906143)
+
+Say for example I'm trying to find instances of `click` that reside in a `listeners` block, like so:
+
+```
+listeners: {
+    foo: ...
+    click: ....
+}
+```
+
+According to the Rust regex docs, I should be able to do: `rg '(?s)listeners.+click'`, but this doesn't seem to work. Does ripgrep not support multiline regex?
+
+👍React with 👍61Reacted by Timothee Cour, Samuel Colvin, Hans Gerwitz, Jan Niklas Hasse, kennytm, Piotr Ciążyński, kmolerov, Tom, Dror Levin, Felix Meyer-Wolters and 51 more
+
+## Activity
+
+1.
+
+   ### BurntSushi commented on Oct 13, 2016
+
+   [![@BurntSushi](https://avatars.githubusercontent.com/u/456674?u=6b60f689b8054473ea9d8bddc42211e12ffacda2&v=4&size=48)](/BurntSushi)
+
+   [BurntSushi](/BurntSushi)
+
+   [on Oct 13, 2016](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-253652811)
+
+   Owner
+
+>    Does ripgrep not support multiline regex?
+
+   Correct. Not even the `s` flag will help, because `ripgrep` explicitly instructs the regex automaton to never match `\n`. Like `grep`, `ripgrep` is a *line oriented search tool*.
+
+`ripgrep`    can perform a search in two different ways. One of them reads a chunk of bytes at a time and searches it. The other memory maps the file and searches that all at once. The former has a number of advantages, including being faster when searching a large number of small files in parallel and being able to search streams in constant memory. The latter has the advantage of being faster for single files (sometimes) and much simpler to implement.
+
+   The former *only works* because search is line oriented. A multiline regex can technically match, say, 2GB of data, which is completely incompatible with searching small chunks at a time.
+
+   The latter could be made to work with multiline search, but memory maps can't search stdin for example. So a multiline search on stdin would have to block and read all of stdin into memory before searching. (There exists a way around even this, but it requires changing the regex engine to be capable of incremental search, which is an even bigger change, but theoretically possible.)
+
+   multiline searching therefore comes with significant implementation complexity, and IMO is a pretty niche use case. I can also imagine it having a pretty big impact on the printing code. This fact alone is a good reason why it may never be in `ripgrep` proper, but perhaps once [\#162](https://github.com/BurntSushi/ripgrep/issues/162) is done, others can take a crack at it.
+
+   This is a good example of a feature that The Silver Searcher has that `ripgrep` may either never have or won't have for a long time.
+
+   👍React with 👍13Reacted by Braham Snyder, Tadas Sasnauskas, Ian Channing, Darian Moody, kalebo, Seamus Abshere, harry han, Chris Erin, sudeepdalal-enjoy, Roger Pack and 3 more
+
+   😄React with 😄2Reacted by Conrad Meyer and Chris Erin
+
+2.
+
+   [![](https://avatars.githubusercontent.com/u/456674?s=64&u=6b60f689b8054473ea9d8bddc42211e12ffacda2&v=4)BurntSushi](/BurntSushi)
+
+   closed this as [completed](/BurntSushi/ripgrep/issues?q=is%3Aissue%20state%3Aclosed%20archived%3Afalse%20reason%3Acompleted)[on Oct 13, 2016](https://github.com/BurntSushi/ripgrep/issues/176#event-823209607)
+
+3.
+
+   ### isobit commented on Oct 13, 2016
+
+   [![@isobit](https://avatars.githubusercontent.com/u/3468064?u=b059770d5c27706f61a2bde735aebcb18856b8ed&v=4&size=48)](/isobit)
+
+   [isobit](/isobit)
+
+   [on Oct 13, 2016](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-253672494)
+
+   Author
+
+   Gotcha, thanks for the explanation. I really like ripgrep as a tool, just was hoping to use it for this case too 😉 .
+
+   👍React with 👍1Reacted by Conrad Meyer
+
+4.
+
+   ### BurntSushi commented on Oct 13, 2016
+
+   [![@BurntSushi](https://avatars.githubusercontent.com/u/456674?u=6b60f689b8054473ea9d8bddc42211e12ffacda2&v=4&size=48)](/BurntSushi)
+
+   [BurntSushi](/BurntSushi)
+
+   [on Oct 13, 2016](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-253672980)
+
+   Owner
+
+   @joshglendenning Yeah, I admit, it would be nice, and if it were easy, I'd have no problems with it. While I do consider it niche, I have no doubts that it would be quite useful!
+
+   Once I split out most of the pieces of `ripgrep` to library form, perhaps there will be interest in building other tools for more niche use cases! I will keep this case in mind as I do that though.
+
+   👍React with 👍1Reacted by B
+
+5.
+
+   ### maxbrunsfeld commented on Jan 9, 2017
+
+   [![@maxbrunsfeld](https://avatars.githubusercontent.com/u/326587?v=4&size=48)](/maxbrunsfeld)
+
+   [maxbrunsfeld](/maxbrunsfeld)
+
+   [on Jan 9, 2017](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-271387563)
+
+   This is a really cool tool, but I might suggest including this as a caveat in the README, alongside the comparisons to `ag`, since `ag` does support multi-line patterns.
+
+   👍React with 👍3Reacted by Hal Carleton, Conrad Meyer and Marvin Sextro
+
+6.
+
+   ### BurntSushi commented on Jan 10, 2017
+
+   [![@BurntSushi](https://avatars.githubusercontent.com/u/456674?u=6b60f689b8054473ea9d8bddc42211e12ffacda2&v=4&size=48)](/BurntSushi)
+
+   [BurntSushi](/BurntSushi)
+
+   [on Jan 10, 2017](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-271455668)
+
+   Owner
+
+   [@maxbrunsfeld](https://github.com/maxbrunsfeld) I've been meaning to add an "anti pitch" section to the README like the one in my blog post. [That's now done.](https://github.com/BurntSushi/ripgrep#why-shouldnt-i-use-ripgrep) Thanks for the reminder!
+
+   👍React with 👍6Reacted by Max Brunsfeld, Ian Channing, Darian Moody, David Runger, B and Raniz Daniel Raneland
+
+7.
+
+   [![](https://avatars.githubusercontent.com/u/456674?s=64&u=6b60f689b8054473ea9d8bddc42211e12ffacda2&v=4)BurntSushi](/BurntSushi)
+
+   reopened this [on Mar 17, 2017](https://github.com/BurntSushi/ripgrep/issues/176#event-1003760678)
+
+8.
+
+   ### BurntSushi commented on Mar 17, 2017
+
+   [![@BurntSushi](https://avatars.githubusercontent.com/u/456674?u=6b60f689b8054473ea9d8bddc42211e12ffacda2&v=4&size=48)](/BurntSushi)
+
+   [BurntSushi](/BurntSushi)
+
+   [on Mar 17, 2017](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-287240086)
+
+   Last edited by BurntSushi
+
+   Owner
+
+   I'm going to re-open this, because it's one of the most highly requested features.
+
+   Nothing has changed about the [problems I outlined above](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-253652811). However, multiline search needn't be the default. If we provide it as a flag, then we can do what we need to do to support multiline search only when that flag is provided. The critical thing that multiline search needs is a *complete* sequence of bytes in memory to search. Memory maps can provide this, but failing that, we would need to read the entire file into memory before starting a search.
+
+   Other than using heap space proportional to the file being searched, the fundamental issue with this flag is when it's used in conjunction with searching stdin. Namely, ripgrep will need to block until EOF is read on stdin before a search can even start. Alternatively, multiline search simply wouldn't be allowed on stdin. The silver searcher will in fact do this silently when searching stdin:
+
+```
+/* TODO: this will only match single lines. multi-line regexes silently don't match */
+void search_stream(FILE *stream, const char *path) {
+    // ...
+}
+```
+
+   I don't like the "silent" idea, but stopping ripgrep with an error is certainly something I'd be open to. Neither seem like good choices to me, but I don't think it should block this feature altogether.
+
+   N.B. This is a significant feature and it would have to be part of the libripgrep effort.
+
+   👍React with 👍25Reacted by Dakara, Mark Stacey, Stephan Sokolow, Josh Glendenning, Greg Morenz, John Kurkowski, silvio, Samuel Colvin, Waldir Pimenta, Thaddée Tyl and 15 more
+
+   🎉React with 🎉1Reacted by Adam Porter
+
+9.
+
+   ### BurntSushi commented on Mar 17, 2017
+
+   [![@BurntSushi](https://avatars.githubusercontent.com/u/456674?u=6b60f689b8054473ea9d8bddc42211e12ffacda2&v=4&size=48)](/BurntSushi)
+
+   [BurntSushi](/BurntSushi)
+
+   [on Mar 17, 2017](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-287240706)
+
+   Owner
+
+   The other thing I forgot to mention is that multiline search will negate inner literal optimizations. Normal prefix and, in special cases, suffix, literal optimizations will still be performed as part of the regex engine. (I've long thought about making inner literal optimizations work on arbitrary strings, but it's hard.)
+
+10.
+
+    [![](https://avatars.githubusercontent.com/u/456674?s=64&u=6b60f689b8054473ea9d8bddc42211e12ffacda2&v=4)BurntSushi](/BurntSushi)
+
+    added
+
+    [libripgrep](/BurntSushi/ripgrep/issues?q=state%3Aopen%20label%3A%22libripgrep%22)
+
+    [on Mar 17, 2017](https://github.com/BurntSushi/ripgrep/issues/176#event-1003772522)
+
+11.
+
+    [![](https://avatars.githubusercontent.com/u/456674?s=64&u=6b60f689b8054473ea9d8bddc42211e12ffacda2&v=4)BurntSushi](/BurntSushi)
+
+    added this to the [libripgrep](https://github.com/BurntSushi/ripgrep/milestone/1) milestone [on Mar 17, 2017](https://github.com/BurntSushi/ripgrep/issues/176#event-1003772543)
+
+12.
+
+    ### gulshan commented on Mar 17, 2017
+
+    [![@gulshan](https://avatars.githubusercontent.com/u/751732?v=4&size=48)](/gulshan)
+
+    [gulshan](/gulshan)
+
+    [on Mar 17, 2017](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-287242592)
+
+    A naive question/suggestion. Assuming single lines are being loaded for search now, can that be changed to n lines, n set to 10 or 20 or something like that? While a line gets in, another gets out of the load in FIFO fashion? This will not be technically correct for all cases, but may be enough for most cases.
+
+    👍React with 👍3Reacted by Sitaram Chamarty, Adam Porter and Gun Pinyo
+
+13.
+
+    ### d-akara commented on Mar 17, 2017
+
+    [![@d-akara](https://avatars.githubusercontent.com/u/10656375?u=cb7fb7e39abdef9ad482875cd8fce9d5c66fe173&v=4&size=48)](/d-akara)
+
+    [d-akara](/d-akara)
+
+    [on Mar 17, 2017](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-287242682)
+
+    How significant are the trade-offs to the user experience?  
+If doing multiline is more expensive, I'm fine with that as long as single line performance is not impacted.
+
+    Would you actually need a special flag to ripgrep? or can you reliably determine from the expression itself?
+
+    👍React with 👍1Reacted by Adam Porter
+
+14.
+
+    ### BurntSushi commented on Mar 17, 2017
+
+    [![@BurntSushi](https://avatars.githubusercontent.com/u/456674?u=6b60f689b8054473ea9d8bddc42211e12ffacda2&v=4&size=48)](/BurntSushi)
+
+    [BurntSushi](/BurntSushi)
+
+    [on Mar 17, 2017](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-287244512)
+
+    Owner
+
+    Great questions! Keep'em coming.
+
+>     Assuming single lines are being loaded for search now
+
+    They are not. If they were, ripgrep would be very slow. The reasons for this are a bit subtle, but basically, "it's faster to search a huge chunk than it is to break it into little pieces and then search each piece." "Huge chunk" in this case might be the size of some internal buffer, perhaps, 8KB.
+
+    If you're curious about how a fast grep tool works in more detail, check out this section in my blog post on ripgrep: [http://blog.burntsushi.net/ripgrep/#anatomy-of-a-grep](http://blog.burntsushi.net/ripgrep/#anatomy-of-a-grep)
+
+>     can that be changed to n lines, n set to 10 or 20 or something like that? While a line gets in, another gets out of the load in FIFO fashion? This will not be technically correct for all cases, but may be enough for most cases.
+
+    If you have a regex like `a\s+b`, then it's not possible to determine the length of the match up front. You have three choices:
+
+    1. You use a regex engine that supports incremental search. (This is somewhat at odds with performance if "incremental" means "byte at a time." So for something like this, you'd need an incremental engine that can process chunks at a time.) ripgrep's regex engine doesn't support this.
+
+    2. You feed the regex engine every byte you got. (The Plan.)
+
+    3. You arbitrarily cap the size of the match. This will invariably get things wrong and there's no way to escape.
+
+    I still actually strongly believe that multiline search is a very niche feature, but it is one that can be quite useful when the situation calls for it. (A text editor is perhaps one such situation, but ripgrep is first and foremost a command line tool where multiline search feels a lot less common.) Therefore, taking approach (3) doesn't seem worth it. In the common case, memory maps will work just fine and your OS will manage the memory for you. It's only the corner cases that are sub-optimal: when memory maps can't be used (e.g., on virtual files or stdin).
+
+>     How significant are the trade-offs to the user experience? If doing multiline is more expensive, I'm fine with that as long as single line performance is not impacted.
+
+    If `--multiline` is behind a flag, then I'm pretty confident that the standard UX of ripgrep won't be impacted. Including performance.
+
+>     Would you actually need a special flag to ripgrep? or can you reliably determine from the expression itself?
+
+    A flag is 100% necessary. A regex like `a\s+b` shouldn't match across multiple lines by default, because that's what we've all come to expect from line oriented searchers. But it is totally plausible that you might *want* it to. That's when you'd pass a flag.
+
+    👍React with 👍1Reacted by annie
+
+    ❤️React with ❤️2Reacted by annie and Gun Pinyo
+
+15.
+
+    ### d-akara commented on Mar 17, 2017
+
+    [![@d-akara](https://avatars.githubusercontent.com/u/10656375?u=cb7fb7e39abdef9ad482875cd8fce9d5c66fe173&v=4&size=48)](/d-akara)
+
+    [d-akara](/d-akara)
+
+    [on Mar 17, 2017](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-287253582)
+
+>     I still actually strongly believe that multiline search is a very niche feature, but it is one that can be quite useful when the situation calls for it.
+
+    I would agree use is actually niche, but desire to use is not.
+
+    1. It is a bit non intuitive how to properly write a multiline expression. Especially if the engine doesn't support the `. dotAll` matching and even worse if you want to constrain to a range like next N lines.
+
+    2. Due to 1, many use incomplete results although not always knowingly. Most coding languages can have line breaks almost anywhere.
+
+    I would say if you are searching for 2 terms and completeness is important then using multiline would often be your default. However, writing an expression to find termA followed by termB within 5 or less lines is likely not something that rolls off of the fingertips of someone who occasionally uses regular expressions although I think many would find it useful and use such expressions if more intuitive to write.
+
+    👍React with 👍1Reacted by Adam Porter
+
+16.
+
+    ### 84 remaining items
+
+    Load more
+
+17.
+
+    ### roblourens commented on Aug 23, 2018
+
+    [![@roblourens](https://avatars.githubusercontent.com/u/323878?u=5ac0867079679f11d583c7bb813c1bdfb0040440&v=4&size=48)](/roblourens)
+
+    [roblourens](/roblourens)
+
+    [on Aug 23, 2018](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-415607497)
+
+    Contributor
+
+    No, it's just something vscode does.
+
+18.
+
+    ### myfairsyer commented on Aug 24, 2018
+
+    [![@myfairsyer](https://avatars.githubusercontent.com/u/13559472?v=4&size=48)](/myfairsyer)
+
+    [myfairsyer](/myfairsyer)
+
+    [on Aug 24, 2018](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-415666361)
+
+>     If you know of a regex engine that permits a literal \\n to match \\r\\n then I'd like to have a link to that so I can investigate!
+
+    [@BurntSushi](https://github.com/BurntSushi) Most probably I only encountered it in text editors like VSCode.
+
+>     it's useful in an editor but I wouldn't use that as inspiration for ripgrep.
+
+    [@roblourens](https://github.com/roblourens) Would you mind to elaborate?  
+And does that mean that VSCode will behave differently inside an editor and when searching across files?
+
+19.
+
+    ### roblourens commented on Aug 24, 2018
+
+    [![@roblourens](https://avatars.githubusercontent.com/u/323878?u=5ac0867079679f11d583c7bb813c1bdfb0040440&v=4&size=48)](/roblourens)
+
+    [roblourens](/roblourens)
+
+    [on Aug 24, 2018](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-415791400)
+
+    Last edited by roblourens
+
+    Contributor
+
+    Personally I don't prefer "magic" like that, but yeah I'll have to see whether we can rewrite `\n` to `\r?\n` so that search across files works the same as search inside files.
+
+20.
+
+    ### myfairsyer commented on Aug 24, 2018
+
+    [![@myfairsyer](https://avatars.githubusercontent.com/u/13559472?v=4&size=48)](/myfairsyer)
+
+    [myfairsyer](/myfairsyer)
+
+    [on Aug 24, 2018](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-415806792)
+
+>     it's useful in an editor but I wouldn't use that as inspiration for ripgrep.
+
+>     [@roblourens](https://github.com/roblourens) Would you mind to elaborate?
+
+>     Personally I don't prefer "magic" like that
+
+    [@roblourens](https://github.com/roblourens)  
+I was rather driving at the distinction between text editor and ripgrep.  
+I couldn't quite follow.  
+Is it b/c you consider ripgrep as a command line tool having a more advanced audience which demands more control and less *magic* than a graphical text editor?
+
+    [@BurntSushi](https://github.com/BurntSushi)  
+I don't want to derail or hijack this therad for irrelevant discussions.  
+You said you'd like to know more and investigate and found VSCode's behavior interesting.  
+If you don't anymore tell me.
+
+21.
+
+    ### wmww commented on Oct 31, 2018
+
+    [![@wmww](https://avatars.githubusercontent.com/u/9331264?u=81c77a3ecc31f353ef5f6e8978a99288115c8b37&v=4&size=48)](/wmww)
+
+    [wmww](/wmww)
+
+    [on Oct 31, 2018](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-434840299)
+
+    Last edited by wmww
+
+    Currently, if you try to make a multiline search without the `-U/--multiline` option, ripgrep errors with `the literal '"\n"' is not allowed in a regex`. Would it make sense to mention the existence of a multiline enabling option here?
+
+22.
+
+    ### BurntSushi commented on Oct 31, 2018
+
+    [![@BurntSushi](https://avatars.githubusercontent.com/u/456674?u=6b60f689b8054473ea9d8bddc42211e12ffacda2&v=4&size=48)](/BurntSushi)
+
+    [BurntSushi](/BurntSushi)
+
+    [on Oct 31, 2018](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-434848180)
+
+    Owner
+
+    [@wmww](https://github.com/wmww) That should already be done on master. See: [\#1055](https://github.com/BurntSushi/ripgrep/issues/1055)
+
+    Also, please file new issues for new requests.
+
+    👍React with 👍1Reacted by Sophie Winter
+
+23.
+
+    ### unphased commented on Nov 25, 2020
+
+    [![@unphased](https://avatars.githubusercontent.com/u/1542910?v=4&size=48)](/unphased)
+
+    [unphased](/unphased)
+
+    [on Nov 25, 2020](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-733974923)
+
+    Last edited by unphased
+
+    ~~Hi, I'm curious if there is a way to make multiline dot non-greedy? I tried `(?s).*?` and `.*?` under `--multiline-dotall` and neither worked. It seems with multiline mode, the `.*?` fails to become non-greedy. Is there an underlying reason for this?~~
+
+    ~~`[^>]` and such work under multiline mode, though, which is the less general way to do sort of non-greedy stuff.~~
+
+    😕React with 😕1Reacted by Andrew Gallant
+
+24.
+
+    ### BurntSushi commented on Nov 25, 2020
+
+    [![@BurntSushi](https://avatars.githubusercontent.com/u/456674?u=6b60f689b8054473ea9d8bddc42211e12ffacda2&v=4&size=48)](/BurntSushi)
+
+    [BurntSushi](/BurntSushi)
+
+    [on Nov 25, 2020](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-733976602)
+
+    Owner
+
+    Please file a new issue. And please don't use phrases like "does not work" without actually *showing* what you mean by it. Please fill out the complete bug template.
+
+25.
+
+    ### unphased commented on Nov 26, 2020
+
+    [![@unphased](https://avatars.githubusercontent.com/u/1542910?v=4&size=48)](/unphased)
+
+    [unphased](/unphased)
+
+    [on Nov 26, 2020](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-734004679)
+
+    You're right, sorry for trying to resurrect and derail an old issue. I did more testing on this and I think I neglected to consider something with my test. it seems all to work as expected.
+
+    👍React with 👍1Reacted by Andrew Gallant
+
+26.
+
+    ### amosbird commented on Dec 1, 2021
+
+    [![@amosbird](https://avatars.githubusercontent.com/u/5085485?v=4&size=48)](/amosbird)
+
+    [amosbird](/amosbird)
+
+    [on Dec 1, 2021](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-983269656)
+
+    Do we have an option to limit the max number of lines each match can have?
+
+27.
+
+    ### BurntSushi commented on Dec 1, 2021
+
+    [![@BurntSushi](https://avatars.githubusercontent.com/u/456674?u=6b60f689b8054473ea9d8bddc42211e12ffacda2&v=4&size=48)](/BurntSushi)
+
+    [BurntSushi](/BurntSushi)
+
+    [on Dec 1, 2021](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-983623777)
+
+    Owner
+
+    No. And I don't see any obvious way to implement that either. You can usually build such limits into your regex instead.
+
+28.
+
+    ### amosbird commented on Dec 1, 2021
+
+    [![@amosbird](https://avatars.githubusercontent.com/u/5085485?v=4&size=48)](/amosbird)
+
+    [amosbird](/amosbird)
+
+    [on Dec 1, 2021](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-983628616)
+
+>     No. And I don't see any obvious way to implement that either. You can usually build such limits into your regex instead.
+
+    Can we build a regex to match the following? `foo.*[at most three new lines]bar.*[at most three new lines]baz.*` (all together at most three new lines)
+
+29.
+
+    ### BurntSushi commented on Dec 1, 2021
+
+    [![@BurntSushi](https://avatars.githubusercontent.com/u/456674?u=6b60f689b8054473ea9d8bddc42211e12ffacda2&v=4&size=48)](/BurntSushi)
+
+    [BurntSushi](/BurntSushi)
+
+    [on Dec 1, 2021](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-983650727)
+
+    Owner
+
+    [@amosbird](https://github.com/amosbird) Sure? Why not? `foo(.*\n?){0,3}bar(.*\n?){0,3}`, or something like that anyway.
+
+    In the future, I'd really prefer you open new tickets for support questions. Bumping old issues doesn't make these discussions easy to find. There is even a [Q&A forum](https://github.com/BurntSushi/ripgrep/discussions) designed for this purpose. Please use it.
+
+    👍React with 👍1Reacted by Waldir Pimenta
+
+30.
+
+    ### amosbird commented on Dec 1, 2021
+
+    [![@amosbird](https://avatars.githubusercontent.com/u/5085485?v=4&size=48)](/amosbird)
+
+    [amosbird](/amosbird)
+
+    [on Dec 1, 2021](https://github.com/BurntSushi/ripgrep/issues/176#issuecomment-983680281)
+
+>     In the future, I'd really prefer you open new tickets for support questions. Bumping old issues doesn't make these discussions easy to find. There is even a Q&A forum designed for this purpose. Please use it.
+
+    Sure. Will continue the discussion in the Q&A forum.
+
+[Sign up for free](/signup?return_to=https://github.com/BurntSushi/ripgrep/issues/176) **to join this conversation on GitHub.** Already have an account? [Sign in to comment](/login?return_to=https://github.com/BurntSushi/ripgrep/issues/176)
+
+## Metadata
+
+## Metadata
+
+### Assignees
+
+No one assigned
+
+### Labels
+
+[enhancement](https://github.com/BurntSushi/ripgrep/issues?q=state%3Aopen%20label%3A%22enhancement%22)[libripgrep](https://github.com/BurntSushi/ripgrep/issues?q=state%3Aopen%20label%3A%22libripgrep%22)
+
+### Type
+
+No type
+
+### Projects
+
+No projects
+
+### Milestone
+
+- [](https://github.com/BurntSushi/ripgrep/milestone/1)
+
+  libripgrepNo due date
+
+### Relationships
+
+None yet
+
+### Development
+
+No branches or pull requests
+
+## Issue actions
+
+- ![](https://github.githubassets.com/assets/github-copilot-app-light-15ad5534265eeacd.svg)Open in GitHub Copilot app
+
+## Footer
+
+[](https://github.com) © 2026 GitHub, Inc.
+
+### Footer navigation
+
+- [Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
+
+- [Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
+
+- [Security](https://github.com/security)
+
+- [Status](https://www.githubstatus.com/)
+
+- [Community](https://github.community/)
+
+- [Docs](https://docs.github.com/)
+
+- [Contact](https://support.github.com?tags=dotcom-footer)
+
+- Manage cookies
+
+- Do not share my personal information

@@ -1,0 +1,310 @@
+[ Docs.rs](/)
+
+- [ os\_str\_bytes-7.2.1](# "Lossless functionality for platform-native strings")
+
+  - os\_str\_bytes 7\.2.1
+
+  - [ Permalink](/os_str_bytes/7.2.1/os_str_bytes/trait.OsStrBytes.html "Get a link to this specific version")
+
+  - [ Docs.rs crate page](/crate/os_str_bytes/latest "See os_str_bytes in docs.rs")
+
+  - [MIT](https://spdx.org/licenses/MIT) OR [Apache-2.0](https://spdx.org/licenses/Apache-2.0)
+
+  - 22 November 2026
+
+  - Links
+
+  - [ Repository](https://github.com/dylni/os_str_bytes)
+
+  - [ crates.io](https://crates.io/crates/os_str_bytes "See os_str_bytes in crates.io")
+
+  - [ Source](/crate/os_str_bytes/latest/source/ "Browse source of os_str_bytes-7.2.1")
+
+  - Owners
+
+  - [ dylni](https://crates.io/users/dylni)
+
+  - Dependencies
+
+  -
+
+    - [ memchr ^2.3.5 *normal* *optional*](/memchr/^2.3.5/)
+
+    - [ fastrand ^2.0 *dev*](/fastrand/^2.0/)
+
+    - [ lazy\_static ^1.0.3 *dev*](/lazy_static/^1.0.3/)
+
+    - [ tempfile ^3.8 *dev*](/tempfile/^3.8/)
+
+  - Versions
+
+  -
+
+  - [ **100%** of the crate is documented](/crate/os_str_bytes/latest)
+
+- [ Platform](#)
+
+  - [x86\_64-unknown-linux-gnu](/crate/os_str_bytes/latest/target-redirect/os_str_bytes/trait.OsStrBytes.html)
+
+- [ Feature flags](/crate/os_str_bytes/latest/features "Browse available feature flags of os_str_bytes-7.2.1")
+
+-
+
+- [docs.rs](#)
+
+  - [ About docs.rs](/about)
+
+  - [ Badges](/about/badges)
+
+  - [ Builds](/about/builds)
+
+  - [ Metadata](/about/metadata)
+
+  - [ Shorthand URLs](/about/redirections)
+
+  - [ Download](/about/download)
+
+  - [ Rustdoc JSON](/about/rustdoc-json)
+
+  - [ Build queue](/releases/queue)
+
+  - [ Privacy policy](https://foundation.rust-lang.org/policies/privacy-policy/#docs.rs)
+
+- [Rust](#)
+
+  - [Rust website](https://www.rust-lang.org/)
+
+  - [The Book](https://doc.rust-lang.org/book/)
+
+  - [Standard Library API Reference](https://doc.rust-lang.org/std/)
+
+  - [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+
+  - [The Cargo Guide](https://doc.rust-lang.org/cargo/guide/)
+
+  - [Clippy Documentation](https://doc.rust-lang.org/nightly/clippy)
+
+[Skip to main content](#main-content)
+
+## [OsStrBytes](#)
+
+## [os\_str\_bytes](../os_str_bytes/index.html)7\.2.1
+
+## [OsStrBytes](#)
+
+### [Required Methods](#required-methods)
+
+- [assert\_from\_raw\_bytes](#tymethod.assert_from_raw_bytes "assert_from_raw_bytes")
+
+- [from\_io\_bytes](#tymethod.from_io_bytes "from_io_bytes")
+
+- [from\_raw\_bytes](#tymethod.from_raw_bytes "from_raw_bytes")
+
+- [to\_io\_bytes](#tymethod.to_io_bytes "to_io_bytes")
+
+- [to\_io\_bytes\_lossy](#tymethod.to_io_bytes_lossy "to_io_bytes_lossy")
+
+- [to\_raw\_bytes](#tymethod.to_raw_bytes "to_raw_bytes")
+
+### [Dyn Compatibility](#dyn-compatibility)
+
+### [Implementations on Foreign Types](#foreign-impls)
+
+- [OsStr](#impl-OsStrBytes-for-OsStr "OsStr")
+
+- [Path](#impl-OsStrBytes-for-Path "Path")
+
+### [Implementors](#implementors)
+
+## [In crate os\_str\_bytes](index.html)
+
+[os\_str\_bytes](index.html)
+
+# Trait OsStrBytes Copy item path
+
+[Source](../src/os_str_bytes/lib.rs.html#401-570)
+
+```
+pub trait OsStrBytes: Sealed + ToOwned {
+    // Required methods
+    fn assert_from_raw_bytes<'a, S>(string: S) -> Cow<'a, Self>
+       where S: Into<Cow<'a, [u8]>>;
+    fn from_io_bytes(string: &[u8]) -> Option<&Self>;
+    fn from_raw_bytes<'a, S>(string: S) -> Result<Cow<'a, Self>, EncodingError>
+       where S: Into<Cow<'a, [u8]>>;
+    fn to_io_bytes(&self) -> Option<&[u8]>;
+    fn to_io_bytes_lossy(&self) -> Cow<'_, [u8]>;
+    fn to_raw_bytes(&self) -> Cow<'_, [u8]>;
+}
+```
+
+Expand description
+
+A platform agnostic variant of [`OsStrExt`](https://doc.rust-lang.org/nightly/std/os/unix/ffi/os_str/trait.OsStrExt.html "trait std::os::unix::ffi::os_str::OsStrExt").
+
+For more information, see [the module-level documentation](index.html "mod os_str_bytes").
+
+## Required Methods[§](#required-methods)
+
+[Source](../src/os_str_bytes/lib.rs.html#430-432)
+
+#### fn [assert\_from\_raw\_bytes](#tymethod.assert_from_raw_bytes)\<'a, S\>(string: S) \-\> [Cow](https://doc.rust-lang.org/nightly/alloc/borrow/enum.Cow.html "enum alloc::borrow::Cow")\<'a, Self\>
+
+where S: [Into](https://doc.rust-lang.org/nightly/core/convert/trait.Into.html "trait core::convert::Into")\<[Cow](https://doc.rust-lang.org/nightly/alloc/borrow/enum.Cow.html "enum alloc::borrow::Cow")\<'a, \[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>\>,
+
+Available on **crate feature `conversions`** only.
+
+Converts a byte string into an equivalent platform-native string.
+
+##### [§](#panics)Panics
+
+Panics if the string is not valid for the [unspecified encoding](index.html#encoding-conversions "mod os_str_bytes") used by this crate.
+
+##### [§](#examples)Examples
+
+```
+use std::env;
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytes;
+
+let os_string = env::current_exe()?;
+let os_bytes = os_string.to_raw_bytes();
+assert_eq!(os_string, OsStr::assert_from_raw_bytes(os_bytes));
+```
+
+[Source](../src/os_str_bytes/lib.rs.html#459)
+
+#### fn [from\_io\_bytes](#tymethod.from_io_bytes)(string: &\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<&Self\>
+
+Converts a byte string into an equivalent platform-native string, if it is [IO-safe](index.html#user-input "mod os_str_bytes").
+
+##### [§](#examples-1)Examples
+
+```
+use std::ffi::OsStr;
+use std::io;
+use std::io::Read;
+
+use os_str_bytes::OsStrBytes;
+
+let mut io_string = Vec::new();
+let _ = io::stdin().read_to_end(&mut io_string)?;
+let os_string = OsStr::from_io_bytes(&io_string).ok_or_else(|| {
+    io::Error::new(io::ErrorKind::InvalidInput, "invalid input")
+})?;
+println!("{:?}", os_string);
+```
+
+[Source](../src/os_str_bytes/lib.rs.html#492-494)
+
+#### fn [from\_raw\_bytes](#tymethod.from_raw_bytes)\<'a, S\>(string: S) \-\> [Result](https://doc.rust-lang.org/nightly/core/result/enum.Result.html "enum core::result::Result")\<[Cow](https://doc.rust-lang.org/nightly/alloc/borrow/enum.Cow.html "enum alloc::borrow::Cow")\<'a, Self\>, [EncodingError](struct.EncodingError.html "struct os_str_bytes::EncodingError")\>
+
+where S: [Into](https://doc.rust-lang.org/nightly/core/convert/trait.Into.html "trait core::convert::Into")\<[Cow](https://doc.rust-lang.org/nightly/alloc/borrow/enum.Cow.html "enum alloc::borrow::Cow")\<'a, \[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>\>,
+
+Available on **crate feature `checked_conversions`** only.
+
+Converts a byte string into an equivalent platform-native string.
+
+[`assert_from_raw_bytes`](trait.OsStrBytes.html#tymethod.assert_from_raw_bytes "associated function os_str_bytes::OsStrBytes::assert_from_raw_bytes") should almost always be used instead. For more information, see [`EncodingError`](struct.EncodingError.html "struct os_str_bytes::EncodingError").
+
+##### [§](#errors)Errors
+
+See documentation for [`EncodingError`](struct.EncodingError.html "struct os_str_bytes::EncodingError").
+
+##### [§](#examples-2)Examples
+
+```
+use std::env;
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytes;
+
+let os_string = env::current_exe()?;
+let os_bytes = os_string.to_raw_bytes();
+assert_eq!(os_string, OsStr::from_raw_bytes(os_bytes).unwrap());
+```
+
+[Source](../src/os_str_bytes/lib.rs.html#520)
+
+#### fn [to\_io\_bytes](#tymethod.to_io_bytes)(&self) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<&\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>
+
+Converts a platform-native string into an equivalent byte string, if it is [IO-safe](index.html#user-input "mod os_str_bytes").
+
+##### [§](#examples-3)Examples
+
+```
+use std::env;
+use std::io;
+use std::io::Write;
+
+use os_str_bytes::OsStrBytes;
+
+let os_string = env::current_exe()?;
+let io_string = os_string.to_io_bytes().ok_or_else(|| {
+    io::Error::new(io::ErrorKind::InvalidInput, "invalid input")
+})?;
+io::stdout().write_all(io_string)?;
+```
+
+[Source](../src/os_str_bytes/lib.rs.html#546)
+
+#### fn [to\_io\_bytes\_lossy](#tymethod.to_io_bytes_lossy)(&self) \-\> [Cow](https://doc.rust-lang.org/nightly/alloc/borrow/enum.Cow.html "enum alloc::borrow::Cow")\<'\_, \[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>
+
+Converts a platform-native string into an equivalent byte string.
+
+If the string is not [IO-safe](index.html#user-input "mod os_str_bytes"), invalid characters will be replaced with [`REPLACEMENT_CHARACTER`](https://doc.rust-lang.org/nightly/std/primitive.char.html#associatedconstant.REPLACEMENT_CHARACTER "associated constant char::REPLACEMENT_CHARACTER").
+
+##### [§](#examples-4)Examples
+
+```
+use std::env;
+use std::io;
+use std::io::Write;
+
+use os_str_bytes::OsStrBytes;
+
+let os_string = env::current_exe()?;
+let io_string = os_string.to_io_bytes_lossy();
+io::stdout().write_all(&io_string)?;
+```
+
+[Source](../src/os_str_bytes/lib.rs.html#568)
+
+#### fn [to\_raw\_bytes](#tymethod.to_raw_bytes)(&self) \-\> [Cow](https://doc.rust-lang.org/nightly/alloc/borrow/enum.Cow.html "enum alloc::borrow::Cow")\<'\_, \[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>
+
+Available on **crate feature `conversions`** only.
+
+Converts a platform-native string into an equivalent byte string.
+
+The returned string will use an [unspecified encoding](index.html#encoding-conversions "mod os_str_bytes").
+
+##### [§](#examples-5)Examples
+
+```
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytes;
+
+let string = "foobar";
+let os_string = OsStr::new(string);
+assert_eq!(string.as_bytes(), &*os_string.to_raw_bytes());
+```
+
+## Dyn Compatibility[§](#dyn-compatibility)
+
+This trait is **not** [dyn compatible](https://doc.rust-lang.org/nightly/reference/items/traits.html#dyn-compatibility).
+
+*In older versions of Rust, dyn compatibility was called "object safety".*
+
+## Implementations on Foreign Types[§](#foreign-impls)
+
+[Source](../src/os_str_bytes/lib.rs.html#572-614)[§](#impl-OsStrBytes-for-OsStr)
+
+### impl [OsStrBytes](trait.OsStrBytes.html "trait os_str_bytes::OsStrBytes") for [OsStr](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html "struct std::ffi::os_str::OsStr")
+
+[Source](../src/os_str_bytes/lib.rs.html#616-658)[§](#impl-OsStrBytes-for-Path)
+
+### impl [OsStrBytes](trait.OsStrBytes.html "trait os_str_bytes::OsStrBytes") for [Path](https://doc.rust-lang.org/nightly/std/path/struct.Path.html "struct std::path::Path")
+
+## Implementors[§](#implementors)

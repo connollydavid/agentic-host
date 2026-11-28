@@ -1,0 +1,365 @@
+Structural Search and a Search Toolkit You Keep - kindatechnical()
+
+  
+  
+
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+
+  
+  
+
+  
+  
+
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+
+  
+  
+  
+  
+  
+  
+  
+
+  
+  
+
+  
+  
+  
+  
+
+  
+  
+
+
+
+  
+  
+  
+  
+
+
+
+
+
+
+
+Skip to content
+  
+
+  
+    
+      kindatechnical()
+
+      
+        
+          
+            Tracks
+          
+          
+            Concept Atlas
+          
+          Notebook
+          Review
+          
+            
+              Reading Large Codebases 
+            
+            
+              How Code Reading Works
+              First Contact: Orient, Build and Run
+              Finding the Entry Points
+              Searching and Navigating
+              Run-Time Evidence
+              Calls, Data and Concurrency
+              Mapping the Architecture
+              Reading History: Code Archaeology With git
+              Tests, Types and Conventions as Documentation
+              Making Your First Safe Change
+              AI Assistants for Exploring Code
+              Writing It Down and Scaling Knowledge
+            
+          
+        
+      
+
+      
+        
+        
+        
+          
+          
+        
+
+        
+        
+           Log In
+        
+        
+          
+             
+          
+        
+
+        
+        
+          
+        
+
+        
+        
+          
+          0
+        
+
+        
+        
+          
+        
+
+        
+          
+        
+      
+
+    
+  
+
+
+
+
+
+  
+    
+      Home
+      Building software
+      Reading Large Codebases
+      Structural Search and a Search Toolkit You Keep
+    
+  
+
+
+
+
+
+  
+
+
+
+  Reading Large CodebasesLesson 18 of 6001How Code Reading Works1.1Why Large Codebases Resist Linear Reading1.2Start With a Question, Then Choose Breadth or Depth1.3Top-Down, Bottom-Up and the Beacons Experienced Readers See1.4Managing Cognitive Load With a Reading Log02First Contact: Orient, Build and Run2.1Reading the Repository Root and Its Layout2.2Sizing a Codebase: Line Counts, Dependencies and Lockfiles2.3Finding Hotspots With Churn and Ownership From git2.4How It Is Built: Build Systems, CI Files and Reproducible Environments2.5A Green Test Baseline, and Reading the Errors on the Way2.6Run It Small and Find the Configuration That Changes Behaviour03Finding the Entry Points3.1Entry Points in Command-Line Programs: main, Parsers and Subcommands3.2Entry Points in Web Services: Routers, Handlers and Middleware3.3Entry Points in Libraries: Public API Surfaces and Exports3.4Framework Magic: Decorators, Registries and Code Loaded by Name3.5Event-Driven and Asynchronous Entry Points04Searching and Navigating4.1ripgrep Fundamentals: Patterns, File Types, Ignore Rules and Narrowing4.2What to Search For: Definitions, Usages and Symptoms4.3Structural Search and a Search Toolkit You Keep4.4Code Intelligence in Practice: LSP, Definitions, References and Call Hierarchy4.5When Navigation Lies: Dispatch, Hierarchies, Reflection and Generated Code4.6Beyond the Editor: Tags, Precise Indexes and Code Search at Scale05Run-Time Evidence5.1Run-Time Evidence With pdb and debugpy5.2Debuggers Beyond Python: gdb, lldb, Delve, the Node Inspector and rr5.3Probes and Logs: Temporary Instrumentation and Reconstructing Control Flow5.4Watching a Process From Outside: strace and eBPF5.5Following a Request Across Services With OpenTelemetry Traces5.6Execution Maps: Coverage Reports and Flame Graphs06Calls, Data and Concurrency6.1Static Call Graphs: What They Show and What They Miss6.2Following Data and State: Sources, Transformations, Sinks and Hidden State Machines6.3Reading Database Schemas and Migrations as the System's Memory6.4Understanding Concurrency Structure: Threads, Tasks and Shared State07Mapping the Architecture7.1Recovering Architecture From Code: Layers, Boundaries and Seams7.2Recognising Common Architectural Patterns in Real Code7.3Reading a System of Services: Contracts, Catalogs and Ownership7.4Reading Infrastructure as Code to Find Deployment Topology7.5Drawing C4 Context and Container Diagrams From What You Found08Reading History: Code Archaeology With git8.1git log for Archaeology: Paths, Ranges, --follow and -p8.2The Pickaxe and git log -L: When Did This Code Appear and How Did It Evolve?8.3git blame Done Right: -w, -M, -C and Ignoring Reformat Commits8.4From Commit to Discussion: Tickets, Pull Requests and Design Records8.5Finding When Behaviour Changed With git bisect8.6Reading Old Code: Deprecations, Dead Code and Lava Layers09Tests, Types and Conventions as Documentation9.1Reading Tests as Executable Specification9.2What Fixtures, Mocks and Test Doubles Reveal About Dependencies9.3Claims in the Code: Types, Signatures and Comments9.4Learning the House Style: Tooling Config and Unwritten Conventions10Making Your First Safe Change10.1Choosing a Good First Change10.2Before You Touch It: Blast Radius and Characterization Tests10.3Making the Smallest Change That Follows Existing Patterns10.4Verifying Your Change: Tests, Manual Runs and CI10.5Writing a Pull Request Reviewers Can Trust, and Learning From Review11AI Assistants for Exploring Code11.1What Language Models Get Right and Wrong When Reading Code11.2Asking Good Questions: Prompts That Demand Citations to Files and Lines11.3Agentic Exploration: Letting a Coding Agent Search the Repository11.4Verifying AI Explanations and AI-Drawn Maps Against the Code11.5Privacy, Licensing and Policy When Sending Code to AI Services12Writing It Down and Scaling Knowledge12.1Writing a Codebase Map for Your Team12.2Annotated Walkthroughs With CodeTour and Permalinks12.3Onboarding Files for Humans and Agents: README, AGENTS.md and CLAUDE.md12.4Reading Together and Reading for Life: Team Sessions and an Open-Source HabitCapstoneTrace, Verify and Safely Change a Request Path Through Django
+  
+    Module 4 of 12 · Searching and NavigatingReading Large CodebasesLesson 18 of 6001How Code Reading Works1.1Why Large Codebases Resist Linear Reading1.2Start With a Question, Then Choose Breadth or Depth1.3Top-Down, Bottom-Up and the Beacons Experienced Readers See1.4Managing Cognitive Load With a Reading Log02First Contact: Orient, Build and Run2.1Reading the Repository Root and Its Layout2.2Sizing a Codebase: Line Counts, Dependencies and Lockfiles2.3Finding Hotspots With Churn and Ownership From git2.4How It Is Built: Build Systems, CI Files and Reproducible Environments2.5A Green Test Baseline, and Reading the Errors on the Way2.6Run It Small and Find the Configuration That Changes Behaviour03Finding the Entry Points3.1Entry Points in Command-Line Programs: main, Parsers and Subcommands3.2Entry Points in Web Services: Routers, Handlers and Middleware3.3Entry Points in Libraries: Public API Surfaces and Exports3.4Framework Magic: Decorators, Registries and Code Loaded by Name3.5Event-Driven and Asynchronous Entry Points04Searching and Navigating4.1ripgrep Fundamentals: Patterns, File Types, Ignore Rules and Narrowing4.2What to Search For: Definitions, Usages and Symptoms4.3Structural Search and a Search Toolkit You Keep4.4Code Intelligence in Practice: LSP, Definitions, References and Call Hierarchy4.5When Navigation Lies: Dispatch, Hierarchies, Reflection and Generated Code4.6Beyond the Editor: Tags, Precise Indexes and Code Search at Scale05Run-Time Evidence5.1Run-Time Evidence With pdb and debugpy5.2Debuggers Beyond Python: gdb, lldb, Delve, the Node Inspector and rr5.3Probes and Logs: Temporary Instrumentation and Reconstructing Control Flow5.4Watching a Process From Outside: strace and eBPF5.5Following a Request Across Services With OpenTelemetry Traces5.6Execution Maps: Coverage Reports and Flame Graphs06Calls, Data and Concurrency6.1Static Call Graphs: What They Show and What They Miss6.2Following Data and State: Sources, Transformations, Sinks and Hidden State Machines6.3Reading Database Schemas and Migrations as the System's Memory6.4Understanding Concurrency Structure: Threads, Tasks and Shared State07Mapping the Architecture7.1Recovering Architecture From Code: Layers, Boundaries and Seams7.2Recognising Common Architectural Patterns in Real Code7.3Reading a System of Services: Contracts, Catalogs and Ownership7.4Reading Infrastructure as Code to Find Deployment Topology7.5Drawing C4 Context and Container Diagrams From What You Found08Reading History: Code Archaeology With git8.1git log for Archaeology: Paths, Ranges, --follow and -p8.2The Pickaxe and git log -L: When Did This Code Appear and How Did It Evolve?8.3git blame Done Right: -w, -M, -C and Ignoring Reformat Commits8.4From Commit to Discussion: Tickets, Pull Requests and Design Records8.5Finding When Behaviour Changed With git bisect8.6Reading Old Code: Deprecations, Dead Code and Lava Layers09Tests, Types and Conventions as Documentation9.1Reading Tests as Executable Specification9.2What Fixtures, Mocks and Test Doubles Reveal About Dependencies9.3Claims in the Code: Types, Signatures and Comments9.4Learning the House Style: Tooling Config and Unwritten Conventions10Making Your First Safe Change10.1Choosing a Good First Change10.2Before You Touch It: Blast Radius and Characterization Tests10.3Making the Smallest Change That Follows Existing Patterns10.4Verifying Your Change: Tests, Manual Runs and CI10.5Writing a Pull Request Reviewers Can Trust, and Learning From Review11AI Assistants for Exploring Code11.1What Language Models Get Right and Wrong When Reading Code11.2Asking Good Questions: Prompts That Demand Citations to Files and Lines11.3Agentic Exploration: Letting a Coding Agent Search the Repository11.4Verifying AI Explanations and AI-Drawn Maps Against the Code11.5Privacy, Licensing and Policy When Sending Code to AI Services12Writing It Down and Scaling Knowledge12.1Writing a Codebase Map for Your Team12.2Annotated Walkthroughs With CodeTour and Permalinks12.3Onboarding Files for Humans and Agents: README, AGENTS.md and CLAUDE.md12.4Reading Together and Reading for Life: Team Sessions and an Open-Source HabitCapstoneTrace, Verify and Safely Change a Request Path Through Django
+    
+      
+        Module 04 / Searching and Navigating · Lesson 3 of 6
+        Structural Search and a Search Toolkit You Keep
+        14 min readUpdated Nov 2026Practice: 3 predictions, 1 code review, 1 exercise
+      
+      
+newsroom's ArticlesConfig.ready() connects a post_save receiver that notifies the notifier service when an article is published. While reading it you notice that Django's documentation recommends a dispatch_uid argument in some situations, and you want to know how Django itself and newsroom connect their receivers: which connect calls pass dispatch_uid and which do not. Try it with a regex and the problems arrive at once. The formatter has wrapped newsroom's call across five lines. Keyword arguments can appear in any order. Arguments contain nested parentheses. And "a call whose argument list does not contain dispatch_uid" needs a negative lookahead that ripgrep's default engine does not have.The underlying problem is that you are asking a question about code structure while a regex sees only characters. Structural search tools parse each file into a syntax tree and match patterns against the tree, so formatting, line breaks, comments and nesting stop mattering. This lesson covers ast-grep and Semgrep for those questions, then turns the searches you repeat into a small toolkit you keep: a ripgrep configuration file, shell functions, a script or two, and an understanding of what your editor's search panel is doing.The mental model: patterns are code with holesIn both tools a pattern is a fragment of real code in the target language, with some parts replaced by placeholders. The tool parses your pattern, parses every file, and reports each subtree with the same shape. Three consequences follow. The pattern must itself be valid code in the language you name, or it matches nothing. Whitespace and line breaks are irrelevant, so a one-line pattern matches a call spread over five lines. And matching is exact for the parts you write, which is why the placeholders matter so much.ast-grep is a fast, lightweight search-and-rewrite tool built on tree-sitter parsers, close in spirit to ripgrep. Semgrep is a rule engine with more knowledge of each language's semantics and a YAML rule format, built originally for code checks. For reading code, both work as a smarter search.ast-grepInstall it with pip install ast-grep-cli, npm install --global @ast-grep/cli, cargo install ast-grep --locked or brew install ast-grep. It also installs a short alias, sg, but on many Linux systems sg is already the command for running as another group, so this lesson uses the full name. The basic form is ast-grep run -p PATTERN -l LANGUAGE [PATHS], and placeholders are metavariables:MetavariableMatches$NAMEExactly one syntax node, such as one expression or one argument$$$NAMEZero or more nodes, such as the rest of an argument list$_One node, without capturing itcd ~/src/django
+ast-grep run -p '$SIGNAL.connect($$$ARGS)' -l python django/   # every connect call, any arguments
+ast-grep run -p '$SIGNAL.connect($HANDLER)' -l python django/  # only calls with exactly one argument
+ast-grep run -p 'receiver($$$ARGS)' -l python ~/src/newsroom/articles/   # the decorator form
+Predict first
+Will ast-grep run -p '$SIGNAL.connect($HANDLER)' -l python find post_save.connect(handler, sender=Article)?
+Yes: $HANDLER matches the whole argument listNo: $HANDLER matches exactly one node, so a call with a second argument has a different shapeYes, but only if the call is on one lineNo: ast-grep cannot match method calls
+Show answerB. No: $HANDLER matches exactly one node, so a call with a second argument has a different shape $NAME is one syntax node. Use $$$ARGS when the number of arguments should not matter. The miss is silent: you get a tidy, incomplete list.
+The first two show the most common beginner mistake. $HANDLER is one node, so the second pattern silently skips post_save.connect(handler, sender=Article): you get a correct-looking, incomplete result. Use $$$ whenever the number of arguments should not matter. The third catches receivers registered with the @receiver decorator, which calls connect for you inside django/dispatch/dispatcher.py, so the decorated module contains no connect call at all.Expressing absence with a ruleFor "connect calls without dispatch_uid", write a small rule file. ast-grep rules combine a pattern with relational conditions such as has and inside:id: signal-connect-without-dispatch-uid
+language: python
+severity: info
+message: Signal connected without dispatch_uid
+rule:
+  pattern: $SIGNAL.connect($$$ARGS)
+  not:
+    has:
+      stopBy: end
+      kind: keyword_argument
+      regex: ^dispatch_uid\s*=ast-grep scan -r ~/search-rules/connect-without-uid.yml django/ ~/src/newsroom/
+Predict first
+The dispatch_uid rule reports Database.connect(**conn_params) in a database backend. What does that tell you?
+The backend has a signal bugast-grep is broken for keyword argumentsThe pattern matched the shape of the code; structure is not semanticsDatabase is a Django Signal subclass
+Show answerC. The pattern matched the shape of the code; structure is not semantics A structural pattern knows the call's shape, not what $SIGNAL is. A database driver's connect has the same shape as Signal.connect. Read such hits, or constrain the pattern further.
+has with stopBy: end searches every descendant of the matched call, kind restricts it to keyword-argument nodes, and regex checks the node's text. Run it on Django and three lessons arrive at once. First, Django's own code connects most of its internal receivers, such as request_finished.connect(close_old_connections), without dispatch_uid, so absence is not a bug in itself: Signal.connect already ignores a second registration of the same function for the same sender, and dispatch_uid matters when the connecting code can run again with a new function object, for example when a module is imported twice under different names. Second, the results include Database.connect(**conn_params) in the database backends and self.connect() in BaseDatabaseWrapper: the pattern matched the shape, and structure is not semantics. Third, signal.connect(func, **kwargs) inside receiver is reported because the tool cannot see what the dictionary holds. Each of these is a correct report of what is visible and a prompt to read the call. Use --json when you want to post-process the matches.SemgrepSemgrep's open-source engine, Semgrep Community Edition, installs with pip install semgrep or brew install semgrep. For an ad hoc search, give it a language and a pattern, and turn off usage metrics when you search code you do not own:semgrep scan --metrics=off --lang python --pattern '$SIG.connect(..., dispatch_uid=$UID, ...)' django/Its pattern syntax adds a few expressive constructs. ... matches any sequence of arguments or statements. $X matches one expression, and repeated uses must match the same thing. "..." matches any string literal. Keyword arguments match in any position, so the pattern above finds dispatch_uid wherever it appears in the call. Semgrep also resolves simple import aliases, so a pattern for requests.get(...) matches get(url) after from requests import get, which makes it the better tool for questions about how a library is used.A defensive rule: SQL built with string formattingnewsroom has one hand-written query, a reporting helper that uses connection.cursor(). Django's ORM parameterises queries for you, but raw SQL is only safe when values are passed separately from the SQL text, as cursor.execute(sql, params) does: the database driver then sends or quotes them as data, so a slug containing a quote character cannot change the statement. SQL assembled with %, .format() or an f-string mixes data into the statement and is how SQL injection arises. This rule finds the unsafe forms in your own code:rules:
+  - id: sql-built-with-string-formatting
+    languages: [python]
+    severity: WARNING
+    message: SQL text built with string formatting; pass values as query parameters
+    pattern-either:
+      - pattern: $CUR.execute("..." % $ARGS, ...)
+      - pattern: $CUR.execute(f"...", ...)
+      - pattern: $CUR.execute("...".format(...), ...)
+      - pattern: $MODEL.objects.raw("..." % $ARGS, ...)
+      - pattern: $MODEL.objects.raw(f"...", ...)
+      - pattern: $MODEL.objects.raw("...".format(...), ...)semgrep scan --metrics=off --config sql-formatting.yml ~/src/newsroom/pattern-either reports a match if any branch matches. It flags cursor.execute("... WHERE slug = '%s'" % slug) and the f-string version, and it leaves cursor.execute("... WHERE slug = %s", [slug]) alone, because there the %s is a placeholder for the driver, not a Python formatting operation. Test the rule both ways before trusting it: keep a small file with one unsafe and one safe example of each form, and check that the scan reports exactly the unsafe ones. A rule that never fires on the bad example is broken; a rule that fires on the safe example will train everyone to ignore it. Query strings built in a variable first and executed later escape these patterns; Semgrep's taint mode exists for that, and the secure-coding courses cover it.Choosing between rg, ast-grep and SemgrepQuestionBest first toolWhere does this identifier or string appear?rgEvery call to a function, however it is formattedast-grep with $$$Calls of a given shape: one argument, a particular literal, a decoratorast-grepCalls that lack something, or library use through aliasesSemgrep with pattern-not, or an ast-grep rule with notWhich implementation does this call reach?Neither: a language server (lesson 4) or run-time evidence (module 5)Gotchas worth knowing: both tools need the language named, and TypeScript with JSX is tsx in ast-grep; partial fragments such as a bare dictionary entry do not parse, so wrap them in enough context; files that fail to parse (templates, very new syntax) are skipped, so cross-check a surprising zero with rg; and parsing costs more than scanning bytes, so narrow by path on very large trees.The toolkit: capture what you repeatAfter a week in Django you will notice you type the same searches again and again, rebuilding the regex from memory and occasionally getting it wrong. A mistyped definition pattern that misses async def produces a confident wrong answer. Write each one once, test it, and give it a name.A small ripgrep configuration fileripgrep reads a configuration file only if RIPGREP_CONFIG_PATH points to one; there is no default location. The file holds one argument per line, without shell quoting, and # starts a comment.# ~/.config/ripgrep/config  (export RIPGREP_CONFIG_PATH=$HOME/.config/ripgrep/config)
+--smart-case
+# Search .github/ and other dot-directories, but never .git itself.
+--hidden
+--glob=!.git/*
+# Keep minified files from flooding the terminal.
+--max-columns=200
+--max-columns-previewKeep it small. Every default changes every search, including searches colleagues will try to reproduce from your notes. When you record "rg found nothing" in your reading log, also record the command, and check it with rg --no-config.Shell functions for repeated questions# ~/.config/shell/search.sh, sourced from .bashrc or .zshrc
+
+# Definitions of a Python function or class, sync or async.
+pydef() {
+  [ $# -ge 1 ] || { echo 'usage: pydef NAME [PATH...]' >&2; return 2; }
+  rg -n -t py "^\s*(async\s+)?(def|class)\s+$1\b" "${@:2}"
+}
+
+# Whole-word uses of a Python name, definitions removed.
+pyuse() {
+  [ $# -ge 1 ] || { echo 'usage: pyuse NAME [PATH...]' >&2; return 2; }
+  rg -n -t py -w "$1" "${@:2}" | rg -v "(def|class)\s+$1\b"
+}
+
+# Every place a Django setting is read, excluding its default.
+djsetting() {
+  [ $# -ge 1 ] || { echo 'usage: djsetting NAME [PATH...]' >&2; return 2; }
+  rg -n -t py -w "$1" -g '!global_settings.py' "${@:2}"
+}Double quotes are needed so $1 expands, and backslash sequences such as \s and \b pass through double quotes unchanged in both bash and zsh. "${@:2}" passes any remaining paths or flags through. The name is inserted into a regex, which is fine for identifiers and wrong for arbitrary text.Scripts for questions worth keepingInvestigations you will rerun, such as lesson 1's check for views without a login decorator, belong in scripts. Two details matter. Use --no-config so the script means the same thing for everyone who runs it. And remember rg's exit status: 0 when it found matches, 1 when it found none, 2 on error. Under set -e, a search that legitimately finds nothing would abort the script, so leave -e out and treat only status 2 as a failure, reading it from bash's PIPESTATUS array when rg is in a pipeline. Keep your ast-grep and Semgrep rules next to the scripts, each with its small test file of positive and negative examples.Interactive narrowing and editorsfzf turns a long result list into something you can narrow by typing. This function previews each match with bat and opens your editor on Enter:rgf() {
+  rg -n --no-heading --color=always "$@" |
+    fzf --ansi --delimiter : \
+        --preview 'bat --color=always --highlight-line {2} {1}' \
+        --preview-window '+{2}-/2' \
+        --bind 'enter:become(${EDITOR:-vim} +{2} {1})'
+}Editor search panels are front ends for the same ideas. VS Code's Search view runs a bundled ripgrep; its "files to include" and "files to exclude" boxes take globs, and a toggle controls whether .gitignore and search.exclude apply, which is why the editor and the terminal sometimes disagree. Vim and Neovim can use rg for :grep by setting grepprg to rg --vimgrep. JetBrains IDEs use their own index for Find in Files, not rg. When the editor and rg disagree, compare their ignore settings before assuming either is wrong.To keep personal noise out of searches without touching the repository, add a .rgignore at the root and list it in .git/info/exclude, which is local to your clone. Remember that you did, because it hides matches exactly as lesson 1 described.When not to use structural search
+Predict first
+You want every place the string publish_due appears: Python, cron files, docs and compose files. Which tool should you reach for first?
+Semgrep, because it understands aliasesast-grep, because it is faster than rgrg, because the question is about a name or a stringA language server's Find References
+Show answerC. rg, because the question is about a name or a string Structural tools need a parser for each language and skip what they cannot parse; a crontab or a YAML file is just text to rg.
+If the question is about a name or a string, rg is faster and has no parser to fail. If it is about which code actually runs, structural tools see the same static text that rg does, better organised; you need type information or run-time evidence. Structural search earns its place when the answer depends on the shape of code: argument lists, nesting, ordering and absence.Practice
+Review the assistant's code
+An AI assistant was asked to: Write a Semgrep rule that flags raw SQL in newsroom built with string formatting, including the %s style. It produced the code below. One line has an important flaw. Click the line you would flag in review.
+1rules:2  - id: sql-built-with-string-formatting3    languages: [python]4    severity: WARNING5    message: SQL text built with string formatting; pass values as query parameters6    pattern-either:7      - pattern: $CUR.execute("..." % $ARGS, ...)8      - pattern: $CUR.execute(f"...", ...)9      - pattern: $CUR.execute("...".format(...), ...)10      - pattern: $CUR.execute("...", $PARAMS)11      - pattern: $MODEL.objects.raw("..." % $ARGS, ...)12      - pattern: $MODEL.objects.raw(f"...", ...)13      - pattern: $MODEL.objects.raw("...".format(...), ...)
+Show the flaw
+Line 10. The branch $CUR.execute("...", $PARAMS) matches any string literal followed by a parameter argument, which is exactly the safe, parameterised form: cursor.execute("... WHERE slug = %s", [slug]). The %s there is a driver placeholder, not Python formatting. The rule now flags correct code, and a rule that cries wolf trains people to ignore it.
+Fix:Delete the line. The first branch, $CUR.execute("..." % $ARGS, ...), already covers SQL formatted with the % operator; parameterised calls must not match.
+Habit that catches it: Test every defensive rule against a small file with one unsafe and one safe example of each form, and require that it reports exactly the unsafe ones.
+
+Try it
+Add two tools to your personal search toolkit and test them. (1) An ast-grep invocation, or rule file, that lists every receiver registration in newsroom and in django/contrib/: both explicit .connect(...) calls and @receiver(...) decorators. (2) A shell function djcmd NAME [PATH...] that finds the Command class for a management command name, and run it for runserver and for newsroom's publish_due.
+Starter:# ~/.config/shell/search.sh
+djcmd() {
+  # your code here
+  :
+}
+
+Hint 1Run two patterns: '$SIGNAL.connect($$$ARGS)' and 'receiver($$$ARGS)'; the decorator contains a call node.Hint 2Management commands live in */management/commands/NAME.py and define class Command.Hint 3A -g glob with **/ matches at any depth; quote it so the shell leaves it alone.
+Show a solution# (1) receivers
+ast-grep run -p '$SIGNAL.connect($$$ARGS)' -l python ~/src/newsroom/ ~/src/django/django/contrib/
+ast-grep run -p 'receiver($$$ARGS)' -l python ~/src/newsroom/ ~/src/django/django/contrib/
+
+# (2) find a management command's class
+djcmd() {
+  [ $# -ge 1 ] || { echo 'usage: djcmd NAME [PATH...]' >&2; return 2; }
+  rg -n -t py '^class Command\(' -g "**/management/commands/$1.py" "${@:2}"
+}
+
+djcmd runserver ~/src/django/django/
+djcmd publish_due ~/src/newsroom/How to check: The ast-grep output includes newsroom's post_save registration (in ArticlesConfig.ready() or signals.py) and contrib registrations such as those in contrib/sites and contrib/contenttypes; it may include unrelated .connect calls, which you can name as shape matches. djcmd runserver returns two classes, django/core/management/commands/runserver.py and the staticfiles override in django/contrib/staticfiles/management/commands/runserver.py, which is a reminder that INSTALLED_APPS decides which one runs. djcmd publish_due returns newsroom's command.
+Mark as done
+Key TakeawaysStructural search matches a parsed syntax tree, so formatting, line breaks, comments and nesting stop breaking your patterns.In ast-grep, $X is one node and $$$X is any number; forgetting $$$ silently restricts a call pattern to one argument.Rules with not/has (ast-grep) or pattern-not and pattern-either (Semgrep) express absence and alternatives that a regex cannot.Shape is not meaning: $SIGNAL.connect(...) also matches database connections, and **kwargs hides arguments from every static tool.Test every rule against a safe and an unsafe example; a defensive rule that flags parameterised SQL is as broken as one that misses formatted SQL.Keep repeated searches as tested shell functions, scripts that use --no-config and handle rg's exit status 1, and rule files with their own examples.
+
+
+      
+      
+        
+          
+   Previous Lesson
+  What to Search For: Definitions, Usages and Symptoms
+
+          
+   Next Lesson
+  Code Intelligence in Practice: LSP, Definitions, References and Call Hierarchy
+
+        
+      
+    
+  
+  On this pageThe mental model: patterns are code with holesast-grepExpressing absence with a ruleSemgrepA defensive rule: SQL built with string formattingChoosing between rg, ast-grep and SemgrepThe toolkit: capture what you repeatA small ripgrep configuration fileShell functions for repeated questionsScripts for questions worth keepingInteractive narrowing and editorsWhen not to use structural searchKey TakeawaysKey conceptsFrom the concept map. Open one for its definition, or explore them all in the Concept Atlas.Structural SearchSearching code by syntax-tree patterns with metavariables so formatting and nesting do not affect matches.Taught in 1 course: Structural Search →See it in the Concept Atlas: Structural Search →Abstract Syntax TreeA tree representation of source code's grammatical structure that omits layout details such as whitespace and comments.Taught in 12 courses: Abstract Syntax Tree →See it in the Concept Atlas: Abstract Syntax Tree →SemgrepA pattern-based static analysis tool for writing custom code rules.Taught in 6 courses: Semgrep →See it in the Concept Atlas: Semgrep →ast-grepA multi-language structural search and rewrite tool using code-shaped patterns with metavariables.Taught in 3 courses: ast-grep →See it in the Concept Atlas: ast-grep →Learn firstConcepts this lesson builds on that it does not teach itself.Parse TreeNeeded for Abstract Syntax TreeCompilers and Language ImplementationContext-Free Grammars: Productions, Derivations and NotationSum TypeNeeded for Abstract Syntax TreeRustEnums: Modelling Alternatives With DataStatic application security testingNeeded for SemgrepContinuous Integration/Continuous Deployment (CI/CD)Security Scanning as a Gate: SAST, Secret Scanning and Image ScanningParsingNeeded for Abstract Syntax TreeAn Intro to Computer ScienceGrammars and Parsing: A Query Language for StashInjectionNeeded for SQL injectionA Beginner's Guide to ProgrammingPreventing Common Weaknesses and Testing for ThemSQLNeeded for SQL injectionA Beginner's Guide to ProgrammingDatabases and SQL BasicsAlso taught inCode Quality and RefactoringCodemods: ast-grep for Patterns, LibCST for SemanticsShares: Abstract Syntax Tree, ast-grepCode Quality and RefactoringHow Tools See Code: Syntax Trees, Data Flow and False PositivesShares: Abstract Syntax TreeDatabasesSQL Injection: How It Arises and How to Prevent and Test for ItShares: SQL injection, Parameterized queryTheory of ComputationAbstract Syntax Trees, Semantic Checks and EvaluationShares: Abstract Syntax Tree
+
+
+
+
+
+
+
+  
+    
+      
+        © 2024-2026 Michael WeberThe views expressed on this site are not those of any company I am affiliated with.
+        
+          All Courses
+          Learning Paths
+          Dashboard
+          Search
+          Concept Atlas
+          Verify Certificate
+          Sitemap
+        
+      
+    
+  
+
+
+
+
+  
+    
+    Home
+  
+  
+    
+    Search
+  
+  
+    
+    Progress
+  
+  
+    
+    Menu

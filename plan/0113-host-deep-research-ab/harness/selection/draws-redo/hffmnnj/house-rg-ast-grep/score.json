@@ -1,0 +1,33 @@
+{
+  "arm": "hffmnnj",
+  "task": "selection/house-rg-ast-grep",
+  "draw": "house-rg-ast-grep",
+  "adapter": "hffmnnj",
+  "adapter_result": "excluded",
+  "excluded": true,
+  "reused": false,
+  "rerun_of": "",
+  "break_class": "arm",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 4467.1,
+  "prompt_tokens": 132239,
+  "completion_tokens": 29580,
+  "tool_calls": 55,
+  "search_provider": "exa",
+  "native_search": [],
+  "websearch_calls": 3,
+  "search_engine_fetches": [],
+  "replies": 114,
+  "model_preflight": "ok",
+  "native_files": 35,
+  "contract_ok": false,
+  "contract_reason": "The native report cites no library note id; this run answered directly instead of saving the finding and source notes, so the note-based ledger cannot be populated.",
+  "rubric": {
+    "status": "excluded",
+    "reason": "The native report cites no library note id; this run answered directly instead of saving the finding and source notes, so the note-based ledger cannot be populated.",
+    "max": 16
+  },
+  "valid": false,
+  "score": 0
+}

@@ -1,0 +1,26 @@
+{
+  "basic_info": {
+    "official_name": "Radcliffe College (informally styled \"Radcliffe College, Harvard University\" on later diplomas)",
+    "location": "Cambridge, Massachusetts, United States (Radcliffe Yard and Radcliffe Quadrangle, near Harvard University)",
+    "institution_type": "Private women's liberal arts college; a coordinate college affiliated with Harvard University and one of the Seven Sisters colleges",
+    "founding_year": "1879 (founded as the \"Harvard Annex\"; incorporated 1882 as the Society for the Collegiate Instruction of Women; chartered as Radcliffe College by the Commonwealth of Massachusetts in 1894)"
+  },
+  "history": {
+    "founding_origin": "Founded in 1879 in response to campaigns for equal educational opportunity for women, after Harvard refused to admit women directly. Cambridge resident Arthur Gilman proposed that Harvard faculty repeat their college lectures for a small group of women; Harvard President Charles William Eliot approved the plan, and Gilman and Eliot recruited a committee of seven prominent Cambridge women (the \"seven lady managers,\" chaired by Elizabeth Cary Agassiz) to run it. The informal program became known as the \"Harvard Annex\" and was incorporated in 1882 as the Society for the Collegiate Instruction of Women with Agassiz as its first president. After negotiations failed to secure direct Harvard degrees, the society was rechartered in 1894 as a degree-granting women's college, Radcliffe College, named for the early Harvard benefactor Anne Mowlson (née Radcliffe), who funded Harvard's first undergraduate scholarship in 1643.",
+    "affiliation": "Closely affiliated with Harvard University from the outset, functioning as its women's coordinate college. Harvard professors served as Radcliffe's faculty; from 1894 Radcliffe degrees were approved and countersigned by the President of Harvard College, who attested they were equivalent to Harvard College degrees. Joint instruction began in 1943; joint Harvard-Radcliffe diplomas were awarded to undergraduates beginning in 1963; admissions offices combined in 1975. In 1977 Radcliffe signed a formal \"non-merger merger\" agreement with Harvard. Radcliffe remained a separate institution with its own corporation, endowment, and property, receiving no financial aid from Harvard.",
+    "current_status": "Merged (no longer independent). Radcliffe College officially and fully merged into Harvard University effective October 1, 1999, when it dissolved and Harvard College assumed full responsibility for female undergraduates. Its successor and the surviving entity is the Radcliffe Institute for Advanced Study, established on the same date (its founding dean was Drew Gilpin Faust, appointed 2000). Under the merger terms, Radcliffe Yard and the Radcliffe Quadrangle retain the \"Radcliffe\" name in perpetuity."
+  },
+  "milestone_significance": {
+    "answers_question": "Yes. Radcliffe College is precisely the historically women's liberal arts college in Cambridge, Massachusetts, founded in 1879 and affiliated with Harvard University that fully merged into Harvard in 1999 and now operates as the Radcliffe Institute for Advanced Study.",
+    "source_urls": [
+      "https://www.radcliffe.harvard.edu/about-the-institute/history",
+      "https://en.wikipedia.org/wiki/Radcliffe_College",
+      "https://guides.library.harvard.edu/c.php?g=1108872&p=8085578",
+      "https://www.radcliffe.harvard.edu/about-the-institute/history/presidents-of-radcliffe-college",
+      "https://www.thecrimson.com/article/1999-10-1/harvard-radcliffe-merger-official-today-radcliffe-college/",
+      "https://www.harvardmagazine.com/2009/10/radcliffe-institute-tenth-anniversary",
+      "https://id.loc.gov/authorities/no00001220"
+    ]
+  },
+  "uncertain": []
+}

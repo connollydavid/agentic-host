@@ -1,0 +1,688 @@
+[ Docs.rs](/)
+
+- [ os\_str\_bytes-7.2.1](# "Lossless functionality for platform-native strings")
+
+  - os\_str\_bytes 7\.2.1
+
+  - [ Permalink](/os_str_bytes/7.2.1/os_str_bytes/trait.OsStrBytesExt.html "Get a link to this specific version")
+
+  - [ Docs.rs crate page](/crate/os_str_bytes/latest "See os_str_bytes in docs.rs")
+
+  - [MIT](https://spdx.org/licenses/MIT) OR [Apache-2.0](https://spdx.org/licenses/Apache-2.0)
+
+  - 22 November 2026
+
+  - Links
+
+  - [ Repository](https://github.com/dylni/os_str_bytes)
+
+  - [ crates.io](https://crates.io/crates/os_str_bytes "See os_str_bytes in crates.io")
+
+  - [ Source](/crate/os_str_bytes/latest/source/ "Browse source of os_str_bytes-7.2.1")
+
+  - Owners
+
+  - [ dylni](https://crates.io/users/dylni)
+
+  - Dependencies
+
+  -
+
+    - [ memchr ^2.3.5 *normal* *optional*](/memchr/^2.3.5/)
+
+    - [ fastrand ^2.0 *dev*](/fastrand/^2.0/)
+
+    - [ lazy\_static ^1.0.3 *dev*](/lazy_static/^1.0.3/)
+
+    - [ tempfile ^3.8 *dev*](/tempfile/^3.8/)
+
+  - Versions
+
+  -
+
+  - [ **100%** of the crate is documented](/crate/os_str_bytes/latest)
+
+- [ Platform](#)
+
+  - [x86\_64-unknown-linux-gnu](/crate/os_str_bytes/latest/target-redirect/os_str_bytes/trait.OsStrBytesExt.html)
+
+- [ Feature flags](/crate/os_str_bytes/latest/features "Browse available feature flags of os_str_bytes-7.2.1")
+
+-
+
+- [docs.rs](#)
+
+  - [ About docs.rs](/about)
+
+  - [ Badges](/about/badges)
+
+  - [ Builds](/about/builds)
+
+  - [ Metadata](/about/metadata)
+
+  - [ Shorthand URLs](/about/redirections)
+
+  - [ Download](/about/download)
+
+  - [ Rustdoc JSON](/about/rustdoc-json)
+
+  - [ Build queue](/releases/queue)
+
+  - [ Privacy policy](https://foundation.rust-lang.org/policies/privacy-policy/#docs.rs)
+
+- [Rust](#)
+
+  - [Rust website](https://www.rust-lang.org/)
+
+  - [The Book](https://doc.rust-lang.org/book/)
+
+  - [Standard Library API Reference](https://doc.rust-lang.org/std/)
+
+  - [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+
+  - [The Cargo Guide](https://doc.rust-lang.org/cargo/guide/)
+
+  - [Clippy Documentation](https://doc.rust-lang.org/nightly/clippy)
+
+[Skip to main content](#main-content)
+
+## [OsStrBytesExt](#)
+
+## [os\_str\_bytes](../os_str_bytes/index.html)7\.2.1
+
+## [OsStrBytesExt](#)
+
+### [Sections](#)
+
+- [Indices](#indices "Indices")
+
+- [Complexity](#complexity "Complexity")
+
+### [Required Methods](#required-methods)
+
+- [contains](#tymethod.contains "contains")
+
+- [ends\_with](#tymethod.ends_with "ends_with")
+
+- [ends\_with\_os](#tymethod.ends_with_os "ends_with_os")
+
+- [find](#tymethod.find "find")
+
+- [get\_unchecked](#tymethod.get_unchecked "get_unchecked")
+
+- [index](#tymethod.index "index")
+
+- [repeat](#tymethod.repeat "repeat")
+
+- [rfind](#tymethod.rfind "rfind")
+
+- [rsplit](#tymethod.rsplit "rsplit")
+
+- [rsplit\_once](#tymethod.rsplit_once "rsplit_once")
+
+- [split](#tymethod.split "split")
+
+- [split\_at](#tymethod.split_at "split_at")
+
+- [split\_once](#tymethod.split_once "split_once")
+
+- [starts\_with](#tymethod.starts_with "starts_with")
+
+- [starts\_with\_os](#tymethod.starts_with_os "starts_with_os")
+
+- [strip\_prefix](#tymethod.strip_prefix "strip_prefix")
+
+- [strip\_suffix](#tymethod.strip_suffix "strip_suffix")
+
+- [trim\_end\_matches](#tymethod.trim_end_matches "trim_end_matches")
+
+- [trim\_matches](#tymethod.trim_matches "trim_matches")
+
+- [trim\_start\_matches](#tymethod.trim_start_matches "trim_start_matches")
+
+- [utf8\_chunks](#tymethod.utf8_chunks "utf8_chunks")
+
+### [Dyn Compatibility](#dyn-compatibility)
+
+### [Implementations on Foreign Types](#foreign-impls)
+
+- [OsStr](#impl-OsStrBytesExt-for-OsStr "OsStr")
+
+### [Implementors](#implementors)
+
+## [In crate os\_str\_bytes](index.html)
+
+[os\_str\_bytes](index.html)
+
+# Trait OsStrBytesExt Copy item path
+
+[Source](../src/os_str_bytes/ext.rs.html#157-592)
+
+```
+pub trait OsStrBytesExt: OsStrBytes {
+Show 21 methods    // Required methods
+    fn contains<P>(&self, pat: P) -> bool
+       where P: Pattern;
+    fn ends_with<P>(&self, pat: P) -> bool
+       where P: Pattern;
+    fn ends_with_os(&self, pat: &Self) -> bool;
+    fn find<P>(&self, pat: P) -> Option<usize>
+       where P: Pattern;
+    unsafe fn get_unchecked<I>(&self, index: I) -> &Self
+       where I: SliceIndex;
+    fn index<I>(&self, index: I) -> &Self
+       where I: SliceIndex;
+    fn repeat(&self, n: usize) -> Self::Owned;
+    fn rfind<P>(&self, pat: P) -> Option<usize>
+       where P: Pattern;
+    fn rsplit<P>(&self, pat: P) -> RSplit<'_, P> ⓘ
+       where P: Pattern;
+    fn rsplit_once<P>(&self, pat: P) -> Option<(&Self, &Self)>
+       where P: Pattern;
+    fn split<P>(&self, pat: P) -> Split<'_, P> ⓘ
+       where P: Pattern;
+    fn split_at(&self, mid: usize) -> (&Self, &Self);
+    fn split_once<P>(&self, pat: P) -> Option<(&Self, &Self)>
+       where P: Pattern;
+    fn starts_with<P>(&self, pat: P) -> bool
+       where P: Pattern;
+    fn starts_with_os(&self, pat: &Self) -> bool;
+    fn strip_prefix<P>(&self, pat: P) -> Option<&Self>
+       where P: Pattern;
+    fn strip_suffix<P>(&self, pat: P) -> Option<&Self>
+       where P: Pattern;
+    fn trim_end_matches<P>(&self, pat: P) -> &Self
+       where P: Pattern;
+    fn trim_matches<P>(&self, pat: P) -> &Self
+       where P: Pattern;
+    fn trim_start_matches<P>(&self, pat: P) -> &Self
+       where P: Pattern;
+    fn utf8_chunks(&self) -> Utf8Chunks<'_> ⓘ;
+}
+```
+
+Available on **crate feature `raw_os_str`** only.
+
+Expand description
+
+An extension trait providing additional methods to [`OsStr`](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html "struct std::ffi::os_str::OsStr").
+
+In most cases, this trait will prevent needing to call [`OsStr::as_encoded_bytes`](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html#method.as_encoded_bytes "method std::ffi::os_str::OsStr::as_encoded_bytes") and potentially violating invariants of the internal encoding for [`OsStr`](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html "struct std::ffi::os_str::OsStr").
+
+## [§](#indices)Indices
+
+Methods of this struct that accept indices require that the index lie on a UTF-8 boundary. Although it is possible to manipulate platform strings based on other indices, this crate currently does not support them for slicing methods. They are not currently possible to support safely and are generally not necessary. However, all indices returned by this trait can be passed to other methods.
+
+## [§](#complexity)Complexity
+
+All searching methods have worst-case multiplicative time complexity (i.e., `O(self.len() * pat.len())`). Enabling the “memchr” feature allows these methods to instead run in linear time in the worst case (documented for [`memchr::memmem::find`](https://docs.rs/memchr/2.8.3/x86_64-unknown-linux-gnu/memchr/memmem/fn.find.html#complexity "fn memchr::memmem::find")).
+
+## Required Methods[§](#required-methods)
+
+[Source](../src/os_str_bytes/ext.rs.html#172-174)
+
+#### fn [contains](#tymethod.contains)\<P\>(&self, pat: P) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`str::contains`](https://doc.rust-lang.org/nightly/std/primitive.str.html#method.contains "method str::contains").
+
+##### [§](#examples)Examples
+
+```
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytesExt;
+
+let os_string = OsStr::new("foobar");
+assert!(os_string.contains("oo"));
+assert!(!os_string.contains("of"));
+```
+
+[Source](../src/os_str_bytes/ext.rs.html#190-192)
+
+#### fn [ends\_with](#tymethod.ends_with)\<P\>(&self, pat: P) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`str::ends_with`](https://doc.rust-lang.org/nightly/std/primitive.str.html#method.ends_with "method str::ends_with").
+
+##### [§](#examples-1)Examples
+
+```
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytesExt;
+
+let os_string = OsStr::new("foobar");
+assert!(os_string.ends_with("bar"));
+assert!(!os_string.ends_with("foo"));
+```
+
+[Source](../src/os_str_bytes/ext.rs.html#214)
+
+#### fn [ends\_with\_os](#tymethod.ends_with_os)(&self, pat: &Self) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+Available on **crate feature `conversions`** only.
+
+Equivalent to [`str::ends_with`](https://doc.rust-lang.org/nightly/std/primitive.str.html#method.ends_with "method str::ends_with") but accepts this type for the pattern.
+
+##### [§](#examples-2)Examples
+
+```
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytesExt;
+
+let os_string = OsStr::new("foobar");
+assert!(os_string.ends_with_os(OsStr::new("bar")));
+assert!(!os_string.ends_with_os(OsStr::new("foo")));
+```
+
+[Source](../src/os_str_bytes/ext.rs.html#231-233)
+
+#### fn [find](#tymethod.find)\<P\>(&self, pat: P) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)\>
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`str::find`](https://doc.rust-lang.org/nightly/std/primitive.str.html#method.find "method str::find").
+
+##### [§](#examples-3)Examples
+
+```
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytesExt;
+
+let os_string = OsStr::new("foobar");
+assert_eq!(Some(1), os_string.find("o"));
+assert_eq!(None, os_string.find("of"));
+```
+
+[Source](../src/os_str_bytes/ext.rs.html#256-258)
+
+#### unsafe fn [get\_unchecked](#tymethod.get_unchecked)\<I\>(&self, index: I) \-\> &Self
+
+where I: SliceIndex,
+
+Equivalent to [`str::get_unchecked`](https://doc.rust-lang.org/nightly/std/primitive.str.html#method.get_unchecked "method str::get_unchecked").
+
+##### [§](#safety)Safety
+
+The index must be a [valid boundary](#indices).
+
+##### [§](#examples-4)Examples
+
+```
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytesExt;
+
+let os_string = OsStr::new("foobar");
+assert_eq!("foo", unsafe { os_string.get_unchecked(..3) });
+assert_eq!("bar", unsafe { os_string.get_unchecked(3..) });
+```
+
+[Source](../src/os_str_bytes/ext.rs.html#282-284)
+
+#### fn [index](#tymethod.index)\<I\>(&self, index: I) \-\> &Self
+
+where I: SliceIndex,
+
+Equivalent to the [`Index::index`](https://doc.rust-lang.org/nightly/core/ops/index/trait.Index.html#tymethod.index "method core::ops::index::Index::index") implementation for [`str`](https://doc.rust-lang.org/nightly/std/primitive.str.html "primitive str").
+
+##### [§](#panics)Panics
+
+Panics if the index is not a [valid boundary](#indices).
+
+##### [§](#examples-5)Examples
+
+```
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytesExt;
+
+let os_string = OsStr::new("foobar");
+assert_eq!("foo", os_string.index(..3));
+assert_eq!("bar", os_string.index(3..));
+```
+
+[Source](../src/os_str_bytes/ext.rs.html#299)
+
+#### fn [repeat](#tymethod.repeat)(&self, n: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)) \-\> Self::[Owned](https://doc.rust-lang.org/nightly/alloc/borrow/trait.ToOwned.html#associatedtype.Owned "type alloc::borrow::ToOwned::Owned")
+
+Equivalent to [`str::repeat`](https://doc.rust-lang.org/nightly/std/primitive.str.html#method.repeat "method str::repeat").
+
+##### [§](#examples-6)Examples
+
+```
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytesExt;
+
+let os_string = OsStr::new("foo");
+assert_eq!("foofoofoo", os_string.repeat(3));
+```
+
+[Source](../src/os_str_bytes/ext.rs.html#315-317)
+
+#### fn [rfind](#tymethod.rfind)\<P\>(&self, pat: P) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)\>
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`str::rfind`](https://doc.rust-lang.org/nightly/std/primitive.str.html#method.rfind "method str::rfind").
+
+##### [§](#examples-7)Examples
+
+```
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytesExt;
+
+let os_string = OsStr::new("foobar");
+assert_eq!(Some(2), os_string.rfind("o"));
+assert_eq!(None, os_string.rfind("of"));
+```
+
+[Source](../src/os_str_bytes/ext.rs.html#334-336)
+
+#### fn [rsplit](#tymethod.rsplit)\<P\>(&self, pat: P) \-\> [RSplit](iter/struct.RSplit.html "struct os_str_bytes::iter::RSplit")\<'\_, P\> ⓘ
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`str::rsplit`](https://doc.rust-lang.org/nightly/std/primitive.str.html#method.rsplit "method str::rsplit"), but empty patterns are not accepted.
+
+##### [§](#panics-1)Panics
+
+Panics if the pattern is empty.
+
+##### [§](#examples-8)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert!(raw.rsplit("o").eq(["bar", "", "f"]));
+```
+
+[Source](../src/os_str_bytes/ext.rs.html#355-357)
+
+#### fn [rsplit\_once](#tymethod.rsplit_once)\<P\>(&self, pat: P) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<(&Self, &Self)\>
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`str::rsplit_once`](https://doc.rust-lang.org/nightly/std/primitive.str.html#method.rsplit_once "method str::rsplit_once").
+
+##### [§](#examples-9)Examples
+
+```
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytesExt;
+
+let os_string = OsStr::new("foobar");
+assert_eq!(
+    Some((OsStr::new("fo"), OsStr::new("bar"))),
+    os_string.rsplit_once("o"),
+);
+assert_eq!(None, os_string.rsplit_once("of"));
+```
+
+[Source](../src/os_str_bytes/ext.rs.html#374-376)
+
+#### fn [split](#tymethod.split)\<P\>(&self, pat: P) \-\> [Split](iter/struct.Split.html "struct os_str_bytes::iter::Split")\<'\_, P\> ⓘ
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`str::split`](https://doc.rust-lang.org/nightly/std/primitive.str.html#method.split "method str::split"), but empty patterns are not accepted.
+
+##### [§](#panics-2)Panics
+
+Panics if the pattern is empty.
+
+##### [§](#examples-10)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert!(raw.split("o").eq(["f", "", "bar"]));
+```
+
+[Source](../src/os_str_bytes/ext.rs.html#401)
+
+#### fn [split\_at](#tymethod.split_at)(&self, mid: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)) \-\> (&Self, &Self)
+
+Equivalent to [`str::split_at`](https://doc.rust-lang.org/nightly/std/primitive.str.html#method.split_at "method str::split_at").
+
+##### [§](#panics-3)Panics
+
+Panics if the index is not a [valid boundary](#indices).
+
+##### [§](#examples-11)Examples
+
+```
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytesExt;
+
+let os_string = OsStr::new("foobar");
+assert_eq!(
+    (OsStr::new("fo"), OsStr::new("obar")),
+    os_string.split_at(2),
+);
+```
+
+[Source](../src/os_str_bytes/ext.rs.html#420-422)
+
+#### fn [split\_once](#tymethod.split_once)\<P\>(&self, pat: P) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<(&Self, &Self)\>
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`str::split_once`](https://doc.rust-lang.org/nightly/std/primitive.str.html#method.split_once "method str::split_once").
+
+##### [§](#examples-12)Examples
+
+```
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytesExt;
+
+let os_string = OsStr::new("foobar");
+assert_eq!(
+    Some((OsStr::new("f"), OsStr::new("obar"))),
+    os_string.split_once("o"),
+);
+assert_eq!(None, os_string.split_once("of"));
+```
+
+[Source](../src/os_str_bytes/ext.rs.html#438-440)
+
+#### fn [starts\_with](#tymethod.starts_with)\<P\>(&self, pat: P) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`str::starts_with`](https://doc.rust-lang.org/nightly/std/primitive.str.html#method.starts_with "method str::starts_with").
+
+##### [§](#examples-13)Examples
+
+```
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytesExt;
+
+let os_string = OsStr::new("foobar");
+assert!(os_string.starts_with("foo"));
+assert!(!os_string.starts_with("bar"));
+```
+
+[Source](../src/os_str_bytes/ext.rs.html#462)
+
+#### fn [starts\_with\_os](#tymethod.starts_with_os)(&self, pat: &Self) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+Available on **crate feature `conversions`** only.
+
+Equivalent to [`str::starts_with`](https://doc.rust-lang.org/nightly/std/primitive.str.html#method.starts_with "method str::starts_with") but accepts this type for the pattern.
+
+##### [§](#examples-14)Examples
+
+```
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytesExt;
+
+let os_string = OsStr::new("foobar");
+assert!(os_string.starts_with_os(OsStr::new("foo")));
+assert!(!os_string.starts_with_os(OsStr::new("bar")));
+```
+
+[Source](../src/os_str_bytes/ext.rs.html#482-484)
+
+#### fn [strip\_prefix](#tymethod.strip_prefix)\<P\>(&self, pat: P) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<&Self\>
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`str::strip_prefix`](https://doc.rust-lang.org/nightly/std/primitive.str.html#method.strip_prefix "method str::strip_prefix").
+
+##### [§](#examples-15)Examples
+
+```
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytesExt;
+
+let os_string = OsStr::new("111foo1bar111");
+assert_eq!(
+    Some(OsStr::new("11foo1bar111")),
+    os_string.strip_prefix("1"),
+);
+assert_eq!(None, os_string.strip_prefix("o"));
+```
+
+[Source](../src/os_str_bytes/ext.rs.html#503-505)
+
+#### fn [strip\_suffix](#tymethod.strip_suffix)\<P\>(&self, pat: P) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<&Self\>
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`str::strip_suffix`](https://doc.rust-lang.org/nightly/std/primitive.str.html#method.strip_suffix "method str::strip_suffix").
+
+##### [§](#examples-16)Examples
+
+```
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytesExt;
+
+let os_string = OsStr::new("111foo1bar111");
+assert_eq!(
+    Some(OsStr::new("111foo1bar11")),
+    os_string.strip_suffix("1"),
+);
+assert_eq!(None, os_string.strip_suffix("o"));
+```
+
+[Source](../src/os_str_bytes/ext.rs.html#521-523)
+
+#### fn [trim\_end\_matches](#tymethod.trim_end_matches)\<P\>(&self, pat: P) \-\> &Self
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`str::trim_end_matches`](https://doc.rust-lang.org/nightly/std/primitive.str.html#method.trim_end_matches "method str::trim_end_matches").
+
+##### [§](#examples-17)Examples
+
+```
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytesExt;
+
+let os_string = OsStr::new("111foo1bar111");
+assert_eq!("111foo1bar", os_string.trim_end_matches("1"));
+assert_eq!("111foo1bar111", os_string.trim_end_matches("o"));
+```
+
+[Source](../src/os_str_bytes/ext.rs.html#539-541)
+
+#### fn [trim\_matches](#tymethod.trim_matches)\<P\>(&self, pat: P) \-\> &Self
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`str::trim_matches`](https://doc.rust-lang.org/nightly/std/primitive.str.html#method.trim_matches "method str::trim_matches").
+
+##### [§](#examples-18)Examples
+
+```
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytesExt;
+
+let os_string = OsStr::new("111foo1bar111");
+assert_eq!("foo1bar", os_string.trim_matches("1"));
+assert_eq!("111foo1bar111", os_string.trim_matches("o"));
+```
+
+[Source](../src/os_str_bytes/ext.rs.html#557-559)
+
+#### fn [trim\_start\_matches](#tymethod.trim_start_matches)\<P\>(&self, pat: P) \-\> &Self
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`str::trim_start_matches`](https://doc.rust-lang.org/nightly/std/primitive.str.html#method.trim_start_matches "method str::trim_start_matches").
+
+##### [§](#examples-19)Examples
+
+```
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytesExt;
+
+let os_string = OsStr::new("111foo1bar111");
+assert_eq!("foo1bar111", os_string.trim_start_matches("1"));
+assert_eq!("111foo1bar111", os_string.trim_start_matches("o"));
+```
+
+[Source](../src/os_str_bytes/ext.rs.html#591)
+
+#### fn [utf8\_chunks](#tymethod.utf8_chunks)(&self) \-\> [Utf8Chunks](iter/struct.Utf8Chunks.html "struct os_str_bytes::iter::Utf8Chunks")\<'\_\> ⓘ
+
+Splits this string into platform and UTF-8 substrings.
+
+The iterator returned by this method is very similar to [`str::Utf8Chunks`](https://doc.rust-lang.org/nightly/core/str/lossy/struct.Utf8Chunks.html "struct core::str::lossy::Utf8Chunks"). However, the [`OsStr`](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html "struct std::ffi::os_str::OsStr") portion of each chunk precedes the [`str`](https://doc.rust-lang.org/nightly/std/primitive.str.html "primitive str") portion and has no length restrictions.
+
+The [`OsStr`](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html "struct std::ffi::os_str::OsStr") portion of each chunk can be empty only at the start of a string, and the [`str`](https://doc.rust-lang.org/nightly/std/primitive.str.html "primitive str") portion at the end of a string. They will never be empty simultaneously.
+
+##### [§](#examples-20)Examples
+
+```
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytesExt;
+
+fn to_str_lossy<F>(os_string: &OsStr, mut push: F)
+where
+    F: FnMut(&str),
+{
+    for (invalid, string) in os_string.utf8_chunks() {
+        if !invalid.as_os_str().is_empty() {
+            push("\u{FFFD}");
+        }
+
+        push(string);
+    }
+}
+```
+
+## Dyn Compatibility[§](#dyn-compatibility)
+
+This trait is **not** [dyn compatible](https://doc.rust-lang.org/nightly/reference/items/traits.html#dyn-compatibility).
+
+*In older versions of Rust, dyn compatibility was called "object safety".*
+
+## Implementations on Foreign Types[§](#foreign-impls)
+
+[Source](../src/os_str_bytes/ext.rs.html#594-783)[§](#impl-OsStrBytesExt-for-OsStr)
+
+### impl [OsStrBytesExt](trait.OsStrBytesExt.html "trait os_str_bytes::OsStrBytesExt") for [OsStr](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html "struct std::ffi::os_str::OsStr")
+
+## Implementors[§](#implementors)

@@ -1,0 +1,7 @@
+{
+  "arm": "weizhena",
+  "task": "selection/house-rg-ast-grep",
+  "status": "excluded",
+  "reason": "The field JSON and the report carry no source URL, verbatim quote or locator; the ledger cannot be populated.",
+  "evidence": "results/ carries 3 JSON file(s) with 0 source URL(s); report.md is 3512 chars and cites 0 URL(s) without a per-source quote and locator."
+}

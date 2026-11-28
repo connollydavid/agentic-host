@@ -1,0 +1,37 @@
+{
+  "arm": "kanatami",
+  "task": "selection/house-path-crates",
+  "draw": "house-path-crates",
+  "adapter": "kanatami",
+  "adapter_result": "void",
+  "excluded": false,
+  "reused": false,
+  "rerun_of": "",
+  "break_class": "budget",
+  "exit_code": 124,
+  "timed_out": true,
+  "wall_seconds": 10800.0,
+  "prompt_tokens": 692662,
+  "completion_tokens": 24048,
+  "tool_calls": 30,
+  "search_provider": "exa",
+  "native_search": [
+    "html.duckduckgo.com"
+  ],
+  "websearch_calls": 63,
+  "search_engine_fetches": [
+    "https://html.duckduckgo.com/html/?q=os_str_bytes+vs+bstr+non-utf8+paths+rust",
+    "https://html.duckduckgo.com/html/?q=wtf8+crate+vs+os_str_bytes+rust+paths"
+  ],
+  "replies": 105,
+  "model_preflight": "ok",
+  "native_files": 2,
+  "contract_ok": false,
+  "contract_reason": "budget exhausted: prompt_tokens 692662 > 300000, wall_seconds 10800.0 reached 10800",
+  "rubric": {
+    "status": "void",
+    "reason": "budget exhausted: prompt_tokens 692662 > 300000, wall_seconds 10800.0 reached 10800"
+  },
+  "valid": false,
+  "score": 0
+}

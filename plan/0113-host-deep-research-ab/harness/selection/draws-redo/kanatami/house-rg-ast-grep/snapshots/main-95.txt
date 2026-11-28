@@ -1,0 +1,599 @@
+ast-grep only works on code not text files ripgrep which to use agent at DuckDuckGo
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+
+
+  
+
+  
+    
+  
+
+  
+    
+
+    
+      
+
+      
+        
+          
+          
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+              All Regions
+            
+              Argentina
+            
+              Australia
+            
+              Austria
+            
+              Belgium (fr)
+            
+              Belgium (nl)
+            
+              Brazil
+            
+              Bulgaria
+            
+              Canada (en)
+            
+              Canada (fr)
+            
+              Catalonia
+            
+              Chile
+            
+              China
+            
+              Colombia
+            
+              Croatia
+            
+              Czech Republic
+            
+              Denmark
+            
+              Estonia
+            
+              Finland
+            
+              France
+            
+              Germany
+            
+              Greece
+            
+              Hong Kong
+            
+              Hungary
+            
+              Iceland
+            
+              India (en)
+            
+              Indonesia (en)
+            
+              Ireland
+            
+              Israel (en)
+            
+              Italy
+            
+              Japan
+            
+              Korea
+            
+              Latvia
+            
+              Lithuania
+            
+              Malaysia (en)
+            
+              Mexico
+            
+              Netherlands
+            
+              New Zealand
+            
+              Norway
+            
+              Pakistan (en)
+            
+              Peru
+            
+              Philippines (en)
+            
+              Poland
+            
+              Portugal
+            
+              Romania
+            
+              Russia
+            
+              Saudi Arabia
+            
+              Singapore
+            
+              Slovakia
+            
+              Slovenia
+            
+              South Africa
+            
+              Spain (ca)
+            
+              Spain (es)
+            
+              Sweden
+            
+              Switzerland (de)
+            
+              Switzerland (fr)
+            
+              Taiwan
+            
+              Thailand (en)
+            
+              Turkey
+            
+              US (English)
+            
+              US (Spanish)
+            
+              Ukraine
+            
+              United Kingdom
+            
+              Vietnam (en)
+            
+          
+        
+
+        
+          
+            
+              Any Time
+            
+              Past Day
+            
+              Past Week
+            
+              Past Month
+            
+              Past Year
+            
+          
+        
+      
+    
+
+    
+
+    
+      
+      
+        
+          
+            
+
+            
+              
+                
+                   
+                    
+                      
+                        Code Search for AI Agents: ripgrep, ast-grep, or Semantic?
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            ceaksan.com/en/code-search-for-ai-agents-which-tool-when
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        When an AI coding agent searches a codebase, there are three layers: lexical (ripgrep), structural (ast-grep), and semantic (repo-map, embeddings). The right question is not which is better, but in what order.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        ast-grep vs ripgrep vs ugrep (2026): code search for AI agents
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            xerj.org/compare/ast-grep-vs-ripgrep-vs-ugrep
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        TL;DR Use ripgrep to find text, ast-grep to find or rewrite a code shape, and ugrep when you want Boolean, fuzzy or archive search. They answer different questions, so many agents keep two of them.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        grep, ripgrep, ast-grep, and what AI coding agents actually need
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            www.linkedin.com/pulse/grep-ripgrep-ast-grep-what-ai-coding-agents-actually-need-hightower-ue8be
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        This post is about what grep (and ripgrep, and ast-grep) do well, where they fall over for agents, and what to use instead.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        ripgrep vs grep: Performance Benchmarks and Why AI Agents Use rg
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            dev.to/rahulxsingh/ripgrep-vs-grep-performance-benchmarks-and-why-ai-agents-use-rg-1716
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        This guide breaks down the actual performance differences between ripgrep and grep, explains why AI coding agents chose ripgrep, and gives you practical advice on when to use each tool.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        grep, ripgrep, ast-grep, and what AI coding agents actually need
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            agentmako.drhalto.com/blog/grep-ripgrep-ast-grep-vs-typed-tools.html
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        AI coding agents can't, not in the same way. When the same primitive that works for a developer at the terminal is fed to a model that needs ranked, typed, deterministic context, it falls over in expensive ways.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        Code search for AI agents: the grep replacement is three tools, not one
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            zzet.org/gortex/grep-replacement-for-ai-agents/
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Code search for AI agents needs three modalities, not one: lexical, structural, and graph. A field guide to when grep, ast-grep, and a code graph each win.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        Why Your Coding Agent Should Use ripgrep (rg) Instead of grep
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            codeant.ai/blogs/why-coding-agents-should-use-ripgrep
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Learn why modern coding agents and AI code assistants work better with ripgrep instead of grep.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        GitHub - netresearch/file-search-skill: Claude Code skill: Fast code ...
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            github.com/netresearch/file-search-skill
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        An AI agent skill that teaches efficient CLI-based code and file search strategies. Provides tool selection guidance, pattern recipes, and best practices for searching codebases of any size.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        Beyond grep for coding agents - Medium
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            medium.com/@fruitcup/beyond-grep-for-coding-agents-c2cb251b3ffb
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Unlike line-oriented tools, ast-grep operates directly on the Abstract Syntax Tree (AST). This enables agents to target, analyze, and transform specific syntax nodes with high precision,...
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        Search Code with Ripgrep in Agents | learnwithparam
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            www.learnwithparam.com/blog/ripgrep-coding-agents-fast-code-search
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Give your coding agent a ripgrep search tool with fixed flags, JSON output, capped results and exit code handling, plus the tool spec the model sees.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+
+            
+              
+              
+                
+                  
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                      
+                    
+                    
+                    
+                    
+                  
+                
+              
+            
+
+            
+              Feedback

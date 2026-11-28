@@ -1,0 +1,224 @@
+NonUnicodeOsStr in os_str_bytes - Rust
+
+
+
+
+
+    
+        
+            
+
+                
+                
+                    
+                    Docs.rs
+                
+    
+            
+                
+                os_str_bytes-7.2.1
+            
+                
+                
+                    
+                        os_str_bytes 7.2.1
+                        
+                    
+                         Permalink
+                        
+                    
+                        
+                             Docs.rs crate page
+                        
+                    
+                            
+                            MIT OR Apache-2.0
+                        
+                            
+                                 22 November 2026
+                            
+                        
+
+                
+                    
+                        
+                            Links
+
+                            
+                                    
+                                         Repository
+                                    
+                                
+                                
+                                     crates.io
+                                
+                            
+
+                            
+                            
+                                
+                                     Source
+                                
+                            
+                        
+                    
+                        
+                            Owners
+                                    
+                                         dylni
+                                    
+                                
+                    
+                
+
+                
+                    
+                        
+                            Dependencies
+
+                            
+                            
+                                
+                                    
+                                        
+                memchr ^2.3.5
+                
+                    normal
+                    
+                        optional
+                    
+                
+            
+        
+                fastrand ^2.0
+                
+                    dev
+                    
+                
+            
+        
+                lazy_static ^1.0.3
+                
+                    dev
+                    
+                
+            
+        
+                tempfile ^3.8
+                
+                    dev
+                    
+                
+            
+        
+                                    
+                                
+                            
+                        
+                    
+
+                    
+                        
+                            Versions
+
+                            
+                                
+                                    
+                                
+                            
+                        
+                    
+                
+                    
+                    
+                    
+                        
+                            
+                                
+                                    
+                                        100%
+                                        of the crate is documented
+                                    
+                                
+                            
+                        
+                    
+        
+                
+                    
+                    Platform
+                
+
+                
+                
+            x86_64-unknown-linux-gnu
+        
+            
+                
+                    
+                    Feature flags
+                
+            
+        
+    
+    
+
+                
+                
+
+                
+                    
+                        docs.rs
+                         About docs.rs Badges Builds Metadata Shorthand URLs Download Rustdoc JSON Build queue Privacy policy
+                        
+                    
+                
+                
+                        Rust
+                        
+                            Rust website
+                            The Book
+
+                            Standard Library API Reference
+
+                            Rust by Example
+
+                            The Cargo Guide
+
+                            Clippy Documentation
+                        
+                    
+                
+                
+                
+                    
+                        
+                    
+
+                    
+                    
+                    
+                
+            
+        
+    
+
+
+
+
+
+
+Skip to main contentNonUnicodeOsStros_str_bytes7.2.1NonUnicodeOsStrMethodsas_os_stros_unitsTrait ImplementationsAsRef<OsStr>DebugHashPartialEqPartialOrdStructuralPartialEqAuto Trait Implementations!SizedForgetFreezeMoveRefUnwindSafeSendSyncUnpinUnsafeUnpinUnwindSafeBlanket ImplementationsAnyBorrow<T>BorrowMut<T>In crate os_str_bytesos_str_bytesStruct NonUnicodeOsStr Copy item pathSource pub struct NonUnicodeOsStr(/* private fields */);Available on crate feature raw_os_str only.Expand descriptionA container for platform strings containing no unicode characters.
+Instances can only be constructed using Utf8Chunks.
+Implementations§Source§impl NonUnicodeOsStrSourcepub fn as_os_str(&self) -> &OsStrConverts this representation back to a platform-native string, without
+copying or encoding conversion.
+Sourcepub fn os_units(&self) -> OsUnits<'_> ⓘConverts this representation into units of an unspecified
+platform-specific encoding.
+For more information, see OsUnit.
+Trait Implementations§Source§impl AsRef<OsStr> for NonUnicodeOsStrSource§fn as_ref(&self) -> &OsStrConverts this type into a shared reference of the (usually inferred) input type.Source§impl Debug for NonUnicodeOsStrSource§fn fmt(&self, f: &mut Formatter<'_>) -> ResultFormats the value using the given formatter. Read moreSource§impl Hash for NonUnicodeOsStrSource§fn hash<__H: Hasher>(&self, state: &mut __H)Feeds this value into the given Hasher. Read moreSource§impl PartialEq for NonUnicodeOsStrSource§fn eq(&self, other: &Self) -> boolEquality operator ==. Read more1.0.0 (const: unstable) · Source§fn ne(&self, other: &Rhs) -> boolInequality operator !=. Read moreSource§impl PartialOrd for NonUnicodeOsStrSource§fn partial_cmp(&self, other: &Self) -> Option<Ordering>This method returns an ordering between self and other values if one exists. Read more1.0.0 (const: unstable) · Source§fn lt(&self, other: &Rhs) -> boolTests less than (for self and other) and is used by the < operator. Read more1.0.0 (const: unstable) · Source§fn le(&self, other: &Rhs) -> boolTests less than or equal to (for self and other) and is used by the
+<= operator. Read more1.0.0 (const: unstable) · Source§fn gt(&self, other: &Rhs) -> boolTests greater than (for self and other) and is used by the >
+operator. Read more1.0.0 (const: unstable) · Source§fn ge(&self, other: &Rhs) -> boolTests greater than or equal to (for self and other) and is used by
+the >= operator. Read moreSource§impl StructuralPartialEq for NonUnicodeOsStrAuto Trait Implementations§§impl !Sized for NonUnicodeOsStr§impl Forget for NonUnicodeOsStr§impl Freeze for NonUnicodeOsStr§impl Move for NonUnicodeOsStr§impl RefUnwindSafe for NonUnicodeOsStr§impl Send for NonUnicodeOsStr§impl Sync for NonUnicodeOsStr§impl Unpin for NonUnicodeOsStr§impl UnsafeUnpin for NonUnicodeOsStr§impl UnwindSafe for NonUnicodeOsStrBlanket Implementations§Source§impl<T> Any for Twhere
+    T: 'static + ?Sized,Source§fn type_id(&self) -> TypeIdGets the TypeId of self. Read moreSource§impl<T> Borrow<T> for Twhere
+    T: ?Sized,Source§fn borrow(&self) -> &TImmutably borrows from an owned value. Read moreSource§impl<T> BorrowMut<T> for Twhere
+    T: ?Sized,Source§fn borrow_mut(&mut self) -> &mut TMutably borrows from an owned value. Read more

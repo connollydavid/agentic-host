@@ -1,0 +1,32 @@
+{
+  "arm": "weizhena",
+  "task": "selection/house-host-lint-docs",
+  "draw": "house-host-lint-docs",
+  "adapter": "weizhena",
+  "adapter_result": "valid",
+  "excluded": false,
+  "reused": false,
+  "rerun_of": "",
+  "break_class": "arm",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 4713.8,
+  "prompt_tokens": 49219,
+  "completion_tokens": 4100,
+  "tool_calls": 15,
+  "search_provider": "exa",
+  "native_search": [],
+  "websearch_calls": 1,
+  "search_engine_fetches": [],
+  "replies": 34,
+  "model_preflight": "ok",
+  "native_files": 3,
+  "contract_ok": false,
+  "contract_reason": "phantom source(s) absent from the fetch log: https://github.com/connollydavid/host-lint",
+  "rubric": {
+    "status": "void",
+    "reason": "phantom source(s) absent from the fetch log: https://github.com/connollydavid/host-lint"
+  },
+  "valid": false,
+  "score": 0
+}

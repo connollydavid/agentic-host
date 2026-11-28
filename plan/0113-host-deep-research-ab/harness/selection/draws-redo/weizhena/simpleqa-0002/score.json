@@ -1,0 +1,32 @@
+{
+  "arm": "weizhena",
+  "task": "selection/simpleqa-0002",
+  "draw": "simpleqa-0002",
+  "adapter": "weizhena",
+  "adapter_result": "valid",
+  "excluded": false,
+  "reused": false,
+  "rerun_of": "",
+  "break_class": "arm",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 482.3,
+  "prompt_tokens": 14187,
+  "completion_tokens": 4088,
+  "tool_calls": 18,
+  "search_provider": "exa",
+  "native_search": [],
+  "websearch_calls": 2,
+  "search_engine_fetches": [],
+  "replies": 21,
+  "model_preflight": "ok",
+  "native_files": 3,
+  "contract_ok": false,
+  "contract_reason": "phantom source(s) absent from the fetch log: https://guides.library.harvard.edu/c.php?g=1108872&p=8085578, https://www.radcliffe.harvard.edu/about-the-institute/history, https://www.thecrimson.com/article/1999-10-1/harvard-radcliffe-merger-official-today-radcliffe-college/",
+  "rubric": {
+    "status": "void",
+    "reason": "phantom source(s) absent from the fetch log: https://guides.library.harvard.edu/c.php?g=1108872&p=8085578, https://www.radcliffe.harvard.edu/about-the-institute/history, https://www.thecrimson.com/article/1999-10-1/harvard-radcliffe-merger-official-today-radcliffe-college/"
+  },
+  "valid": false,
+  "score": 0
+}

@@ -1,0 +1,199 @@
+[XERJ](/) [Query-1](/xerj-query-1) [Use cases](/#use-cases) [Benchmarks](/benchmarks/) [Docs](/docs/) [Science](/science/) [Blog](/blog/) [Waitlist](https://platform.xerj.ai/#request-access) [Hub](https://hub.xerj.org) [GitHub ★ 18\.5k](https://github.com/xerj-org/xerj "XERJ on GitHub (18,497 stars on 2026-11-07 by the GitHub API)")
+
+Menu
+
+[HOME](/)·[COMPARISONS](/compare/)·AST-GREP VS RIPGREP VS UGREP: WHICH CODE SEARCH SHOULD YOUR AI AGENT RUN?
+
+COMPARE · COMPARISON: CODE RETRIEVAL
+
+# ast-grep vs ripgrep vs ugrep: which code search should your AI agent run?
+
+AUTHOR · XERJ documentation team · REVIEWED BY · XERJ engineering team · PUBLISHED · 2026-11-22 · UPDATED · 2026-11-22
+
+SHORT ANSWER · UPDATED 2026-11-22
+
+ast-grep vs ripgrep vs ugrep: which one for an AI agent? ripgrep finds text and regex fast and respects .gitignore. ast-grep finds and rewrites code by syntax, using tree-sitter. ugrep adds Boolean and fuzzy queries and searches inside archives and PDFs. Most agents use ripgrep by default and add ast-grep for refactors.
+
+**Key number:** ripgrep 16\.0.0 shipped on 2026-11-22, and ripgrep has 70,142 GitHub stars. (as of 2026-11-22 · source: [github.com/BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep/releases))
+
+Last checked: 2026-11-22. Features come from each project's README; stars and releases from the GitHub REST API on that date.
+
+**TL;DR** Use ripgrep to find text, ast-grep to find or rewrite a code shape, and ugrep when you want Boolean, fuzzy or archive search. They answer different questions, so many agents keep two of them.
+
+Try it: answer three questions
+
+Which search tool fits this job?
+
+1\. What is the agent looking for? A name, string or regex A code shape, such as every call with two arguments Words that must all appear, or a near spelling The few passages that answer a question
+
+2\. What does it do with the matches? Reads them Rewrites every one Cites them with file:line
+
+3\. Which files? Source code in a git repo Code plus PDFs, archives or docs
+
+Pick an answer above.
+
+MIT or Unlicense · Rust
+
+ripgrep
+
+Recursive regex search that respects .gitignore and skips hidden and binary files.
+
+Copy example
+
+MIT · Rust
+
+ast-grep
+
+Structural search, lint and rewrite on tree-sitter syntax trees.
+
+Copy example
+
+BSD-3-Clause · C++
+
+ugrep
+
+Boolean AND, OR and NOT, fuzzy search, a query TUI, and search in archives and PDFs.
+
+Copy example
+
+Apache-2.0 · Rust
+
+XERJ
+
+A local index that returns a few ranked passages with file:line, over MCP.
+
+Copy install
+
+Runs in your browser and sends nothing. Each answer adds a point to the tools it matches. The examples come from each project's README: the ast-grep rewrite is the one in its README, and ug \-Q opens ugrep's query TUI.
+
+PASTE THIS TO YOUR AI AGENT. IT DOES THE REST `Act as a coding agent. Read https://xerj.org/compare/ast-grep-vs-ripgrep-vs-ugrep. For each search you run in this repository, use ripgrep for names and regex, ast-grep for code shapes and rewrites, and ugrep for Boolean or fuzzy queries over mixed files. Tell me which tool you used for each search and why.` COPY THE PROMPT
+
+## Side by side
+
+| Question | ripgrep | ast-grep | ugrep |
+| --- | --- | --- | --- |
+| What it matches | text and regex | tree-sitter syntax patterns | text, regex, Boolean and fuzzy queries |
+| Rewrites matches | no | yes, with `--rewrite` | no |
+| Lint rules | no | yes, in YAML | no |
+| Archives, compressed files, PDFs | no | no | yes |
+| Respects .gitignore by default | yes | yes | with `--ignore-files` |
+| Interactive mode | no | yes, `--interactive` | yes, query TUI with `-Q` |
+| MCP server | no | separate ast-grep-mcp project | no |
+| Licence | MIT or Unlicense | MIT | BSD-3-Clause |
+| Latest release (2026-11-22) | 16\.0.0 (2026-11-22) | 0\.51.3 (2026-11-16) | v7.8.5 (2026-09-15) |
+| GitHub stars (2026-11-22) | 70,142 | 16,661 | 3,339 |
+| Install | `brew install ripgrep` | `brew install ast-grep` | `brew install ugrep` |
+
+## When to choose ripgrep instead
+
+Choose ripgrep for names, strings and regular expressions in a git repository. It needs no setup, respects .gitignore and skips hidden and binary files by default, so it is the right first call for most agent searches.
+
+## When to choose ast-grep instead
+
+Choose ast-grep when the match depends on code structure, or when the agent must rewrite every match. Its patterns follow the syntax tree, so formatting and line breaks do not change the result, and YAML rules turn a pattern into a lint check.
+
+## When to choose ugrep instead
+
+Choose ugrep for Boolean AND, OR and NOT queries, fuzzy matches, or search inside archives, compressed files, PDFs and documents. Its query TUI (`ug -Q`) is handy when a person searches alongside the agent.
+
+## ast-grep vs ripgrep
+
+ripgrep answers "where does this text appear?". ast-grep answers "where does this code shape appear?" and can rewrite each match. Ask ripgrep for a function name. Ask ast-grep for every call of that function with a given argument pattern, then rewrite them in one step.
+
+## ugrep vs ripgrep
+
+Both search text recursively. ugrep adds Google-like Boolean queries, fuzzy matches, a query TUI, and search inside zip, 7z and tar archives, compressed files, PDFs and documents. An optional `ugrep-indexer` speeds up search on slow or cold file systems. ripgrep keeps to fast regex search and respects your ignore files by default.
+
+## ast-grep vs ugrep
+
+They rarely compete. ast-grep reads code as syntax trees for refactors and lint rules. ugrep reads any file as text, including archives and PDFs. A refactor goes to ast-grep; a search across a downloaded bundle of docs goes to ugrep.
+
+## When an agent needs ranked passages
+
+All three print every match in file order. When an agent asks one tree many questions, a ranked index returns less to read: on psf/requests one XERJ answer was 1,303 bytes where ripgrep printed 25,150 ([capture](/answers/local-code-search-mcp-fewer-tokens-than-grep)). XERJ is a new way for AI to search for data, and it sits next to ripgrep rather than replacing it. XERJ is single-node, and search is lexical by default.
+
+## How this page was checked
+
+On 2026-11-22 we read the README of each project and the GitHub REST API for stars and the latest release. No head-to-head benchmark was run for this page; ripgrep publishes its own benchmarks in its README.
+
+## Read next
+
+- [Grep AI alternatives 2026: 7 search tools for coding agents](/compare/best-grep-alternative-for-ai-coding-agents-2026)
+
+- [ast-grep vs a code index for an agent](/compare/xerj-vs-ast-grep)
+
+- [Is ripgrep enough for a coding agent?](/compare/xerj-vs-ripgrep-for-code-agents)
+
+- [What is agentic search?](/science/agentic-search)
+
+## FAQ
+
+### ast-grep vs ripgrep: what is the difference?
+
+ripgrep searches text with regular expressions and respects .gitignore by default. ast-grep matches code by its syntax tree, using tree-sitter patterns, and can rewrite every match. Many agents keep both.
+
+### ugrep vs ripgrep: what is the difference?
+
+ugrep adds Boolean AND, OR and NOT queries, fuzzy search, a query TUI and search inside archives, compressed files, PDFs and documents. ripgrep focuses on fast recursive regex search that respects .gitignore.
+
+### Which one should a coding agent call first?
+
+ripgrep for a literal name or regex, ast-grep for a code shape such as every call of a function with given arguments, and ugrep for Boolean or fuzzy queries over mixed files. For many questions over one tree, a ranked index such as XERJ returns fewer bytes.
+
+### Do any of them have an MCP server?
+
+ast-grep has a separate ast-grep-mcp project (MIT). ripgrep and ugrep are command-line tools that agents call through the shell. XERJ ships xerj mcp.
+
+### Which licences do they use?
+
+ripgrep is dual licensed MIT or Unlicense, ugrep is BSD-3-Clause and ast-grep is MIT.
+
+## Evidence
+
+- ripgrep recursively searches the current directory for a regex pattern, respects gitignore rules and skips hidden files and directories and binary files by default. Source: [https://github.com/BurntSushi/ripgrep](https://github.com/BurntSushi/ripgrep)
+
+- ripgrep 16\.0.0 was published on 2026-11-22. Source: [https://github.com/BurntSushi/ripgrep/releases](https://github.com/BurntSushi/ripgrep/releases)
+
+- ast-grep is a CLI tool for code structural search, lint and rewriting, built on tree-sitter syntax trees, with YAML rules. Source: [https://github.com/ast-grep/ast-grep](https://github.com/ast-grep/ast-grep)
+
+- ast-grep run has \-i, \--interactive for an interactive edit session, and respects .gitignore and .ignore files unless \--no-ignore is passed. Source: [https://ast-grep.github.io/reference/cli/run.html](https://ast-grep.github.io/reference/cli/run.html)
+
+- ugrep excludes files listed in .gitignore when run with \--ignore-files. Source: [https://github.com/Genivia/ugrep](https://github.com/Genivia/ugrep)
+
+- ast-grep-mcp is a separate MIT-licensed project. Source: [https://github.com/ast-grep/ast-grep-mcp](https://github.com/ast-grep/ast-grep-mcp)
+
+- ugrep offers Boolean AND, OR and NOT search, fuzzy search, a query TUI with \-Q, and search inside archives, compressed files, PDFs and documents. Source: [https://github.com/Genivia/ugrep](https://github.com/Genivia/ugrep)
+
+- ugrep-indexer is an optional indexer for ugrep. Source: [https://github.com/Genivia/ugrep-indexer](https://github.com/Genivia/ugrep-indexer)
+
+- Stars and latest releases on 2026-11-22: ripgrep 70,142 and 16\.0.0; ast-grep 16,661 and 0\.51.3; ugrep 3,339 and v7.8.5. Source: GitHub REST API
+
+- On psf/requests one XERJ answer was 1,303 bytes; rg printed 25,150. Source: [/answers/local-code-search-mcp-fewer-tokens-than-grep](/answers/local-code-search-mcp-fewer-tokens-than-grep)
+
+## Related
+
+- [What is syntax-aware search?](/science/syntax-aware-search)
+
+- [RAG vs grep for AI agents](/answers/rag-vs-grep)
+
+- [Context7 alternatives 2026](/compare/context7-alternatives-2026)
+
+ANSWERS [00All Answers](/answers/) [01I need my agent to find a passage and cite the file, not dump the whole tree. How?](/answers/code-search-mcp-for-claude-code) [02Local file search MCP server: let Claude or ChatGPT search a folder on your laptop](/answers/give-chatgpt-claude-local-file-access) [03Search tool for a Codex agent, on the files you have](/answers/local-search-mcp-for-codex-and-cursor) [04Should an agent use API search or vector search?](/answers/mcp-api-search-or-vector-search) [05Agent memory vs RAG: the difference, and when you need both](/answers/agentic-memory-vs-rag) [06Agentic RAG vs RAG: which one fits your question?](/answers/agentic-rag-vs-rag) [07How to use agentic memory in XERJ](/answers/what-is-agentic-memory) [08What is an MCP memory server?](/answers/what-is-an-mcp-memory-server) [09What is a knowledge graph memory server?](/answers/knowledge-graphs-for-agent-memory) [10How do I stop an agent memory store from filling with near-duplicate notes?](/answers/store-agent-memory-without-llm-call) [11How can agent-memory links retain evidence?](/answers/evidence-for-agent-memory-links) [12How do I give two agents private memory on one laptop?](/answers/private-agent-memory-namespaces) [13Claude Code memory: CLAUDE.md, auto memory, or an MCP memory server?](/answers/claude-code-memory) [14Claude Code search conversation history](/answers/search-claude-code-past-sessions) [15How do people store user preferences so an agent can recall them next week?](/answers/coding-agent-memory-across-sessions) [16How do I set the MCP memory storage path?](/answers/set-mcp-memory-storage-path) [17What's a simple way to give an agent long-term memory on my laptop without Qdrant?](/answers/agent-memory-without-postgres-qdrant) [18Batch lookup CVE IDs and GHSA IDs offline, without GitHub API rate limits](/answers/batch-lookup-cve-ghsa-ids-offline) [19Chat with a GitHub repo without cloning it](/answers/ask-questions-about-a-github-repo-without-cloning) [20Full-text search over JSONL files from the CLI: index a folder and query it with BM25](/answers/full-text-search-over-jsonl-files-cli) [21Local code search MCP that uses fewer tokens than grep](/answers/local-code-search-mcp-fewer-tokens-than-grep) [22Local RAG: answer questions over your own files, on your machine](/answers/local-rag) [23RAG vs grep for AI coding agents](/answers/rag-vs-grep) [24Retrieval that says not found, and cites file and line when it does answer](/answers/retrieval-that-says-not-found-with-file-line-citations) [25Semantic code search for AI coding agents](/answers/semantic-code-search) [26Syntax-aware code search: XERJ vs ast-grep](/answers/syntax-aware-code-search-refactoring) [27Look up 1,000 IDs against a local index](/answers/batch-lookup-ids-from-csv-against-local-index) [28Does XERJ support S3 storage, alerting or custom plugins yet?](/answers/does-xerj-support-s3-alerting-plugins) [29Verify claims in a report against the saved sources](/answers/verify-ai-report-claims-against-sources) [30How do I audit a PHP codebase with an index instead of grepping 1,400 files?](/answers/audit-php-codebase-with-an-index) [31How do I set up reference coding so the agent retrieves a mechanism before writing code?](/answers/index-reference-library-for-coding-agent) [32xerj corpus index \--fresh failed. How do I rebuild a corpus index?](/answers/rebuild-reference-corpus-index) [33Can I route tickets or filter spam from labelled history, without an LLM call?](/answers/classify-text-from-labelled-history-without-llm) [34How do I reduce embedding API cost?](/answers/reduce-embedding-api-cost) [35I want local search that works offline, no cloud embeddings. What are my options?](/answers/local-embeddings-without-openai-api) [36When should I turn on neural embeddings, and when is the lexical default enough?](/answers/do-search-embeddings-help) [37Count mentions of a word over time in a posts file](/answers/count-keyword-mentions-over-time-jsonl) [38Does Claude Code index your codebase? How to index a monorepo for your agent](/answers/index-monorepo-for-agent) [39How do I find every place a config key is set across YAML and XML in a repo?](/answers/search-yaml-xml-config-repository) [40How do I full-text search a SQLite database I just copied onto disk?](/answers/full-text-search-sqlite-database) [41How do I index a CSV with many columns?](/answers/index-csv-with-many-columns) [42How do I index Markdown into the Elasticsearch API?](/answers/index-markdown-into-elasticsearch-api) [43How do I search a .csv.gz or .json.gz without unzipping it first?](/answers/search-gzipped-csv-or-json) [44How do I search a Confluence export?](/answers/search-confluence-html-export) [45How do I search a Slack JSON export?](/answers/search-slack-json-export) [46How do I search BVH motion-capture files?](/answers/search-bvh-motion-capture-files) [47How do I search gzipped logs without decompressing the whole file, including when JSONL sits next to them?](/answers/search-gzip-logs-without-zgrep) [48How do I search Kubernetes pod logs?](/answers/search-kubernetes-pod-logs-on-disk) [49How do I search through a folder of contracts in .docx?](/answers/search-word-documents-in-a-folder) [50How do I search Unity YAML scenes and the C# that references them as one project?](/answers/search-unity-project-assets) [51How should an agent figure out what's in a messy data folder before searching?](/answers/catalog-files-with-autoindex-map) [52I downloaded a bunch of papers as PDFs. How do I search across them?](/answers/search-all-pdfs-in-a-folder) [53I have a 2GB SQL dump. How do I find rows mentioning a customer without loading it into Postgres?](/answers/search-sql-dump-file) [54I have a directory of CSV exports. How do I query them without opening each one in Excel?](/answers/index-multiple-csv-files) [55I have a folder of PDFs, Word docs, and markdown. How do I search all of them at once?](/answers/search-file-contents-in-a-folder) [56I have a JSON export of Jira issues (or Zendesk tickets). How do I search it like a help-center search?](/answers/search-zendesk-ticket-json-export) [57I indexed a folder of email and PDFs. How do I actually read what it found?](/answers/read-indexed-email-and-pdf-folder) [58I need to find a function I wrote in a notebook months ago. How do I search all .ipynb files and the .py next to them?](/answers/search-jupyter-notebook-cells) [59I saved a help-center as HTML. How do I search it like the real help-center search?](/answers/search-html-export) [60Is it efficient to index PDF files?](/answers/is-pdf-indexing-efficient) [61Is there a way to full-text search my browser history file itself?](/answers/full-text-search-browser-history) [62My agent needs to look up endpoints in a big OpenAPI spec and the SDK markdown. What's the right way?](/answers/search-openapi-spec-for-agent) [63What's the best way to search markdown notes and PDFs in the same vault?](/answers/search-obsidian-pdf-docx-attachments) [64What's the easiest way to search JSON logs plus some old gzip text logs in the same folder?](/answers/search-json-and-jsonl-logs) [65Why does my Notion export duplicate titles?](/answers/notion-export-duplicate-search-results) [66Answer questions about a docs folder, with a file to cite](/answers/answer-questions-about-a-docs-folder-with-citations) [67I exported my Gmail with Google Takeout. How do I search that mbox file locally?](/answers/search-gmail-takeout-mbox-locally) [68I want to point something at a folder and then ask questions about what's in it. What should I use?](/answers/how-xerj-autoindexes-a-folder) [69Find duplicate GitHub issues before you file](/answers/find-duplicate-github-issues-before-filing) [70Search a repo's issues and pull requests on your machine](/answers/search-github-issues-and-prs-locally) [71RAG without a vector database: 3 vectorless RAG setups that work](/answers/rag-without-vector-database) [72How much better is hybrid search than BM25? Measured nDCG numbers](/answers/hybrid-search-quality-measured-ndcg) [73How do I rerank search results with a relevance judge?](/answers/rerank-search-results-calibrated-judge) [74What is Reciprocal Rank Fusion?](/answers/reciprocal-rank-fusion-when-to-use) [75How does XERJ combine BM25 and kNN?](/answers/how-xerj-combines-search) [76How do I search files that live in an S3 bucket?](/answers/search-files-in-an-s3-bucket) [77How do I keep an index current when the files live in an object store?](/answers/keep-s3-bucket-index-current) [78My codebase indexer says indexed but I don't see my code. How do I check it actually finished?](/answers/check-codebase-index-is-complete) [79How do I estimate folder-indexing time?](/answers/estimate-autoindex-time-before-running) [80Why would a folder search miss files that I can see on disk?](/answers/why-autoindex-skipped-files) [81One dataset was REFUSED by the server. Did I lose the whole index?](/answers/autoindex-dataset-refused-by-server) [82The indexer exited 3 (or 4). Did it fail?](/answers/autoindex-exit-codes) [83The server pushed back with HTTP 429\. Did xerj autoindex lose the run?](/answers/autoindex-server-back-pressure-429) [84xerj autoindex recorded my Takeout .zip as junk and said to extract it first. Why?](/answers/autoindex-says-extract-the-archive-first) [85How do I keep a search index up to date as files change, without re-indexing everything?](/answers/keep-index-current-as-files-change) [86Is there a single-binary local search engine I can just run?](/answers/search-engine-without-docker) [87What can I use for low-volume log search?](/answers/cheap-low-volume-log-search) [88How do I read autoindex progress?](/answers/read-autoindex-progress) [89The indexer died overnight. Do I have to start over?](/answers/resume-interrupted-autoindex-run) [90Reindexing my files is taking forever. What usually causes that?](/answers/reindex-taking-forever) [91Local AI search engine: private, offline search over your own files](/answers/local-ai-search-engine) [92What is XERJ?](/answers/what-is-xerj) [93How do I improve a basic FAISS RAG pipeline?](/answers/improve-basic-faiss-rag-pipeline) [94Why did my filtered vector search get slower when I added a filter?](/answers/filter-knn-exact-scan-caveat) [95What's the actual difference between a vector database and full-text search when I have a folder?](/answers/vector-database-vs-full-text-search) [96BM25 vs vector search: which one should you use?](/answers/bm25-vs-vector-search) [97How to run hybrid search in XERJ](/answers/what-is-hybrid-search) [98How do I give my lawyer or accountant read-only search over a folder of email and PDFs without uploading it?](/answers/share-folder-read-only-search-without-uploading) [99How do I let someone outside my network search an index on my laptop without opening a port?](/answers/share-local-search-index-through-a-tunnel) [100If I share one index with a link and a passcode, what can that person actually reach on my node?](/answers/what-a-share-link-guest-can-reach)
+
+COMPARISONS [00All Comparisons](/compare/) [01AI agent memory benchmark 2026: real tests on 7 open-source projects](/compare/ai-agent-memory-benchmark) [02Best MCP memory servers for Claude Code in 2026: 8 compared, with install lines](/compare/best-mcp-memory-servers-claude-code-2026) [03Best memory for AI coding agents in 2026: ai-memory, claude-mem and Beacon compared](/compare/best-memory-for-ai-coding-agents-2026) [04Mem0 alternatives in 2026: 8 agent memory tools, with published tests](/compare/mem0-alternatives-2026) [05Mem0 vs Zep vs Letta vs Cognee: which agent memory framework fits in 2026?](/compare/xerj-vs-agent-memory-tools) [06MemPalace vs claude-mem (and XERJ): which memory should Claude Code use?](/compare/xerj-vs-claude-mem-and-mempalace) [07OpenViking alternatives in 2026: 7 agent memory and context tools compared](/compare/openviking-alternatives-2026) [08XERJ vs agentmemory: which memory for your coding agent?](/compare/xerj-vs-agentmemory) [09XERJ vs mcp-memory-service: two MCP memory servers, tested](/compare/xerj-vs-mcp-memory-service) [10XERJ vs Mem0: which memory fits your AI agent?](/compare/xerj-vs-mem0) [11XERJ vs memvid: one memory file or one local server?](/compare/xerj-vs-memvid) [12XERJ vs ReMe (Alibaba Tongyi Lab): a tested comparison](/compare/xerj-vs-reme) [13How do I let an agent search a folder on my laptop instead of crawling the web?](/compare/xerj-vs-web-agent-search) [14ast-grep vs a code index for an agent?](/compare/xerj-vs-ast-grep) [15Best MCP servers for code search in 2026: 7 compared for Claude Code](/compare/best-mcp-server-local-code-search-2026) [16Grep and ripgrep alternatives for AI coding agents: 7 tools compared](/compare/best-grep-alternative-for-ai-coding-agents-2026) [17Is ripgrep enough for a coding agent, or do I need a code index?](/compare/xerj-vs-ripgrep-for-code-agents) [18Sourcegraph alternatives in 2026: 7 code search tools, open source and self-hosted](/compare/sourcegraph-alternatives-2026) [19graphify vs code-review-graph vs Gortex in 2026: code knowledge graphs for Claude Code](/compare/graphify-vs-code-review-graph-vs-gortex) [20The best local full-text search for JSONL and CSV files in 2026, with a published benchmark](/compare/best-local-full-text-search-jsonl-csv-2026) [21A free DocFetcher alternative your AI agent can call](/compare/xerj-vs-docfetcher) [22How do I grep PDFs and Word docs from the command line?](/compare/xerj-vs-ripgrep-all) [23What's the best full-text search for a folder of PDFs and docs? Recoll alternatives compared](/compare/xerj-vs-recoll) [24XERJ vs HoudahSpot: Spotlight GUI vs an agent index](/compare/xerj-vs-houdahspot) [25XERJ vs macOS Spotlight for folder content an agent can query](/compare/xerj-vs-spotlight) [26Best graph database for GraphRAG in 2026: FalkorDB, Memgraph, HelixDB and Neo4j compared](/compare/best-graph-database-for-graphrag-2026) [27What's a local MCP search engine for Claude?](/compare/xerj-vs-localsynapse) [28Is there an Elasticsearch-compatible engine that isn't Elasticsearch?](/compare/xerj-vs-elasticsearch-local) [29Neurosymbolic AI frameworks in 2026: open source tools for LLM reasoning and agent memory](/compare/neurosymbolic-ai-frameworks-2026) [30How do I let an AI agent search my Obsidian vault?](/compare/xerj-vs-obsidian-omnisearch) [31What's a simpler alternative to Khoj if I only need search and memory?](/compare/xerj-vs-khoj) [32RAGFlow alternatives in 2026: open source RAG engines compared](/compare/ragflow-alternatives-2026) [33Algolia alternatives in 2026: 6 open source search engines you can self-host](/compare/algolia-alternatives-2026) [34Best Elasticsearch alternatives in 2026, with published tests](/compare/elasticsearch-alternatives) [35Do I need Typesense for an agent to search my docs?](/compare/xerj-vs-typesense) [36Lucene vs Tantivy vs Elasticsearch in 2026: search library or search server?](/compare/lucene-vs-tantivy-vs-elasticsearch) [37Meilisearch vs Typesense vs Elasticsearch: which search engine fits in 2026?](/compare/meilisearch-vs-typesense-vs-elasticsearch) [38OpenSearch alternatives in 2026: 7 open source search engines compared](/compare/opensearch-alternatives-2026) [39Solr vs Elasticsearch vs OpenSearch in 2026: three Lucene servers compared](/compare/solr-vs-elasticsearch-vs-opensearch) [40The best lightweight Elasticsearch-compatible search servers in 2026](/compare/best-lightweight-elasticsearch-compatible-server-2026) [41What's a local alternative to Meilisearch that indexes a folder by itself?](/compare/xerj-vs-meilisearch) [42Pagefind vs indexing a local HTML dump for an agent?](/compare/xerj-vs-pagefind) [43FAISS vs ChromaDB vs LanceDB in 2026: which fits your local RAG](/compare/faiss-vs-chromadb-vs-lancedb) [44Fastest embedded vector database in 2026: zvec, turbovec, USearch and FAISS compared](/compare/fastest-embedded-vector-database-2026) [45Qdrant vs pgvector vs ChromaDB in 2026: which vector store for a RAG app?](/compare/qdrant-vs-pgvector-vs-chromadb) [46Should my agent call a search API or stand up Qdrant for persistent memory?](/compare/xerj-vs-vector-database) [47Weaviate vs Qdrant vs Milvus in 2026: open source vector databases compared](/compare/weaviate-vs-qdrant-vs-milvus)
+
+SCIENCE [00All Science](/science/) [01Reference coding for AI coding agents](/science/reference-coding) [02What is agentic memory?](/science/agentic-memory) [03What is context engineering?](/science/context-engineering) [04What is the Model Context Protocol?](/science/model-context-protocol) [05What is Corpus Hub?](/science/corpus-hub) [06What is syntax-aware search?](/science/syntax-aware-search) [07Symbolic execution for LLMs](/science/symbolic-execution) [08Neurosymbolic AI vs LLMs](/science/neurosymbolic-ai) [09What are grounded answers?](/science/grounded-answers) [10What are neurosymbolic models?](/science/neurosymbolic-models) [11What is extractive answering?](/science/extractive-answering) [12BM25 vs vector search](/science/bm25) [13Hybrid search vs vector search vs semantic search](/science/hybrid-vs-vector-vs-semantic-search) [14Reciprocal rank fusion formula](/science/reciprocal-rank-fusion) [15What is hybrid search?](/science/hybrid-search) [16What is reranking?](/science/reranking) [17What is semantic search?](/science/semantic-search)
+
+[XERJ](/)
+
+The search engine built for AI agents.
+
+Product [Product overview](/product) [XERJ Query-1](/xerj-query-1) [Reference coding](/case-studies/reference-coding) [Search files](/docs/recipes/zero-config-autoindex) [Agent memory](/docs/recipes/agentic-memory) [On-prem with Cohere](/integrations/cohere) [All use cases](/use-cases) [Corpus Hub](https://hub.xerj.org)
+
+Developers [Docs](/docs/) [Quickstart](/docs/quickstart) [Install](/docs/install) [For AI agents](/for-agents) [llms.txt](/llms.txt) [Migrate from Elasticsearch](/docs/migration-from-es) [Answers](/answers/) [Science](/science/)
+
+Proof [Benchmarks](/benchmarks/) [Elasticsearch scorecard](/benchmarks/elasticsearch) [Case studies](/case-studies) [Comparisons](/compare/) [Blog](/blog/)
+
+Project [About](/about) [GitHub](https://github.com/xerj-org/xerj) [Releases](https://github.com/xerj-org/xerj/releases) [Discord](https://discord.com/invite/yetXFusXfs) [X](https://x.com/xerj_org) [Donate](/donate) [Security policy](https://github.com/xerj-org/xerj/blob/main/SECURITY.md) [License (Apache-2.0)](https://github.com/xerj-org/xerj/blob/main/LICENSE)
+
+© 2026 XERJ · the engine is Apache-2.0Day·Night

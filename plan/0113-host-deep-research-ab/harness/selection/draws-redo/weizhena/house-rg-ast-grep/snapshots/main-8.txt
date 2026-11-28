@@ -1,0 +1,641 @@
+[Skip to content](#VPContent)
+
+[![](/logo.svg)ast-grep](/)
+
+SearchK
+
+Main Navigation [Guide](/guide/introduction)
+
+Reference
+
+[Command Line Interface](/reference/cli)
+
+[Rule Config](/reference/yaml)
+
+[Rule Object](/reference/rule)
+
+[Playground Manual](/reference/playground)
+
+Resources
+
+[FAQ](/advanced/faq)
+
+[Rule Examples](/catalog)
+
+[Custom Language](/advanced/custom-language)
+
+[Contributing](/contributing/how-to)
+
+[Blog](/blog)
+
+[Mastering ast-grep](https://leanpub.com/ast-grep)
+
+[Playground](/playground)
+
+[](https://github.com/ast-grep/ast-grep)[](https://discord.com/invite/4YZjf6htSQ)[](https://leanpub.com/ast-grep)
+
+Appearance
+
+[](https://github.com/ast-grep/ast-grep)[](https://discord.com/invite/4YZjf6htSQ)[](https://leanpub.com/ast-grep)
+
+Menu
+
+Return to top
+
+Sidebar Navigation
+
+[](/guide/introduction)
+
+[## Guide](/guide/introduction)
+
+[](/guide/quick-start)
+
+Quick Start
+
+[](/guide/pattern-syntax)
+
+Pattern Syntax
+
+[](/guide/rule-config)
+
+[### Rule Essentials](/guide/rule-config)
+
+[](/guide/rule-config/atomic-rule)
+
+Atomic Rule
+
+[](/guide/rule-config/relational-rule)
+
+Relational Rule
+
+[](/guide/rule-config/composite-rule)
+
+Composite Rule
+
+[](/guide/rule-config/utility-rule)
+
+Utility Rule
+
+[](/guide/scan-project)
+
+[### Project Setup](/guide/scan-project)
+
+[](/guide/project/project-config)
+
+Project Configuration
+
+[](/guide/project/lint-rule)
+
+Lint Rule
+
+[](/guide/test-rule)
+
+Test Your Rule
+
+[](/guide/project/severity)
+
+Error Report
+
+[](/guide/rewrite-code)
+
+[### Rewrite Code](/guide/rewrite-code)
+
+[](/guide/rewrite/transform)
+
+Transform Code
+
+[](/guide/rewrite/rewriter)
+
+Rewriter Rule
+
+[](/guide/tooling-overview)
+
+[### Tooling Overview](/guide/tooling-overview)
+
+[](/guide/outline-code)
+
+Outline Code
+
+[](/guide/tools/editors)
+
+Editor Integration
+
+[](/guide/tools/json)
+
+JSON mode
+
+[](/guide/api-usage)
+
+[### API Usage](/guide/api-usage)
+
+[](/guide/api-usage/js-api)
+
+JavaScript API
+
+[](/guide/api-usage/py-api)
+
+Python API
+
+[](/guide/api-usage/wasm-api)
+
+WebAssembly API
+
+[](/guide/api-usage/performance-tip)
+
+Performance Tip
+
+[](/catalog)
+
+[## Examples](/catalog)
+
+[](/catalog/c/)
+
+C
+
+[](/catalog/cpp/)
+
+C++
+
+[](/catalog/dart/)
+
+Dart
+
+[](/catalog/go/)
+
+Go
+
+[](/catalog/html/)
+
+HTML
+
+[](/catalog/java/)
+
+Java
+
+[](/catalog/kotlin/)
+
+Kotlin
+
+[](/catalog/python/)
+
+Python
+
+[](/catalog/ruby/)
+
+Ruby
+
+[](/catalog/rust/)
+
+Rust
+
+[](/catalog/typescript/)
+
+TypeScript
+
+[](/catalog/tsx/)
+
+TSX
+
+[](/catalog/yaml/)
+
+YAML
+
+## Cheat Sheet
+
+[](/cheatsheet/rule)
+
+Rule Cheat Sheet
+
+[](/cheatsheet/yaml)
+
+Config Cheat Sheet
+
+## Reference
+
+[](/reference/cli)
+
+[### Command Line Interface](/reference/cli)
+
+[](/reference/cli/run)
+
+ast-grep run
+
+[](/reference/cli/scan)
+
+ast-grep scan
+
+[](/reference/cli/test)
+
+ast-grep test
+
+[](/reference/cli/new)
+
+ast-grep new
+
+[](/reference/cli/outline)
+
+ast-grep outline
+
+[](/reference/sgconfig)
+
+Project Config
+
+[](/reference/yaml)
+
+[### Rule Config](/reference/yaml)
+
+[](/reference/yaml/fix)
+
+fix
+
+[](/reference/yaml/transformation)
+
+transformation
+
+[](/reference/yaml/rewriter)
+
+rewriter
+
+[](/reference/rule)
+
+[### Rule Object](/reference/rule)
+
+[](/reference/rule/esquery)
+
+ESQuery Style Kind
+
+[](/reference/outline-rules)
+
+[### Outline Extraction Rules](/reference/outline-rules)
+
+[](/reference/outline-rule-fields)
+
+Field Reference
+
+[](/reference/api)
+
+API Reference
+
+[](/reference/languages)
+
+Language List
+
+[](/reference/playground)
+
+Playground Manual
+
+## Advanced Topics
+
+[](/advanced/prompting)
+
+Using ast-grep with AI
+
+[](/advanced/faq)
+
+Frequently Asked Questions
+
+[](/advanced/how-ast-grep-works)
+
+[### How ast-grep Works](/advanced/how-ast-grep-works)
+
+[](/advanced/core-concepts)
+
+Core Concepts
+
+[](/advanced/pattern-parse)
+
+Pattern Syntax
+
+[](/advanced/match-algorithm)
+
+Pattern Match Algorithm
+
+[](/advanced/find-n-patch)
+
+How Rewrite Works
+
+[](/advanced/custom-language)
+
+Custom Language Support
+
+[](/advanced/language-injection)
+
+Multi-Language Documents
+
+[](/advanced/tool-comparison)
+
+Comparison with Other Tools
+
+## Contributing
+
+[](/contributing/how-to)
+
+Guide
+
+[](/contributing/development)
+
+Development
+
+[](/contributing/add-lang)
+
+Add New Language
+
+## Links
+
+[](https://leanpub.com/ast-grep)
+
+Mastering ast-grep
+
+[](/playground)
+
+Playground
+
+[](/blog)
+
+Blog
+
+[](https://marketplace.visualstudio.com/items?itemName=ast-grep.ast-grep-vscode)
+
+VSCode
+
+[](https://discord.com/invite/4YZjf6htSQ)
+
+Discord
+
+[](https://stackoverflow.com/questions/tagged/ast-grep)
+
+StackOverflow
+
+[](https://www.reddit.com/r/astgrep/)
+
+Reddit
+
+[](https://docs.rs/ast-grep-core/latest/ast_grep_core/)
+
+Docs.rs
+
+[](https://app.codemod.com/studio)
+
+Codemod Studio
+
+On this page
+
+# `ast-grep run` [​](#ast-grep-run)
+
+Run one time search or rewrite in command line. This is the default command when you run the CLI, so `ast-grep -p 'foo()'` is equivalent to `ast-grep run -p 'foo()'`.
+
+## Usage [​](#usage)
+
+shell
+
+```
+ast-grep run [OPTIONS] <--pattern <PATTERN>|--kind <KIND>> [PATHS]...
+```
+
+## Arguments [​](#arguments)
+
+`[PATHS]...`
+
+The paths to search. You can provide multiple paths separated by spaces
+
+\[default: `.`\]
+
+## Run Specific Options [​](#run-specific-options)
+
+### `-p, --pattern <PATTERN>` [​](#p-pattern-pattern)
+
+AST pattern to match
+
+### `-r, --rewrite <FIX>` [​](#r-rewrite-fix)
+
+String to replace the matched AST node
+
+### `-l, --lang <LANG>` [​](#l-lang-lang)
+
+The language of the pattern. For full language list, visit [https://ast-grep.github.io/reference/languages](https://ast-grep.github.io/reference/languages)
+
+### `--debug-query[=<format>]` [​](#debug-query-format)
+
+Print query pattern's tree-sitter AST. Requires lang be set explicitly.
+
+Possible values:
+
+- **pattern**: Print the query parsed in Pattern format
+
+- **ast**: Print the query in tree-sitter AST format, only named nodes are shown
+
+- **cst**: Print the query in tree-sitter CST format, both named and unnamed nodes are shown
+
+- **sexp**: Print the query in S-expression format
+
+### `--selector <KIND>` [​](#selector-kind)
+
+AST kind to extract sub-part of pattern to match.
+
+selector defines the sub-syntax node kind that is the actual matcher of the pattern. See [https://ast-grep.github.io/guide/rule-config/atomic-rule#pattern-object](https://ast-grep.github.io/guide/rule-config/atomic-rule#pattern-object).
+
+### `-k, --kind <KIND>` [​](#k-kind-kind)
+
+AST kind to match.
+
+`kind` accepts a single tree-sitter node kind or an ESQuery-style selector. See [ESQuery Style Kind](/reference/rule/esquery) for the supported selector syntax.
+
+### `--strictness <STRICTNESS>` [​](#strictness-strictness)
+
+The strictness of the pattern. More strict algorithm will match less code. See [match algorithm deep dive](/advanced/match-algorithm) for more details.
+
+Possible values:
+
+- **cst**: Match exact all node
+
+- **smart**: Match all node except source trivial nodes
+
+- **ast**: Match only ast nodes
+
+- **relaxed**: Match ast node except comments
+
+- **signature**: Match ast node except comments, without text
+
+- **template**: Similar to smart but match text only, node kinds are ignored
+
+\[default: smart\]
+
+## Input Options [​](#input-options)
+
+### `-c, --config <CONFIG_FILE>` [​](#c-config-config-file)
+
+Select the project configuration file. When omitted, ast-grep searches for `sgconfig.yml` in the current directory and its parents. `run` can also work without a project configuration.
+
+### `--custom-languages <CUSTOM_LANGUAGES>` [​](#custom-languages-custom-languages)
+
+Control loading of native parsers from the project configuration. See [global options](/reference/cli#global-options) for values and defaults, and the [custom language guide](/advanced/custom-language#enable-custom-language-loading) for setup.
+
+### `--no-ignore <FILE_TYPE>` [​](#no-ignore-file-type)
+
+Do not respect hidden file system or ignore files (.gitignore, .ignore, etc.).
+
+You can suppress multiple ignore file types by passing this option multiple times. When omitted, this option inherits values from the [`noIgnore`](/reference/sgconfig#noignore) field of `sgconfig.yml`. Supplying one or more values overrides the configured list.
+
+See the [`noIgnore`](/reference/sgconfig#noignore) reference for possible values.
+
+### `--stdin` [​](#stdin)
+
+Enable search code from StdIn.
+
+Use this if you need to take code stream from standard input.
+
+### `--globs <GLOBS>` [​](#globs-globs)
+
+Include or exclude file paths.
+
+Include or exclude files and directories for searching that match the given glob. This always overrides any other ignore logic. Multiple glob flags may be used. Globbing rules match .gitignore globs. Precede a glob with a `!` to exclude it. If multiple globs match a file or directory, the glob given later in the command line takes precedence.
+
+### `--follow` [​](#follow)
+
+Follow symbolic links.
+
+This flag instructs ast-grep to follow symbolic links while traversing directories. This behavior is disabled by default. Note that ast-grep will check for symbolic link loops and report errors if it finds one. ast-grep will also report errors for broken links.
+
+## Output Options [​](#output-options)
+
+### `-i, --interactive` [​](#i-interactive)
+
+Start interactive edit session.
+
+You can confirm the code change and apply it to files selectively, or you can open text editor to tweak the matched code. Note that code rewrite only happens inside a session.
+
+### `-j, --threads <NUM>` [​](#j-threads-num)
+
+Set the approximate number of threads to use.
+
+This flag sets the approximate number of threads to use. A value of 0 (which is the default) causes ast-grep to choose the thread count using heuristics.
+
+\[default: 0\]
+
+### `-U, --update-all` [​](#u-update-all)
+
+Apply all rewrite without confirmation if true
+
+### `--json[=<STYLE>]` [​](#json-style)
+
+Output matches in structured JSON .
+
+If this flag is set, ast-grep will output matches in JSON format. You can pass optional value to this flag by using `--json=<STYLE>` syntax to further control how JSON object is formatted and printed. ast-grep will `pretty`\-print JSON if no value is passed. Note, the json flag must use `=` to specify its value. It conflicts with interactive.
+
+Possible values:
+
+- **pretty**: Prints the matches as a pretty-printed JSON array, with indentation and line breaks. This is useful for human readability, but not for parsing by other programs. This is the default value for the `--json` option
+
+- **stream**: Prints each match as a separate JSON object, followed by a newline character. This is useful for streaming the output to other programs that can read one object per line
+
+- **compact**: Prints the matches as a single-line JSON array, without any whitespace. This is useful for saving space and minimizing the output size
+
+### `--color <WHEN>` [​](#color-when)
+
+Controls output color.
+
+This flag controls when to use colors. The default setting is 'auto', which means ast-grep will try to guess when to use colors. If ast-grep is printing to a terminal, then it will use colors, but if it is redirected to a file or a pipe, then it will suppress color output. ast-grep will also suppress color output in some other circumstances. For example, no color will be used if the TERM environment variable is not set or set to 'dumb'.
+
+\[default: auto\]
+
+Possible values:
+
+- **auto**: Try to use colors, but don't force the issue. If the output is piped to another program, or the console isn't available on Windows, or if TERM=dumb, or if `NO_COLOR` is defined, for example, then don't use colors
+
+- **always**: Try very hard to emit colors. This includes emitting ANSI colors on Windows if the console API is unavailable (not implemented yet)
+
+- **ansi**: Ansi is like Always, except it never tries to use anything other than emitting ANSI color codes
+
+- **never**: Never emit colors
+
+### `--heading <WHEN>` [​](#heading-when)
+
+Controls whether to print the file name as heading.
+
+If heading is used, the file name will be printed as heading before all matches of that file. If heading is not used, ast-grep will print the file path before each match as prefix. The default value `auto` is to use heading when printing to a terminal and to disable heading when piping to another program or redirected to files.
+
+\[default: auto\]
+
+Possible values:
+
+- **auto**: Print heading for terminal tty but not for piped output
+
+- **always**: Always print heading regardless of output type
+
+- **never**: Never print heading regardless of output type
+
+### `--inspect <GRANULARITY>` [​](#inspect-granularity)
+
+Inspect information for file/rule discovery and scanning.
+
+This flag helps user to observe ast-grep's internal filtering of files and rules. Inspection will output how many and why files and rules are scanned and skipped. Inspection outputs to stderr and does not affect the result of the search.
+
+The format of the output is informally defined as follows:
+
+```
+sg: <GRANULARITY>|<ENTITY_TYPE>|<ENTITY_IDENTIFIERS_SEPARATED_BY_COMMA>: KEY=VAL
+```
+
+The [Extended Backus–Naur form](https://en.wikipedia.org/wiki/Extended_Backus%E2%80%93Naur_form) notation is specified in the [issue](https://github.com/ast-grep/ast-grep/issues/1574).
+
+\[default: nothing\]
+
+Possible values:
+
+- **nothing**: Do not show any tracing information
+
+- **summary**: Show summary about how many files are scanned and skipped
+
+- **entity**: Show per-file/per-rule tracing information, including skipped file paths and `skipped=<reason>` (such as `emptyFile`, `fileTooLarge`, or `invalidUtf8`).
+
+## Context Options [​](#context-options)
+
+### `-A, --after <NUM>` [​](#a-after-num)
+
+Show NUM lines after each match.
+
+It conflicts with both the \-C/--context flag.
+
+\[default: 0\]
+
+### `-B, --before <NUM>` [​](#b-before-num)
+
+Show NUM lines before each match.
+
+It conflicts with both the \-C/--context flag.
+
+\[default: 0\]
+
+### `-C, --context <NUM>` [​](#c-context-num)
+
+Show NUM lines around each match.
+
+This is equivalent to providing both the \-B/--before and \-A/--after flags with the same value. It conflicts with both the \-B/--before and \-A/--after flags.
+
+\[default: 0\]
+
+### `-h, --help` [​](#h-help)
+
+Print help (see a summary with '\-h')
+
+## Exit codes [​](#exit-codes)
+
+The program exits with status code:
+
+- **0**: at least one line matches
+
+- **1**: no matches found
+
+[ Edit this page](https://github.com/ast-grep/ast-grep.github.io/edit/main/website/reference/cli/run.md)
+
+Last updated:
+
+Pager
+
+[Previous pageCommand Line Interface](/reference/cli)
+
+[Next pageast-grep scan](/reference/cli/scan)
+
+Made with ❤️ with Rust
+
+Copyright © 2022-present Herrington Darkholme

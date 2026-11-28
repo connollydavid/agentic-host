@@ -1,0 +1,8 @@
+{
+  "head" : {
+    "vars" : [ "personLabel", "year" ]
+  },
+  "results" : {
+    "bindings" : [ ]
+  }
+}

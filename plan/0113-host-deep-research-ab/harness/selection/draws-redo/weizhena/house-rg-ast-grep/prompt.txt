@@ -1,0 +1,3 @@
+Use the installed Weizhena research skills: run the research-deep workflow over the question. Write your output in the current working directory. Do not ask clarifying questions; proceed with stated assumptions.
+
+Question: Compare ripgrep (rg) and ast-grep (sg) for a repository-wide prose scan. Name each tool's implementation language, license, and query language, and say which one can express a syntax-tree query.

@@ -1,0 +1,32 @@
+{
+  "arm": "null",
+  "task": "selection/house-host-lint-docs",
+  "draw": "house-host-lint-docs",
+  "adapter": "null",
+  "adapter_result": "void",
+  "excluded": false,
+  "reused": false,
+  "rerun_of": "",
+  "break_class": "arm",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 699.6,
+  "prompt_tokens": 78241,
+  "completion_tokens": 5957,
+  "tool_calls": 25,
+  "search_provider": "exa",
+  "native_search": [],
+  "websearch_calls": 4,
+  "search_engine_fetches": [],
+  "replies": 18,
+  "model_preflight": "ok",
+  "native_files": 2,
+  "contract_ok": false,
+  "contract_reason": "report.md cites URL(s) absent from the ledger: https://github.com/connollydavid/host-lint, https://github.com/connollydavid/host-lint/commit/e652ffc3fb517ad1bf185e73a6d4a050d8365c7f, https://github.com/connollydavid/host-lint/compare/v0.7.0...v0.8.0",
+  "rubric": {
+    "status": "void",
+    "reason": "report.md cites URL(s) absent from the ledger: https://github.com/connollydavid/host-lint, https://github.com/connollydavid/host-lint/commit/e652ffc3fb517ad1bf185e73a6d4a050d8365c7f, https://github.com/connollydavid/host-lint/compare/v0.7.0...v0.8.0"
+  },
+  "valid": false,
+  "score": 0
+}

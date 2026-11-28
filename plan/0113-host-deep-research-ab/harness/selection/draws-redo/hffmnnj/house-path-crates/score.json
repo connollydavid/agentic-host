@@ -1,0 +1,32 @@
+{
+  "arm": "hffmnnj",
+  "task": "selection/house-path-crates",
+  "draw": "house-path-crates",
+  "adapter": "hffmnnj",
+  "adapter_result": "valid",
+  "excluded": false,
+  "reused": false,
+  "rerun_of": "",
+  "break_class": "arm",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 3691.0,
+  "prompt_tokens": 96195,
+  "completion_tokens": 31613,
+  "tool_calls": 38,
+  "search_provider": "none",
+  "native_search": [],
+  "websearch_calls": 0,
+  "search_engine_fetches": [],
+  "replies": 100,
+  "model_preflight": "ok",
+  "native_files": 72,
+  "contract_ok": false,
+  "contract_reason": "phantom source(s) absent from the fetch log: https://api.github.com/repos/dylni/os_str_bytes/commits?per_page=3, https://crates.io/api/v1/crates/bstr, https://crates.io/api/v1/crates/bstr, https://crates.io/api/v1/crates/clap/3.0.0/dependencies, https://crates.io/api/v1/crates/clap_lex/0.2.4/dependencies, https://crates.io/api/v1/crates/ripgrep/15.1.0/dependencies, https://docs.rs/bstr/latest/bstr/, https://docs.rs/bstr/latest/bstr/, https://docs.rs/bstr/latest/bstr/, https://docs.rs/bstr/latest/bstr/struct.BStr.html, https://docs.rs/bstr/latest/bstr/struct.BString.html, https://docs.rs/bstr/latest/bstr/struct.ByteString.html, https://docs.rs/bstr/latest/bstr/struct.Bytes.html, https://docs.rs/bstr/latest/bstr/trait.OsStrBytes.html, https://docs.rs/os_str_bytes/6.6.1/os_str_bytes/struct.ByteString.html, https://github.com/dnstwntd/os-str-bytes, https://raw.githubusercontent.com/BurntSushi/bstr/master/Cargo.toml, https://raw.githubusercontent.com/BurntSushi/bstr/master/LICENSE-APACHE, https://raw.githubusercontent.com/BurntSushi/bstr/master/LICENSE-MIT, https://raw.githubusercontent.com/BurntSushi/bstr/master/README.md, https://raw.githubusercontent.com/BurntSushi/bstr/master/README.md, https://raw.githubusercontent.com/BurntSushi/bstr/master/src/ext_slice.rs, https://raw.githubusercontent.com/BurntSushi/bstr/master/src/ext_slice.rs, https://raw.githubusercontent.com/BurntSushi/bstr/master/src/ext_slice.rs, https://raw.githubusercontent.com/BurntSushi/bstr/master/src/ext_vec.rs, https://raw.githubusercontent.com/BurntSushi/bstr/master/src/ext_vec.rs, https://raw.githubusercontent.com/BurntSushi/bstr/master/src/lib.rs, https://raw.githubusercontent.com/BurntSushi/bstr/master/src/lib.rs, https://raw.githubusercontent.com/BurntSushi/bstr/master/src/lib.rs, https://raw.githubusercontent.com/BurntSushi/ripgrep/master/Cargo.toml, https://raw.githubusercontent.com/BurntSushi/ripgrep/master/crates/globset/Cargo.toml, https://raw.githubusercontent.com/BurntSushi/ripgrep/master/crates/printer/Cargo.toml, https://raw.githubusercontent.com/clap-rs/clap/master/CHANGELOG.md, https://raw.githubusercontent.com/clap-rs/clap/v4.5.0/clap_builder/Cargo.toml, https://raw.githubusercontent.com/dylni/os_str_bytes/master/COPYRIGHT, https://raw.githubusercontent.com/dylni/os_str_bytes/master/LICENSE-MIT",
+  "rubric": {
+    "status": "void",
+    "reason": "phantom source(s) absent from the fetch log: https://api.github.com/repos/dylni/os_str_bytes/commits?per_page=3, https://crates.io/api/v1/crates/bstr, https://crates.io/api/v1/crates/bstr, https://crates.io/api/v1/crates/clap/3.0.0/dependencies, https://crates.io/api/v1/crates/clap_lex/0.2.4/dependencies, https://crates.io/api/v1/crates/ripgrep/15.1.0/dependencies, https://docs.rs/bstr/latest/bstr/, https://docs.rs/bstr/latest/bstr/, https://docs.rs/bstr/latest/bstr/, https://docs.rs/bstr/latest/bstr/struct.BStr.html, https://docs.rs/bstr/latest/bstr/struct.BString.html, https://docs.rs/bstr/latest/bstr/struct.ByteString.html, https://docs.rs/bstr/latest/bstr/struct.Bytes.html, https://docs.rs/bstr/latest/bstr/trait.OsStrBytes.html, https://docs.rs/os_str_bytes/6.6.1/os_str_bytes/struct.ByteString.html, https://github.com/dnstwntd/os-str-bytes, https://raw.githubusercontent.com/BurntSushi/bstr/master/Cargo.toml, https://raw.githubusercontent.com/BurntSushi/bstr/master/LICENSE-APACHE, https://raw.githubusercontent.com/BurntSushi/bstr/master/LICENSE-MIT, https://raw.githubusercontent.com/BurntSushi/bstr/master/README.md, https://raw.githubusercontent.com/BurntSushi/bstr/master/README.md, https://raw.githubusercontent.com/BurntSushi/bstr/master/src/ext_slice.rs, https://raw.githubusercontent.com/BurntSushi/bstr/master/src/ext_slice.rs, https://raw.githubusercontent.com/BurntSushi/bstr/master/src/ext_slice.rs, https://raw.githubusercontent.com/BurntSushi/bstr/master/src/ext_vec.rs, https://raw.githubusercontent.com/BurntSushi/bstr/master/src/ext_vec.rs, https://raw.githubusercontent.com/BurntSushi/bstr/master/src/lib.rs, https://raw.githubusercontent.com/BurntSushi/bstr/master/src/lib.rs, https://raw.githubusercontent.com/BurntSushi/bstr/master/src/lib.rs, https://raw.githubusercontent.com/BurntSushi/ripgrep/master/Cargo.toml, https://raw.githubusercontent.com/BurntSushi/ripgrep/master/crates/globset/Cargo.toml, https://raw.githubusercontent.com/BurntSushi/ripgrep/master/crates/printer/Cargo.toml, https://raw.githubusercontent.com/clap-rs/clap/master/CHANGELOG.md, https://raw.githubusercontent.com/clap-rs/clap/v4.5.0/clap_builder/Cargo.toml, https://raw.githubusercontent.com/dylni/os_str_bytes/master/COPYRIGHT, https://raw.githubusercontent.com/dylni/os_str_bytes/master/LICENSE-MIT"
+  },
+  "valid": false,
+  "score": 0
+}

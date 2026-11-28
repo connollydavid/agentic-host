@@ -1,0 +1,973 @@
+[ Docs.rs](/)
+
+- [ bstr-1.14.0](# "A string type that is not required to be valid UTF-8.")
+
+  - bstr 1\.14.0
+
+  - [ Permalink](/bstr/1.14.0/bstr/trait.ByteVec.html "Get a link to this specific version")
+
+  - [ Docs.rs crate page](/crate/bstr/latest "See bstr in docs.rs")
+
+  - [MIT](https://spdx.org/licenses/MIT) OR [Apache-2.0](https://spdx.org/licenses/Apache-2.0)
+
+  - 18 November 2026
+
+  - Links
+
+  - [ Repository](https://github.com/BurntSushi/bstr)
+
+  - [ crates.io](https://crates.io/crates/bstr "See bstr in crates.io")
+
+  - [ Source](/crate/bstr/latest/source/ "Browse source of bstr-1.14.0")
+
+  - Owners
+
+  - [ BurntSushi](https://crates.io/users/BurntSushi)
+
+  - Dependencies
+
+  -
+
+    - [ memchr ^2.7.1 *normal*](/memchr/^2.7.1/)
+
+    - [ regex-automata ^0.4.1 *normal* *optional*](/regex-automata/^0.4.1/)
+
+    - [ serde\_core ^1.0.85 *normal* *optional*](/serde_core/^1.0.85/)
+
+    - [ quickcheck ^1 *dev*](/quickcheck/^1/)
+
+    - [ ucd-parse ^0.1.3 *dev*](/ucd-parse/^0.1.3/)
+
+    - [ unicode-segmentation ^1.2.1 *dev*](/unicode-segmentation/^1.2.1/)
+
+  - Versions
+
+  -
+
+  - [ **100%** of the crate is documented](/crate/bstr/latest)
+
+- [ Platform](#)
+
+  - [x86\_64-unknown-linux-gnu](/crate/bstr/latest/target-redirect/bstr/trait.ByteVec.html)
+
+- [ Feature flags](/crate/bstr/latest/features "Browse available feature flags of bstr-1.14.0")
+
+-
+
+- [docs.rs](#)
+
+  - [ About docs.rs](/about)
+
+  - [ Badges](/about/badges)
+
+  - [ Builds](/about/builds)
+
+  - [ Metadata](/about/metadata)
+
+  - [ Shorthand URLs](/about/redirections)
+
+  - [ Download](/about/download)
+
+  - [ Rustdoc JSON](/about/rustdoc-json)
+
+  - [ Build queue](/releases/queue)
+
+  - [ Privacy policy](https://foundation.rust-lang.org/policies/privacy-policy/#docs.rs)
+
+- [Rust](#)
+
+  - [Rust website](https://www.rust-lang.org/)
+
+  - [The Book](https://doc.rust-lang.org/book/)
+
+  - [Standard Library API Reference](https://doc.rust-lang.org/std/)
+
+  - [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+
+  - [The Cargo Guide](https://doc.rust-lang.org/cargo/guide/)
+
+  - [Clippy Documentation](https://doc.rust-lang.org/nightly/clippy)
+
+[Skip to main content](#main-content)
+
+## [ByteVec](#)
+
+## [bstr](../bstr/index.html)1\.14.0
+
+## [ByteVec](#)
+
+### [Provided Methods](#provided-methods)
+
+- [as\_bstring](#method.as_bstring "as_bstring")
+
+- [as\_bstring\_mut](#method.as_bstring_mut "as_bstring_mut")
+
+- [drain\_bytes](#method.drain_bytes "drain_bytes")
+
+- [from\_os\_str\_lossy](#method.from_os_str_lossy "from_os_str_lossy")
+
+- [from\_os\_string](#method.from_os_string "from_os_string")
+
+- [from\_path\_buf](#method.from_path_buf "from_path_buf")
+
+- [from\_path\_lossy](#method.from_path_lossy "from_path_lossy")
+
+- [from\_slice](#method.from_slice "from_slice")
+
+- [insert\_char](#method.insert_char "insert_char")
+
+- [insert\_str](#method.insert_str "insert_str")
+
+- [into\_os\_string](#method.into_os_string "into_os_string")
+
+- [into\_os\_string\_lossy](#method.into_os_string_lossy "into_os_string_lossy")
+
+- [into\_path\_buf](#method.into_path_buf "into_path_buf")
+
+- [into\_path\_buf\_lossy](#method.into_path_buf_lossy "into_path_buf_lossy")
+
+- [into\_string](#method.into_string "into_string")
+
+- [into\_string\_lossy](#method.into_string_lossy "into_string_lossy")
+
+- [into\_string\_unchecked](#method.into_string_unchecked "into_string_unchecked")
+
+- [pop\_byte](#method.pop_byte "pop_byte")
+
+- [pop\_char](#method.pop_char "pop_char")
+
+- [push\_byte](#method.push_byte "push_byte")
+
+- [push\_char](#method.push_char "push_char")
+
+- [push\_str](#method.push_str "push_str")
+
+- [remove\_char](#method.remove_char "remove_char")
+
+- [replace\_range](#method.replace_range "replace_range")
+
+- [to\_bstring](#method.to_bstring "to_bstring")
+
+- [unescape\_bytes](#method.unescape_bytes "unescape_bytes")
+
+### [Dyn Compatibility](#dyn-compatibility)
+
+### [Implementations on Foreign Types](#foreign-impls)
+
+- [Vec\<u8\>](#impl-ByteVec-for-Vec%3Cu8%3E "Vec<u8>")
+
+### [Implementors](#implementors)
+
+## [In crate bstr](index.html)
+
+[bstr](index.html)
+
+# Trait ByteVec Copy item path
+
+[Source](../src/bstr/ext_vec.rs.html#124-1083)
+
+```
+pub trait ByteVec: Sealed {
+Show 26 methods    // Provided methods
+    fn to_bstring(self) -> BString
+       where Self: Sized { ... }
+    fn as_bstring(&self) -> &BString { ... }
+    fn as_bstring_mut(&mut self) -> &mut BString { ... }
+    fn from_slice<B: AsRef<[u8]>>(bytes: B) -> Vec<u8> ⓘ { ... }
+    fn from_os_string(os_str: OsString) -> Result<Vec<u8>, OsString> { ... }
+    fn from_os_str_lossy(os_str: &OsStr) -> Cow<'_, [u8]> { ... }
+    fn from_path_buf(path: PathBuf) -> Result<Vec<u8>, PathBuf> { ... }
+    fn from_path_lossy(path: &Path) -> Cow<'_, [u8]> { ... }
+    fn unescape_bytes<S: AsRef<str>>(escaped: S) -> Vec<u8> ⓘ { ... }
+    fn push_byte(&mut self, byte: u8) { ... }
+    fn push_char(&mut self, ch: char) { ... }
+    fn push_str<B: AsRef<[u8]>>(&mut self, bytes: B) { ... }
+    fn into_string(self) -> Result<String, FromUtf8Error>
+       where Self: Sized { ... }
+    fn into_string_lossy(self) -> String
+       where Self: Sized { ... }
+    unsafe fn into_string_unchecked(self) -> String
+       where Self: Sized { ... }
+    fn into_os_string(self) -> Result<OsString, FromUtf8Error>
+       where Self: Sized { ... }
+    fn into_os_string_lossy(self) -> OsString
+       where Self: Sized { ... }
+    fn into_path_buf(self) -> Result<PathBuf, FromUtf8Error>
+       where Self: Sized { ... }
+    fn into_path_buf_lossy(self) -> PathBuf
+       where Self: Sized { ... }
+    fn pop_byte(&mut self) -> Option<u8> { ... }
+    fn pop_char(&mut self) -> Option<char> { ... }
+    fn remove_char(&mut self, at: usize) -> char { ... }
+    fn insert_char(&mut self, at: usize, ch: char) { ... }
+    fn insert_str<B: AsRef<[u8]>>(&mut self, at: usize, bytes: B) { ... }
+    fn replace_range<R, B>(&mut self, range: R, replace_with: B)
+       where R: RangeBounds<usize>,
+             B: AsRef<[u8]> { ... }
+    fn drain_bytes<R>(&mut self, range: R) -> DrainBytes<'_> ⓘ
+       where R: RangeBounds<usize> { ... }
+}
+```
+
+Available on **crate feature `alloc`** only.
+
+Expand description
+
+A trait that extends `Vec<u8>` with string oriented methods.
+
+Note that when using the constructor methods, such as `ByteVec::from_slice`, one should actually call them using the concrete type. For example:
+
+```
+use bstr::{B, ByteVec};
+
+let s = Vec::from_slice(b"abc"); // NOT ByteVec::from_slice("...")
+assert_eq!(s, B("abc"));
+```
+
+This trait is sealed and cannot be implemented outside of `bstr`.
+
+## Provided Methods[§](#provided-methods)
+
+[Source](../src/bstr/ext_vec.rs.html#167-172)
+
+#### fn [to\_bstring](#method.to_bstring)(self) \-\> [BString](struct.BString.html "struct bstr::BString")
+
+where Self: [Sized](https://doc.rust-lang.org/nightly/core/marker/trait.Sized.html "trait core::marker::Sized"),
+
+Convert this type to a `BString`.
+
+`BString` is useful if you want its trait implementations such as `Debug`, `PartialEq`, and `PartialOrd`, or if you want to declare at an interface boundary (field or parameter) that something uses “conventionally UTF-8” owned strings.
+
+This is a zero-cost conversion.
+
+##### [§](#examples)Examples
+
+Basic usage:
+
+```
+use bstr::ByteVec;
+
+let v = vec![b'a', b'b', b'c'];
+let b = v.to_bstring();
+println!("{b}");
+assert_eq!(b, "abc");
+assert_ne!(b, "hello");
+```
+
+[Source](../src/bstr/ext_vec.rs.html#197-199)
+
+#### fn [as\_bstring](#method.as_bstring)(&self) \-\> &[BString](struct.BString.html "struct bstr::BString")
+
+Convert a `&Vec<u8>` to a `&BString`, without copying.
+
+`BString` is useful if you want its trait implementations such as `Debug`, `PartialEq`, and `PartialOrd`, or if you want to declare at an interface boundary (field or parameter) that something uses “conventionally UTF-8” owned strings.
+
+##### [§](#examples-1)Examples
+
+Basic usage:
+
+~~~
+use bstr::ByteVec;
+
+let mut v = vec![b'a', b'b', b'c'];
+let b = v.as_bstring();
+println!("{b}");
+assert_eq!(b, "abc");
+assert_ne!(b, "hello");
+// no references to `b` after this point
+v.push(b'd');
+assert_eq!(v, [b'a', b'b', b'c', b'd']);
+~~~
+
+[Source](../src/bstr/ext_vec.rs.html#223-225)
+
+#### fn [as\_bstring\_mut](#method.as_bstring_mut)(&mut self) \-\> &mut [BString](struct.BString.html "struct bstr::BString")
+
+Convert a `&mut Vec<u8>` to a `&mut BString`, without copying.
+
+`BString` is useful if you want its trait implementations such as `Debug`, `PartialEq`, and `PartialOrd`, or if you want to declare at an interface boundary (field or parameter) that something uses “conventionally UTF-8” owned strings.
+
+##### [§](#examples-2)Examples
+
+Basic usage:
+
+```
+use bstr::ByteVec;
+
+let mut v = vec![b'a', b'b', b'c'];
+let b = v.as_bstring_mut();
+println!("{b}");
+assert_eq!(b, "abc");
+assert_ne!(b, "hello");
+b.push_str("de");
+assert_eq!(v, [b'a', b'b', b'c', b'd', b'e']);
+```
+
+[Source](../src/bstr/ext_vec.rs.html#240-242)
+
+#### fn [from\_slice](#method.from_slice)\<B: [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>\>(bytes: B) \-\> [Vec](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html "struct alloc::vec::Vec")\<[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\> ⓘ
+
+Create a new owned byte string from the given byte slice.
+
+##### [§](#examples-3)Examples
+
+Basic usage:
+
+```
+use bstr::{B, ByteVec};
+
+let s = Vec::from_slice(b"abc");
+assert_eq!(s, B("abc"));
+```
+
+[Source](../src/bstr/ext_vec.rs.html#265-281)
+
+#### fn [from\_os\_string](#method.from_os_string)(os\_str: [OsString](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsString.html "struct std::ffi::os_str::OsString")) \-\> [Result](https://doc.rust-lang.org/nightly/core/result/enum.Result.html "enum core::result::Result")\<[Vec](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html "struct alloc::vec::Vec")\<[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\>, [OsString](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsString.html "struct std::ffi::os_str::OsString")\>
+
+Available on **crate feature `std`** only.
+
+Create a new byte string from an owned OS string.
+
+When the underlying bytes of OS strings are accessible, then this always succeeds and is zero cost. Otherwise, this returns the given `OsString` if it is not valid UTF-8.
+
+##### [§](#examples-4)Examples
+
+Basic usage:
+
+```
+use std::ffi::OsString;
+
+use bstr::{B, ByteVec};
+
+let os_str = OsString::from("foo");
+let bs = Vec::from_os_string(os_str).expect("valid UTF-8");
+assert_eq!(bs, B("foo"));
+```
+
+[Source](../src/bstr/ext_vec.rs.html#306-325)
+
+#### fn [from\_os\_str\_lossy](#method.from_os_str_lossy)(os\_str: &[OsStr](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html "struct std::ffi::os_str::OsStr")) \-\> [Cow](https://doc.rust-lang.org/nightly/alloc/borrow/enum.Cow.html "enum alloc::borrow::Cow")\<'\_, \[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>
+
+Available on **crate feature `std`** only.
+
+Lossily create a new byte string from an OS string slice.
+
+When the underlying bytes of OS strings are accessible, then this is zero cost and always returns a slice. Otherwise, a UTF-8 check is performed and if the given OS string is not valid UTF-8, then it is lossily decoded into valid UTF-8 (with invalid bytes replaced by the Unicode replacement codepoint).
+
+##### [§](#examples-5)Examples
+
+Basic usage:
+
+```
+use std::ffi::OsStr;
+
+use bstr::{B, ByteVec};
+
+let os_str = OsStr::new("foo");
+let bs = Vec::from_os_str_lossy(os_str);
+assert_eq!(bs, B("foo"));
+```
+
+[Source](../src/bstr/ext_vec.rs.html#348-350)
+
+#### fn [from\_path\_buf](#method.from_path_buf)(path: [PathBuf](https://doc.rust-lang.org/nightly/std/path/struct.PathBuf.html "struct std::path::PathBuf")) \-\> [Result](https://doc.rust-lang.org/nightly/core/result/enum.Result.html "enum core::result::Result")\<[Vec](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html "struct alloc::vec::Vec")\<[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\>, [PathBuf](https://doc.rust-lang.org/nightly/std/path/struct.PathBuf.html "struct std::path::PathBuf")\>
+
+Available on **crate feature `std`** only.
+
+Create a new byte string from an owned file path.
+
+When the underlying bytes of paths are accessible, then this always succeeds and is zero cost. Otherwise, this returns the given `PathBuf` if it is not valid UTF-8.
+
+##### [§](#examples-6)Examples
+
+Basic usage:
+
+```
+use std::path::PathBuf;
+
+use bstr::{B, ByteVec};
+
+let path = PathBuf::from("foo");
+let bs = Vec::from_path_buf(path).expect("must be valid UTF-8");
+assert_eq!(bs, B("foo"));
+```
+
+[Source](../src/bstr/ext_vec.rs.html#375-377)
+
+#### fn [from\_path\_lossy](#method.from_path_lossy)(path: &[Path](https://doc.rust-lang.org/nightly/std/path/struct.Path.html "struct std::path::Path")) \-\> [Cow](https://doc.rust-lang.org/nightly/alloc/borrow/enum.Cow.html "enum alloc::borrow::Cow")\<'\_, \[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>
+
+Available on **crate feature `std`** only.
+
+Lossily create a new byte string from a file path.
+
+When the underlying bytes of paths are accessible, then this is zero cost and always returns a slice. Otherwise, a UTF-8 check is performed and if the given path is not valid UTF-8, then it is lossily decoded into valid UTF-8 (with invalid bytes replaced by the Unicode replacement codepoint).
+
+##### [§](#examples-7)Examples
+
+Basic usage:
+
+```
+use std::path::Path;
+
+use bstr::{B, ByteVec};
+
+let path = Path::new("foo");
+let bs = Vec::from_path_lossy(path);
+assert_eq!(bs, B("foo"));
+```
+
+[Source](../src/bstr/ext_vec.rs.html#475-478)
+
+#### fn [unescape\_bytes](#method.unescape_bytes)\<S: [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<[str](https://doc.rust-lang.org/nightly/std/primitive.str.html)\>\>(escaped: S) \-\> [Vec](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html "struct alloc::vec::Vec")\<[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\> ⓘ
+
+Unescapes the given string into its raw bytes.
+
+This looks for the escape sequences `\xNN`, `\0`, `\r`, `\n`, `\t` and `\` and translates them into their corresponding unescaped form.
+
+Incomplete escape sequences or things that look like escape sequences but are not (for example, `\i` or `\xYZ`) are passed through literally.
+
+This is the dual of [`ByteSlice::escape_bytes`](trait.ByteSlice.html#method.escape_bytes "method bstr::ByteSlice::escape_bytes").
+
+Note that the zero or NUL byte may be represented as either `\0` or `\x00`. Both will be unescaped into the zero byte.
+
+##### [§](#examples-8)Examples
+
+This shows basic usage:
+
+```
+use bstr::{B, BString, ByteVec};
+
+assert_eq!(
+    BString::from(b"foo\xFFbar"),
+    Vec::unescape_bytes(r"foo\xFFbar"),
+);
+assert_eq!(
+    BString::from(b"foo\nbar"),
+    Vec::unescape_bytes(r"foo\nbar"),
+);
+assert_eq!(
+    BString::from(b"foo\tbar"),
+    Vec::unescape_bytes(r"foo\tbar"),
+);
+assert_eq!(
+    BString::from(b"foo\\bar"),
+    Vec::unescape_bytes(r"foo\\bar"),
+);
+assert_eq!(
+    BString::from("foo☃bar"),
+    Vec::unescape_bytes(r"foo☃bar"),
+);
+```
+
+This shows some examples of how incomplete or “incorrect” escape sequences get passed through literally.
+
+```
+use bstr::{B, BString, ByteVec};
+
+// Show some incomplete escape sequences.
+assert_eq!(
+    BString::from(br"\"),
+    Vec::unescape_bytes(r"\"),
+);
+assert_eq!(
+    BString::from(br"\"),
+    Vec::unescape_bytes(r"\\"),
+);
+assert_eq!(
+    BString::from(br"\x"),
+    Vec::unescape_bytes(r"\x"),
+);
+assert_eq!(
+    BString::from(br"\xA"),
+    Vec::unescape_bytes(r"\xA"),
+);
+// And now some that kind of look like escape
+// sequences, but aren't.
+assert_eq!(
+    BString::from(br"\xZ"),
+    Vec::unescape_bytes(r"\xZ"),
+);
+assert_eq!(
+    BString::from(br"\xZZ"),
+    Vec::unescape_bytes(r"\xZZ"),
+);
+assert_eq!(
+    BString::from(br"\i"),
+    Vec::unescape_bytes(r"\i"),
+);
+assert_eq!(
+    BString::from(br"\u"),
+    Vec::unescape_bytes(r"\u"),
+);
+assert_eq!(
+    BString::from(br"\u{2603}"),
+    Vec::unescape_bytes(r"\u{2603}"),
+);
+```
+
+[Source](../src/bstr/ext_vec.rs.html#500-502)
+
+#### fn [push\_byte](#method.push_byte)(&mut self, byte: [u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html))
+
+Appends the given byte to the end of this byte string.
+
+Note that this is equivalent to the generic `Vec::push` method. This method is provided to permit callers to explicitly differentiate between pushing bytes, codepoints and strings.
+
+##### [§](#examples-9)Examples
+
+Basic usage:
+
+```
+use bstr::ByteVec;
+
+let mut s = <Vec<u8>>::from("abc");
+s.push_byte(b'\xE2');
+s.push_byte(b'\x98');
+s.push_byte(b'\x83');
+assert_eq!(s, "abc☃".as_bytes());
+```
+
+[Source](../src/bstr/ext_vec.rs.html#520-527)
+
+#### fn [push\_char](#method.push_char)(&mut self, ch: [char](https://doc.rust-lang.org/nightly/std/primitive.char.html))
+
+Appends the given `char` to the end of this byte string.
+
+##### [§](#examples-10)Examples
+
+Basic usage:
+
+```
+use bstr::ByteVec;
+
+let mut s = <Vec<u8>>::from("abc");
+s.push_char('1');
+s.push_char('2');
+s.push_char('3');
+assert_eq!(s, "abc123".as_bytes());
+```
+
+[Source](../src/bstr/ext_vec.rs.html#545-547)
+
+#### fn [push\_str](#method.push_str)\<B: [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>\>(&mut self, bytes: B)
+
+Appends the given slice to the end of this byte string. This accepts any type that be converted to a `&[u8]`. This includes, but is not limited to, `&str`, `&BStr`, and of course, `&[u8]` itself.
+
+##### [§](#examples-11)Examples
+
+Basic usage:
+
+```
+use bstr::ByteVec;
+
+let mut s = <Vec<u8>>::from("abc");
+s.push_str(b"123");
+assert_eq!(s, "abc123".as_bytes());
+```
+
+[Source](../src/bstr/ext_vec.rs.html#588-600)
+
+#### fn [into\_string](#method.into_string)(self) \-\> [Result](https://doc.rust-lang.org/nightly/core/result/enum.Result.html "enum core::result::Result")\<[String](https://doc.rust-lang.org/nightly/alloc/string/struct.String.html "struct alloc::string::String"), [FromUtf8Error](struct.FromUtf8Error.html "struct bstr::FromUtf8Error")\>
+
+where Self: [Sized](https://doc.rust-lang.org/nightly/core/marker/trait.Sized.html "trait core::marker::Sized"),
+
+Converts a `Vec<u8>` into a `String` if and only if this byte string is valid UTF-8.
+
+If it is not valid UTF-8, then a [`FromUtf8Error`](struct.FromUtf8Error.html) is returned. (This error can be used to examine why UTF-8 validation failed, or to regain the original byte string.)
+
+##### [§](#examples-12)Examples
+
+Basic usage:
+
+```
+use bstr::ByteVec;
+
+let bytes = Vec::from("hello");
+let string = bytes.into_string().unwrap();
+
+assert_eq!("hello", string);
+```
+
+If this byte string is not valid UTF-8, then an error will be returned. That error can then be used to inspect the location at which invalid UTF-8 was found, or to regain the original byte string:
+
+```
+use bstr::{B, ByteVec};
+
+let bytes = Vec::from_slice(b"foo\xFFbar");
+let err = bytes.into_string().unwrap_err();
+
+assert_eq!(err.utf8_error().valid_up_to(), 3);
+assert_eq!(err.utf8_error().error_len(), Some(1));
+
+// At no point in this example is an allocation performed.
+let bytes = Vec::from(err.into_vec());
+assert_eq!(bytes, B(b"foo\xFFbar"));
+```
+
+[Source](../src/bstr/ext_vec.rs.html#618-630)
+
+#### fn [into\_string\_lossy](#method.into_string_lossy)(self) \-\> [String](https://doc.rust-lang.org/nightly/alloc/string/struct.String.html "struct alloc::string::String")
+
+where Self: [Sized](https://doc.rust-lang.org/nightly/core/marker/trait.Sized.html "trait core::marker::Sized"),
+
+Lossily converts a `Vec<u8>` into a `String`. If this byte string contains invalid UTF-8, then the invalid bytes are replaced with the Unicode replacement codepoint.
+
+##### [§](#examples-13)Examples
+
+Basic usage:
+
+```
+use bstr::ByteVec;
+
+let bytes = Vec::from_slice(b"foo\xFFbar");
+let string = bytes.into_string_lossy();
+assert_eq!(string, "foo\u{FFFD}bar");
+```
+
+[Source](../src/bstr/ext_vec.rs.html#659-664)
+
+#### unsafe fn [into\_string\_unchecked](#method.into_string_unchecked)(self) \-\> [String](https://doc.rust-lang.org/nightly/alloc/string/struct.String.html "struct alloc::string::String")
+
+where Self: [Sized](https://doc.rust-lang.org/nightly/core/marker/trait.Sized.html "trait core::marker::Sized"),
+
+Unsafely convert this byte string into a `String`, without checking for valid UTF-8.
+
+##### [§](#safety)Safety
+
+Callers *must* ensure that this byte string is valid UTF-8 before calling this method. Converting a byte string into a `String` that is not valid UTF-8 is considered undefined behavior.
+
+This routine is useful in performance sensitive contexts where the UTF-8 validity of the byte string is already known and it is undesirable to pay the cost of an additional UTF-8 validation check that [`into_string`](#method.into_string) performs.
+
+##### [§](#examples-14)Examples
+
+Basic usage:
+
+```
+use bstr::ByteVec;
+
+// SAFETY: This is safe because string literals are guaranteed to be
+// valid UTF-8 by the Rust compiler.
+let s = unsafe { Vec::from("☃βツ").into_string_unchecked() };
+assert_eq!("☃βツ", s);
+```
+
+[Source](../src/bstr/ext_vec.rs.html#687-706)
+
+#### fn [into\_os\_string](#method.into_os_string)(self) \-\> [Result](https://doc.rust-lang.org/nightly/core/result/enum.Result.html "enum core::result::Result")\<[OsString](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsString.html "struct std::ffi::os_str::OsString"), [FromUtf8Error](struct.FromUtf8Error.html "struct bstr::FromUtf8Error")\>
+
+where Self: [Sized](https://doc.rust-lang.org/nightly/core/marker/trait.Sized.html "trait core::marker::Sized"),
+
+Available on **crate feature `std`** only.
+
+Converts this byte string into an OS string, in place.
+
+When OS strings can be constructed from arbitrary byte sequences, this always succeeds and is zero cost. Otherwise, if this byte string is not valid UTF-8, then an error (with the original byte string) is returned.
+
+##### [§](#examples-15)Examples
+
+Basic usage:
+
+```
+use std::ffi::OsStr;
+
+use bstr::ByteVec;
+
+let bs = Vec::from("foo");
+let os_str = bs.into_os_string().expect("should be valid UTF-8");
+assert_eq!(os_str, OsStr::new("foo"));
+```
+
+[Source](../src/bstr/ext_vec.rs.html#731-750)
+
+#### fn [into\_os\_string\_lossy](#method.into_os_string_lossy)(self) \-\> [OsString](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsString.html "struct std::ffi::os_str::OsString")
+
+where Self: [Sized](https://doc.rust-lang.org/nightly/core/marker/trait.Sized.html "trait core::marker::Sized"),
+
+Available on **crate feature `std`** only.
+
+Lossily converts this byte string into an OS string, in place.
+
+When OS strings can be constructed from arbitrary byte sequences, this is zero cost and always returns a slice. Otherwise, this will perform a UTF-8 check and lossily convert this byte string into valid UTF-8 using the Unicode replacement codepoint.
+
+Note that this can prevent the correct roundtripping of file paths when the representation of `OsString` is opaque.
+
+##### [§](#examples-16)Examples
+
+Basic usage:
+
+```
+use bstr::ByteVec;
+
+let bs = Vec::from_slice(b"foo\xFFbar");
+let os_str = bs.into_os_string_lossy();
+assert_eq!(os_str.to_string_lossy(), "foo\u{FFFD}bar");
+```
+
+[Source](../src/bstr/ext_vec.rs.html#771-776)
+
+#### fn [into\_path\_buf](#method.into_path_buf)(self) \-\> [Result](https://doc.rust-lang.org/nightly/core/result/enum.Result.html "enum core::result::Result")\<[PathBuf](https://doc.rust-lang.org/nightly/std/path/struct.PathBuf.html "struct std::path::PathBuf"), [FromUtf8Error](struct.FromUtf8Error.html "struct bstr::FromUtf8Error")\>
+
+where Self: [Sized](https://doc.rust-lang.org/nightly/core/marker/trait.Sized.html "trait core::marker::Sized"),
+
+Available on **crate feature `std`** only.
+
+Converts this byte string into an owned file path, in place.
+
+When paths can be constructed from arbitrary byte sequences, this always succeeds and is zero cost. Otherwise, if this byte string is not valid UTF-8, then an error (with the original byte string) is returned.
+
+##### [§](#examples-17)Examples
+
+Basic usage:
+
+```
+use bstr::ByteVec;
+
+let bs = Vec::from("foo");
+let path = bs.into_path_buf().expect("should be valid UTF-8");
+assert_eq!(path.as_os_str(), "foo");
+```
+
+[Source](../src/bstr/ext_vec.rs.html#801-806)
+
+#### fn [into\_path\_buf\_lossy](#method.into_path_buf_lossy)(self) \-\> [PathBuf](https://doc.rust-lang.org/nightly/std/path/struct.PathBuf.html "struct std::path::PathBuf")
+
+where Self: [Sized](https://doc.rust-lang.org/nightly/core/marker/trait.Sized.html "trait core::marker::Sized"),
+
+Available on **crate feature `std`** only.
+
+Lossily converts this byte string into an owned file path, in place.
+
+When paths can be constructed from arbitrary byte sequences, this is zero cost and always returns a slice. Otherwise, this will perform a UTF-8 check and lossily convert this byte string into valid UTF-8 using the Unicode replacement codepoint.
+
+Note that this can prevent the correct roundtripping of file paths when the representation of `PathBuf` is opaque.
+
+##### [§](#examples-18)Examples
+
+Basic usage:
+
+```
+use bstr::ByteVec;
+
+let bs = Vec::from_slice(b"foo\xFFbar");
+let path = bs.into_path_buf_lossy();
+assert_eq!(path.to_string_lossy(), "foo\u{FFFD}bar");
+```
+
+[Source](../src/bstr/ext_vec.rs.html#833-835)
+
+#### fn [pop\_byte](#method.pop_byte)(&mut self) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\>
+
+Removes the last byte from this `Vec<u8>` and returns it.
+
+If this byte string is empty, then `None` is returned.
+
+If the last codepoint in this byte string is not ASCII, then removing the last byte could make this byte string contain invalid UTF-8.
+
+Note that this is equivalent to the generic `Vec::pop` method. This method is provided to permit callers to explicitly differentiate between popping bytes and codepoints.
+
+##### [§](#examples-19)Examples
+
+Basic usage:
+
+```
+use bstr::ByteVec;
+
+let mut s = Vec::from("foo");
+assert_eq!(s.pop_byte(), Some(b'o'));
+assert_eq!(s.pop_byte(), Some(b'o'));
+assert_eq!(s.pop_byte(), Some(b'f'));
+assert_eq!(s.pop_byte(), None);
+```
+
+[Source](../src/bstr/ext_vec.rs.html#879-887)
+
+#### fn [pop\_char](#method.pop_char)(&mut self) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[char](https://doc.rust-lang.org/nightly/std/primitive.char.html)\>
+
+Removes the last codepoint from this `Vec<u8>` and returns it.
+
+If this byte string is empty, then `None` is returned. If the last bytes of this byte string do not correspond to a valid UTF-8 code unit sequence, then the Unicode replacement codepoint is yielded instead in accordance with the [replacement codepoint substitution policy](index.html#handling-of-invalid-utf8-8).
+
+##### [§](#examples-20)Examples
+
+Basic usage:
+
+```
+use bstr::ByteVec;
+
+let mut s = Vec::from("foo");
+assert_eq!(s.pop_char(), Some('o'));
+assert_eq!(s.pop_char(), Some('o'));
+assert_eq!(s.pop_char(), Some('f'));
+assert_eq!(s.pop_char(), None);
+```
+
+This shows the replacement codepoint substitution policy. Note that the first pop yields a replacement codepoint but actually removes two bytes. This is in contrast with subsequent pops when encountering `\xFF` since `\xFF` is never a valid prefix for any valid UTF-8 code unit sequence.
+
+```
+use bstr::ByteVec;
+
+let mut s = Vec::from_slice(b"f\xFF\xFF\xFFoo\xE2\x98");
+assert_eq!(s.pop_char(), Some('\u{FFFD}'));
+assert_eq!(s.pop_char(), Some('o'));
+assert_eq!(s.pop_char(), Some('o'));
+assert_eq!(s.pop_char(), Some('\u{FFFD}'));
+assert_eq!(s.pop_char(), Some('\u{FFFD}'));
+assert_eq!(s.pop_char(), Some('\u{FFFD}'));
+assert_eq!(s.pop_char(), Some('f'));
+assert_eq!(s.pop_char(), None);
+```
+
+[Source](../src/bstr/ext_vec.rs.html#923-933)
+
+#### fn [remove\_char](#method.remove_char)(&mut self, at: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)) \-\> [char](https://doc.rust-lang.org/nightly/std/primitive.char.html)
+
+Removes a `char` from this `Vec<u8>` at the given byte position and returns it.
+
+If the bytes at the given position do not lead to a valid UTF-8 code unit sequence, then a [replacement codepoint is returned instead](index.html#handling-of-invalid-utf8-8).
+
+##### [§](#panics)Panics
+
+Panics if `at` is larger than or equal to this byte string’s length.
+
+##### [§](#examples-21)Examples
+
+Basic usage:
+
+```
+use bstr::ByteVec;
+
+let mut s = Vec::from("foo☃bar");
+assert_eq!(s.remove_char(3), '☃');
+assert_eq!(s, b"foobar");
+```
+
+This example shows how the Unicode replacement codepoint policy is used:
+
+```
+use bstr::ByteVec;
+
+let mut s = Vec::from_slice(b"foo\xFFbar");
+assert_eq!(s.remove_char(3), '\u{FFFD}');
+assert_eq!(s, b"foobar");
+```
+
+[Source](../src/bstr/ext_vec.rs.html#957-959)
+
+#### fn [insert\_char](#method.insert_char)(&mut self, at: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html), ch: [char](https://doc.rust-lang.org/nightly/std/primitive.char.html))
+
+Inserts the given codepoint into this `Vec<u8>` at a particular byte position.
+
+This is an `O(n)` operation as it may copy a number of elements in this byte string proportional to its length.
+
+##### [§](#panics-1)Panics
+
+Panics if `at` is larger than the byte string’s length.
+
+##### [§](#examples-22)Examples
+
+Basic usage:
+
+```
+use bstr::ByteVec;
+
+let mut s = Vec::from("foobar");
+s.insert_char(3, '☃');
+assert_eq!(s, "foo☃bar".as_bytes());
+```
+
+[Source](../src/bstr/ext_vec.rs.html#987-1017)
+
+#### fn [insert\_str](#method.insert_str)\<B: [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>\>(&mut self, at: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html), bytes: B)
+
+Inserts the given byte string into this byte string at a particular byte position.
+
+This is an `O(n)` operation as it may copy a number of elements in this byte string proportional to its length.
+
+The given byte string may be any type that can be cheaply converted into a `&[u8]`. This includes, but is not limited to, `&str` and `&[u8]`.
+
+##### [§](#panics-2)Panics
+
+Panics if `at` is larger than the byte string’s length.
+
+##### [§](#examples-23)Examples
+
+Basic usage:
+
+```
+use bstr::ByteVec;
+
+let mut s = Vec::from("foobar");
+s.insert_str(3, "☃☃☃");
+assert_eq!(s, "foo☃☃☃bar".as_bytes());
+```
+
+[Source](../src/bstr/ext_vec.rs.html#1039-1045)
+
+#### fn [replace\_range](#method.replace_range)\<R, B\>(&mut self, range: R, replace\_with: B)
+
+where R: [RangeBounds](https://doc.rust-lang.org/nightly/core/ops/range/trait.RangeBounds.html "trait core::ops::range::RangeBounds")\<[usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)\>, B: [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>,
+
+Removes the specified range in this byte string and replaces it with the given bytes. The given bytes do not need to have the same length as the range provided.
+
+##### [§](#panics-3)Panics
+
+Panics if the given range is invalid.
+
+##### [§](#examples-24)Examples
+
+Basic usage:
+
+```
+use bstr::ByteVec;
+
+let mut s = Vec::from("foobar");
+s.replace_range(2..4, "xxxxx");
+assert_eq!(s, "foxxxxxar".as_bytes());
+```
+
+[Source](../src/bstr/ext_vec.rs.html#1077-1082)
+
+#### fn [drain\_bytes](#method.drain_bytes)\<R\>(&mut self, range: R) \-\> [DrainBytes](struct.DrainBytes.html "struct bstr::DrainBytes")\<'\_\> ⓘ
+
+where R: [RangeBounds](https://doc.rust-lang.org/nightly/core/ops/range/trait.RangeBounds.html "trait core::ops::range::RangeBounds")\<[usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)\>,
+
+Creates a draining iterator that removes the specified range in this `Vec<u8>` and yields each of the removed bytes.
+
+Note that the elements specified by the given range are removed regardless of whether the returned iterator is fully exhausted.
+
+Also note that is is unspecified how many bytes are removed from the `Vec<u8>` if the `DrainBytes` iterator is leaked.
+
+##### [§](#panics-4)Panics
+
+Panics if the given range is not valid.
+
+##### [§](#examples-25)Examples
+
+Basic usage:
+
+```
+use bstr::ByteVec;
+
+let mut s = Vec::from("foobar");
+{
+    let mut drainer = s.drain_bytes(2..4);
+    assert_eq!(drainer.next(), Some(b'o'));
+    assert_eq!(drainer.next(), Some(b'b'));
+    assert_eq!(drainer.next(), None);
+}
+assert_eq!(s, "foar".as_bytes());
+```
+
+## Dyn Compatibility[§](#dyn-compatibility)
+
+This trait is **not** [dyn compatible](https://doc.rust-lang.org/nightly/reference/items/traits.html#dyn-compatibility).
+
+*In older versions of Rust, dyn compatibility was called "object safety".*
+
+## Implementations on Foreign Types[§](#foreign-impls)
+
+[Source](../src/bstr/ext_vec.rs.html#86-101)[§](#impl-ByteVec-for-Vec%3Cu8%3E)
+
+### impl [ByteVec](trait.ByteVec.html "trait bstr::ByteVec") for [Vec](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html "struct alloc::vec::Vec")\<[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\>
+
+## Implementors[§](#implementors)

@@ -1,0 +1,371 @@
+[Skip to content](#start-of-content)
+
+## Navigation Menu
+
+[](/)
+
+[Sign in](/login?return_to=https%3A%2F%2Fgithub.com%2Fconnollydavid%2Fhost-grammar)
+
+-
+
+  Products
+
+  -
+
+    Platform
+
+    - [GitHubRepository hosting, code review, and collaboration](https://github.com/platform)
+
+    - [CopilotAI coding agent for tasks, projects, and automated work](https://github.com/features/copilot)
+
+  -
+
+    Build & Ship
+
+    - [ActionsCI/CD and automation](https://github.com/features/actions)
+
+    - [Code QualityQuality analysis, fixes, and enforcement](https://github.com/features/code-quality)
+
+    - [CodespacesCloud development environments](https://github.com/features/codespaces)
+
+  -
+
+    Secure
+
+    - [Code SecurityVulnerability detection and remediation](https://github.com/security/advanced-security/code-security)
+
+    - [Secret ProtectionSecret scanning and leak prevention](https://github.com/security/advanced-security/secret-protection)
+
+  [All Features](https://github.com/features)
+
+-
+
+  Developers
+
+  -
+
+    Learn
+
+    - [Documentation](https://docs.github.com/en)
+
+    - [Training](https://learn.github.com/skills)
+
+    - [Certifications](https://learn.github.com/credentials)
+
+  -
+
+    Build
+
+    - [Build with Copilot](https://github.com/features/ai)
+
+    - [Customize Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-copilot-overview)
+
+    - [Integrations](https://github.com/marketplace)
+
+  -
+
+    Explore
+
+    - [Trending repos](https://github.com/trending)
+
+    - [GitHub Sponsors](https://github.com/open-source/sponsors)
+
+    - [Developer articles](https://github.com/resources/articles)
+
+  -
+
+    Changelog
+
+    - [ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.](https://github.blog/changelog/)
+
+-
+
+  Businesses
+
+  -
+
+    By Stage
+
+    - [Enterprises](https://github.com/enterprise)
+
+    - [Team](https://github.com/team)
+
+    - [Startups](https://github.com/enterprise/startups)
+
+    - [Nonprofits](https://github.com/solutions/industry/nonprofits)
+
+  -
+
+    By Industry
+
+    - [Healthcare](https://github.com/solutions/industry/healthcare)
+
+    - [Financial services](https://github.com/solutions/industry/financial-services)
+
+    - [Manufacturing](https://github.com/solutions/industry/manufacturing)
+
+    - [Government](https://github.com/solutions/industry/government)
+
+    - [See all industries](https://github.com/solutions/industry)
+
+  -
+
+    Evaluate GitHub
+
+    - [Why GitHub](https://github.com/why-github)
+
+    - [Customer Stories](https://github.com/customer-stories)
+
+    - [Business insights](https://github.com/solutions/executive-insights)
+
+    - [Trust Center](https://github.com/trust-center)
+
+  -
+
+    Add-ons
+
+    - [GitHub Advanced SecurityEnterprise-grade code security](https://github.com/security/advanced-security)
+
+    - [Copilot for businessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+
+    - [Premium SupportEnterprise-grade 24/7 support](https://github.com/enterprise/premium-support)
+
+-
+
+  Resources
+
+  -
+
+    Learn & Connect
+
+    - [Documentation](https://docs.github.com/en)
+
+    - [Resource center](https://github.com/resources)
+
+    - [Blog](https://github.blog/)
+
+    - [Events & webinars](https://github.com/resources/events)
+
+    - [Community Forum](https://github.com/orgs/community/discussions)
+
+    - [Customer Stories](https://github.com/customer-stories)
+
+    - [Integrations](https://github.com/marketplace)
+
+  -
+
+    Support
+
+    - [Customer support](https://help.github.com/)
+
+    - [Training](https://learn.github.com/skills)
+
+    - [GitHub Status](https://www.githubstatus.com/)
+
+  -
+
+    Company
+
+    - [About](https://github.com/about)
+
+    - [Partners](https://github.com/partners)
+
+    - [Changelog](https://github.blog/changelog/)
+
+  -
+
+    GitHub Universe
+
+    - [GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.](https://githubuniverse.com/)
+
+- [Pricing](https://github.com/pricing)
+
+Search
+
+[Sign in](/login?return_to=https%3A%2F%2Fgithub.com%2Fconnollydavid%2Fhost-grammar)
+
+[Sign up](/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=connollydavid%2Fhost-grammar)
+
+1. [connollydavid](/connollydavid)
+
+2. [host-grammar](/connollydavid/host-grammar)
+
+## Repository navigation
+
+- [Code](/connollydavid/host-grammar)
+
+- [Issues](/connollydavid/host-grammar/issues)
+
+- [Pull requests](/connollydavid/host-grammar/pulls)
+
+- [Actions](/connollydavid/host-grammar/actions)
+
+- [Projects](/connollydavid/host-grammar/projects)
+
+- [Security and quality](/connollydavid/host-grammar/security)
+
+- [Insights](/connollydavid/host-grammar/pulse)
+
+More items
+
+![connollydavid](https://avatars.githubusercontent.com/u/266389644?s=60&v=4)
+
+**[host-grammar](/connollydavid/host-grammar)**
+
+Public
+
+- [Notifications](/login?return_to=%2Fconnollydavid%2Fhost-grammar)
+
+- [Fork (0)](/login?return_to=%2Fconnollydavid%2Fhost-grammar)
+
+- [Star (0)](/login?return_to=%2Fconnollydavid%2Fhost-grammar)
+
+## About
+
+Shared naming and numbering rules for the agentic host — the grammar host-lint checks and host-lifecycle generates.
+
+### Resources
+
+[Readme](#readme-ov-file)
+
+[Unlicense](#Unlicense-1-ov-file)
+
+[Activity](/connollydavid/host-grammar/activity)
+
+### Stars
+
+**0** stars
+
+### Watchers
+
+**0** watching
+
+### Forks
+
+[**0** forks](/connollydavid/host-grammar/forks)
+
+[Report repository](/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fconnollydavid%2Fhost-grammar&report=connollydavid+%28user%29)
+
+main
+
+[Branches](/connollydavid/host-grammar/branches)[Tags](/connollydavid/host-grammar/tags)
+
+[](/connollydavid/host-grammar/branches)[](/connollydavid/host-grammar/tags)
+
+Go to file
+
+Code
+
+## Latest commit
+
+ 
+
+## History
+
+[26 Commits](/connollydavid/host-grammar/commits/main/)
+
+[](/connollydavid/host-grammar/commits/main/)
+
+## Folders and files
+
+Name | Name | Last commit message | Last commit date
+
+[.github/workflows](/connollydavid/host-grammar/tree/main/.github/workflows "This path skips through empty directories") | [.github/workflows](/connollydavid/host-grammar/tree/main/.github/workflows "This path skips through empty directories") |  |
+
+[spec](/connollydavid/host-grammar/tree/main/spec "spec") | [spec](/connollydavid/host-grammar/tree/main/spec "spec") |  |
+
+[src](/connollydavid/host-grammar/tree/main/src "src") | [src](/connollydavid/host-grammar/tree/main/src "src") |  |
+
+[tests](/connollydavid/host-grammar/tree/main/tests "tests") | [tests](/connollydavid/host-grammar/tree/main/tests "tests") |  |
+
+[.gitignore](/connollydavid/host-grammar/blob/main/.gitignore ".gitignore") | [.gitignore](/connollydavid/host-grammar/blob/main/.gitignore ".gitignore") |  |
+
+[Cargo.toml](/connollydavid/host-grammar/blob/main/Cargo.toml "Cargo.toml") | [Cargo.toml](/connollydavid/host-grammar/blob/main/Cargo.toml "Cargo.toml") |  |
+
+[LICENSE](/connollydavid/host-grammar/blob/main/LICENSE "LICENSE") | [LICENSE](/connollydavid/host-grammar/blob/main/LICENSE "LICENSE") |  |
+
+[README.md](/connollydavid/host-grammar/blob/main/README.md "README.md") | [README.md](/connollydavid/host-grammar/blob/main/README.md "README.md") |  |
+
+[host-grammar.allium](/connollydavid/host-grammar/blob/main/host-grammar.allium "host-grammar.allium") | [host-grammar.allium](/connollydavid/host-grammar/blob/main/host-grammar.allium "host-grammar.allium") |  |
+
+[host-grammar.obligations](/connollydavid/host-grammar/blob/main/host-grammar.obligations "host-grammar.obligations") | [host-grammar.obligations](/connollydavid/host-grammar/blob/main/host-grammar.obligations "host-grammar.obligations") |  |
+
+View all files
+
+## Repository files navigation
+
+- [README](#)
+
+- [Unlicense license](#)
+
+More items
+
+# host-grammar
+
+[](#host-grammar)
+
+The shared rules for valid agentic-host names and numbers — the single grammar that the **host-lint** detector (the checker) and **host-lifecycle** (the generator) both depend on, so that what the generator emits is exactly what the checker accepts.
+
+It defines: zero-padded register numbers (`NNNN`), the `NNNN-slug` name form, and slug validity (lowercase-and-dashes; no leading, trailing, or doubled hyphen).
+
+It also hosts the **agentic-tell prose engine** (`tells`): a token-free English adaptation of the tropes catalogued at tropes.fyi (Ossama). Lexical phrase rules (AI diction, filler transitions, pedagogical hooks, typographic polish) plus structural equations (negative parallelism, tricolon, anaphora, countdown, self-answered questions, listicle, participial tails, false ranges, punchy fragments, bold-first bullets) feed a per-document density `Score`. Individual tells are advisory; the density is what escalates — one tricolon is rhetoric, five in a paragraph is a tell. `scan_prose(text)` returns the hits; `tell_score(text)` aggregates them. `scan_prose_parallel(text)` is the same scan split across cores for large documents (identical result; see plan/0008 and `call/0015`). `scan_prose_markdown(md)` is markdown-aware: code blocks and inline code are excluded, link URLs and image alt text are dropped, blockquote (quoted) text is excluded, and headings are scanned for diction but not counted as prose paragraphs (plan/0010, plan/0053). The checker (`host-lint`) calls these.
+
+A library crate, no binary; one zero-transitive-dependency crate (`unicode-segmentation`) for tokenizing. Released into the public domain (Unlicense).
+
+## About
+
+Shared naming and numbering rules for the agentic host — the grammar host-lint checks and host-lifecycle generates.
+
+### Resources
+
+[Readme](#readme-ov-file)
+
+[Unlicense](#Unlicense-1-ov-file)
+
+[Activity](/connollydavid/host-grammar/activity)
+
+### Stars
+
+**0** stars
+
+### Watchers
+
+**0** watching
+
+### Forks
+
+[**0** forks](/connollydavid/host-grammar/forks)
+
+[Report repository](/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fconnollydavid%2Fhost-grammar&report=connollydavid+%28user%29)
+
+## Releases
+
+## Packages
+
+## Contributors
+
+## Languages
+
+## Footer
+
+[](https://github.com) © 2026 GitHub, Inc.
+
+### Footer navigation
+
+- [Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
+
+- [Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
+
+- [Security](https://github.com/security)
+
+- [Status](https://www.githubstatus.com/)
+
+- [Community](https://github.community/)
+
+- [Docs](https://docs.github.com/)
+
+- [Contact](https://support.github.com?tags=dotcom-footer)
+
+- Manage cookies
+
+- Do not share my personal information

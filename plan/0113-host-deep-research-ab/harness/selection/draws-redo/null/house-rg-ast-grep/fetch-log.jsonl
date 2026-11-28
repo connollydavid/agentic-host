@@ -1,0 +1,9 @@
+{"url": "https://github.com/ast-grep/ast-grep", "status": 200, "snapshot": "snapshots/main-1.txt"}
+{"url": "https://github.com/BurntSushi/ripgrep", "status": 200, "snapshot": "snapshots/main-2.txt"}
+{"url": "https://raw.githubusercontent.com/BurntSushi/ripgrep/master/Cargo.toml", "status": 200, "snapshot": "snapshots/main-3.txt"}
+{"url": "https://raw.githubusercontent.com/ast-grep/ast-grep/main/crates/cli/Cargo.toml", "status": 200, "snapshot": "snapshots/main-4.txt"}
+{"url": "https://raw.githubusercontent.com/ast-grep/ast-grep/main/Cargo.toml", "status": 200, "snapshot": "snapshots/main-5.txt"}
+{"url": "https://ast-grep.github.io/sitemap.xml", "status": 200, "snapshot": "snapshots/main-6.txt"}
+{"url": "https://ast-grep.github.io/advanced/tool-comparison", "status": 200, "snapshot": "snapshots/main-7.txt"}
+{"url": "https://ast-grep.github.io/guide/rule-config/atomic-rule", "status": 200, "snapshot": "snapshots/main-8.txt"}
+{"url": "https://unlicense.org/", "status": 200, "snapshot": "snapshots/main-9.txt"}

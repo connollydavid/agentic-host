@@ -1,0 +1,10 @@
+OsStrExt in std::os::unix::ffi - RustSkip to main contentOsStrExtstd1.100.1(20ddd0171	2026-11-25)OsStrExtRequired Methodsas_bytesfrom_bytesDyn CompatibilityImplementorsIn std::os::unix::ffistd::os::unix::ffiTrait OsStrExt Copy item path1.0.0 · Source pub trait OsStrExt {
+    // Required methods
+    fn from_bytes(slice: &[u8]) -> &Self;
+    fn as_bytes(&self) -> &[u8] ⓘ;
+}ⓘ This trait cannot be implemented outside std.Available on Unix only.Expand descriptionPlatform-specific extensions to OsStr.
+Required Methods§1.0.0 · Sourcefn from_bytes(slice: &[u8]) -> &SelfCreates an OsStr from a byte slice.
+See the module documentation for an example.
+1.0.0 · Sourcefn as_bytes(&self) -> &[u8] ⓘGets the underlying byte view of the OsStr slice.
+See the module documentation for an example.
+Dyn Compatibility§This trait is not dyn compatible.In older versions of Rust, dyn compatibility was called "object safety".Implementors§1.0.0 · Source§impl OsStrExt for OsStr

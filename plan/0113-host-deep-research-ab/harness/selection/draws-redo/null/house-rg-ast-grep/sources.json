@@ -1,0 +1,44 @@
+{
+  "sources": [
+    {
+      "url": "https://github.com/BurntSushi/ripgrep",
+      "quote": "ripgrep is a line-oriented search tool that recursively searches the current directory for a regex pattern. By default, ripgrep will respect gitignore rules and automatically skip hidden files/directories and binary files.",
+      "locator": "README, 'ripgrep (rg)' section — opening paragraph"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/BurntSushi/ripgrep/master/Cargo.toml",
+      "quote": "license = \"Unlicense OR MIT\"",
+      "locator": "[package] table, license key"
+    },
+    {
+      "url": "https://github.com/ast-grep/ast-grep",
+      "quote": "ast-grep's core is an algorithm to search and replace code based on abstract syntax tree produced by tree-sitter.",
+      "locator": "README, 'Feature Highlight' section — first paragraph"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ast-grep/ast-grep/main/Cargo.toml",
+      "quote": "license = \"MIT\"",
+      "locator": "[workspace.package] table, license key"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ast-grep/ast-grep/main/crates/cli/Cargo.toml",
+      "quote": "[[bin]]\nname = \"sg\"\npath = \"src/bin/alias.rs\"",
+      "locator": "second [[bin]] target block — the 'sg' alias binary"
+    },
+    {
+      "url": "https://ast-grep.github.io/guide/rule-config/atomic-rule",
+      "quote": "There are five kinds of atomic rule: `pattern`, `kind`, `regex`, `nthChild` and `range`.",
+      "locator": "'Atomic Rule' page — first paragraph under the page title"
+    },
+    {
+      "url": "https://ast-grep.github.io/advanced/tool-comparison",
+      "quote": "It uses tree-sitter, a real parser, to parse the code into ASTs, which enables more precise and accurate matching and fixing.",
+      "locator": "'Comparison With Other Frameworks' page — 'ast-grep' section, Pros bullet list"
+    },
+    {
+      "url": "https://unlicense.org/",
+      "quote": "The Unlicense is a template for disclaiming copyright monopoly interest in software you've written; in other words, it is a template for dedicating your software to the public domain.",
+      "locator": "'What is the Unlicense?' section — first paragraph"
+    }
+  ]
+}

@@ -1,0 +1,610 @@
+[Skip to content](#VPContent)
+
+[![](/logo.svg)ast-grep](/)
+
+SearchK
+
+Main Navigation [Guide](/guide/introduction)
+
+Reference
+
+[Command Line Interface](/reference/cli)
+
+[Rule Config](/reference/yaml)
+
+[Rule Object](/reference/rule)
+
+[Playground Manual](/reference/playground)
+
+Resources
+
+[FAQ](/advanced/faq)
+
+[Rule Examples](/catalog)
+
+[Custom Language](/advanced/custom-language)
+
+[Contributing](/contributing/how-to)
+
+[Blog](/blog)
+
+[Mastering ast-grep](https://leanpub.com/ast-grep)
+
+[Playground](/playground)
+
+[](https://github.com/ast-grep/ast-grep)[](https://discord.com/invite/4YZjf6htSQ)[](https://leanpub.com/ast-grep)
+
+Appearance
+
+[](https://github.com/ast-grep/ast-grep)[](https://discord.com/invite/4YZjf6htSQ)[](https://leanpub.com/ast-grep)
+
+Menu
+
+Return to top
+
+Sidebar Navigation
+
+[](/guide/introduction)
+
+[## Guide](/guide/introduction)
+
+[](/guide/quick-start)
+
+Quick Start
+
+[](/guide/pattern-syntax)
+
+Pattern Syntax
+
+[](/guide/rule-config)
+
+[### Rule Essentials](/guide/rule-config)
+
+[](/guide/rule-config/atomic-rule)
+
+Atomic Rule
+
+[](/guide/rule-config/relational-rule)
+
+Relational Rule
+
+[](/guide/rule-config/composite-rule)
+
+Composite Rule
+
+[](/guide/rule-config/utility-rule)
+
+Utility Rule
+
+[](/guide/scan-project)
+
+[### Project Setup](/guide/scan-project)
+
+[](/guide/project/project-config)
+
+Project Configuration
+
+[](/guide/project/lint-rule)
+
+Lint Rule
+
+[](/guide/test-rule)
+
+Test Your Rule
+
+[](/guide/project/severity)
+
+Error Report
+
+[](/guide/rewrite-code)
+
+[### Rewrite Code](/guide/rewrite-code)
+
+[](/guide/rewrite/transform)
+
+Transform Code
+
+[](/guide/rewrite/rewriter)
+
+Rewriter Rule
+
+[](/guide/tooling-overview)
+
+[### Tooling Overview](/guide/tooling-overview)
+
+[](/guide/outline-code)
+
+Outline Code
+
+[](/guide/tools/editors)
+
+Editor Integration
+
+[](/guide/tools/json)
+
+JSON mode
+
+[](/guide/api-usage)
+
+[### API Usage](/guide/api-usage)
+
+[](/guide/api-usage/js-api)
+
+JavaScript API
+
+[](/guide/api-usage/py-api)
+
+Python API
+
+[](/guide/api-usage/wasm-api)
+
+WebAssembly API
+
+[](/guide/api-usage/performance-tip)
+
+Performance Tip
+
+[](/catalog)
+
+[## Examples](/catalog)
+
+[](/catalog/c/)
+
+C
+
+[](/catalog/cpp/)
+
+C++
+
+[](/catalog/dart/)
+
+Dart
+
+[](/catalog/go/)
+
+Go
+
+[](/catalog/html/)
+
+HTML
+
+[](/catalog/java/)
+
+Java
+
+[](/catalog/kotlin/)
+
+Kotlin
+
+[](/catalog/python/)
+
+Python
+
+[](/catalog/ruby/)
+
+Ruby
+
+[](/catalog/rust/)
+
+Rust
+
+[](/catalog/typescript/)
+
+TypeScript
+
+[](/catalog/tsx/)
+
+TSX
+
+[](/catalog/yaml/)
+
+YAML
+
+## Cheat Sheet
+
+[](/cheatsheet/rule)
+
+Rule Cheat Sheet
+
+[](/cheatsheet/yaml)
+
+Config Cheat Sheet
+
+## Reference
+
+[](/reference/cli)
+
+[### Command Line Interface](/reference/cli)
+
+[](/reference/cli/run)
+
+ast-grep run
+
+[](/reference/cli/scan)
+
+ast-grep scan
+
+[](/reference/cli/test)
+
+ast-grep test
+
+[](/reference/cli/new)
+
+ast-grep new
+
+[](/reference/cli/outline)
+
+ast-grep outline
+
+[](/reference/sgconfig)
+
+Project Config
+
+[](/reference/yaml)
+
+[### Rule Config](/reference/yaml)
+
+[](/reference/yaml/fix)
+
+fix
+
+[](/reference/yaml/transformation)
+
+transformation
+
+[](/reference/yaml/rewriter)
+
+rewriter
+
+[](/reference/rule)
+
+[### Rule Object](/reference/rule)
+
+[](/reference/rule/esquery)
+
+ESQuery Style Kind
+
+[](/reference/outline-rules)
+
+[### Outline Extraction Rules](/reference/outline-rules)
+
+[](/reference/outline-rule-fields)
+
+Field Reference
+
+[](/reference/api)
+
+API Reference
+
+[](/reference/languages)
+
+Language List
+
+[](/reference/playground)
+
+Playground Manual
+
+## Advanced Topics
+
+[](/advanced/prompting)
+
+Using ast-grep with AI
+
+[](/advanced/faq)
+
+Frequently Asked Questions
+
+[](/advanced/how-ast-grep-works)
+
+[### How ast-grep Works](/advanced/how-ast-grep-works)
+
+[](/advanced/core-concepts)
+
+Core Concepts
+
+[](/advanced/pattern-parse)
+
+Pattern Syntax
+
+[](/advanced/match-algorithm)
+
+Pattern Match Algorithm
+
+[](/advanced/find-n-patch)
+
+How Rewrite Works
+
+[](/advanced/custom-language)
+
+Custom Language Support
+
+[](/advanced/language-injection)
+
+Multi-Language Documents
+
+[](/advanced/tool-comparison)
+
+Comparison with Other Tools
+
+## Contributing
+
+[](/contributing/how-to)
+
+Guide
+
+[](/contributing/development)
+
+Development
+
+[](/contributing/add-lang)
+
+Add New Language
+
+## Links
+
+[](https://leanpub.com/ast-grep)
+
+Mastering ast-grep
+
+[](/playground)
+
+Playground
+
+[](/blog)
+
+Blog
+
+[](https://marketplace.visualstudio.com/items?itemName=ast-grep.ast-grep-vscode)
+
+VSCode
+
+[](https://discord.com/invite/4YZjf6htSQ)
+
+Discord
+
+[](https://stackoverflow.com/questions/tagged/ast-grep)
+
+StackOverflow
+
+[](https://www.reddit.com/r/astgrep/)
+
+Reddit
+
+[](https://docs.rs/ast-grep-core/latest/ast_grep_core/)
+
+Docs.rs
+
+[](https://app.codemod.com/studio)
+
+Codemod Studio
+
+On this page
+
+# Editor Integration [​](#editor-integration)
+
+ast-grep is a **command line tool** for structural search/replace. But it can be readily integrated into your editors and streamline your workflow.
+
+This page introduces several **editors** that has ast-grep support.
+
+## VSCode [​](#vscode)
+
+ast-grep has an official [VSCode extension](https://marketplace.visualstudio.com/items?itemName=ast-grep.ast-grep-vscode#overview) in the market place.
+
+To get a feel of what it can do, see the introduction on YouTube!
+
+### Features [​](#features)
+
+The ast-grep VSCode is an extension to bridge the power of ast-grep and the beloved editor VSCode. It includes two parts:
+
+- a UI for ast-grep CLI and
+
+- a client for ast-grep LSP.
+
+Requirement
+
+You need to [install ast-grep CLI](/guide/quick-start#installation) locally and optionally [set up a linting project](/guide/scan-project).
+
+### Structural Search [​](#structural-search)
+
+Use [pattern](/guide/pattern-syntax) to structural search your codebase.
+
+| Feature | Screenshot |
+| --- | --- |
+| Search Pattern | ![](https://github.com/ast-grep/ast-grep-vscode/blob/main/readme/search-pattern.png?raw=true) |
+| Search YAML | ![](https://github.com/ast-grep/ast-grep-vscode/blob/main/readme/search-yaml.png?raw=true) |
+| Search In Folder | ![](https://github.com/ast-grep/ast-grep-vscode/blob/main/readme/search-in-folder.png?raw=true) |
+
+### Structural Replace [​](#structural-replace)
+
+Use pattern to [replace](/guide/rewrite-code) matching code.
+
+| Feature | Screenshot |
+| --- | --- |
+| Replace Preview | ![](https://github.com/ast-grep/ast-grep-vscode/blob/main/readme/replace.png?raw=true) |
+| Commit Replace | ![](https://github.com/ast-grep/ast-grep-vscode/blob/main/readme/commit-replace.png?raw=true) |
+
+### Diagnostics and Code Action [​](#diagnostics-and-code-action)
+
+*Require LSP setup*
+
+Code linting and code actions require [setting up `sgconfig.yml`](/guide/scan-project) in your workspace root.
+
+| Feature | Screenshot |
+| --- | --- |
+| Code Linting | ![](https://github.com/ast-grep/ast-grep-vscode/blob/main/readme/linter.png?raw=true) |
+
+### FAQs [​](#faqs)
+
+  
+
+#### Why LSP diagnostics are not working? [​](#why-lsp-diagnostics-are-not-working)
+
+You need several things to set up LSP diagnostics:
+
+1. [Install](/guide/quick-start#installation) ast-grep CLI. Make sure it is accessible in VSCode editor.
+
+2. [Set up a linting project](/guide/scan-project) in your workspace root. The `sgconfig.yml` file is required for LSP diagnostics.
+
+3. The LSP server by default is started in the workspace root. Make sure the `sgconfig.yml` is in the workspace root.
+
+#### Why ast-grep VSCode cannot find the CLI? [​](#why-ast-grep-vscode-cannot-find-the-cli)
+
+The extension has a different environment from the terminal. You need to make sure the CLI is accessible in the extension environment. For example, if the CLI is installed in a virtual environment, you need to activate the virtual environment in the terminal where you start VSCode.
+
+Here are a few ways to make the CLI accessible:
+
+1. Install the CLI globally.
+
+2. Specify the CLI path in the extension settings `astGrep.serverPath`.
+
+3. Check if VSCode has the same `PATH` as the terminal.
+
+#### Project Root Detection [​](#project-root-detection)
+
+By default, ast-grep will only start in the workspace root. If you want to start ast-grep in a subfolder, you can specify the `configPath` in the extension settings. The `configPath` is the path to the `sgconfig.yml` file and is relative to the workspace root.
+
+#### Schema Validation [​](#schema-validation)
+
+When writing your own `rule.yml` file, you can use schema validation to get quick feedback on whether your file is structured properly.
+
+1. Add the following line to the top of your file:
+
+yaml
+
+```
+# yaml-language-server: $schema=https://raw.githubusercontent.com/ast-grep/ast-grep/main/schemas/rule.json
+```
+
+2. Install a VSCode extension that supports schema validation for yaml files. For example, [YAML by Red Hat](https://marketplace.visualstudio.com/items?itemName=redhat.vscode-yaml).
+
+![Schema Validation](/image/schema-validation.png) After reloading the VSCode window, you should see red underlines for any errors in your `rule.yml` file, along with autocompletions and tooltips on hover. In VSCode you can typically use \[Ctrl\] \+ \[Space\] to see the available autocompletions.
+
+## Neovim [​](#neovim)
+
+### nvim-lspconfig [​](#nvim-lspconfig)
+
+The recommended setup is using [nvim-lspconfig](https://github.com/neovim/nvim-lspconfig).
+
+lua
+
+```
+require('lspconfig').ast_grep.setup({
+  -- these are the default options, you only need to specify
+  -- options you'd like to change from the default
+  cmd = { 'ast-grep', 'lsp' },
+  filetypes = { "c", "cpp", "rust", "go", "java", "python", "javascript", "typescript", "html", "css", "kotlin", "dart", "lua" },
+  root_dir = require('lspconfig.util').root_pattern('sgconfig.yaml', 'sgconfig.yml')
+})
+```
+
+### coc.nvim [​](#coc-nvim)
+
+Please see [coc-ast-grep](https://github.com/yaegassy/coc-ast-grep)
+
+You need to have coc.nvim installed for this extension to work. e.g. vim-plug:
+
+vim
+
+```
+Plug 'yaegassy/coc-ast-grep', {'do': 'yarn install --frozen-lockfile'}
+```
+
+### telescope.nvim [​](#telescope-nvim)
+
+[telescope-sg](https://github.com/Marskey/telescope-sg) is the ast-grep picker for telescope.nvim.
+
+Usage:
+
+vim
+
+```
+Telescope ast_grep
+```
+
+[telescope-ast-grep.nvim](https://github.com/ray-x/telescope-ast-grep.nvim) is an alternative plugin that provides ast-grep functionality enhancements.
+
+### grug-far.nvim [​](#grug-far-nvim)
+
+[grug-far.nvim](https://github.com/MagicDuck/grug-far.nvim) has ast-grep search engine support. It allows for both live searching as you type and replacing.
+
+Usage:
+
+vim
+
+```
+:lua require('grug-far').grug_far({ engine = 'astgrep' })
+```
+
+or swap to `astgrep` engine while running with the `Swap Engine` action.
+
+## Emacs [​](#emacs)
+
+### ast-grep.el [​](#ast-grep-el)
+
+[ast-grep.el](https://github.com/SunskyXH/ast-grep.el) is an emacs package for searching code using ast-grep with completing-read interface or consult.
+
+You can install via `straight.el`
+
+elisp
+
+```
+(straight-use-package '(ast-grep :type git :host github :repo "SunskyXH/ast-grep.el"))
+```
+
+Or if you are using doomemacs, add to your `packages.el`
+
+elisp
+
+```
+(package! ast-grep :recipe (:host github :repo "SunskyXH/ast-grep.el"))
+```
+
+## LSP Server [​](#lsp-server)
+
+Since 0\.50.0, `ast-grep lsp` also requires opt-in to load native parsers from `customLanguages`. After reviewing the project, approve it with `ast-grep scan --custom-languages trust` in an interactive terminal before starting the editor's server. Alternatively, configure the server command as `ast-grep lsp --custom-languages allow` for that invocation. Built-in languages need no opt-in. See [custom language loading](/advanced/custom-language#enable-custom-language-loading).
+
+Currently ast-grep support these LSP capabilities:
+
+### Server capability [​](#server-capability)
+
+- [publish diagnostics](https://microsoft.github.io/language-server-protocol/specifications/lsp/3.17/specification/#textDocument_publishDiagnostics)
+
+- [Fix diagnostic code action](https://microsoft.github.io/language-server-protocol/specifications/lsp/3.17/specification/#textDocument_publishCodeAction)
+
+### Client requirements [​](#client-requirements)
+
+- [textDocument/didOpen](https://microsoft.github.io/language-server-protocol/specifications/lsp/3.17/specification/#textDocument_didOpen)
+
+- [textDocument/didChange](https://microsoft.github.io/language-server-protocol/specifications/lsp/3.17/specification/#textDocument_didChange)
+
+- [textDocument/didClose](https://microsoft.github.io/language-server-protocol/specifications/lsp/3.17/specification/#textDocument_didClose)
+
+### Configuration [​](#configuration)
+
+ast-grep does not have LSP configuration, except that ast-grep LSP requires `sgconfig.yml` in the project root.
+
+You can also specify the configuration file path via command line:
+
+bash
+
+```
+ast-grep lsp -c <configPath>
+```
+
+## More Editors... [​](#more-editors)
+
+More ast-grep editor integration will be supported by the community! Your contribution is warmly welcome.
+
+[ Edit this page](https://github.com/ast-grep/ast-grep.github.io/edit/main/website/guide/tools/editors.md)
+
+Last updated:
+
+Pager
+
+[Previous pageOutline Code](/guide/outline-code)
+
+[Next pageJSON mode](/guide/tools/json)
+
+Made with ❤️ with Rust
+
+Copyright © 2022-present Herrington Darkholme

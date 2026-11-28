@@ -1,0 +1,190 @@
+[ Docs.rs](/)
+
+- [ clap-4.6.10](# "A simple to use, efficient, and full-featured Command Line Argument Parser")
+
+  - clap 4\.6.10
+
+  - [ Permalink](/clap/4.6.10/clap/macro.value_parser.html "Get a link to this specific version")
+
+  - [ Docs.rs crate page](/crate/clap/latest "See clap in docs.rs")
+
+  - [MIT](https://spdx.org/licenses/MIT) OR [Apache-2.0](https://spdx.org/licenses/Apache-2.0)
+
+  - 24 November 2026
+
+  - Links
+
+  - [ Repository](https://github.com/clap-rs/clap)
+
+  - [ crates.io](https://crates.io/crates/clap "See clap in crates.io")
+
+  - [ Source](/crate/clap/latest/source/ "Browse source of clap-4.6.10")
+
+  - Owners
+
+  - [ kbknapp](https://crates.io/users/kbknapp)
+
+  - [ github:clap-rs:admins](https://crates.io/teams/github:clap-rs:admins)
+
+  - [ github:rust-cli:maintainers](https://crates.io/teams/github:rust-cli:maintainers)
+
+  - Dependencies
+
+  -
+
+    - [ clap\_builder =4.6.10 *normal*](/clap_builder/=4.6.10/)
+
+    - [ clap\_derive =4.6.9 *normal* *optional*](/clap_derive/=4.6.9/)
+
+    - [ automod ^1.0.17 *dev*](/automod/^1.0.17/)
+
+    - [ clap-cargo ^0.15.2 *dev*](/clap-cargo/^0.15.2/)
+
+    - [ jiff ^0.2.45 *dev*](/jiff/^0.2.45/)
+
+    - [ rustversion ^1.0.23 *dev*](/rustversion/^1.0.23/)
+
+    - [ semver ^1.0.28 *dev*](/semver/^1.0.28/)
+
+    - [ shlex ^2.0.1 *dev*](/shlex/^2.0.1/)
+
+    - [ snapbox ^1.2.2 *dev*](/snapbox/^1.2.2/)
+
+    - [ trybuild ^1.0.119 *dev*](/trybuild/^1.0.119/)
+
+    - [ trycmd ^1.2.1 *dev*](/trycmd/^1.2.1/)
+
+  - Versions
+
+  -
+
+  - [ **100%** of the crate is documented](/crate/clap/latest)
+
+- [ Platform](#)
+
+  - [x86\_64-unknown-linux-gnu](/crate/clap/latest/target-redirect/clap/macro.value_parser.html)
+
+- [ Feature flags](/crate/clap/latest/features "Browse available feature flags of clap-4.6.10")
+
+-
+
+- [docs.rs](#)
+
+  - [ About docs.rs](/about)
+
+  - [ Badges](/about/badges)
+
+  - [ Builds](/about/builds)
+
+  - [ Metadata](/about/metadata)
+
+  - [ Shorthand URLs](/about/redirections)
+
+  - [ Download](/about/download)
+
+  - [ Rustdoc JSON](/about/rustdoc-json)
+
+  - [ Build queue](/releases/queue)
+
+  - [ Privacy policy](https://foundation.rust-lang.org/policies/privacy-policy/#docs.rs)
+
+- [Rust](#)
+
+  - [Rust website](https://www.rust-lang.org/)
+
+  - [The Book](https://doc.rust-lang.org/book/)
+
+  - [Standard Library API Reference](https://doc.rust-lang.org/std/)
+
+  - [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+
+  - [The Cargo Guide](https://doc.rust-lang.org/cargo/guide/)
+
+  - [Clippy Documentation](https://doc.rust-lang.org/nightly/clippy)
+
+[Skip to main content](#main-content)
+
+## [value\_parser](#)
+
+[![logo](https://raw.githubusercontent.com/clap-rs/clap/main/assets/clap.png)](../clap/index.html)
+
+## [clap](../clap/index.html)4\.6.10
+
+## [value\_parser](#)
+
+### [Sections](#)
+
+- [Example](#example "Example")
+
+## [In crate clap](index.html)
+
+[clap](index.html)
+
+# Macro value\_parser Copy item path
+
+[Source](https://docs.rs/clap_builder/4.6.10/x86_64-unknown-linux-gnu/src/clap_builder/builder/value_parser.rs.html#2623)
+
+```
+macro_rules! value_parser {
+    ($name:ty) => { ... };
+}
+```
+
+Expand description
+
+Select a [`ValueParser`](builder/struct.ValueParser.html "struct clap::builder::ValueParser") implementation from the intended type
+
+Supported types
+
+- [`ValueParserFactory` types](builder/trait.ValueParserFactory.html "trait clap::builder::ValueParserFactory"), including
+
+  - [Native types](builder/struct.ValueParser.html "struct clap::builder::ValueParser"): `bool`, `String`, `OsString`, `PathBuf`
+
+  - [Ranged numeric types](builder/struct.RangedI64ValueParser.html "struct clap::builder::RangedI64ValueParser"): `u8`, `i8`, `u16`, `i16`, `u32`, `i32`, `u64`, `i64`
+
+- [`ValueEnum` types](trait.ValueEnum.html "trait clap::ValueEnum")
+
+- [`From<OsString>` types](https://doc.rust-lang.org/nightly/core/convert/trait.From.html "trait core::convert::From") and [`From<&OsStr>` types](https://doc.rust-lang.org/nightly/core/convert/trait.From.html "trait core::convert::From")
+
+- [`From<String>` types](https://doc.rust-lang.org/nightly/core/convert/trait.From.html "trait core::convert::From") and [`From<&str>` types](https://doc.rust-lang.org/nightly/core/convert/trait.From.html "trait core::convert::From")
+
+- [`FromStr` types](https://doc.rust-lang.org/nightly/core/str/traits/trait.FromStr.html "trait core::str::traits::FromStr"), including usize, isize
+
+## [§](#example)Example
+
+Usage:
+
+```
+let mut cmd = clap::Command::new("raw")
+    .arg(
+        clap::Arg::new("output")
+            .value_parser(clap::value_parser!(PathBuf))
+            .required(true)
+    );
+
+let m = cmd.try_get_matches_from_mut(["cmd", "file.txt"]).unwrap();
+let port: &PathBuf = m.get_one("output")
+    .expect("required");
+assert_eq!(port, Path::new("file.txt"));
+```
+
+Example mappings:
+
+```
+// Built-in types
+let parser = clap::value_parser!(String);
+assert_eq!(format!("{parser:?}"), "ValueParser::string");
+let parser = clap::value_parser!(std::ffi::OsString);
+assert_eq!(format!("{parser:?}"), "ValueParser::os_string");
+let parser = clap::value_parser!(std::path::PathBuf);
+assert_eq!(format!("{parser:?}"), "ValueParser::path_buf");
+clap::value_parser!(u16).range(3000..);
+clap::value_parser!(u64).range(3000..);
+
+// FromStr types
+let parser = clap::value_parser!(usize);
+assert_eq!(format!("{parser:?}"), "_AnonymousValueParser(ValueParser::other(usize))");
+
+// ValueEnum types
+clap::value_parser!(ColorChoice);
+```

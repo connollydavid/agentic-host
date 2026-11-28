@@ -1,0 +1,682 @@
+[Skip to content](#main)
+
+[](/en)
+
+![ceaksan](https://assets.ceaksan.com/assets/cea-logo-bw.png) CEA
+
+[About](/en/about)
+
+Contents
+
+[ALL](/en/contents)[MEMBERS ONLY](/en/contents/member)[SUBSCRIBERS ONLY](/en/contents/technical)
+
+Pages
+
+[Subscription](/en/pricing)[Measurement Guide](/en/measurement-guide)[Consent Setup](/en/consent-setup)
+
+[Services](https://we.dnomia.com/en/services?utm_source=ceaksan&utm_medium=website&utm_content=nav)[Solutions](https://we.dnomia.com/en/solutions?utm_source=ceaksan&utm_medium=website&utm_content=nav)
+
+[AI](/en/ai) [Lab](https://lab.ceaksan.com/) [Contact](/en/contact)
+
+[TR](/tr/grep-ripgrep-ve-ai-caginda-metin-arama)
+
+Loading...
+
+[ Sign In](/en/auth/login)
+
+[](/en/member-zone)
+
+[](/en)
+
+![ceaksan](https://assets.ceaksan.com/assets/cea-logo-bw.png) CEA
+
+Close navigation
+
+[About](/en/about)
+
+Contents
+
+[ALL](/en/contents)[MEMBERS ONLY](/en/contents/member)[SUBSCRIBERS ONLY](/en/contents/technical)
+
+Pages
+
+[Subscription](/en/pricing)[Measurement Guide](/en/measurement-guide)[Consent Setup](/en/consent-setup)
+
+[Services](https://we.dnomia.com/en/services?utm_source=ceaksan&utm_medium=website&utm_content=nav)[Solutions](https://we.dnomia.com/en/solutions?utm_source=ceaksan&utm_medium=website&utm_content=nav)
+
+[AI](/en/ai) [Lab](https://lab.ceaksan.com/) [Contact](/en/contact)
+
+Loading...
+
+[ Sign In](/en/auth/login)
+
+User Member
+
+Sign Out
+
+1. [ Home](/en)
+
+2. [ All Posts](/en/contents)
+
+3. grep, ripgrep, and AI-Powered Text Search
+
+[cli](/en/categories/cli)
+
+# grep, ripgrep, and AI-Powered Text Search
+
+A comprehensive guide from grep fundamentals to ripgrep, how AI agents use text search tools, and next-generation alternatives like semantic search.
+
+Ceyhun Aksan
+
+[About](/en/about) [Contact](/en/contact)
+
+[](https://youtube.com/@ceaksan) [](https://x.com/intent/follow?screen_name=ceaksan) [](https://linkedin.com/in/ceaksan) [](https://github.com/ceaksan) [](https://leetty.com/u/ceaksan) [](https://arsiterans.substack.com)
+
+2019-12-17 8 min read Updated: 2026-04-23
+
+[ All Contents](/en/contents)
+
+TL;DR
+
+grep has maintained its position as the fundamental text search tool for decades. However, modern alternatives like ripgrep have transformed developer workflows with superior performance and smart defaults. With the rise of AI coding agents, text search tools now face new challenges such as context window management, noisy results, and structural code understanding. This article provides a perspective from grep fundamentals to next-generation tools like ast-grep and mgrep.
+
+Summarize this article:
+
+- [ ChatGPT (opens in a new tab)](https://chatgpt.com/?q=Open%20this%20article%20and%20summarize%20it%20using%20only%20its%20content%3A%20https%3A%2F%2Fceaksan.com%2Fen%2Fgrep-ripgrep-and-text-search-in-the-age-of-ai.%20Follow%20its%20headings%20in%20order%20and%20state%20the%20main%20point%20under%20each%20in%20one%20or%20two%20clear%20sentences.%20Keep%20technical%20terms%20as%20the%20article%20uses%20them.%20If%20you%20cannot%20open%20the%20page%2C%20say%20so%20instead%20of%20guessing.)
+
+- [ Perplexity (opens in a new tab)](https://www.perplexity.ai/search/new?q=Open%20this%20article%20and%20summarize%20it%20using%20only%20its%20content%3A%20https%3A%2F%2Fceaksan.com%2Fen%2Fgrep-ripgrep-and-text-search-in-the-age-of-ai.%20Follow%20its%20headings%20in%20order%20and%20state%20the%20main%20point%20under%20each%20in%20one%20or%20two%20clear%20sentences.%20Keep%20technical%20terms%20as%20the%20article%20uses%20them.%20If%20you%20cannot%20open%20the%20page%2C%20say%20so%20instead%20of%20guessing.)
+
+- [ Google AI Mode (opens in a new tab)](https://www.google.com/search?udm=50&q=Open%20this%20article%20and%20summarize%20it%20using%20only%20its%20content%3A%20https%3A%2F%2Fceaksan.com%2Fen%2Fgrep-ripgrep-and-text-search-in-the-age-of-ai.%20Follow%20its%20headings%20in%20order%20and%20state%20the%20main%20point%20under%20each%20in%20one%20or%20two%20clear%20sentences.%20Keep%20technical%20terms%20as%20the%20article%20uses%20them.%20If%20you%20cannot%20open%20the%20page%2C%20say%20so%20instead%20of%20guessing.)
+
+- [ Claude (opens in a new tab)](https://claude.ai/new?q=Open%20this%20article%20and%20summarize%20it%20using%20only%20its%20content%3A%20https%3A%2F%2Fceaksan.com%2Fen%2Fgrep-ripgrep-and-text-search-in-the-age-of-ai.%20Follow%20its%20headings%20in%20order%20and%20state%20the%20main%20point%20under%20each%20in%20one%20or%20two%20clear%20sentences.%20Keep%20technical%20terms%20as%20the%20article%20uses%20them.%20If%20you%20cannot%20open%20the%20page%2C%20say%20so%20instead%20of%20guessing.)
+
+- [ Grok (opens in a new tab)](https://grok.com/?q=Open%20this%20article%20and%20summarize%20it%20using%20only%20its%20content%3A%20https%3A%2F%2Fceaksan.com%2Fen%2Fgrep-ripgrep-and-text-search-in-the-age-of-ai.%20Follow%20its%20headings%20in%20order%20and%20state%20the%20main%20point%20under%20each%20in%20one%20or%20two%20clear%20sentences.%20Keep%20technical%20terms%20as%20the%20article%20uses%20them.%20If%20you%20cannot%20open%20the%20page%2C%20say%20so%20instead%20of%20guessing.)
+
+- [ DeepSeek (opens in a new tab)](https://chat.deepseek.com/?q=Open%20this%20article%20and%20summarize%20it%20using%20only%20its%20content%3A%20https%3A%2F%2Fceaksan.com%2Fen%2Fgrep-ripgrep-and-text-search-in-the-age-of-ai.%20Follow%20its%20headings%20in%20order%20and%20state%20the%20main%20point%20under%20each%20in%20one%20or%20two%20clear%20sentences.%20Keep%20technical%20terms%20as%20the%20article%20uses%20them.%20If%20you%20cannot%20open%20the%20page%2C%20say%20so%20instead%20of%20guessing.)
+
+I will be discussing a command that holds a significant place in your toolkit and command-line operations: **grep**. The first version of this article was published in 2019\. Since then, the developer tools ecosystem, particularly AI-assisted development workflows, has undergone significant changes. In this update, I will cover everything from grep fundamentals to modern alternatives like **ripgrep**, how AI coding agents use these tools, and next-generation semantic search solutions.
+
+## grep Fundamentals
+
+`grep`, the **G**lobal **R**egular **E**xpression **P**rinter, allows you to select and mark lines from a text corpus based on a specified pattern. The provided pattern is processed within the specified path, and matching results are listed. It can be used independently or combined with pipes (`|`) to enhance its capabilities.
+
+Its most basic usage:
+
+```
+grep '[search-text]' [file-path]
+```
+
+### Commonly Used Parameters
+
+| Parameter | Description | Example |
+| --- | --- | --- |
+| `-i` | Case-insensitive search | `grep -i 'error' log.txt` |
+| `-r` | Recursive search in subdirectories | `grep -r 'TODO' src/` |
+| `-n` | Show line numbers | `grep -n 'function' app.js` |
+| `-v` | Show non-matching lines (exclude) | `grep -v 'debug' log.txt` |
+| `-l` | List only file names | `grep -l 'import' *.ts` |
+| `-c` | Show match count | `grep -c 'error' log.txt` |
+| `-w` | Whole word matching | `grep -w 'return true' *.php` |
+| `-o` | Show only matching part | `grep -o 'v[0-9]\+' changelog` |
+| `-A N` | N lines after match | `grep -A 3 'error' log.txt` |
+| `-B N` | N lines before match | `grep -B 2 'error' log.txt` |
+| `-C N` | N lines around match | `grep -C 5 'error' log.txt` |
+| `-E` | Extended regex | `grep -E 'err(or\|eur)' log.txt` |
+| `-F` | Fixed string (no regex) | `grep -F '$variable' code.sh` |
+
+### Pipeline Usage
+
+grep’s power emerges when chained with other commands:
+
+```
+# Search for nginx in running processes
+ps aux | grep 'nginx'
+
+# View 500 errors in log file page by page
+grep '500' /var/log/access.log | more
+
+# Check file permissions for specific extensions
+ls -l ~/var/www/html/*.jpg | grep rwxrwxrwx
+```
+
+To search for multiple words:
+
+```
+grep -i 'spam\|hashes' access_log.txt      # method 1
+grep -iE 'spam|hashes' access_log.txt       # method 2
+grep -i -e 'spam' -e 'hashes' access_log.txt # method 3
+```
+
+The latest version of GNU grep is **3\.12** (April 2025), which fixes the issue of being unable to search in directories containing more than 100,000 entries.
+
+## Modern Alternatives: Why New Tools Were Needed
+
+grep has served as one of the cornerstones of Unix philosophy for decades. However, today’s massive codebases, multi-core processors, and AI-assisted development workflows have brought new requirements:
+
+- **Performance**: grep uses a single core. This becomes slow in projects with hundreds of thousands of files.
+
+- **Smart defaults**: Directories like `node_modules`, `dist`, `.git` need to be manually excluded.
+
+- **Unicode and modern regex**: Multi-language support and advanced regex requirements in modern codebases are increasing.
+
+### ripgrep (rg)
+
+**ripgrep** is a search tool developed in Rust by Andrew Gallant, positioned as a modern alternative to grep[1](#user-content-fn-1). With over 59,700 stars on GitHub, ripgrep continues its active development with the latest version **15\.1.0** (October 2025).
+
+Key features that set ripgrep apart:
+
+- **Multi-core parallel search**: Search operations are automatically distributed across CPU cores
+
+- **Automatic .gitignore support**: Reads `.gitignore` and `.ignore` files to skip directories like `node_modules` and `build` by default
+
+- **Advanced regex engine**: Finite automaton-based, SIMD-optimized Rust regex engine
+
+- **Unicode support**: Full Unicode character class support
+
+- **Jujutsu VCS recognition**: Jujutsu version control system repository recognition support since version 15\.0.0
+
+#### Performance Comparison
+
+Benchmark on Linux kernel source code (4,640 directories, 178 `.gitignore` files)[2](#user-content-fn-2):
+
+| Operation | GNU grep | ripgrep | Difference |
+| --- | --- | --- | --- |
+| Simple pattern search | \~0.67s | \~0.06s | **11x faster** |
+| Line-numbered search (`-n`) | 9\.48s | 1\.66s | **5\.7x faster** |
+
+#### Basic Usage
+
+ripgrep’s command-line interface feels familiar to grep users:
+
+```
+# Simple search (recursive and .gitignore-aware by default)
+rg 'TODO'
+
+# File type filter
+rg --type ts 'interface'
+rg --glob '*.tsx' 'useState'
+
+# Fixed string search (no regex, faster)
+rg -F '$variable'
+
+# Search with context
+rg -C 3 'error'
+
+# File names only
+rg -l 'import.*lodash'
+
+# Multiple patterns
+rg -e 'TODO' -e 'FIXME' -e 'HACK'
+
+# JSON output format (for programmatic use)
+rg --json 'pattern'
+```
+
+### Other Alternatives
+
+| Tool | Language | Latest Version | GitHub Stars | Status |
+| --- | --- | --- | --- | --- |
+| **ripgrep** (rg) | Rust | 15\.1.0 (October 2025) | 59,700+ | Active |
+| **ack** | Perl | 3\.9.0 (May 2025) | 799 | Active |
+| **ag** (Silver Searcher) | C | 2\.2.0 (August 2018) | 27,200+ | Unmaintained |
+| **ugrep** | C++ | 7\.5 (2025) | 3,000+ | Active |
+| **GNU grep** | C | 3\.12 (April 2025) | N/A | Active (slow pace) |
+
+**ack**, a Perl-based search tool, continues to be actively developed. With version 3\.9.0, it offers Boolean search operators such as `--and`, `--or`, `--not`; a feature not directly available in grep or ripgrep[3](#user-content-fn-3).
+
+**ag** (The Silver Searcher) was an important stepping stone from grep to ripgrep. However, no new version has been released since 2018, and it is unmaintained.
+
+**ugrep** stands out as an alternative fully compatible with GNU grep. It offers unique features such as an interactive TUI interface, searching within compressed files (gz, bz2, xz, zstd) and archives (zip, 7z, tar), and searching in PDF and Word documents[4](#user-content-fn-4).
+
+## AI Agents and Text Search
+
+The proliferation of AI-powered coding tools has created a new layer in the text search ecosystem. The first step for an AI agent to “understand” a codebase is finding the relevant files and code snippets. Text search tools are vital for answering questions like “Where is this function defined?” or “Which file uses this API key?”
+
+### Which Tool Do Agents Use?
+
+AI coding agents largely rely on **ripgrep** as their internal search engine, but Claude Code took a different path in April 2026 by replacing ripgrep with **ugrep** and **bfs** on native builds:
+
+| Agent | Search Tool | Source |
+| --- | --- | --- |
+| **Claude Code** | ugrep \+ bfs (Bash, native) | 2\.1.117 release notes[5](#user-content-fn-5) |
+| **GitHub Copilot CLI** | ripgrep (included November 2025) | GitHub Blog[6](#user-content-fn-6) |
+| **OpenAI Codex** | ripgrep (primary), grep (fallback) | GitHub repository[7](#user-content-fn-7) |
+| **Aider** | grep-ast (tree-sitter powered) | GitHub repository[8](#user-content-fn-8) |
+
+Claude Code shipped a ripgrep-based Grep tool (and a Glob tool) for a long time. Version 2\.1.117, released in April 2026, removed both tools on macOS and Linux native builds; embedded **ugrep** and **bfs** binaries are now invoked through Bash instead. Anthropic’s 2\.1.118 release notes flagged the change as “four months in the making, now faster than ever and all Bash.” Windows builds and npm-installed versions retain the previous behavior[5](#user-content-fn-5).
+
+> Note: ugrep positions itself as a drop-in replacement fully compatible with GNU grep (see the Modern Alternatives section). With this switch, Claude Code’s search layer traded ripgrep’s `.gitignore`\-aware performance for ugrep’s regex compatibility and compressed-file support.
+
+### Challenges AI Agents Face
+
+#### 1\. Noisy Results
+
+```
+# Problematic: Searching the entire project
+grep -r 'config' .
+# Thousands of irrelevant results in node_modules, dist, .next
+```
+
+This approach pollutes the agent’s context and rapidly consumes token limits. ripgrep’s `.gitignore` support largely solves this problem, though there are still cases where it falls short.
+
+#### 2\. Lack of Context
+
+grep only returns the matching line. Even with surrounding lines via the `-C` parameter, it may not be sufficient to understand the entire function or class. Aider’s **grep-ast** tool uses the tree-sitter parser to show the matching line along with the function, class, or method it belongs to[8](#user-content-fn-8).
+
+#### 3\. Regex Errors
+
+AI agents can sometimes generate incorrect regex patterns. Inconsistencies are particularly observed with escaping special characters like `.`, `*`, `(`, `)`. Therefore, the `-F` (fixed string) parameter should be preferred when exact string matching is needed:
+
+```
+# Fixed string instead of potentially incorrect regex
+rg -F 'interface{}' --type go
+```
+
+#### 4\. Token Consumption
+
+As noted in discussions in the OpenAI Codex repository, “grep or filename heuristics fall short in multilingual repositories, with renamed identifiers, or when concepts are expressed differently from the query”[7](#user-content-fn-7). This drives the need for semantic search tools.
+
+### Solutions and Best Practices
+
+**Narrowing the search**: Constraining to specific directories and file types instead of searching the entire project:
+
+```
+# Instead of searching the entire project
+rg 'handleSubmit' src/components/ --glob '*.tsx'
+```
+
+**Fixed string search**: Using `-F` when regex is not required:
+
+```
+rg -F 'process.env.DATABASE_URL'
+```
+
+**Choosing output mode**: Proceeding in two stages, first file list, then content search:
+
+```
+# First, which files contain it?
+rg -l 'useAuth'
+# Then search in detail within those files
+rg -C 3 'useAuth' src/hooks/useAuth.ts
+```
+
+## Next-Generation Tools: Beyond Text Search
+
+In the 2025-2026 period, the text search ecosystem is evolving into a three-layer structure:
+
+### Layer 1: Exact Text Matching (grep, ripgrep)
+
+Fast, reliable classical text search that produces no false positives. Still the best choice for searching a known string or regex pattern.
+
+### Layer 2: Structural Code Search (ast-grep)
+
+**ast-grep** (sg) performs structural search on the **Abstract Syntax Tree** instead of text-based search[9](#user-content-fn-9). Using the tree-sitter parser to understand code structure, it can run queries beyond text matching:
+
+```
+# Find console.log calls (only function calls, excluding those in strings)
+sg -p 'console.log($$$)' --lang typescript
+
+# Find async functions without try-catch blocks
+sg -p 'async function $NAME($$$) { $$$ }' --lang javascript
+```
+
+ast-grep also provides an MCP (Model Context Protocol) server for AI agent integration. This enables tools like Claude Code or Cursor to perform structural code searches.
+
+### Layer 3: Semantic Search (mgrep, grepai)
+
+For a concrete implementation of this layer, see the [Content Intelligence System](/en/content-intelligence-system-ai-powered-content-analysis) post.
+
+**mgrep** is a semantic search tool developed by Mixedbread AI that works with AI embeddings[10](#user-content-fn-10). It can search code, text, and even PDF files using natural language queries:
+
+```
+# Natural language search
+mgrep "user authentication flow"
+
+# Auto-index git repository
+mgrep watch
+```
+
+In benchmarks comparing mgrep with Claude Code integration, mgrep-based workflows reportedly consume approximately **2x fewer tokens** than grep-based workflows[11](#user-content-fn-11).
+
+**grepai** is a fully local semantic code search tool that uses vector embeddings. It offers features like natural language queries, conceptual similarity search, and call graph tracing. It provides AI agent integration through its built-in MCP server[12](#user-content-fn-12).
+
+## ast-grep vs ripgrep: When Each One Wins
+
+This is the comparison people search for, but it frames the two as rivals when they answer different questions. ripgrep matches text; ast-grep matches structure. Reach for ripgrep when you already know roughly what the bytes look like, a string, a regex, a log line, and you want every occurrence across the tree in milliseconds. Reach for ast-grep the moment your regex starts catching matches inside comments, strings, or the wrong syntactic position, because at that point you are fighting the lack of grammar awareness instead of using it.
+
+| Question you are asking | Tool |
+| --- | --- |
+| Where does this string or regex appear? | ripgrep |
+| Every call shaped like `foo($X)` in real code? | ast-grep |
+| Rename a structural pattern across the codebase? | ast-grep |
+| Fastest raw scan with no language parsing? | ripgrep |
+
+In practice I keep ripgrep as the default and only switch to ast-grep when a search needs to understand the code, not just read it. They sit on different layers of the stack described above, so the honest answer to “which one” is almost always “both, for different jobs.”
+
+## Practical Guide: Which Tool for Which Scenario?
+
+| Scenario | Recommended Tool | Why |
+| --- | --- | --- |
+| Minimal server, Docker image | `grep` | No additional installation required |
+| Simple pipeline filtering | `grep` | `ps aux \| grep nginx` |
+| Daily development search | `rg` | Speed, .gitignore support |
+| Large codebase | `rg` | Parallel search, smart filtering |
+| AI agent command | `rg` | All agents support it |
+| Code structure search | `ast-grep` | AST-based structural queries |
+| Refactoring | `ast-grep` | Structural find-and-replace |
+| Conceptual search | `mgrep` / `grepai` | Natural language queries |
+| Compressed file search | `ugrep` | zip, gz, PDF support |
+| Boolean combinations | `ack` | `--and`, `--or`, `--not` |
+
+### Installation
+
+```
+# ripgrep
+brew install ripgrep        # macOS
+apt install ripgrep          # Debian/Ubuntu
+choco install ripgrep        # Windows
+
+# ast-grep
+npm install -g @ast-grep/cli
+brew install ast-grep
+
+# mgrep
+pip install mgrep
+
+# ugrep
+brew install ugrep
+```
+
+## Conclusion
+
+grep maintains its value as one of the cornerstones of Unix philosophy. However, in modern development workflows, ripgrep’s speed and smart defaults make it a better choice in nearly every scenario. With the rise of AI coding agents, the efficient use of text search tools has become a critical skill for both humans and AI agents alike.
+
+The text search ecosystem is evolving into a three-layer structure: exact matching (ripgrep), structural search (ast-grep), and semantic search (mgrep). Each of these layers addresses a different need and complements one another.
+
+While researching this article, I took a closer look at the problems AI agents face during search operations: false negatives in built-in grep tools, noisy results that burn through the context window, hallucinated file paths. Each of these issues is frustrating on its own, but combined they create a domino effect that directly impacts the quality of code an agent produces. In the [next article](/en/premium/local-semantic-code-search-ai-agent-mcp), I covered these problems in detail and shared a local semantic code search MCP server I built as a solution.
+
+Stuck on Something Here?
+
+If you hit a wall applying this to your own setup, or your situation raises a question this post does not cover, get in touch.
+
+[ Get in Touch](/en/contact)
+
+#### Footnotes
+
+1. [ripgrep GitHub Repository](https://github.com/BurntSushi/ripgrep) [↩](#user-content-fnref-1)
+
+2. [ripgrep is faster than grep, ag, git grep, ucg, pt, sift](https://burntsushi.net/ripgrep/) [↩](#user-content-fnref-2)
+
+3. [ack: Beyond grep](https://beyondgrep.com/) [↩](#user-content-fnref-3)
+
+4. [ugrep: Ultra fast grep](https://github.com/Genivia/ugrep) [↩](#user-content-fnref-4)
+
+5. [Grep and Glob removed in Claude Code 2\.1.117 (ugrep \+ bfs via Bash). GitHub Issue](https://github.com/anthropics/claude-agent-sdk-typescript/issues/301) [↩](#user-content-fnref-5) [↩2](#user-content-fnref-5-2)
+
+6. [GitHub Copilot CLI Changelog, November 2025](https://github.blog/changelog/2025-11-18-github-copilot-cli-new-models-enhanced-code-search-and-better-image-support/) [↩](#user-content-fnref-6)
+
+7. [OpenAI Codex \- Semantic Search Proposal](https://github.com/openai/codex/issues/5181) [↩](#user-content-fnref-7) [↩2](#user-content-fnref-7-2)
+
+8. [Aider grep-ast](https://github.com/Aider-AI/grep-ast) [↩](#user-content-fnref-8) [↩2](#user-content-fnref-8-2)
+
+9. [ast-grep: Structural Code Search](https://github.com/ast-grep/ast-grep) [↩](#user-content-fnref-9)
+
+10. [mgrep: Semantic grep by Mixedbread AI](https://github.com/mixedbread-ai/mgrep) [↩](#user-content-fnref-10)
+
+11. [Boosting Claude: Faster Code Analysis with mgrep](https://elite-ai-assisted-coding.dev/p/boosting-claude-faster-clearer-code) [↩](#user-content-fnref-11)
+
+12. [grepai: Local Semantic Code Search](https://yoanbernabeu.github.io/grepai/) [↩](#user-content-fnref-12)
+
+Key Takeaways
+
+- 01 ripgrep runs up to 10x faster than grep and automatically reads .gitignore files
+
+- 02 The AI coding agent search layer is shifting fast: Copilot CLI and Codex use ripgrep, while Claude Code moved to ugrep and bfs with 2\.1.117
+
+- 03 Modern text search is evolving into a three-layer structure: exact matching (ripgrep), structural search (ast-grep), semantic search (mgrep)
+
+- 04 The biggest challenge for AI agents is noisy results consuming the context window
+
+- 05 grep remains indispensable in minimal environments and simple pipeline operations
+
+Frequently Asked Questions (FAQ)
+
+\+ Why is ripgrep faster than grep?
+
+\+ Which text search tool do AI coding agents use?
+
+\+ What is ast-grep and how does it differ from grep?
+
+\+ Can semantic search tools replace grep?
+
+\+ Is ast-grep a replacement for ripgrep?
+
+## Feedback
+
+Share your thoughts on the selected paragraphs. Email is required so I can reply.
+
+Type
+
+ThanksErrorSuggestionQuestion
+
+Your message
+
+Email
+
+Name(optional)
+
+I agree that my email address will be processed to reply to my feedback.
+
+CancelSend
+
+[ cli](/en/categories/cli)
+
+## RELATED
+
+[](/en/code-search-for-ai-agents-which-tool-when)
+
+2026-05-19
+
+### Code Search for AI Agents: ripgrep, ast-grep, or Semantic?
+
+ai-agents
+
+[](/en/compaction-friendly-search-output-a-practical-playbook)
+
+2026-05-22
+
+### Compaction-Friendly Search Output: A Practical Playbook
+
+ai-agents
+
+[](/en/token-budget-arithmetic-for-agent-search)
+
+2026-05-20
+
+### Token Budget Arithmetic for Agent Search
+
+ai-agents
+
+[](/en/premium/llm-bulk-edit-strategies)
+
+2026-01-25
+
+### Why AI Agents Break Files: Practical Strategies and Tests
+
+ai-agents SUBSCRIBERS ONLY
+
+[](/en/premium/local-semantic-code-search-ai-agent-mcp)
+
+2026-01-20 Updated: 2026-06-04
+
+### Local Semantic Code Search: An MCP Server for AI Agents
+
+python SUBSCRIBERS ONLY
+
+[](/en/argus-log-ai-assistant-web-searches)
+
+2026-06-01
+
+### Argus: Make Your AI Coding Assistant's Web Searches Visible
+
+ai-agents
+
+[](/en/llm-agentic-failure-modes)
+
+2026-04-19 Updated: 2026-04-26
+
+### LLM Agentic Failure Modes: Task Drift, Reward Hacking, Alignment Faking and More
+
+ai
+
+[](/en/premium/ai-pair-programming-coffee-debt)
+
+2026-04-09
+
+### AI Pair Programming: Coffee Debt, Gamifying Error Tracking
+
+ai-agents SUBSCRIBERS ONLY
+
+[](/en/ai-agent-protocols-mcp-a2a-ucp-ap2-a2ui-ag-ui)
+
+2026-03-13
+
+### AI Agent Protocol Guide: MCP, A2A, UCP, AP2, A2UI, and AG-UI
+
+ai
+
+[](/en/ai-powered-codebase-audit-solo-entrepreneur)
+
+2026-03-11
+
+### AI-Powered Codebase Audit: A Production-Grade Approach for Solo Entrepreneurs
+
+ai-agents
+
+Author note
+
+I write one of these every week.
+
+Code search, AI agents, tracking and the tooling around them. One email, every Monday. No fluff.
+
+Send it
+
+Free. Unsubscribe anytime.
+
+In this article
+
+Previous
+
+Next
+
+Quick Access
+
+[ ![](/images/preferred-source/google-g.svg) Google Search Add as a preferred source](https://google.com/preferences/source?q=ceaksan.com "Add as a preferred source on Google")
+
+![ceaksan](https://assets.ceaksan.com/assets/cea-logo-bw.png)
+
+C
+
+### Ceyhun Aksan
+
+Osmangazi Mah. Tunalı Sk. 1/6, Odunpazarı, Eskişehir, Türkiye
+
+Eskişehir Tax Office 0340269965
+
+### DNOMIA Information Technologies Trade Limited Company
+
+Merkez Mah. Hasat Sk. No:52 D:1, 34381, Şişli / İstanbul, Türkiye
+
+Şişli V.D. 3021228451
+
+Mersis No: 0302122845100001
+
+#### Corporate
+
+[](/en/about "About - About me and my background")
+
+About
+
+About me and my background
+
+[](/en/pricing "Subscription - Pricing list and packages")
+
+Subscription
+
+Pricing list and packages
+
+[](/en/ai "AI - Artificial intelligence and machine learning content")
+
+AI
+
+Artificial intelligence and machine learning content
+
+[](https://lab.ceaksan.com/ "Lab - Apps and tools I build")
+
+Lab
+
+Apps and tools I build
+
+[](https://we.dnomia.com?utm_source=ceaksan&utm_medium=website&utm_content=footer "we.dnomia - Data Driven Solutions")
+
+we.dnomia
+
+Data Driven Solutions
+
+#### Quick Access
+
+[](/en "Home - Homepage and general information")
+
+Home
+
+Homepage and general information
+
+[](/en/contents "Contents - Blog posts and contents")
+
+Contents
+
+Blog posts and contents
+
+[](https://we.dnomia.com/en/services?utm_source=ceaksan&utm_medium=website&utm_content=footer "Services - Services I offer")
+
+Services
+
+Services I offer
+
+[](https://we.dnomia.com/en/solutions?utm_source=ceaksan&utm_medium=website&utm_content=footer "Solutions - E-commerce analytics, marketing automation, and custom solutions")
+
+Solutions
+
+E-commerce analytics, marketing automation, and custom solutions
+
+[](/llms.txt "LLMs.txt - LLM-friendly site info")
+
+LLMs.txt
+
+LLM-friendly site info
+
+#### Contact
+
+[](/en/contact)
+
+Support Request
+
+Paid Consultancy
+
+[](/en/meeting)
+
+Introductory Meeting
+
+15 min. short meeting
+
+CEA v.4.45.0 "HD 189733 b" Astro, Tailwind CSS, Cloudflare Workers, Paddle and TypeScript
+
+All content under the ceaksan.com domain is licensed under CC BY-NC-SA 4\.0 license unless otherwise explicitly stated. Under this license, the relevant content can be adapted or quoted provided it is not commercial. However, no sentence can be used partially or completely in a different content as if it were not a quote without indicating that it is a quote.
+
+Copyright \- 2020 © [ Privacy Policy](/en/privacy) \- [ Terms of Use](https://we.dnomia.com/conditions) \- [ Cookie Policy](/en/cookie-policy) \- Cookie Preferences
+
+ESC
+
+No results found
+
+Searching...

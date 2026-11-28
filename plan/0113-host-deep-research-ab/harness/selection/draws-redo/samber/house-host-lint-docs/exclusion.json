@@ -1,0 +1,7 @@
+{
+  "arm": "samber",
+  "task": "selection/house-host-lint-docs",
+  "status": "excluded",
+  "reason": "The report cites 51 source URL(s), but the run fetched 15 of them; the ledger cannot carry a quote for a page the run never fetched.",
+  "evidence": "report.md cites 51 URL(s); the fetch log carries 23 URL(s). Missing snapshots: https://github.com/connollydavid/host-lint/commit/e652ffc3fb517ad1bf185e73a6d4a050d8365c7f, https://github.com/connollydavid/host-lint/releases/tag/v0.8.0, https://raw.githubusercontent.com/connollydavid/host-grammar/main/README.md, https://github.com/connollydavid/host-lint/commit/f1474e87162f3bdfa76f75840eb1fc7de87b6b84, https://raw.githubusercontent.com/connollydavid/host-lint/v0.8.0/Cargo.toml, https://crates.io/api/v1/crates/host-lint."
+}

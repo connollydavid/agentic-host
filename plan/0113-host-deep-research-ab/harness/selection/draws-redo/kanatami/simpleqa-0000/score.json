@@ -1,0 +1,43 @@
+{
+  "arm": "kanatami",
+  "task": "selection/simpleqa-0000",
+  "draw": "simpleqa-0000",
+  "adapter": "kanatami",
+  "adapter_result": "void",
+  "excluded": false,
+  "reused": false,
+  "rerun_of": "",
+  "break_class": "budget",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 6898.9,
+  "prompt_tokens": 317662,
+  "completion_tokens": 20351,
+  "tool_calls": 38,
+  "search_provider": "exa",
+  "native_search": [
+    "html.duckduckgo.com",
+    "lite.duckduckgo.com",
+    "www.bing.com"
+  ],
+  "websearch_calls": 30,
+  "search_engine_fetches": [
+    "https://html.duckduckgo.com/html/?q=%22Frank+Rosenblatt+Award%22+2010+IEEE+recipient",
+    "https://html.duckduckgo.com/html/?q=%22Michio+Sugeno%22+%22Frank+Rosenblatt+Award%22+2010",
+    "https://www.bing.com/search?q=%22Frank+Rosenblatt+Award%22+2010+%22Michio+Sugeno%22",
+    "https://lite.duckduckgo.com/lite/?q=Sugeno+%22Frank+Rosenblatt+Award%22+2010",
+    "https://html.duckduckgo.com/html/?q=%22Frank+Rosenblatt+Award%22+%22first+awarded%22+OR+%222004%22+OR+%222005%22+recipient",
+    "https://html.duckduckgo.com/html/?q=%E7%AE%A1%E9%87%8E%E9%81%93%E5%A4%AB+%E3%83%AD%E3%83%BC%E3%82%BC%E3%83%B3%E3%83%96%E3%83%A9%E3%83%83%E3%83%88%E8%B3%9E+%E5%90%8C%E5%BF%97%E7%A4%BE"
+  ],
+  "replies": 157,
+  "model_preflight": "ok",
+  "native_files": 2,
+  "contract_ok": false,
+  "contract_reason": "budget exhausted: prompt_tokens 317662 > 300000",
+  "rubric": {
+    "status": "void",
+    "reason": "budget exhausted: prompt_tokens 317662 > 300000"
+  },
+  "valid": false,
+  "score": 0
+}

@@ -1,0 +1,809 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+
+<html lang="en-us" xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-us">
+<head><meta http-equiv="content-type" content="text/html; charset=iso-8859-1" /><script type="text/javascript">
+   var _U = "undefined";
+   var g_HttpRelativeWebRoot = "/ucm/";
+   var SSContributor = false;
+   var SSForceContributor = false;
+   var SSHideContributorUI = false;
+   var ssUrlPrefix = "/";
+   var ssUrlType = "1";
+   
+   var g_navNode_Path = new Array();
+       g_navNode_Path[0] = '2';
+       g_navNode_Path[1] = '3';
+       g_navNode_Path[2] = '10';
+       g_navNode_Path[3] = '145';
+   var g_ssSourceNodeId = "145";
+   var g_ssSourceSiteId = "ieee";
+   var g_strLanguageId = "en";
+</script>
+<script id="SSNavigationFunctionsScript" type="text/javascript" src="/ucm/websites/ieee/sitenavigationfunctions.js"></script>
+<script id="SSNavigationScript" type="text/javascript" src="/ucm/websites/ieee/sitenavigation.js"></script>
+
+	<script type="text/javascript" src="/ucm/resources/wcm/sitestudio/wcm.toggle.js"></script>
+	<script type="text/javascript" src="/ucm/resources/sitestudio/ssajax/ssajax.js"></script>
+
+
+  <script id="ssInfo" type="text/xml" warning="DO NOT MODIFY!">
+    <ssinfo>
+    </ssinfo>
+  </script>
+
+  <title>IEEE -  IEEE Frank Rosenblatt Award Recipients </title>
+     <!-- Start Global Head Include -->
+  
+  <!-- Set Meta Tag Keywords and Description Based on Main Content-->
+  	
+  	<meta name="description" content="�A list (with bios) of the IEEE Frank Rosenblatt Award" />
+  	<meta name="keywords" content="�IEEE Frank Rosenblatt Award, Frank Rosenblatt, IEEE" />
+  	
+  	
+  <script language="JavaScript" type="text/javascript">
+  var httpWebRoot = '/ucm/';
+  var webtrendsServerUrl = 'scout.ieee.org';
+  </script>
+  <script language="JavaScript" src="/ucm/groups/webassets/@ieee/@web/@org/documents/webassets/jquery.js" type="text/javascript">
+  </script>
+  <script language="JavaScript" src="/ucm/groups/webassets/@ieee/@web/@org/documents/webassets/main.js" type="text/javascript">
+  </script>
+  <script language="JavaScript" src="/ucm/groups/webassets/@ieee/@web/@org/documents/webassets/glossary.js" type="text/javascript">
+  </script>
+  <script language="JavaScript" src="/ucm/groups/webassets/@ieee/@web/@org/documents/webassets/ucmjquery.js" type="text/javascript">
+  </script> 
+  <script language="JavaScript" src="/ucm/groups/webassets/@ieee/@web/@org/documents/webassets/calendar.js" type="text/javascript">
+  </script>
+  <script language="JavaScript" src="/ucm/groups/webassets/@ieee/@web/@org/documents/webassets/ieee_cookies.js" type="text/javascript">
+  </script>  
+  <!-- flash js -->
+  	<script type="text/javascript" src="/ucm/groups/public/@ieee/@web/@org/documents/webassets/flash_swfobject.js"></script>
+<!-- end flash js -->
+  <!-- smartsource code -->
+ <SCRIPT LANGUAGE="JavaScript" SRC="/ucm/groups/webassets/@ieee/@web/@org/documents/webassets/ieee_org_webtrends.js" type="text/javascript"></SCRIPT>
+ <SCRIPT LANGUAGE="JavaScript" SRC="/ucm/groups/webassets/@ieee/@web/@org/documents/webassets/ieee_org_webtrends_custom.js" type="text/javascript"></SCRIPT>
+   <!-- end smartsource code -->
+  
+  <!--main stylesheet -->
+  <link href="/ucm/groups/webassets/@ieee/@web/@org/documents/webassets/style.css" type="text/css" rel="stylesheet" />
+  <!--end main stylesheet -->
+  
+  <!--IE ONLY stylesheet -->
+  <!--[if IE]>
+  <link href="/ucm/groups/webassets/@ieee/@web/@org/documents/webassets/ie_style.css" type="text/css" rel="stylesheet" />
+  <![endif]-->
+  <!--end IE ONLY stylesheet -->
+
+  <!--education stylesheet -->
+  <link href="/ucm/groups/webassets/@ieee/@web/@org/documents/webassets/ieee_css_education.css" type="text/css" rel="stylesheet" />
+  <!--education stylesheet -->
+  
+  <!--print stylesheet -->
+  <link media="print" href="/ucm/groups/webassets/@ieee/@web/@org/documents/webassets/eprint.css" type="text/css" rel="stylesheet" />
+  <!--end print stylesheet -->
+    <!-- ajax js -->
+ <script language="JavaScript" src="/ucm/groups/webassets/@ieee/@web/@org/documents/webassets/ajax.js" type="text/javascript">
+  </script><!-- end ajax js -->
+    <!-- education js removed, referring to portaluat-->
+    <!-- end education js -->
+   <!-- IEEE custom.js-->  
+   <script language="JavaScript" src="/ucm/groups/webassets/@ieee/@web/@org/documents/webassets/custom.js" type="text/javascript">
+  </script>
+  <!-- end custom.js-->
+  
+  <!--favicon link-->
+ <link rel="SHORTCUT ICON" href="/ucm/groups/webassets/@ieee/@web/@org/documents/images/ieee_favicon.ico">  
+ <link rel="icon" type="image/vnd.microsoft.icon" href="/ucm/groups/webassets/@ieee/@web/@org/documents/images/ieee_favicon.ico"> 
+  <!--end favicon link-->
+ 
+		
+	
+  <!-- end Global Head Include -->    
+  <meta content="MSHTML 6.00.2900.3527" name="GENERATOR" />
+</head>
+
+<body bgcolor="#333333" onload="navSelect('abo');">
+ <!--[if !IE]> BEGIN OUTER CONTAINER <![endif]-->
+  <div id="outer-container">
+    <p id="util"><a href="#content" name="top" title="Skip to content"></a>
+
+<a href="/index.html?WT.mc_id=mn_ieee" target=""><img src="/ucm/groups/webassets/@ieee/@web/@org/documents/images/icon-house.gif" alt="icon-house.gif" />IEEE.org</a>
+&#160;|&#160; 
+<a href="http://www.ieeexplore.ieee.org/" onclick="trackEvent('mn_xpl')">IEEE <em>Xplore </em>Digital Library</a>
+&#160;|&#160; 
+<a href="http://standards.ieee.org/" onclick="trackEvent('mn_std')">IEEE Standards Association</a>
+&#160;|&#160; 
+<a href="http://spectrum.ieee.org/" onclick="trackEvent('mn_spc')">IEEE Spectrum Online</a>
+&#160;|&#160; 
+<a href="/sitemap.html?WT.mc_id=mn_smap">More IEEE Sites</a>
+
+
+
+
+</p>
+
+
+<!--[if !IE]> BEGIN INNER CONTAINER <![endif]-->
+
+    <div id="inner-container">
+         <!--[if !IE]> BEGIN LOGO & MAIN NAV <![endif]-->
+
+    <div id="logo-nav">
+      <p id="logo"><a href="/index.html?WT.mc_id=hpf_logo"><img alt="IEEE Advancing Technology for Humanity" src="/ucm/groups/public/@ieee/@web/@org/@globals/documents/images/ieee_logo_mb_tagline.gif" /></a><a href="/about/index.html?WT.mc_id=head_bm"><img style="margin:0;padding:0 0 8px 15px;" alt="The world's largest professional association for the advancement of technology" src="/ucm/groups/public/@ieee/@web/@org/@globals/documents/images/ieee_descriptor.gif" border="0" /></a></p>
+
+      <div id="nav">
+       
+ 
+					
+		<p class="nav-off" id="abo" onmouseover="document.body.style.cursor='pointer';navOn('abo')" onclick="trackEvent('gn_abo');document.location.href='/about/index.html'" onmouseout="document.body.style.cursor='default';navOff('abo')"><a onmouseover="navOn('abo')" onmouseout="navOff('abo')" href='/about/index.html' onclick="trackEvent('gn_abo')">About IEEE</a>
+		<br>&nbsp;
+		        
+        		</p>
+		
+		<p class="nav-off" id="mem" onmouseover="document.body.style.cursor='pointer';navOn('mem')" onclick="trackEvent('gn_mem');document.location.href='/membership_services/index.html'" onmouseout="document.body.style.cursor='default';navOff('mem')"><a onmouseover="navOn('mem')" onmouseout="navOff('mem')" href='/membership_services/index.html' onclick="trackEvent('gn_mem')">Membership & Services</a>
+        
+        		</p>
+		
+		<p class="nav-off" id="soc" onmouseover="document.body.style.cursor='pointer';navOn('soc')" onclick="trackEvent('gn_soc');document.location.href='/societies_communities/index.html'" onmouseout="document.body.style.cursor='default';navOff('soc')"><a onmouseover="navOn('soc')" onmouseout="navOff('soc')" href='/societies_communities/index.html' onclick="trackEvent('gn_soc')">Societies & Communities</a>
+        
+        		</p>
+		
+		<p class="nav-off" id="pub" onmouseover="document.body.style.cursor='pointer';navOn('pub')" onclick="trackEvent('gn_pub');document.location.href='/publications_standards/index.html'" onmouseout="document.body.style.cursor='default';navOff('pub')"><a onmouseover="navOn('pub')" onmouseout="navOff('pub')" href='/publications_standards/index.html' onclick="trackEvent('gn_pub')">Publications & Standards</a>
+        
+        		</p>
+		
+		<p class="nav-off" id="con" onmouseover="document.body.style.cursor='pointer';navOn('con')" onclick="trackEvent('gn_con');document.location.href='/conferences_events/index.html'" onmouseout="document.body.style.cursor='default';navOff('con')"><a onmouseover="navOn('con')" onmouseout="navOff('con')" href='/conferences_events/index.html' onclick="trackEvent('gn_con')">Conferences & Events</a>
+        
+        		</p>
+		
+		<p class="nav-edu-off" id="edu" onmouseover="document.body.style.cursor='pointer';navEduOn()" onclick="trackEvent('gn_edu');document.location.href='/education_careers/index.html'" onmouseout="document.body.style.cursor='default';navEduOff()"><a onmouseover="navEduOn()" onmouseout="navEduOff()" href='/education_careers/index.html' onclick="trackEvent('gn_edu')">Education & Careers</a>
+       		&nbsp;</p>	
+        <div class="clearit">&#160;
+         
+        </div>
+      </div>
+    </div>
+    
+    <!--[if !IE]> END LOGO & MAIN NAV <![endif]--><!--[if !IE]> BEGIN TOP RIGHT NAV <![endif]-->
+
+    <div id="rnav">
+      <p class="no-pad" id="rnav-signin"><a href="/membership_services/membership/my_ieee.html?WT.mc_id=u_msignin"><img height="20" alt="Member sign in" src="/ucm/groups/public/@ieee/@web/@org/@globals/documents/images/00000062.gif" width="21" border="0" />Member sign in</a></p>
+
+      <p class="no-pad"><img height="1" alt="" src="/ucm/groups/webassets/@ieee/@web/@org/documents/images/00000359.gif" width="114" border="0" /></p>
+
+      <p class="no-pad" id="rnav-shop"><a href="https://sbwsweb.ieee.org/ecustomercme_enu/start.swe?SWECmd=GotoView&SWEView=Catalog+View+(eSales)_Main_JournalMags_IEEE&src=0&mem_type=Customer&Join=n&HideNew=N&WT.mc_id=u_shop"><img height="20" alt="Shop IEEE" src="/ucm/groups/public/@ieee/@web/@org/@globals/documents/images/00000063.gif" width="21" border="0" />Shop</a></p>
+
+      <p class="no-pad"><img height="1" alt="" src="/ucm/groups/webassets/@ieee/@web/@org/documents/images/00000359.gif" width="114" border="0" /></p>
+
+      <p class="no-pad" id="rnav-join"><a href="/membership_services/membership/join/index.html?WT.mc_id=u_join"><img height="20" alt="Join IEEE" src="/ucm/groups/public/@ieee/@web/@org/@globals/documents/images/00000064.gif" width="21" border="0" />Join IEEE</a></p>
+
+      <p class="no-pad"><img height="1" alt="" src="/ucm/groups/webassets/@ieee/@web/@org/documents/images/00000359.gif" width="114" border="0" /></p>
+
+      <p class="small" id="rnav-util"><a id="u-contact" href="/about/contact_center/index.html?WT.mc_id=hc_contact">Contact</a> | <a id="u-sitemap" href="/sitemap.html?WT.mc_id=hu_smap">Sitemap</a> | <a id="u-help" href="/about/help/index.html?WT.mc_id=hu_help">Help</a></p>
+     
+    </div><!--[if !IE]> END TOP RIGHT NAV <![endif]-->
+
+    <div class="clearit">
+      &nbsp;
+    </div>
+        <!--[if !IE]> BEGIN SEARCH <![endif]-->
+    <form id="srch" name="siteSearch" action="/searchresults/index.html?WT.mc_id=hpsrch_google" onsubmit="return validateKeyword(this);">
+		<input type="hidden" name="cx" value="006539740418318249752:f2h38l7gvis" />
+		<input type="hidden" name="cof" value="FORID:11" />
+        <input type="hidden" name="qp" value="">
+        <input type="hidden" name="ie" value="UTF-8">
+        <input type="hidden" name="oe"  value="UTF-8">
+       <!--p tag changed to div for defect 182--> 
+      <div class="srch-indent"><label class="ko" for="srchterm">Search IEEE</label> <input type="text" id="srchterm" onkeydown="trackEnterKey(event)" name="q" style="border: 1px solid rgb(126, 157, 185); padding: 2px; background: rgb(255, 255, 255) url(http://www.google.com/cse/intl/en/images/google_custom_search_watermark.gif) no-repeat scroll left center;" maxlength="200" /></div>
+	<div id="srchgo">
+	<p id="srchgo-l" class="button19-l"><a href="javascript:if(document.siteSearch.onsubmit()) document.siteSearch.submit();" onmouseover="buttonOn('19','srchgo')" onmouseout="buttonOff('19','srchgo')" onmousedown="buttonActive('19','srchgo');trackEvent('gcs_button')" onmouseup="buttonOn('19','srchgo')"><img src="/ucm/groups/webassets/@ieee/@web/@org/documents/images/button-19-l-off.gif" width="12" height="19" border="0" alt="" id="button-19-srchgo" /></a></p>
+	<p id="srchgo-r" class="button19-r"><a href="javascript:if(document.siteSearch.onsubmit()) document.siteSearch.submit();" onmouseover="buttonOn('19','srchgo')" onmouseout="buttonOff('19','srchgo')" onmousedown="buttonActive('19','srchgo');trackEvent('gcs_button')" onmouseup="buttonOn('19','srchgo')">Search</a></p>
+		<div class="clearit">&#160;</div>
+	</div>
+    </form>
+    <script type="text/javascript" src="http://www.google.com/coop/cse/brand?form=srch&amp;lang=en"></script>
+<!--[if !IE]> END SEARCH <![endif]-->      
+  
+
+<!--[if !IE]> END LOGO, MAIN NAV, RIGHT NAV & SEARCH <![endif]--><!--[if !IE]> BEGIN GRAY BACKGROUND <![endif]--><!--[if !IE]> BEGIN BREAD CRUMB <![endif]-->
+
+      <p id="crumb">
+	<!--start breadcrumbs-->
+				
+				
+					<a href = "/index.html">Home</a>
+				
+				
+					&nbsp;>&nbsp;
+					<a href = "/about/index.html">About IEEE</a>
+				
+				
+					&nbsp;>&nbsp;
+					<a href = "/about/awards/index.html">Awards</a>
+				
+				
+					&nbsp;>&nbsp;
+					Bios
+			<!--close breadcrumbs-->
+</p><!--[if !IE]> END BREAD CRUMB <![endif]-->
+
+	  <!--[if !IE]> BEGIN GRAY BACKGROUND <![endif]-->
+      <div class="content-gray">
+      	
+      	<div id="divdesc">
+			<p class="no-pad"><img src="/ucm/groups/webassets/@ieee/@web/@org/documents/images/glossary-top.png" width="241" height="22" border="0" alt="" /></p>
+			<div id="descdiv"> 
+			<h3 id="deschdr">&#160;</h3>
+			<p class="h-divider">&#160;</p>
+			<p id="desc">&#160;</p>
+			<p><a href="javascript:glossaryHide()"><img src="/ucm/groups/webassets/@ieee/@web/@org/documents/images/img_icon_close.gif" width="12" height="12" border="0" alt="close" class="inline4" />Close</a></p>
+			</div>
+			<p><img src="/ucm/groups/webassets/@ieee/@web/@org/documents/images/glossary-bottom.png" width="241" height="20" border="0" alt="" /></p>
+		</div>
+      	
+      	<div class="content-lc">
+			<!--[if !IE]> BEGIN LEFT CONTENT <![endif]-->
+        	<div class="box-lc-top">
+	<div class="box-lc-top-indent">
+		<h1><a class="nm" name="content"> IEEE Frank Rosenblatt Award Recipients </a></h1>
+	</div>
+	<p class="no-pad"><img src="images/content-lnav-top.gif" width="155" height="1" border="0" alt="" /></p>
+</div>
+
+<div class="content-lc-lnav">
+	<div class="content-l">
+		<noindex>
+				<script language="javascript">
+				var selectedPrimaryMenuId = 0;
+				var selectedSecondaryMenuId = null;				
+				var currPageUrl = "/about/awards/bios/rosenblatt_recipients.html";
+				</script>
+
+				<div id="lnav">
+				<h3>IEEE Awards Program</h3>
+				<ul>
+					
+					<script language="javascript">
+					var primLink = eval(({"linkurl":"/about/awards/index.html","linktarget":""}));
+					</script>
+					<li class="lnav-divider">&#160;</li>
+					<li class="lnav" id="lnav1"><script>document.write('<a id="lnav1a" href="' + primLink.linkurl + '" target="' + primLink.linktarget + '">IEEE Awards</a>')</script></li>
+					
+					<script language="javascript">
+					var primLink = eval(({"linkurl":"/about/awards/information.html","linktext":"Awards Information and Guidelines","linktarget":""}));
+					</script>
+					<li class="lnav-divider">&#160;</li>
+					<li class="lnav" id="lnav2"><script>document.write('<a id="lnav2a" href="' + primLink.linkurl + '" target="' + primLink.linktarget + '">Awards Information and Guidelines</a>')</script></li>
+					
+					<script language="javascript">
+					var primLink = eval(({"linkurl":"/about/awards/HonorsPresentations/presentationslandingpage.html","linktarget":""}));
+					</script>
+					<li class="lnav-divider">&#160;</li>
+					<li class="lnav1" id="lnav3" onclick="showHideLnav(3)" ><script>document.write('<a id="lnav3a" href="' + primLink.linkurl + '" target="' + primLink.linktarget + '">IEEE Award Presentations</a>')</script>
+					<ul id="lnav3-sub">
+						<script language="javascript">
+							var jsonLink = '[{"linkurl":"/about/awards/HonorsPresentations/annualhonorsceremonypage.html","linktext":"IEEE Honors Ceremony","linktarget":"","linkexternal":""}]';
+							var i = 0;
+							var secondaryCount = 0;
+							link = eval("(" + (jsonLink) + ")");
+							while (i<link.length)
+							{
+							  	secondaryCount ++;
+   							  	document.write('<li class="lnav2" id="lnav3-' + secondaryCount + '"><a id="lnav3-' + secondaryCount + 'a" href="' + link[i].linkurl + '" target="' + link[i].linktarget + '">' + link[i].linktext + '</a>');
+								if (link[i].linkurl.indexOf(currPageUrl)>-1)
+								{
+									selectedSecondaryMenuId = 'lnav3-' + secondaryCount +  'a';
+									selectedPrimaryMenuId = 3;
+								}
+   							  
+   						      	i++;
+							}
+						</script>
+					</ul>
+					</li>
+	                 <script>
+	                    if (primLink.linkurl.indexOf(currPageUrl)>-1)
+	                    {
+	                      selectedPrimaryMenuId = 3;
+	                    }
+	                 </script>
+	                 					
+					<script language="javascript">
+					var primLink = eval(({"linkurl":"/about/awards/sponsor.html","linktarget":""}));
+					</script>
+					<li class="lnav-divider">&#160;</li>
+					<li class="lnav" id="lnav4"><script>document.write('<a id="lnav4a" href="' + primLink.linkurl + '" target="' + primLink.linktarget + '">IEEE Sponsors</a>')</script></li>
+					
+					<script language="javascript">
+					var primLink = eval(({"linkurl":"/about/news/2009/honors.html","linktarget":""}));
+					</script>
+					<li class="lnav-divider">&#160;</li>
+					<li class="lnav" id="lnav5"><script>document.write('<a id="lnav5a" href="' + primLink.linkurl + '" target="' + primLink.linktarget + '">IEEE Awards News</a>')</script></li>
+					
+										
+				</ul>								
+				</div>
+<script>
+if (selectedPrimaryMenuId > 0)
+  showHideLnav(selectedPrimaryMenuId);
+if (selectedSecondaryMenuId!=null)
+  lnav2Select(selectedSecondaryMenuId);
+</script>
+</noindex>
+
+
+	</div>
+
+	
+	<div class="content-c">
+		<div class="content-c-pad">
+				<div class="content-callout-280-r">
+				<p class="no-pad"><img src="/ucm/groups/webassets/@ieee/@web/@org/documents/images/content-callout-280-top.gif" width="280" height="13" border="0" alt="" /></p>
+					<div class="content-callout-280-r-indent">
+						<h4 class="pad7b">On this Page:</h4>
+						<ul class="arrow-link">
+							
+								<li><a href="#sect1"> 2010 - Michio Sugeno </a></li>
+								<li><a href="#sect2"> 2009 - John J. Hopfield </a></li>
+								<li><a href="#sect3"> 2008 - Teuvo Kohonen </a></li>
+								<li><a href="#sect4"> 2007 - James C. Bezdek </a></li>
+								<li><a href="#sect5"> 2006 - Lawrence J. Fogel </a></li>
+							
+						</ul>
+					</div>
+				<p class="no-pad"><img src="/ucm/groups/webassets/@ieee/@web/@org/documents/images/content-callout-280-bottom.gif" width="280" height="8" border="0" alt="" /></p>
+				</div>
+			<!--changing this from <p class="intro-240" > to <div class="intro-240"><p> for defect 152 By Prasanna on 1/15/10-->
+			<!-- further changes as per RF-->
+			 <div class="intro-240"> 
+			 									
+						<p ><div style="text-align: center"><a target="_blank" href="/documents/rosenblatt_rl.pdf"><img height="150" alt="" width="150" src="/ucm/groups/public/@ieee/@web/@org/@about/documents/images/30020405.jpg" /></a></div><div style="text-align: left"><a target="_blank" href="/documents/rosenblatt_rl.pdf">Complete information about<br /></a></div><div style="text-align: left"><a target="_blank" href="/documents/rosenblatt_rl.pdf">IEEE Frank Rosenblatt Award recipients&nbsp;</a></div></p> 
+			 </div>
+			<!-- change complete-->
+		</div>
+		
+		<div class="clearit">&#160;</div>
+		
+		
+		
+		
+					<div class="box-c">						
+						<h2 class="bullet"><a class="nm" id="sect1" name="sect1"> 2010 - Michio Sugeno </a></h2>
+						<div >
+								<p><p style="text-align: center">Faculty of Culture and Information Sciences<br />Doshisha University<br />Kyoto, Japan</p><p style="text-align: center">&quot;For contributions to development and applications to the theory of fuzzy sets.&quot;</p></p>
+						</div>		
+						<div class="clearit">&#160;</div>
+				
+						<script language="javascript">		
+		
+		var jsonLink = '[]';
+	var colCount = '1';
+	var rowNum = 0;
+	var j = 0;
+	var i = 0;
+	var externalimg = '';
+	
+	link = eval("(" + (jsonLink) + ")");
+	rowNum = Math.ceil(link.length/colCount);
+	<!--@commentText='Number of items to go in the count'-->
+	var rowLnkCount = rowNum;
+	var colLnkCount = colCount;
+	while (i<link.length)
+	{
+	    <!--@commentText='If statement added for defect 231'-->
+	    if (colCount>1) { document.write('<div class="content-3col">');}	
+		else { document.write('<div>');}		
+		
+		document.write('<ul class="arrow-link">');
+		while (i<link.length && (j<rowLnkCount))
+		{	
+			//if (link[i].linkexternal){
+				//externalimg = '/ucm/groups/webassets/@ieee/@web/@org/documents/images/icon-external-link.gif';
+				//document.write('<li><a href="' + link[i].linkurl + '" target="' + link[i].linktarget + '">' + link[i].linktext + ' <img src="' + externalimg+ '" width="9" height="12" border="0" alt="" class="inline2" />' +'</a></li>')	
+			//}
+			//else{
+				//document.write('<li><a href="' + link[i].linkurl + '" target="' + link[i].linktarget + '">' + link[i].linktext + '</a></li>')	
+			//}
+            document.write('<li><a href="' + link[i].linkurl + '" target="' + link[i].linktarget + '">' + link[i].linktext + '</a></li>');				
+			i++;
+			j++;
+		} 
+		
+		
+		if(colLnkCount > 1) {
+			rowLnkCount = Math.ceil((link.length - i)/ (colLnkCount-1));
+			colLnkCount--;	
+		}
+		j=0;
+		document.write('</ul>');
+		document.write('</div>');
+	}					
+</script>			
+						
+						<div class="clearit">&#160;</div>
+						
+							<p><img src="/ucm/groups/public/@ieee/@web/@org/documents/webassets/img_arrow_to_top.gif" width="11" height="11" border="0" alt="" /><a href="#top">top of page</a></p>
+                        <div class="clearit">&#160;</div>
+		
+						</div>
+					<div class="box-c">						
+						<h2 class="bullet"><a class="nm" id="sect2" name="sect2"> 2009 - John J. Hopfield </a></h2>
+							<p class="img-left-border"><img height="200" alt="photo of John Hopfield" width="150" src="/ucm/groups/public/@ieee/@web/@org/@about/documents/images/30020285.jpg" /></p>
+								  <p> John J. Hopfield’s research demonstrated how modeling biological processes in the brain can be used to solve complex computational problems. The beginning of the modern era of neural networks can be traced to Dr. Hopfield’s pioneering work in the early 1980s.<br/><br/> Relating an understanding of the electrical and cellular activity that takes place in the brain to computer technology, Dr. Hopfield described a feedback network of highly interconnected neurons that could reconstruct memories from clues (associative memory) and showed how stable states of network activity could represent memories, emphasizing the importance of computers (and the brain) as dynamical systems (now known as a “Hopfield Network”). A large portion of all studies concerning neural circuits are based on Hopfield’s concepts and the use of attractors for computation. Beyond the benefit to computing technology, Dr. Hopfield’s work also serves as a basic paradigm in neuroscience for understanding how the brain carries out its tasks.<br/><br/> Dr. Hopfield is the Howard Prior Professor of Molecular Biology, emeritus, at Princeton University, New Jersey.  </p>  
+						<div class="clearit">&#160;</div>
+				
+						<script language="javascript">		
+		
+		var jsonLink = '[]';
+	var colCount = '1';
+	var rowNum = 0;
+	var j = 0;
+	var i = 0;
+	var externalimg = '';
+	
+	link = eval("(" + (jsonLink) + ")");
+	rowNum = Math.ceil(link.length/colCount);
+	<!--@commentText='Number of items to go in the count'-->
+	var rowLnkCount = rowNum;
+	var colLnkCount = colCount;
+	while (i<link.length)
+	{
+	    <!--@commentText='If statement added for defect 231'-->
+	    if (colCount>1) { document.write('<div class="content-3col">');}	
+		else { document.write('<div>');}		
+		
+		document.write('<ul class="arrow-link">');
+		while (i<link.length && (j<rowLnkCount))
+		{	
+			//if (link[i].linkexternal){
+				//externalimg = '/ucm/groups/webassets/@ieee/@web/@org/documents/images/icon-external-link.gif';
+				//document.write('<li><a href="' + link[i].linkurl + '" target="' + link[i].linktarget + '">' + link[i].linktext + ' <img src="' + externalimg+ '" width="9" height="12" border="0" alt="" class="inline2" />' +'</a></li>')	
+			//}
+			//else{
+				//document.write('<li><a href="' + link[i].linkurl + '" target="' + link[i].linktarget + '">' + link[i].linktext + '</a></li>')	
+			//}
+            document.write('<li><a href="' + link[i].linkurl + '" target="' + link[i].linktarget + '">' + link[i].linktext + '</a></li>');				
+			i++;
+			j++;
+		} 
+		
+		
+		if(colLnkCount > 1) {
+			rowLnkCount = Math.ceil((link.length - i)/ (colLnkCount-1));
+			colLnkCount--;	
+		}
+		j=0;
+		document.write('</ul>');
+		document.write('</div>');
+	}					
+</script>			
+						
+						<div class="clearit">&#160;</div>
+						
+							<p><img src="/ucm/groups/public/@ieee/@web/@org/documents/webassets/img_arrow_to_top.gif" width="11" height="11" border="0" alt="" /><a href="#top">top of page</a></p>
+                        <div class="clearit">&#160;</div>
+		
+						</div>
+					<div class="box-c">						
+						<h2 class="bullet"><a class="nm" id="sect3" name="sect3"> 2008 - Teuvo Kohonen </a></h2>
+							<p class="img-left-border"><img height="200" alt="photo of Teuvo Kohonen" width="150" src="/ucm/groups/public/@ieee/@web/@org/@about/documents/images/30020386.jpg" /></p>
+								<p><div id="mainContent"><div id="moduleWrapper"><div class="moduleText"><span>Teuvo Kohonen has made pivotal contributions in the field of artificial neural networks, having developed the self-organizing map (SOM), a data-analysis method that helps with the problem of clustering and data exploration. SOM is regularly used in finance, trade, natural sciences and linguistics.&nbsp; This method and its derivatives are also used in speech recognition and robotics. The SOM method, considered by experts to be one of the most significant inventions in computational science, has been the subject of some 8,000 scientific papers, a dozen books and six international workshops that have been organized using the method. Dr. Kohonen is currently a professor and Academician at Helsinki University of Technology, Espoo, Finland. An IEEE Fellow, he has received several awards including the IEEE Neural Networks Pioneer Award, the IEEE Signal Processing Society&rsquo;s Technical Achievement Award and the International Neural Network Society Lifetime Achievement Award.</span></div></div></div></p>
+						<div class="clearit">&#160;</div>
+				
+						<script language="javascript">		
+		
+		var jsonLink = '[]';
+	var colCount = '1';
+	var rowNum = 0;
+	var j = 0;
+	var i = 0;
+	var externalimg = '';
+	
+	link = eval("(" + (jsonLink) + ")");
+	rowNum = Math.ceil(link.length/colCount);
+	<!--@commentText='Number of items to go in the count'-->
+	var rowLnkCount = rowNum;
+	var colLnkCount = colCount;
+	while (i<link.length)
+	{
+	    <!--@commentText='If statement added for defect 231'-->
+	    if (colCount>1) { document.write('<div class="content-3col">');}	
+		else { document.write('<div>');}		
+		
+		document.write('<ul class="arrow-link">');
+		while (i<link.length && (j<rowLnkCount))
+		{	
+			//if (link[i].linkexternal){
+				//externalimg = '/ucm/groups/webassets/@ieee/@web/@org/documents/images/icon-external-link.gif';
+				//document.write('<li><a href="' + link[i].linkurl + '" target="' + link[i].linktarget + '">' + link[i].linktext + ' <img src="' + externalimg+ '" width="9" height="12" border="0" alt="" class="inline2" />' +'</a></li>')	
+			//}
+			//else{
+				//document.write('<li><a href="' + link[i].linkurl + '" target="' + link[i].linktarget + '">' + link[i].linktext + '</a></li>')	
+			//}
+            document.write('<li><a href="' + link[i].linkurl + '" target="' + link[i].linktarget + '">' + link[i].linktext + '</a></li>');				
+			i++;
+			j++;
+		} 
+		
+		
+		if(colLnkCount > 1) {
+			rowLnkCount = Math.ceil((link.length - i)/ (colLnkCount-1));
+			colLnkCount--;	
+		}
+		j=0;
+		document.write('</ul>');
+		document.write('</div>');
+	}					
+</script>			
+						
+						<div class="clearit">&#160;</div>
+						
+							<p><img src="/ucm/groups/public/@ieee/@web/@org/documents/webassets/img_arrow_to_top.gif" width="11" height="11" border="0" alt="" /><a href="#top">top of page</a></p>
+                        <div class="clearit">&#160;</div>
+		
+						</div>
+					<div class="box-c">						
+						<h2 class="bullet"><a class="nm" id="sect4" name="sect4"> 2007 - James C. Bezdek </a></h2>
+							<p class="img-left-border"><img height="218" alt="photo of James Bezdek" width="150" src="/ucm/groups/public/@ieee/@web/@org/@about/documents/images/30020382.jpg" /></p>
+								  <p> Dr. Bezdek is the Nystul Professor and Eminent Scholar of Computer Science at the University of West Florida in Pensacola. He developed the fuzzy c-means (FCM) algorithm, considered one of the most important discoveries in fuzzy pattern recognition and related areas and the clustering algorithm of choice for most practitioners in fuzzy exploratory data analysis. The original model has inspired many applications in related areas of pattern recognition and image processing. </p> <p> Areas of research benefiting from Dr. Bezdek’s work include diagnostic medicine, economics, chemistry, image processing, meteorology, web mining, geology, target recognition, regression analysis, document retrieval, structural failure and irrigation models. One of the most notable applications has been in medical image analysis, where FCM segmentation of magnetic resonance images is used in conjunction with rule-based analysis for both diagnosis and pre-operative planning for brain tumor patients. Dr. Bezdek also has made pioneering contributions in deriving the theories for clustering of relational (Euclidean and non-Euclidean) data. </p>  
+						<div class="clearit">&#160;</div>
+				
+						<script language="javascript">		
+		
+		var jsonLink = '[]';
+	var colCount = '1';
+	var rowNum = 0;
+	var j = 0;
+	var i = 0;
+	var externalimg = '';
+	
+	link = eval("(" + (jsonLink) + ")");
+	rowNum = Math.ceil(link.length/colCount);
+	<!--@commentText='Number of items to go in the count'-->
+	var rowLnkCount = rowNum;
+	var colLnkCount = colCount;
+	while (i<link.length)
+	{
+	    <!--@commentText='If statement added for defect 231'-->
+	    if (colCount>1) { document.write('<div class="content-3col">');}	
+		else { document.write('<div>');}		
+		
+		document.write('<ul class="arrow-link">');
+		while (i<link.length && (j<rowLnkCount))
+		{	
+			//if (link[i].linkexternal){
+				//externalimg = '/ucm/groups/webassets/@ieee/@web/@org/documents/images/icon-external-link.gif';
+				//document.write('<li><a href="' + link[i].linkurl + '" target="' + link[i].linktarget + '">' + link[i].linktext + ' <img src="' + externalimg+ '" width="9" height="12" border="0" alt="" class="inline2" />' +'</a></li>')	
+			//}
+			//else{
+				//document.write('<li><a href="' + link[i].linkurl + '" target="' + link[i].linktarget + '">' + link[i].linktext + '</a></li>')	
+			//}
+            document.write('<li><a href="' + link[i].linkurl + '" target="' + link[i].linktarget + '">' + link[i].linktext + '</a></li>');				
+			i++;
+			j++;
+		} 
+		
+		
+		if(colLnkCount > 1) {
+			rowLnkCount = Math.ceil((link.length - i)/ (colLnkCount-1));
+			colLnkCount--;	
+		}
+		j=0;
+		document.write('</ul>');
+		document.write('</div>');
+	}					
+</script>			
+						
+						<div class="clearit">&#160;</div>
+						
+							<p><img src="/ucm/groups/public/@ieee/@web/@org/documents/webassets/img_arrow_to_top.gif" width="11" height="11" border="0" alt="" /><a href="#top">top of page</a></p>
+                        <div class="clearit">&#160;</div>
+		
+						</div>
+					<div class="box-c">						
+						<h2 class="bullet"><a class="nm" id="sect5" name="sect5"> 2006 - Lawrence J. Fogel </a></h2>
+							<p class="img-left-border"><img height="200" alt="photo of Lawrence Fogel" width="150" src="/ucm/groups/public/@ieee/@web/@org/@about/documents/images/30020276.jpg" /></p>
+								  <p> Dr. Lawrence J. Fogel has been described by colleagues as “a father of computational intelligence.”   </p> <p> Beginning in 1960, he devised evolutionary programming, a radical approach in artificial intelligence that simulated evolution to literally evolve solutions to problems. While a senior staff scientist at General Dynamics/Astronautics in San Diego, California he conducted a research study in evolutionary programming to advise management on the technical aspects of man-machine relations within aerospace systems. </p> <p> His 1964 doctoral dissertation on evolutionary programming was the basis of the first book on evolutional computation, “Artificial Intelligence through Simulated Evolution,” which he co-authored with Alvin Owens and Michael Walsh. In 1965, Dr. Fogel, with Owens and Walsh, founded Decision Science, Inc. in San Diego, California, the first company to focus on solving real problems via evolutionary computation. </p> <p> As president of Decision Science, he directed its activities, guiding research in the informational sciences in areas such as computer simulation, mathematical prediction and control systems, real-time data processing and materials handling systems. He also developed evolutionary programming methods that led to the Adaptive Maneuvering Logic, aheuristic approach to missile evasion for simulated aerial combat, as well as for naval and tank warfare. His method also has been used to discover new pharmaceuticals, improve industrial production and optimize mission planning in defense applications. In 1982, Decision Science merged with and became a division of Titan Systems, Inc., in San Diego. </p> <p> In 1993, Dr. Fogel founded Natural Selection, Inc. in La Jolla, California, which combines evolutionary computation with neural networks, fuzzy systems and other computational intelligence technologies. The company has addressed and solved problems in many areas, including bioinformatics, medical diagnostics, pattern recognition, data mining, perimeter security, factory optimization, route scheduling, autonomous vehicle capabilities and risk management. </p> <p> An IEEE Life Fellow, Dr. Fogel is the recipient of the IEEE Neural Networks Council Evolutionary Computation Pioneer Award, the Lifetime Achievement Award from the Evolutionary Programming Society and the Computational Intelligence Pioneer Award from the International Society for Optical Engineering. </p> <p> He holds a bachelor’s degree from New York University in New York City and a master’s degree from Rutgers University in New Brunswick, New Jersey, both in electrical engineering, and a doctoral degree in engineering with a major in biotechnology from the University of California at Los Angeles. </p>  
+						<div class="clearit">&#160;</div>
+				
+						<script language="javascript">		
+		
+		var jsonLink = '[]';
+	var colCount = '1';
+	var rowNum = 0;
+	var j = 0;
+	var i = 0;
+	var externalimg = '';
+	
+	link = eval("(" + (jsonLink) + ")");
+	rowNum = Math.ceil(link.length/colCount);
+	<!--@commentText='Number of items to go in the count'-->
+	var rowLnkCount = rowNum;
+	var colLnkCount = colCount;
+	while (i<link.length)
+	{
+	    <!--@commentText='If statement added for defect 231'-->
+	    if (colCount>1) { document.write('<div class="content-3col">');}	
+		else { document.write('<div>');}		
+		
+		document.write('<ul class="arrow-link">');
+		while (i<link.length && (j<rowLnkCount))
+		{	
+			//if (link[i].linkexternal){
+				//externalimg = '/ucm/groups/webassets/@ieee/@web/@org/documents/images/icon-external-link.gif';
+				//document.write('<li><a href="' + link[i].linkurl + '" target="' + link[i].linktarget + '">' + link[i].linktext + ' <img src="' + externalimg+ '" width="9" height="12" border="0" alt="" class="inline2" />' +'</a></li>')	
+			//}
+			//else{
+				//document.write('<li><a href="' + link[i].linkurl + '" target="' + link[i].linktarget + '">' + link[i].linktext + '</a></li>')	
+			//}
+            document.write('<li><a href="' + link[i].linkurl + '" target="' + link[i].linktarget + '">' + link[i].linktext + '</a></li>');				
+			i++;
+			j++;
+		} 
+		
+		
+		if(colLnkCount > 1) {
+			rowLnkCount = Math.ceil((link.length - i)/ (colLnkCount-1));
+			colLnkCount--;	
+		}
+		j=0;
+		document.write('</ul>');
+		document.write('</div>');
+	}					
+</script>			
+						
+						<div class="clearit">&#160;</div>
+						
+							<p><img src="/ucm/groups/public/@ieee/@web/@org/documents/webassets/img_arrow_to_top.gif" width="11" height="11" border="0" alt="" /><a href="#top">top of page</a></p>
+                        <div class="clearit">&#160;</div>
+		
+						</div>
+			
+		
+		
+	</div>
+</div>
+
+	
+		
+
+
+		<!--[if !IE]> END LEFT CONTENT <![endif]-->
+			</div>
+		<!--[if !IE]> BEGIN RIGHT CONTENT <![endif]-->
+		<div class="content-r">
+          <div class="right-module">
+<div class="callout-blue">
+<h4 class="hdr-callout-blue"> IEEE Awards News </h4>
+
+	<div class="callout-indent-blue">
+	
+	
+	
+	<ul class="arrow-link-callout-small">
+	
+		<li></li>
+		<li></li>
+		<li></li>
+	
+	</ul>
+	</div>
+</div>
+</div>
+
+<div class="right-module">
+
+</div>
+
+<div class="right-module">
+
+</div>
+
+<div class="right-module">
+
+</div>
+
+<div class="right-module">
+
+</div>
+
+<div class="right-module">
+
+</div>
+
+<div class="right-module">
+
+</div>
+
+<div class="right-module">
+
+</div>
+
+<div class="right-module">
+
+</div>
+
+<div class="right-module">
+
+</div>
+
+<div class="right-module">
+ 
+
+
+</div>
+
+
+
+
+
+
+
+
+        </div><!--[if !IE]> END RIGHT CONTENT <![endif]-->
+        <div class="clearit">
+          &nbsp;
+        </div>
+      </div><!--[if !IE]> END GRAY BACKGROUND <![endif]--><!--[if !IE]> BEGIN FOOTER <![endif]-->
+	  <!--[if !IE]> BEGIN FOOTER <![endif]-->
+      <div id="footer">
+        <div id="footer-r">
+<p> <a href="/index.html?WT.mc_id=hpf_logo"><img alt="IEEE Advancing Technology for Humanity" src="/ucm/groups/public/@ieee/@web/@org/@globals/documents/images/ieee_logo_mb_tagline.gif" /></a></p>
+</div>
+
+<div id="footer-l">
+<p>
+
+<a href='/index.html' id="f-home">IEEE Home</a>
+&#160;|&#160;
+<a target="" href="/sitemap.html?WT.mc_id=hpf_smap">Sitemap</a>
+&#160;|&#160;
+<a href="/about/contact_center/index.html?WT.mc_id=hpf_contact" target="">Contact</a>
+&#160;|&#160;
+<a href="/about/help/DF_IEEE_MIG_MCT_79075?WT.mc_id=hpf_help" target="">Help</a>
+&#160;|&#160;
+<a target="" href="/security_privacy.html?WT.mc_id=hpf_priv">Privacy &amp; Security</a>
+&#160;|&#160;
+<a target="" href="/site_terms_conditions.html?WT.mc_id=hpf_terms">Terms &amp; Conditions</a>
+&#160;|&#160;
+<a href="/about/corporate/governance/p9-26.html?WT.mc_id=hpf_pol">Nondiscrimination Policy</a>
+
+
+<p>A non-profit organization, IEEE is the world's largest professional association for the advancement of technology.</p><p>&copy; Copyright 2010 IEEE &ndash; All rights reserved. Use of this Web site signifies your agreement to the terms and conditions.</p>
+</p>
+
+</div>
+<div class="clearit">&#160;</div>
+
+      </div><!--[if !IE]> END FOOTER <![endif]-->
+    </div><!--[if !IE]> END INNER CONTAINER <![endif]-->
+  </div><!--[if !IE]> END OUTER CONTAINER <![endif]-->
+  <!-- START OF SmartSource Data Collector TAG -->
+<!-- Copyright (c) 1996-2009 WebTrends Inc.  All rights reserved. -->
+<!-- Version: 8.6.2 -->
+<!-- Tag Builder Version: 3.0  -->
+<!-- Created: 7/7/2009 7:08:11 PM -->
+<!--<script src="/scripts/webtrends.js" type="text/javascript"></script>-->
+<!-- ----------------------------------------------------------------------------------- -->
+<!-- Warning: The two script blocks below must remain inline. Moving them to an external -->
+<!-- JavaScript include file can cause serious problems with cross-domain tracking.      -->
+<!-- ----------------------------------------------------------------------------------- -->
+<script type="text/javascript">
+//<![CDATA[
+var _tag=new WebTrends();
+_tag.dcsGetId();
+//]]>>
+</script>
+<script type="text/javascript">
+//<![CDATA[
+// Add custom parameters here.
+//_tag.DCSext.param_name=param_value;
+_tag.dcsCollect();
+//]]>>
+</script>
+<noscript>
+<div><img alt="DCSIMG" id="DCSIMG" width="1" height="1" src="http://scout.ieee.org/dcs4b71nuo0lhbjb1tbttaym0_5x2m/njs.gif?dcsuri=/nojavascript&amp;WT.js=No&amp;WT.tv=8.6.2"/></div>
+</noscript>
+<!-- END OF SmartSource Data Collector TAG -->
+</body>
+</html>

@@ -1,0 +1,678 @@
+- [ビデオ近畿について](/company)
+
+- [ショールームのご案内](/shop)
+
+- [お取り扱いメーカー一覧](/makerlink)
+
+- [お買い物ガイド](/guide)
+
+-
+
+  お支払いシミュレーション
+
+[ ![ビデキンドットコム](/html/user_data/assets/img/common/logo.svg)](https://www.videkin.com/)
+
+商品を探す
+
+![](/html/user_data/assets/img/common/search_glass.svg)
+
+- [ ![](/html/user_data/assets/img/common/header_mypage.svg) ログイン](https://www.videkin.com/mypage/login)
+
+- [ ![](/html/user_data/assets/img/common/header_favorite.svg) お気に入り](https://www.videkin.com/mypage/favorite)
+
+- [ ![](/html/user_data/assets/img/common/header_cart.svg) 0 カート](/cart/)
+
+- ![](/html/user_data/assets/img/common/header_menu.svg) メニュー
+
+アカウント
+
+- [ログイン](https://www.videkin.com/mypage/login)
+
+- [新規会員登録](https://www.videkin.com/entry)
+
+商品を探す
+
+- ![](/html/user_data/assets/img/common/nav_icon_search.svg)商品を探す
+
+- [SALEお勧め特価品](/products/recommend)
+
+  - [ ブラックフライデー会員特価](/products/list?category_id=8&disp_number=60)
+
+  - [会員特価品](/products/list?name=会員特価)
+
+  - [Canonキャンペーン](/products/list?category_id=1061&maker_id=15)
+
+  - [LUMIXキャンペーン](/products/list?category_id=1061&maker_id=73)
+
+  - [SONYキャンペーン](/products/list?category_id=1061&maker_id=91)
+
+  - [IDXキャンペーン](/products/list?category_id=1125)
+
+  - [GITZOキャンペーン](/products/list?category_id=1061&maker_id=34)
+
+  - [Manfrottoキャンペーン](/products/list?category_id=1061&maker_id=63)
+
+  - [同時購入キャンペーン](/douji)
+
+  - [アウトレット](/products/list?category_id=14)
+
+  - [最近値下げした商品](/products/list?pricedown=1)
+
+![](/html/user_data/assets/img/common/search_glass.svg)
+
+-
+
+  ![Orico お支払いシミュレーション](/html/user_data/assets/img/links/links_orico.svg)
+
+- [ ![ラクラク分割払い オリコのWEBクレジット](/html/user_data/assets/img/links/links_rakuraku.svg)](http://www.orico.co.jp/loan/support/webcre/direct.html)
+
+- [ ![延長保証 メーカー保証期間に+4年保証追加](/html/user_data/assets/img/links/links_extended_natural.svg)](/extended-natural)
+
+- [ ![延長保証 フォーアクシデント 自然故障+物損保証](/html/user_data/assets/img/links/links_extended_damage.svg)](/extended-damage)
+
+- [ ![学生・教員・幼稚園・学校対象 ACADEMIC キャンペーン](/html/user_data/assets/img/links/links_academy@2x.png)](/campaign#academic)
+
+- [ ![下取り交換なら更にお得に！ CASH BACK キャンペーン](/html/user_data/assets/img/links/links_cashback@2x.png)](/campaign)
+
+- [ ![対象の組み合わせでお得に！同時購入キャンペーン](/html/user_data/assets/img/links/links_douji@2x.png)](/douji)
+
+- [ ![Report ビデキンちゃんが行く](/html/user_data/assets/img/links/links_videkintyan@2x.jpg)](/column)
+
+閲覧履歴・お気に入り
+
+- [![](/html/user_data/assets/img/common/nav_icon_favorite.svg)お気に入り](https://www.videkin.com/mypage/favorite)
+
+- [![](/html/user_data/assets/img/common/nav_icon_history.svg)最近チェックした商品](https://www.videkin.com/checked_products)
+
+[お買い物ガイド](/guide)
+
+- [ご注文の流れ](/flow)
+
+- [お支払い方法・送料について](/pay)
+
+- [在庫状況・納期について](/stock)
+
+- [キャンセル・返品について](/cancel)
+
+- [保証・修理について](/warranty)
+
+- [買取について](/buying)
+
+- [ポイントについて](/contract#point)
+
+- [学校及び官公庁の方へ](/government)
+
+会社情報
+
+- [ビデオ近畿について](/company)
+
+- [ショールームのご案内](/shop)
+
+- [お取り扱いメーカー一覧](/makerlink)
+
+- [お知らせ](/#news)
+
+- [ ![](/html/user_data/assets/img/common/sns_facebook.svg)](https://www.facebook.com/videokinki/)
+
+- [お問い合わせ](/contact)
+
+- [ご利用規約](/contract)
+
+- [プライバシーポリシー](/privacy)
+
+- [会社概要](/company#overview)
+
+- [特定商取引法に基づく表記](/law)
+
+- [古物営業法に基づく表記](/law#license)
+
+商品を探す 戻る
+
+![](/html/user_data/assets/img/common/search_glass.svg)
+
+カテゴリー
+
+カテゴリー 戻る
+
+新品 中古品 ジャンク品
+
+![](/html/user_data/assets/img/aside/side_nav_01.png) ビデキンオリジナル ![](/html/user_data/assets/img/aside/side_nav_02.png) ビデオカメラ ![](/html/user_data/assets/img/aside/side_nav_03.png) サーマルカメラ ![](/html/user_data/assets/img/aside/side_nav_22.png) 空撮システム・ドローン ![](/html/user_data/assets/img/aside/side_nav_04.png) 伝送・収録・編集機材 ![](/html/user_data/assets/img/aside/side_nav_05.png) 配信機材 ![](/html/user_data/assets/img/aside/side_nav_06.png) レンズ ![](/html/user_data/assets/img/aside/side_nav_08.png) 三脚・クレーン・スライダー ![](/html/user_data/assets/img/aside/side_nav_09.png) 移動撮影機材 ![](/html/user_data/assets/img/aside/side_nav_10.png) リグ ![](/html/user_data/assets/img/aside/side_nav_07.png) リモコン ![](/html/user_data/assets/img/aside/side_nav_11.png) モニター・EVF ![](/html/user_data/assets/img/aside/side_nav_12.png) オーディオ ![](/html/user_data/assets/img/aside/side_nav_13.png) 照明 ![](/html/user_data/assets/img/aside/side_nav_14.png) バッグ・レインカバー ![](/html/user_data/assets/img/aside/side_nav_15.png) 電源・バッテリー ![](/html/user_data/assets/img/aside/side_nav_16.png) 記録メディア・テープ ![](/html/user_data/assets/img/aside/side_nav_17.png) BGM ![](/html/user_data/assets/img/aside/side_nav_18.png) ケーブル・コネクタ ![](/html/user_data/assets/img/aside/side_nav_19.png) チャート ![](/html/user_data/assets/img/aside/side_nav_20.png) カチンコ ![](/html/user_data/assets/img/aside/side_nav_23.png) イントレ ![](/html/user_data/assets/img/aside/side_nav_24.png) オプション ![](/html/user_data/assets/img/aside/side_nav_21.png) その他カメラオプション
+
+![](/html/user_data/assets/img/aside/side_nav_25.png) カメラ ![](/html/user_data/assets/img/aside/side_nav_26.png) カメラオプション ![](/html/user_data/assets/img/aside/side_nav_27.png) VTR ![](/html/user_data/assets/img/aside/side_nav_28.png) VTRオプション ![](/html/user_data/assets/img/aside/side_nav_29.png) 編集機 ![](/html/user_data/assets/img/aside/side_nav_30.png) レンズ ![](/html/user_data/assets/img/aside/side_nav_31.png) 三脚 ![](/html/user_data/assets/img/aside/side_nav_32.png) モニター ![](/html/user_data/assets/img/aside/side_nav_33.png) オーディオ ![](/html/user_data/assets/img/aside/side_nav_34.png) 電源 ![](/html/user_data/assets/img/aside/side_nav_35.png) その他
+
+![](/html/user_data/assets/img/aside/side_nav_36.png) カメラ ![](/html/user_data/assets/img/aside/side_nav_37.png) カメラオプション ![](/html/user_data/assets/img/aside/side_nav_38.png) ビデオ ![](/html/user_data/assets/img/aside/side_nav_39.png) ビデオオプション ![](/html/user_data/assets/img/aside/side_nav_40.png) 編集機 ![](/html/user_data/assets/img/aside/side_nav_41.png) レンズ ![](/html/user_data/assets/img/aside/side_nav_42.png) 三脚 ![](/html/user_data/assets/img/aside/side_nav_43.png) モニター ![](/html/user_data/assets/img/aside/side_nav_44.png) オーディオ ![](/html/user_data/assets/img/aside/side_nav_45.png) 電源 ![](/html/user_data/assets/img/aside/side_nav_46.png) ケーブル類 ![](/html/user_data/assets/img/aside/side_nav_47.png) その他
+
+さらに絞り込む※カテゴリーを選択すると絞り込めます
+
+**メーカー**
+: 指定なし ABC PRODUCTS（エービーシープロダクツ） ACEBIL（エースビル） ACTAD ADC ADTECHNO（エーディテクノ） AJA（アジャ） AKG（エーケージー） APUTURE（アプチャー） ATOMOS（アトモス） AZDEN（アツデン） Alphatron（アルファトロン） Blackmagic Design（ブラックマジックデザイン） CANARE（カナレ） Camlight（カムライト） Canon（キヤノン） Carl Zeiss（カールツァイス） Century（センチュリー） Chrosziel（クロジール） Cokin（コキン） Convergent Design（コンバージェントデザイン） DJI（ディージェイアイ） Digitogo（デジツーゴー） E-IMAGE（イーイメージ） EXインダストリー（イーエックスインダストリー） ExpoDisc（エクスポディスク） FLOLIGHT（フロライト） FUJIFILM（フジフイルム） FUJINON（フジノン） FUJITEK（フジテック） Filmpower（フィルムパワー） Flycam（フライカム） Fujiyama GENUS（ジーナス） GITZO（ジッツォ） Glidecam（グライドカム） GREEN HOUSE（グリーンハウス） GoPro（ゴープロ） Grass Valley（グラスバレー） HAKUBA（ハクバ） Hoodman（フードマン） I.DEN VIDEOTRONICS（アイデンビデオトロニクス） IDX（アイ・ディー・エクス） Ikegami（イケガミ） IMAGENICS（イメージニクス） Ikegami・SONY（イケガミ・ソニー） JVC（ジェイブイシー） KATA（カタ） KIPON（キポン） KOWA（コーワ） Kenko（ケンコー） Leader（リーダー） LPL（エルピーエル） Lexar（レキサー） Libec（リーベック） Libec・DAIWA（リーゲック・ダイワ） Life-on（ライフオン） Liquid Image（リキッドイメージ） Litepanels（ライトパネルズ） Lowel（ローウェル） Lowepro（ロープロ） Manfrotto（マンフロット） Manfrotto（Lastolite） Manfrotto（Syrp） Matrox（マトロックス） Metabones（メタボーンズ） NEP（エヌ・イー・ピー） National（ナショナル） Nikon（ニコン） OLYMPUS（オリンパス） ONKYO（オンキヨー） PROJIB（プロジブ） PROTECH（プロテック） Panasonic（パナソニック） Petrol（ペトロール） Pioneer（パイオニア） PortaBrace（ポータブレイス） RAMSA（ラムサ） RDS（アールディエス） RODE（ロード） ROTOLIGHT（ロトライト） Redrock Micro（レッドロックマイクロ） Roland（ローランド） Rycote（ライコート） SANDLEC（サンドレック） SENNHEISER（ゼンハイザー） SHURE（シュア） SIRUI（シルイ） SLIK-DAIWA（スリック・ダイワ） SONY（ソニー） SONY/PROTECH（ソニー / プロテック） SanDisk（サンディスク） ShibaSoku（シバソク） SkyLink（スカイリンク） TASCAM（タスカム） Tiffen（ティッフェン） TRIAD（トライアド） TVLogic（ティービーロジック） Technical Farm（テクニカルファーム） Tektronix（テクトロニクス） Tokina（トキナー） UBC UN（ユーエヌ） VARAVON（バラボン） VDB（ヴァン・デン・バー） VERTEX VIDEO（ベルテックスビデオ） VIDEOTRON（ビデオトロン） VariZoom（バリズーム） Velbon（ベルボン） Videkin（ビデキン） Video Devices（ビデオデバイス） Vinten（ヴィンテン） Vocas（フォーカス） Voigtlander（フォクトレンダー） WenPod（ウェンポッド） Wise Advanced（ワイズアドバンスド） ZACUTO（ザクート） Zunow（ズノー） anton bauer（アントンバウアー） audio-technica（オーディオテクニカ） bebob（ビーボブ） camRade CamCaddie（カムキャディ） canaria（カナリア） datavideo（データビデオ） dedolight（デドライト） raynox（レイノックス） Sachtler（ザハトラー） サンテック システム・エイ・ブイ研究所 メーカー不明 ワイ・ビー・エス 富士電線工業 東芝ライテック 武蔵オプティカル 近代インターナショナル Think Tank Photo（シンクタンクフォト） SmartSystem（スマートシステム） Neumann（ノイマン） Sigma Systems Engineering（シグマシステムエンジニアリング） iFootage（アイフッテージ） MTF Miller（ミラー） VANGUARD（バンガード） SIGMA（シグマ） SAMYANG（サムヤン） edelkrone（エーデルクローン） MILIDE View Factor JJC GOLLA FOR.A（ホウエイ） － Cinevate（シネベート） Hanwha（ハンファ） TAMRON（タムロン） Proel（プロエル） Trancend（トランセンド） ZOOM（ズーム） 9\.SOLUTIONS（ナインドットソリューションズ） ARRI（アリ） 世界堂 Schneider（シュナイダー） Gefen（ゲフィン） エツミ Ianiro（イアニロ） Cineroid（シネロイド） TILTA（ティルタ） Ultimatte（アルチマット） TOMOCA（トモカ） SWIT（スイット） ラトックシステム JEUME（ジューム） TOA Fotopro（フォトプロ） GORGEOUST SLIK（スリック） Polaroid（ポラロイド） PDMOVIE（ピーディームービー） SANKEN（サンケン） Ready Rig（レディリグ） MARUMI（マルミ） ROWA（ロワ） Benro（ベンロ） Pelican（ペリカン） Maxell（マクセル） Samsung（サムスン） Kessler FeiyuTech（フェイユーテック） Hive Lighting（ハイブライティング） JBL（ジェイビーエル） Ryze Tech（ライズテック） TRUSCO（トラスコ） Sound Devices（サウンドデバイス） HEIWA 銀一 DSTE Dynamic Perception（ダイナミック・パーセプション） Lensbaby（レンズベビー） Hasselblad（ハッセルブラッド） SmallRig（スモールリグ） PowerVision（パワービジョン） Victor（ビクター） SYSTEM5（システムファイブ） カモ井加工紙 NEWAY（ニューウェイ） EPSON（エプソン） Pilotfly（パイロットフライ） Beholder VideoPro（ビデオプロ） 村上色彩技術研究所 Zhiyun（ジーウン） NextoDI（ネクストディーアイ） WD DESIGN（ダブルディーデザイン） Insta360（インスタサンロクマル） Pro-X（プロエックス） BrightSign（ブライトサイン） AVNU（エーブイエヌユー） ジャパンマテリアル EIZO（エイゾー） BOSS（ボス） Sunrise（サンライズ） DPA Microphones（ディーピーエーマイクロホンズ） Easyrig（イージーリグ） PolarPro（ポーラプロ） Angelbird（エンジェルバード） Crown（クラウン） Craphy Flashpoint KIOXIA（キオクシア） Hobby’s World（ホビーズワールド） Joby（ジョビー） Berlebach（ベルレバッハ） KONOVA（コノバ） Cerevo（セレボ） SKB（エスケービー） KANI（カニ） Induro（インデューロ） SHAPE（シェイプ） 加賀ソルネット Western Digital（ウエスタンデジタル） Wooden Camera（ウッデンカメラ） ITE NOGA（ノガ） マルモ電気 Nitze（ニッツェ） Commlite（コムライト） TEAC（ティアック） FEELWORLD（フィールワールド） Antari（アンタリ） Silicon Power（シリコンパワー） Anton/Bauer（アントンバウアー） Minette（マイネッテ） NANLITE（ナンライト） Behringer（ベリンガー） YONGNUO（ヨンヌオ） Neewer（ニューワー） Aquaklan Cavision（キャビジョン） MEDIAEDGE（メディアエッジ） miliboo TARION JTZ AVMATRIX（エーブイマトリックス） NSS（エヌエスエス） エスケイネット Digital Arts（デジタルアーツ） COMET（コメット） ARMOR（アルモア） WindTech（ウインドテック） HPRC（エイチピーアールシー） MUSON（ムソン） Newmowa（ニューモア） Kirk（カーク） FXLION（エフエックスライオン） PIXELA（ピクセラ） FOMEX（フォメックス） F&V（エフアンドブイ） LiveU（ライブユー） 富士ソフト PROTEX（プロテックス） ASHANKS GODOX（ゴドックス） Ronk（ロンク） f.64（エフロクジュウヨン） Nextorage（ネクストレージ） K&F Concept（ケーアンドエフコンセプト） Helin Pulsar（パルサー） Pixco（バシュポ） HumanEyes（ヒューマンアイズ） PhotoSEL Lanparte Kamerar SteadyMaker Kenyon（ケニオン） SmallHD（スモールエイチディー） Marshall（マーシャル） Opticis（オプティシス） ウシオライティング Strand Lighting（ストランドライティング） MINOLTA（ミノルタ） Fostex（フォステクス） Bingfu PROSPER（プロスパー） PENTAX（ペンタックス） Media Links（メディアリンクス） PHOTRON（フォトロン） Portkeys（ポートキーズ） FVA 芙蓉ビデオエイジェンシー YAMAHA（ヤマハ） Fotodiox（フォトディオックス） Niceyrig（ナイシーリグ） JINBEI（ジンベイ） HIKMICRO（ハイクマイクロ） LAOWA（ラオワ） STAGE EVOLUTION（ステージエボリューション） Hollyland（ホーリーランド） Andoer（アンドアー） SHOTOKU（ショートク） IMAGE MAX Phottix（フォティックス） Bonzeal ELEGA（エレガ） MIRFAK Audio（ミルファクオーディオ） Haoge TRIUMF（トライアンフ） Avenger（アベンジャー） －－ K-Tek H&Y（エイチアンドワイ） OXTRUMP HERCULES（ハーキュレス） DIGITALFOTO OSEE（オーシー） Switti SYNCO Motorola Solutions（モトローラソリューションズ） COMICA（コミカ） Wood's Powr-Grip Saramonic（サラモニック） CLASSIC PRO（クラシックプロ） DZOFILM（ディージーオーフィルム） MID49（ミッドフォーティナイン） Thypoch（タイポック）
+
+**価格帯**
+: 下限なし 10,000円 30,000円 50,000円 100,000円 200,000円 300,000円 400,000円 500,000円 600,000円 700,000円 800,000円 900,000円 1,000,000円 〜 上限なし 10,000円 30,000円 50,000円 100,000円 200,000円 300,000円 400,000円 500,000円 600,000円 700,000円 800,000円 900,000円 1,000,000円
+
+**レンズマウント**
+: 指定なし PL キヤノンEF キヤノンRF ソニーE マイクロフォーサーズ ライカL ニコンF ニコンZ ソニーA キヤノンXL ソニーFZ ハッセルブラッドX DL シグマSA ペンタックスK 富士フイルムX キヤノンEF-M 2/3(B4) 1/2 1/3 ニコンZ ソニーEX 2/3 富士フィルムX
+
+**記録メディア**
+: 指定なし SDカード microSD CFexpress Type A CFexpress Type B XQDカード CFast CFカード P2カード expressP2 SxSカード AXSカード SSD 1／2 1／3 microP2 プロフェッショナルディスク メモリースティックDuo メモリースティックマイクロ 外付けSSD
+
+**重量**
+: 下限なし 100g 150g 200g 300g 400g 500g 600g 700g 800g 900g 1,000g 2,000g 3,000g 4,000g 5,000g 〜 上限なし 100g 150g 200g 300g 400g 500g 600g 700g 800g 900g 1,000g 2,000g 3,000g 4,000g 5,000g
+
+**画質**
+: 下限なし 600万画素 800万画素 1,000万画素 2,000万画素 3,000万画素 4,000万画素 5,000万画素 〜 上限なし 600万画素 800万画素 1,000万画素 2,000万画素 3,000万画素 4,000万画素 5,000万画素
+
+**耐荷重**
+: 下限なし 1kg 2kg 3kg 4kg 5kg 6kg 7kg 8kg 9kg 10kg 20kg 30kg 40kg 50kg 〜 上限なし 1kg 2kg 3kg 4kg 5kg 6kg 7kg 8kg 9kg 10kg 20kg 30kg 40kg 50kg
+
+**材質**
+: 指定なし アルミ カーボン マグネシウム
+
+...件
+
+1. [ HOME](https://www.videkin.com/)
+
+2. [ 商品一覧ページ](https://www.videkin.com/products/list)
+
+3. [ 新品](https://www.videkin.com/products/list?category_id=4)
+
+4. [ レンズ](https://www.videkin.com/products/list?category_id=23)
+
+5. [ 交換用レンズ](https://www.videkin.com/products/list?category_id=1059)
+
+6. [ 2/3型マウントレンズ](https://www.videkin.com/products/list?category_id=1058)
+
+7. 【CJ18e×28B IASE S】 Canon 2/3” 4K 放送用ポータブルレンズ
+
+-
+
+  ![【CJ18e×28B IASE S】 Canon 2/3” 4K 放送用ポータブルレンズ](/html/upload/save_image/04041324_5ca587043d437.jpg)
+
+-
+
+  ![](/html/upload/save_image/04041324_5ca587043d437.jpg)
+
+# 【CJ18e×28B IASE S】 Canon 2/3” 4K 放送用ポータブルレンズ
+
+送料無料
+
+**標準価格**
+:
+
+OPEN価格
+
+**販売価格**
+: ￥4,488,000（税込）  
+￥4,080,000（税抜）
+
+**商品コード**
+: CJ18EX28IASES
+
+**メーカー**
+: [Canon（キヤノン）](https://www.videkin.com/products/list?maker_id=15)
+
+**在庫数量**
+: 取り寄せ（代引不可）
+
+メーカー在庫限り
+
+**数量**
+: 通常
+
+かごに追加
+
+![](/html/template/default/assets/icon/cross-dark.svg)
+
+カートに追加しました。
+
+お買い物を続ける [カートへ進む](https://www.videkin.com/cart)
+
+お気に入り お気に入り済
+
+## 商品詳細情報
+
+![Canon CJ18e×28B IASE S](/html/user_data/img/detail/main_comment/8086_101.jpg)
+
+2/3”マウント / 28～500mm（18倍） / 開放絞り F2.8～4.9 / サーボフォーカス
+
+### 商品構成
+
+- レンズ本体
+
+- フードキャップ
+
+- フード
+
+- レンズキャップ
+
+- ダストキャップ
+
+- 取扱説明書（レンズ編）
+
+- CD-ROM（取扱説明書（情報ディスプレイ編））
+
+### 別売オプション
+
+- [ ![](/html/user_data/img/detail/main_image/3994.jpg) フォーカスデマンド FPD-400D 128,700円（税込）](/products/detail.php?product_id=3994)
+
+- [ ![](/html/user_data/img/detail/main_image/3993.jpg) ズームデマンド ZSD-300D 158,400円（税込）](/products/detail.php?product_id=3993)
+
+- [ ![](/html/user_data/img/detail/main_image/668.jpg) 保護フィルター CL/127 34,650円（税込） 売り切れ](/products/detail.php?product_id=668)
+
+### 主な特長
+
+- 4Kカメラ対応の光学性能
+
+- 報道・ドキュメンタリーの分野で求められる高い機動性を確保
+
+- 質量約2.76Kg（本体のみ）、全長約268.3mmのコンパクトサイズを実現
+
+- 運用性を高める高機能デジタルドライブユニット
+
+### 主な仕様
+
+型名 | CJ18e×28B
+
+レンズタイプ | IASE S
+
+用途 | 2/3型4Kカメラ、2/3型HDカメラ
+
+ズーム比 | 18×
+
+エクステンダー | 1\.0×時 | 2\.0×時
+
+焦点距離 | 28～500mm | 56～1000mm
+
+最大口径比 | 1:2.8 at 28～286mm 1:4.9 at 500mm | 1:5.6 at 56～572mm 1:9.8 at 1000mm
+
+画角 | 19\.5°×11.0° at 28mm 1\.10°×0.62° at 500mm | 9\.8°×5.5° at 56mm 0\.55°×0.31° at 1000mm
+
+最至近撮影距離 | 2\.2m
+
+最近接時の撮像範囲 | 71\.0×39.9cm at 28mm 4\.1×2.3cm at 500mm | 35\.5×20.0cm at 56mm 2\.1×1.2cm at 1000mm
+
+フィルターネジ径 | 127mm P0.75（フード内）
+
+外形寸法 | 約177.8（幅）×122.5（高さ）×268.3（全長）mm
+
+質量 | 約2.76kg（IASE S、本体のみ）
+
+### 外部リンク
+
+- [Canon CJ18e×28B IASE S 製品情報](https://canon.jp/biz/product/camera/pro-imaging/bctv/lineup/cj18e-28b)
+
+- [Canon 商品マニュアル](https://canon.jp/support/manual/bctv)
+
+- [Canon プレスリリース（2019年4月3日）](https://canon.jp/corporate/newsrelease/2019/2019-04/pr-cj18ex28b-cj15ex85b)
+
+## 当店のご利用に関して
+
+### 商品について
+
+商品の仕様・外観は改良のため予告なく変更されている場合があります。  
+ご覧いただいている環境によっては、掲載されている写真とお届けする商品の色合いが若干異なって見える場合があります  
+詳しくは弊社利用ガイド [商品について](/cancel#product) をご確認ください。
+
+### 返品について
+
+お客様のご都合による返品、交換は致しかねます。  
+詳しくは弊社利用ガイド [返品について](/cancel#return) をご確認ください。
+
+## Checked最近チェックした商品
+
+![prev](/html/user_data/assets/img/common/slide_prev.svg) ![next](/html/user_data/assets/img/common/slide_next.svg)
+
+-
+
+  ![Orico お支払いシミュレーション](/html/user_data/assets/img/links/links_orico.svg)
+
+- [ ![ラクラク分割払い オリコのWEBクレジット](/html/user_data/assets/img/links/links_rakuraku.svg)](http://www.orico.co.jp/loan/support/webcre/direct.html)
+
+- [ ![延長保証 メーカー保証期間に+4年保証追加](/html/user_data/assets/img/links/links_extended_natural.svg)](/extended-natural)
+
+- [ ![延長保証 フォーアクシデント 自然故障+物損保証](/html/user_data/assets/img/links/links_extended_damage.svg)](/extended-damage)
+
+- [ ![学生・教員・幼稚園・学校対象 ACADEMIC キャンペーン](/html/user_data/assets/img/links/links_academy@2x.png)](/campaign#academic)
+
+- [ ![下取り交換なら更にお得に！ CASH BACK キャンペーン](/html/user_data/assets/img/links/links_cashback@2x.png)](/campaign)
+
+- [ ![対象の組み合わせでお得に！同時購入キャンペーン](/html/user_data/assets/img/links/links_douji@2x.png)](/douji)
+
+- [ ![Report ビデキンちゃんが行く](/html/user_data/assets/img/links/links_videkintyan@2x.jpg)](/column)
+
+## Newsお知らせ
+
+[全て見る](/news)
+
+- [ 2026/11/28](/news/detail/29)
+
+  [### 一部地域への配達遅延のお知らせ](/news/detail/29)
+
+- [ 2026/11/27](/news/detail/106)
+
+  [### HOLLYLAND BlackFriday セール期間限定キャンペーン のお知らせ (solidcom一部対象品)](/news/detail/106)
+
+- [ 2026/11/24](/news/detail/105)
+
+  [### Libec対象製品 ご購入特典 コインドライバー プレゼント！](/news/detail/105)
+
+- [ 2026/11/20](/news/detail/104)
+
+  [### SONY新商品、ILME-FX5、ECM-W5発売、入荷しました。　京都本社・東京ショールームで店頭展示中です。](/news/detail/104)
+
+- [ 2026/11/17](/news/detail/103)
+
+  [### IDX「InterBEE 2026キャンペーン」のお知らせ](/news/detail/103)
+
+- [ 2026/11/14](https://www.videkin.com/products/list?category_id=8&disp_number=60)
+
+  [### 11/30まで限定台数限りブラックフライデー会員特価開催致します。（期間内でも限定数販売済の際は終了となりますのでご了承願います。)](https://www.videkin.com/products/list?category_id=8&disp_number=60)
+
+- [ 2026/10/31](https://www.videkin.com/products/list?category_id=1061&maker_id=12)
+
+  [### Blackmagic Design製品 メーカー特価キャンペーン開催中](https://www.videkin.com/products/list?category_id=1061&maker_id=12)
+
+- [ 2026/10/07](/news/detail/99)
+
+  [### Canon EOS C50 / EOS C80 ボディー 期間限定値下げ中！](/news/detail/99)
+
+- [ 2026/10/07](/news/detail/98)
+
+  [### 当社を装った悪質な偽サイト・詐欺サイトにご注意ください](/news/detail/98)
+
+- [ 2026/09/18](https://sekido-rc.com/?pid=193537724)
+
+  [### 【DJI SDR Transmission 2 発売記念】体験イベント（タッチ&トライ）［ビデオ近畿主催］in 新宿 2026\.10.2](https://sekido-rc.com/?pid=193537724)
+
+- [ 2026/08/18](/news/detail/95)
+
+  [### SONY一部商品が9/01納品分よりメーカー価格改定により値上げとなります。](/news/detail/95)
+
+- [ 2026/08/07](/news/detail/94)
+
+  [### 夏季お盆の営業について](/news/detail/94)
+
+- [ 2026/07/31](/news/detail/93)
+
+  [### IDXより期間限定で 期末まとめ買いキャンペーン が開催されます。](/news/detail/93)
+
+- [ 2026/07/14](/news/detail/92)
+
+  [### キヤノン リモートカメラ展示会を 2026/7/27～7/31 に東京ショールームにて開催いたします。](/news/detail/92)
+
+- [ 2026/07/06](/news/detail/91)
+
+  [### SONY　Monitor & Control有償版店頭デモ体験会を2026/7/17に東京ショールームにて開催します。](/news/detail/91)
+
+- [ 2026/07/04](/news/detail/90)
+
+  [### キヤノン業務用ビデオカメラ一部製品について価格改定のご案内。](/news/detail/90)
+
+- [ 2026/07/02](https://www.videkin.com/products/list?category_id=8&disp_number=60)
+
+  [### お得な「夏のセール」開催中です。](https://www.videkin.com/products/list?category_id=8&disp_number=60)
+
+- [ 2026/07/02](/news/detail/88)
+
+  [### NIKON ZRと対応レンズを2026/7/23より8/07PM15時まで期間限定で店頭展示致します。](/news/detail/88)
+
+- [ 2026/06/25](/news/detail/85)
+
+  [### 価格改定の為、SONY一部商品の価格変更致します。※6月25日変更：BRC-AM7のみ6月27日10時30分より値上げとなります](/news/detail/85)
+
+- [ 2026/06/23](https://www.videkin.com/products/list?category_id=1061&maker_id=15)
+
+  [### Canon『キヤノン 夏のキャッシュバック2026』キャンペーン 対象購入期間：2026年6月26日（金）～8月17日（月）](https://www.videkin.com/products/list?category_id=1061&maker_id=15)
+
+## Products 商品一覧
+
+お勧め  
+特価品 新品 中古品 ジャンク品
+
+お勧め特価品
+
+- [![](/html/user_data/assets/img/aside/side_nav_48.png)お勧め特価品](/products/list?category_id=17)
+
+  - [ ブラックフライデー会員特価](/products/list?category_id=8&disp_number=60)
+
+  - [会員特価品](/products/list?name=会員特価)
+
+  - [Canonキャンペーン](/products/list?category_id=1061&maker_id=15)
+
+  - [LUMIXキャンペーン](/products/list?category_id=1061&maker_id=73)
+
+  - [SONYキャンペーン](/products/list?category_id=1061&maker_id=91)
+
+  - [IDXキャンペーン](/products/list?category_id=1125)
+
+  - [GITZOキャンペーン](/products/list?category_id=1061&maker_id=34)
+
+  - [Manfrottoキャンペーン](/products/list?category_id=1061&maker_id=63)
+
+  - [同時購入キャンペーン](/douji)
+
+  - [アウトレット](/products/list?category_id=14)
+
+  - [最近値下げした商品](/products/list?pricedown=1)
+
+新品
+
+- [![](/html/user_data/assets/img/aside/side_nav_01.png)ビデキンオリジナル](/products/list?videkin_original=1)
+
+- [![](/html/user_data/assets/img/aside/side_nav_02.png)ビデオカメラ](/products/list?category_id=17)
+
+  - [SONY](/products/list?category_id=63)
+
+  - [Panasonic](/products/list?category_id=64)
+
+  - [Canon](/products/list?category_id=66)
+
+  - [Blackmagic Design](/products/list?category_id=67)
+
+  - [DJI](/products/list?category_id=483)
+
+  - [Nikon](/products/list?category_id=1174)
+
+- [![](/html/user_data/assets/img/aside/side_nav_03.png)サーマルカメラ](/products/list?category_id=1161)
+
+- [![](/html/user_data/assets/img/aside/side_nav_22.png)空撮システム・ドローン](/products/list?category_id=486)
+
+- [![](/html/user_data/assets/img/aside/side_nav_04.png)伝送・収録・編集機材](/products-recorder)
+
+- [![](/html/user_data/assets/img/aside/side_nav_05.png)配信機材](/products-stream)
+
+- [![](/html/user_data/assets/img/aside/side_nav_06.png)レンズ](/products-lens)
+
+- [![](/html/user_data/assets/img/aside/side_nav_08.png)三脚・クレーン・スライダー](/products-tripod)
+
+- [![](/html/user_data/assets/img/aside/side_nav_09.png)移動撮影機材](/products-machinery)
+
+- [![](/html/user_data/assets/img/aside/side_nav_10.png)リグ](/products-rig)
+
+- [![](/html/user_data/assets/img/aside/side_nav_07.png)リモコン](/products/list?category_id=207)
+
+- [![](/html/user_data/assets/img/aside/side_nav_11.png)モニター・EVF](/products-monitor)
+
+- [![](/html/user_data/assets/img/aside/side_nav_12.png)オーディオ](/products-microphone)
+
+- [![](/html/user_data/assets/img/aside/side_nav_13.png)照明](/products-illumination)
+
+- [![](/html/user_data/assets/img/aside/side_nav_14.png)バッグ・レインカバー](/products-bag)
+
+- [![](/html/user_data/assets/img/aside/side_nav_15.png)電源・バッテリー](/products-power)
+
+- [![](/html/user_data/assets/img/aside/side_nav_16.png)記録メディア・テープ](/products-media)
+
+- [![](/html/user_data/assets/img/aside/side_nav_17.png)BGM](/products/list?category_id=489)
+
+- [![](/html/user_data/assets/img/aside/side_nav_18.png)ケーブル・コネクタ](/products-cable)
+
+- [![](/html/user_data/assets/img/aside/side_nav_19.png)チャート](/products/list?category_id=34)
+
+- [![](/html/user_data/assets/img/aside/side_nav_20.png)カチンコ](/products/list?category_id=1143)
+
+- [![](/html/user_data/assets/img/aside/side_nav_23.png)イントレ・台車](/products/list?category_id=1147)
+
+- [![](/html/user_data/assets/img/aside/side_nav_21.png)その他カメラオプション](/products/list?category_id=1107)
+
+- [![](/html/user_data/assets/img/aside/side_nav_49.png)新品 新規掲載順](/products/list?category_id=4&orderby=2)
+
+中古品
+
+- [![](/html/user_data/assets/img/aside/side_nav_25.png)カメラ](/products/list?category_id=40)
+
+- [![](/html/user_data/assets/img/aside/side_nav_26.png)カメラオプション](/products/list?category_id=41)
+
+- [![](/html/user_data/assets/img/aside/side_nav_27.png)VTR](/products/list?category_id=42)
+
+- [![](/html/user_data/assets/img/aside/side_nav_28.png)VTRオプション](/products/list?category_id=43)
+
+- [![](/html/user_data/assets/img/aside/side_nav_29.png)編集機](/products/list?category_id=44)
+
+- [![](/html/user_data/assets/img/aside/side_nav_30.png)レンズ](/products/list?category_id=45)
+
+- [![](/html/user_data/assets/img/aside/side_nav_31.png)三脚](/products/list?category_id=46)
+
+- [![](/html/user_data/assets/img/aside/side_nav_32.png)モニター](/products/list?category_id=47)
+
+- [![](/html/user_data/assets/img/aside/side_nav_33.png)オーディオ](/products/list?category_id=48)
+
+- [![](/html/user_data/assets/img/aside/side_nav_34.png)電源](/products/list?category_id=49)
+
+- [![](/html/user_data/assets/img/aside/side_nav_35.png)その他（中古）](/products/list?category_id=50)
+
+- [![](/html/user_data/assets/img/aside/side_nav_49.png)中古品 新規掲載順](/products/list?category_id=5&orderby=2)
+
+ジャンク品
+
+- [![](/html/user_data/assets/img/aside/side_nav_36.png)カメラ](/products/list?category_id=51)
+
+- [![](/html/user_data/assets/img/aside/side_nav_37.png)カメラオプション](/products/list?category_id=52)
+
+- [![](/html/user_data/assets/img/aside/side_nav_38.png)ビデオ](/products/list?category_id=53)
+
+- [![](/html/user_data/assets/img/aside/side_nav_39.png)ビデオオプション](/products/list?category_id=54)
+
+- [![](/html/user_data/assets/img/aside/side_nav_40.png)編集機](/products/list?category_id=55)
+
+- [![](/html/user_data/assets/img/aside/side_nav_41.png)レンズ](/products/list?category_id=56)
+
+- [![](/html/user_data/assets/img/aside/side_nav_42.png)三脚](/products/list?category_id=57)
+
+- [![](/html/user_data/assets/img/aside/side_nav_43.png)モニター](/products/list?category_id=58)
+
+- [![](/html/user_data/assets/img/aside/side_nav_44.png)オーディオ](/products/list?category_id=59)
+
+- [![](/html/user_data/assets/img/aside/side_nav_45.png)電源](/products/list?category_id=60)
+
+- [![](/html/user_data/assets/img/aside/side_nav_46.png)ケーブル類](/products/list?category_id=61)
+
+- [![](/html/user_data/assets/img/aside/side_nav_47.png)その他（中古）](/products/list?category_id=62)
+
+- [![](/html/user_data/assets/img/aside/side_nav_49.png)ジャンク品 新規掲載順](/products/list?category_id=6&orderby=2)
+
+> [株式会社ビデオ近畿](https://www.facebook.com/videokinki/)
+
+営業カレンダー
+
+2026年11月
+
+日 | 月 | 火 | 水 | 木 | 金 | 土
+
+1 | 2 | 3 | 4 | 5 | 6 | 7
+
+8 | 9 | 10 | 11 | 12 | 13 | 14
+
+15 | 16 | 17 | 18 | 19 | 20 | 21
+
+22 | 23 | 24 | 25 | 26 | 27 | 28
+
+29 | 30 |  |  |  |  |
+
+2026年12月
+
+日 | 月 | 火 | 水 | 木 | 金 | 土
+
+ |  | 1 | 2 | 3 | 4 | 5
+
+6 | 7 | 8 | 9 | 10 | 11 | 12
+
+13 | 14 | 15 | 16 | 17 | 18 | 19
+
+20 | 21 | 22 | 23 | 24 | 25 | 26
+
+27 | 28 | 29 | 30 | 31 |  |
+
+赤字休業日
+
+青字東京店休業、京都店営業
+
+Service各種サービス
+
+**[お買い物ガイド](/guide)**
+:
+
+- [ご注文の流れ](/flow)
+
+- [お支払い方法・送料について](/pay)
+
+- [在庫状況・納期について](/stock)
+
+- [キャンセル・返品について](/cancel)
+
+- [保証・修理について](/warranty)
+
+- [買取について](/buying)
+
+- [ポイントについて](/contract#point)
+
+- [学校及び官公庁の方へ](/government)
+
+**店舗のご案内**
+:
+
+- [ビデオ近畿について](/company)
+
+- [ショールームのご案内](/shop)
+
+- [お取り扱いメーカー一覧](/makerlink)
+
+- [お知らせ](/#news)
+
+[ ![ビデキンちゃんが行く](/html/user_data/assets/img/common/footer_repoat_bnr.jpg)](/column)
+
+**京都本社**
+: 営業時間：10:30〜19:00  
+定休日：日曜・祝日
+
+〒602-0012 京都府 京都市 上京区 烏丸通 上御霊前上る 内構町 420
+
+[Google Map](https://maps.app.goo.gl/RofkBWU8mmkCzDAF9)
+
+**東京ショールーム**
+: 営業時間：10:30〜19:00  
+定休日：土曜・日曜・祝日
+
+〒160-0022 東京都 新宿区 新宿 1-4-8 新宿小川ビル 4階
+
+[Google Map](https://maps.app.goo.gl/xWyfANPjjDkFTTpa8)
+
+> [株式会社ビデオ近畿](https://www.facebook.com/videokinki/)
+
+[ ![ページトップへ](/html/user_data/assets/img/common/topto.svg)](#)
+
+[ ![Videkin.com](/html/user_data/assets/img/common/footer_logo.svg)](/)
+
+- [お問い合わせ](/contact)
+
+- [ご利用規約](/contract)
+
+- [プライバシーポリシー](/privacy)
+
+- [会社概要](/company#overview)
+
+- [特定商取引法に基づく表記](/law)
+
+- [古物営業法に基づく表記](/law#license)
+
+© 2024 Video Kinki Co.,Ltd.

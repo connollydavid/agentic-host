@@ -1,0 +1,21 @@
+ast-grep | structural search/rewrite tool for many languages
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  
+  
+    Skip to contentast-grepSearchK Main Navigation GuideReferenceCommand Line InterfaceRule ConfigRule ObjectPlayground ManualResourcesFAQRule ExamplesCustom LanguageContributingBlogMastering ast-grepPlaygroundAppearanceAST-GREPFind Code by Syntaxast-grep(sg) is a fast and polyglot tool for code structural search, lint, rewriting at large scale.QuickstartIntroExamplesWith AISearch and Rewrite ast-grep is a code tool for structural search and replace. It is like syntax-aware grep/sed! You can write code patterns to locate and modify code, based on AST, in thousands of files, interactively. ast-grep -p '$A && $A()' -r '$A?.()' Scan as Linter ast-grep is a versatile and flexible tool for linting code with AST patterns. You can easily add new customized rules with intuitive syntax and enjoy pretty error reporting out of box. ast-grep scan Programmatic Usage ast-grep also provides node-js binding to access syntax trees programmatically. You can use jQuery like utility methods to traverse syntax tree nodes. Node API also has opt-in type safety.  npm install @ast-grep/napi⚡️PerformantBlazing fast search and replace across thousands of source code files, powered by parallel Rust.📚PolyglotSupports many programming languages out of box! You can also register your own tree-sitter parsers by dynamic loading.👟ProgressiveSupports multiple forms of usages from one-line command to fully programmatic interface, scaling to different scenarios.🛠️PragmaticNot a toy but a batteries-included tool with interactive codemod, language server and testing tool.20+ Supported Languages See more in the full list. Custom languages are also loadable. Who is using ast-grepAre you an LLM? View /llms.txt for optimized Markdown documentation, or /llms-full.txt for full documentation bundleMade with ❤️  with RustCopyright © 2022-present Herrington Darkholme

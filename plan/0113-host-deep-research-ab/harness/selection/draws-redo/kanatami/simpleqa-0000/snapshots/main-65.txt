@@ -1,0 +1,503 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Transitional//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-transitional.dtd">
+<html xmlns="http://www.w3.org/1999/xhtml" xml:lang="en-gb" lang="en-gb">
+<head><script src="https://web-static.archive.org/_static/js/athena.js" type="text/javascript"></script>
+<script type="text/javascript">window.addEventListener('DOMContentLoaded',function(){var v=archive_analytics.values;v.service='wb';v.server_name='wwwb-app245.us.archive.org';v.server_ms=361;archive_analytics.send_pageview({});});</script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/bundle-playback.js?v=uno-E0Ro" charset="utf-8"></script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/js/wombat.js?v=o9P2E1FK" charset="utf-8"></script>
+<script>window.RufflePlayer=window.RufflePlayer||{};window.RufflePlayer.config={"autoplay": "on", "showSwfDownload": true, "unmuteOverlay": "hidden"};</script>
+<script type="text/javascript" src="https://web-static.archive.org/_static/ruffle/0.7.1/ruffle.js"></script><script type="text/javascript">
+    __wm.init("https://web.archive.org/web");
+  __wm.wombat("http://www.wcci2010.org:80/wcci-2010-final-program","20101115190144","https://web.archive.org/","web","https://web-static.archive.org/_static/",
+	      "1289847704");
+</script>
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/banner-styles.css?v=1utQkbB3" />
+<link rel="stylesheet" type="text/css" href="https://web-static.archive.org/_static/css/iconochive.css?v=3PDvdIFv" />
+<!-- End Wayback Rewrite JS Include -->
+
+<meta name="bs_agent_monitor" content="monitor_v1.0"/>
+  <base href="https://web.archive.org/web/20101115190144/http://www.wcci2010.org/wcci-2010-final-program"/>
+  <meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+  <meta name="robots" content="index, follow"/>
+  <meta name="keywords" content="IEEE, Conference, World, Congress, Computational Intelligence, Barcelona, WCCI, IJCNN, FUZZ-IEEE, IEEE CEC, 2010"/>
+  <meta name="title" content="WCCI 2010 Final Program"/>
+  <meta name="author" content="Administrator"/>
+  <meta name="description" content="WCCCI2010 | 2010 IEEE World Congress on Computational Intelligence"/>
+  <meta name="generator" content="Joomla! 1.5 - Open Source Content Management"/>
+  <title>WCCI 2010 Final Program</title>
+  <link href="/web/20101115190144im_/http://www.wcci2010.org/templates/jp_business/favicon.ico" rel="shortcut icon" type="image/x-icon"/>
+  <link rel="stylesheet" href="https://web.archive.org/web/20101115190144cs_/http://www.wcci2010.org/modules/mod_superfishmenu/tmpl/css/superfish.css" type="text/css"/>
+  <script type="text/javascript" src="/web/20101115190144js_/http://www.wcci2010.org/media/system/js/mootools.js"></script>
+  <script type="text/javascript" src="/web/20101115190144js_/http://www.wcci2010.org/media/system/js/caption.js"></script>
+  <script type="text/javascript" src="https://web.archive.org/web/20101115190144js_/http://www.wcci2010.org/modules/mod_superfishmenu/tmpl/js/jquery.js"></script>
+  <script type="text/javascript" src="https://web.archive.org/web/20101115190144js_/http://www.wcci2010.org/modules/mod_superfishmenu/tmpl/js/jquery.event.hover.js"></script>
+  <script type="text/javascript" src="https://web.archive.org/web/20101115190144js_/http://www.wcci2010.org/modules/mod_superfishmenu/tmpl/js/superfish.js"></script>
+  <script type="text/javascript" src="/web/20101115190144js_/http://www.wcci2010.org/modules/mod_rokslideshow/tmpl/slideshow.js"></script>
+  <script type="text/javascript">
+jQuery.noConflict();
+jQuery(function($){ $("ul.sf-menu").superfish({hoverClass:'sfHover', pathClass:'active', pathLevels:0, delay:800, animation:{opacity:'show', height:'show'}, speed:'def', autoArrows:0, dropShadows:0}) });
+jQuery.event.special.hover.delay = 100;
+jQuery.event.special.hover.speed = 100;
+
+  </script>
+
+<link rel="stylesheet" href="/web/20101115190144cs_/http://www.wcci2010.org/components/com_importantdates/style.css" type="text/css"/>
+<link href="/web/20101115190144cs_/http://www.wcci2010.org/templates/jp_business/css/white_layout.css" rel="stylesheet" type="text/css"/>
+<link href="/web/20101115190144cs_/http://www.wcci2010.org/templates/jp_business/css/white_template.css" rel="stylesheet" type="text/css"/>
+<link href="/web/20101115190144cs_/http://www.wcci2010.org/templates/jp_business/css/white_suckerfish.css" rel="stylesheet" type="text/css"/>
+
+<script type="text/javascript" src="/web/20101115190144js_/http://www.wcci2010.org/templates/jp_business/js/iehover.js"></script>
+<!--CSS and Script for Scrollbar -->
+<script type="text/javascript" src="/web/20101115190144js_/http://www.wcci2010.org/templates/jp_business/js/ScrollControl.js"></script>
+<script type="text/javascript">
+	window.addEvent('domready', function() {
+		//add new scrolling
+		new ScrollControl($('contentcontainer'), {'createControls': true});
+	});
+</script>
+
+
+
+
+
+ 
+<style type="text/css" media="screen">
+   #bottom { display:none}
+</style>
+
+ 
+<style type="text/css" media="screen">
+   #top       { height: 120px; }
+   #top_left  { display: none; }
+   #top_right { display: none; }
+</style>
+
+
+<!--[if IE 6]>
+<style type="text/css">
+
+/* SUCKERFISH HACK*/
+#nav li li{
+  display: block;
+  float: left;
+}
+#nav li ul{
+   margin-top: 0; /* IE6 only */
+}
+#nav li.sfhover.active a{
+   background-position: left bottom;
+   color: #fff;
+}
+
+</style>
+<![endif]-->
+
+</head>
+<body><!-- BEGIN WAYBACK TOOLBAR INSERT -->
+<script>__wm.rw(0);</script>
+<div id="wm-ipp-base" lang="en" style="display:none;direction:ltr;" toolbar-mode="auto">
+<div id="wm-ipp" style="position:fixed;left:0;top:0;right:0;">
+<div id="donato" style="position:relative;width:100%;height:0;">
+  <div id="donato-base">
+    <iframe id="donato-if" src="https://archive.org/includes/donate.php?as_page=1&amp;platform=wb&amp;referer=https%3A//web.archive.org/web/20101115190144/http%3A//www.wcci2010.org/wcci-2010-final-program"
+	    scrolling="no" frameborder="0" style="width:100%; height:100%">
+    </iframe>
+  </div>
+</div><div id="wm-ipp-inside">
+  <div id="wm-toolbar" style="position:relative;display:flex;flex-flow:row nowrap;justify-content:space-between;" nav="async">
+    <div id="wm-logo" style="/*width:110px;*/padding-top:12px;">
+      <a href="/web/" title="Wayback Machine home page"><img src="https://web-static.archive.org/_static/images/toolbar/wayback-toolbar-logo-200.png" srcset="https://web-static.archive.org/_static/images/toolbar/wayback-toolbar-logo-100.png, https://web-static.archive.org/_static/images/toolbar/wayback-toolbar-logo-150.png 1.5x, https://web-static.archive.org/_static/images/toolbar/wayback-toolbar-logo-200.png 2x" alt="Wayback Machine" style="width:100px" border="0" /></a>
+    </div>
+    <div class="c" style="display:flex;flex-flow:column nowrap;justify-content:space-between;flex:1;">
+      <form class="u" style="display:flex;flex-direction:row;flex-wrap:nowrap;" target="_top" method="get" action="/web/submit" name="wmtb" id="wmtb"><input type="text" name="url" id="wmtbURL" value="http://www.wcci2010.org/wcci-2010-final-program" onfocus="this.focus();this.select();" style="flex:1;"/><input type="hidden" name="type" value="replay" /><input type="hidden" name="date" value="20101115190144" /><input type="submit" value="Go" />
+      </form>
+      <div style="display:flex;flex-flow:row nowrap;align-items:flex-end;">
+                <div class="s" id="wm-nav-captures" style="flex:1;">
+                    <a class="t" href="/web/20101115190144*/http://www.wcci2010.org/wcci-2010-final-program" title="See a list of every capture for this URL">16 captures</a>
+          <div class="r" title="Timespan for captures of this URL">09 Jul 2010 - 01 Apr 2013</div>
+          </div>
+        <div class="k">
+          <a href="" id="wm-graph-anchor">
+            <div id="wm-ipp-sparkline" title="Explore captures for this URL" style="position: relative">
+              <canvas id="wm-sparkline-canvas" width="775" height="27" border="0"></canvas>
+            </div>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="n">
+      <table>
+        <tbody>
+          <!-- NEXT/PREV MONTH NAV AND MONTH INDICATOR -->
+          <tr class="m">
+            <td class="b" nowrap="nowrap">Oct</td>
+            <td class="c" id="displayMonthEl" title="You are here: 19:01:44 Nov 15, 2010">NOV</td>
+            <td class="f" nowrap="nowrap">Dec</td>
+          </tr>
+          <!-- NEXT/PREV CAPTURE NAV AND DAY OF MONTH INDICATOR -->
+          <tr class="d">
+            <td class="b" nowrap="nowrap"><span class="ta"></span></td>
+            <td class="c" id="displayDayEl" style="width:34px;font-size:22px;white-space:nowrap;" title="You are here: 19:01:44 Nov 15, 2010">15</td>
+            <td class="f" nowrap="nowrap"><span class="ta"></span></td>
+          </tr>
+          <!-- NEXT/PREV YEAR NAV AND YEAR INDICATOR -->
+          <tr class="y">
+            <td class="b" nowrap="nowrap">2009</td>
+            <td class="c" id="displayYearEl" title="You are here: 19:01:44 Nov 15, 2010">2010</td>
+            <td class="f" nowrap="nowrap">2011</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="r" style="display:flex;flex-flow:column nowrap;align-items:flex-end;justify-content:space-between;">
+      <div id="wm-btns" style="text-align:right;height:23px;">
+                <span class="xxs">
+          <div id="wm-save-snapshot-success">success</div>
+          <div id="wm-save-snapshot-fail">fail</div>
+          <a id="wm-save-snapshot-open" href="#" title="Share via My Web Archive" >
+            <span class="iconochive-web"></span>
+          </a>
+          <a href="https://archive.org/account/login.php" title="Sign In" id="wm-sign-in">
+            <span class="iconochive-person"></span>
+          </a>
+          <span id="wm-save-snapshot-in-progress" class="iconochive-web"></span>
+        </span>
+                <a class="xxs" href="https://help.archive.org/help/category/the-wayback-machine/" title="Get some help using the Wayback Machine" style="top:-6px;"><span class="iconochive-question" style="color:rgb(87,186,244);font-size:160%;"></span></a>
+        <a id="wm-tb-close" href="#close" style="top:-2px;" title="Close the toolbar"><span class="iconochive-remove-circle" style="color:#888888;font-size:240%;"></span></a>
+      </div>
+      <div id="wm-share" class="xxs">
+        <a href="/web/20101115190144/http://web.archive.org/screenshot/http://www.wcci2010.org/wcci-2010-final-program"
+           id="wm-screenshot"
+           title="screenshot">
+          <span class="wm-icon-screen-shot"></span>
+        </a>
+        <a href="#" id="wm-video" title="video">
+          <span class="iconochive-movies"></span>
+        </a>
+        <a id="wm-share-facebook" href="#" data-url="https://web.archive.org/web/20101115190144/http://www.wcci2010.org:80/wcci-2010-final-program" title="Share on Facebook" style="margin-right:5px;" target="_blank"><span class="iconochive-facebook" style="color:#3b5998;font-size:160%;"></span></a>
+        <a id="wm-share-twitter" href="#" data-url="https://web.archive.org/web/20101115190144/http://www.wcci2010.org:80/wcci-2010-final-program" title="Share on Twitter" style="margin-right:5px;" target="_blank"><span class="iconochive-twitter" style="color:#1dcaff;font-size:160%;"></span></a>
+      </div>
+      <div style="padding-right:2px;text-align:right;white-space:nowrap;">
+        <a id="wm-expand" class="wm-btn wm-closed" href="#expand"><span id="wm-expand-icon" class="iconochive-down-solid"></span> <span class="xxs" style="font-size:80%;">About this capture</span></a>
+      </div>
+    </div>
+  </div>
+    <div id="wm-capinfo" style="border-top:1px solid #777;display:none; overflow: hidden">
+        <div id="wm-capinfo-notice" source="api"></div>
+                <div id="wm-capinfo-collected-by" source="api" trigger="hover" token="MVmN6NptdFHuHHwAuqifve9zjh-K1t8YRmyThPChhXBBl5opd97da4-qoK423Q"></div>
+    <div id="wm-capinfo-timestamps">
+    <div style="background-color:#666;color:#fff;font-weight:bold;text-align:center;padding:2px 0;" title="Timestamps for the elements of this page">TIMESTAMPS</div>
+    <div>
+      <div id="wm-capresources" style="margin:0 5px 5px 5px;max-height:250px;overflow-y:scroll !important"></div>
+      <div id="wm-capresources-loading" style="text-align:left;margin:0 20px 5px 5px;display:none"><img src="https://web-static.archive.org/_static/images/loading.gif" alt="loading" /></div>
+    </div>
+    </div>
+  </div></div></div></div><div id="wm-ipp-print">The Wayback Machine - https://web.archive.org/web/20101115190144/http://www.wcci2010.org:80/wcci-2010-final-program</div>
+<script type="text/javascript">//<![CDATA[
+__wm.bt(775,27,25,2,"web","http://www.wcci2010.org/wcci-2010-final-program","20101115190144",1996,"https://web-static.archive.org/_static/",["https://web-static.archive.org/_static/css/banner-styles.css?v=1utQkbB3","https://web-static.archive.org/_static/css/iconochive.css?v=3PDvdIFv"], false);
+  __wm.rw(1);
+//]]></script>
+<!-- END WAYBACK TOOLBAR INSERT -->
+ 
+<!-- Begin Top Position  -->
+<div id="top">
+<div id="logo"><a href="/web/20101115190144/http://www.wcci2010.org/index.php" title="WCCI 2010"><img src="/web/20101115190144im_/http://www.wcci2010.org/templates/jp_business/images/white/logo.gif" alt="" title="" border="0"/></a></div>
+
+  <div id="topmenu"></div>
+  <div id="banner"></div>
+  <div id="top_left">		<div class="module">
+			<div>
+				<div>
+					<div>
+												<div id="slidewrap">
+		<div id="slideshow"></div>
+		<div id="loadingDiv"></div>
+	</div>
+	<script type="text/javascript">
+		window.RokSlideshowPath = '';
+		window.addEvent('load', function(){
+				var imgs = [];
+
+									imgs.push({
+						file: 'casa_batllo.jpg',
+												title: '',
+						desc: '',
+						url: '#'
+					  					});
+									imgs.push({
+						file: 'casa_mila.jpg',
+												title: '',
+						desc: '',
+						url: '#'
+					  					});
+									imgs.push({
+						file: 'collserola.jpg',
+												title: '',
+						desc: '',
+						url: '#'
+					  					});
+									imgs.push({
+						file: 'colon.jpg',
+												title: '',
+						desc: '',
+						url: '#'
+					  					});
+									imgs.push({
+						file: 'gambrinus.jpg',
+												title: '',
+						desc: '',
+						url: '#'
+					  					});
+									imgs.push({
+						file: 'hospital_sant_pau_1.jpg',
+												title: '',
+						desc: '',
+						url: '#'
+					  					});
+									imgs.push({
+						file: 'hospital_sant_pau_2.jpg',
+												title: '',
+						desc: '',
+						url: '#'
+					  					});
+									imgs.push({
+						file: 'hospital_sant_pau_3.jpg',
+												title: '',
+						desc: '',
+						url: '#'
+					  					});
+									imgs.push({
+						file: 'palau_sant_jordi.jpg',
+												title: '',
+						desc: '',
+						url: '#'
+					  					});
+									imgs.push({
+						file: 'park_guell.jpg',
+												title: '',
+						desc: '',
+						url: '#'
+					  					});
+									imgs.push({
+						file: 'port_vell.jpg',
+												title: '',
+						desc: '',
+						url: '#'
+					  					});
+									imgs.push({
+						file: 'sagrada_familia.jpg',
+												title: '',
+						desc: '',
+						url: '#'
+					  					});
+									imgs.push({
+						file: 'torre_agbar.jpg',
+												title: '',
+						desc: '',
+						url: '#'
+					  					});
+									imgs.push({
+						file: 'torre_calatrava.jpg',
+												title: '',
+						desc: '',
+						url: '#'
+					  					});
+									imgs.push({
+						file: 'zona_olimpica.jpg',
+												title: '',
+						desc: '',
+						url: '#'
+					  					});
+								
+				var myshow = new Slideshow('slideshow', { 
+					type: 'fade',
+					showTitleCaption: 0,
+					captionHeight: 45,
+					width: 578, 
+					height: 250, 
+					pan: 50,
+					zoom: 50,
+					loadingDiv: 1,
+					resize: true,
+					duration: [1500, 3000],
+					transition: Fx.Transitions.Quad.easeInOut,
+					images: imgs, 
+					path: '/templates/jp_business/slideshow/'
+				});
+				
+				myshow.caps.h2.setStyles({
+					color: '#fff',
+					fontSize: '13px'
+				});
+				myshow.caps.p.setStyles({
+					color: '#ccc',
+					fontSize: '11px'
+				});
+			});
+			</script>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+  <div id="top_right"> <div id="contentcontainer">		<div class="module">
+			<div>
+				<div>
+					<div>
+											<h3 style="margin-bottom:15px;">Important Deadlines</h3>
+<table cellpadding="0" cellspacing="0">
+<tbody>
+<tr><td>No Deadlines found...</td></tr></tbody>
+</table>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>  
+  </div>
+    </div>
+<!-- End Top Position  -->
+
+<!-- Begin Content Position  -->
+<div id="content">
+  <div id="nav">		<div class="module">
+			<div>
+				<div>
+					<div>
+											<ul class="menu sf-menu sf-horizontal"><li class="first-child item1"><a href="https://web.archive.org/web/20101115190144/http://www.wcci2010.org/"><span>HOME</span></a></li><li class="parent item106"><a href="/web/20101115190144/http://www.wcci2010.org/venue-information"><span>VENUE</span></a><ul><li class="first-child item115"><a href="/web/20101115190144/http://www.wcci2010.org/about-barcelona"><span>About Barcelona</span></a></li><li class="item107"><a href="/web/20101115190144/http://www.wcci2010.org/how-to-get-the-ccib-from-barcelona-airport"><span>How to get the CCIB</span></a></li><li class="item114"><a href="/web/20101115190144/http://www.wcci2010.org/plan-your-trip"><span>Plan your trip</span></a></li><li class="item118"><a href="/web/20101115190144/http://www.wcci2010.org/once-in-barcelona"><span>Once in Barcelona</span></a></li><li class="item122"><a href="/web/20101115190144/http://www.wcci2010.org/events-in-barcelona-during-wcci2010"><span>Events in Barcelona during WCCI2010</span></a></li><li class="last-child item120"><a href="/web/20101115190144/http://www.wcci2010.org/getting-around"><span>Getting Around</span></a></li></ul></li><li class="parent item4"><a href="/web/20101115190144/http://www.wcci2010.org/organizing-committee"><span>COMMITTEES</span></a><ul><li class="first-child item62"><a href="/web/20101115190144/http://www.wcci2010.org/organizing-committee"><span>Organizing Committee</span></a></li><li class="item63"><a href="/web/20101115190144/http://www.wcci2010.org/ijcnn-2010-program-committee"><span>IJCNN 2010 Program Committee</span></a></li><li class="item64"><a href="/web/20101115190144/http://www.wcci2010.org/fuzz-ieee-2010-program-committee"><span>FUZZ-IEEE 2010 Program Committee</span></a></li><li class="last-child item65"><a href="/web/20101115190144/http://www.wcci2010.org/ieee-cec-2010-program-committee"><span>IEEE CEC 2010 Program Committee</span></a></li></ul></li><li class="item12"><a href="/web/20101115190144/http://www.wcci2010.org/important-dates"><span>IMPORTANT DATES</span></a></li><li class="parent active item36"><a href="/web/20101115190144/http://www.wcci2010.org/wcci-2010-final-program"><span>PROGRAMS</span></a><ul><li class="first-child active item104"><a href="/web/20101115190144/http://www.wcci2010.org/wcci-2010-final-program"><span>WCCI 2010 Final Program</span></a></li><li class="item77"><a href="/web/20101115190144/http://www.wcci2010.org/plenary-sessions"><span>Plenary Sessions</span></a></li><li class="item78"><a href="/web/20101115190144/http://www.wcci2010.org/ijcnn-2010-invited-sessions"><span>IJCNN 2010 Invited Sessions</span></a></li><li class="item79"><a href="/web/20101115190144/http://www.wcci2010.org/fuzz-ieee-2010-invited-sessions"><span>FUZZ-IEEE 2010 Invited Sessions</span></a></li><li class="item80"><a href="/web/20101115190144/http://www.wcci2010.org/ieee-cec-2010-invited-sessions"><span>IEEE CEC 2010 Invited Sessions</span></a></li><li class="item81"><a href="/web/20101115190144/http://www.wcci2010.org/tutorials"><span>Tutorials</span></a></li><li class="item86"><a href="/web/20101115190144/http://www.wcci2010.org/workshops"><span>Workshops</span></a></li><li class="item82"><a href="/web/20101115190144/http://www.wcci2010.org/panels"><span>Panels</span></a></li><li class="item83"><a href="/web/20101115190144/http://www.wcci2010.org/poster-sessions"><span>Poster Sessions</span></a></li><li class="item84"><a href="/web/20101115190144/http://www.wcci2010.org/special-sessions"><span>Special Sessions</span></a></li><li class="item85"><a href="/web/20101115190144/http://www.wcci2010.org/competition-program"><span>Competition Program</span></a></li><li class="item110"><a href="/web/20101115190144/http://www.wcci2010.org/social-events"><span>Social Events</span></a></li><li class="last-child item124"><a href="/web/20101115190144/http://www.wcci2010.org/reviewers-list"><span>Reviewers List</span></a></li></ul></li><li class="item59"><a href="/web/20101115190144/http://www.wcci2010.org/student-grants"><span>STUDENTS</span></a></li><li class="last-child item32"><a href="/web/20101115190144/http://www.wcci2010.org/registration-a-accommodation"><span>REGISTRATION &amp; ACCOMMODATION</span></a></li></ul>
+					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+  <div id="content_left">		<div class="module">
+			<div>
+				<div>
+					<div>
+											<form action="index.php" method="post">
+	<div class="search">
+		<input name="searchword" id="mod_search_searchword" maxlength="20" alt="Search" class="inputbox" type="text" size="20" value="search..." onblur="if(this.value=='') this.value='search...';" onfocus="if(this.value=='search...') this.value='';"/>	</div>
+	<input type="hidden" name="task" value="search"/>
+	<input type="hidden" name="option" value="com_search"/>
+	<input type="hidden" name="Itemid" value="105"/>
+</form>					</div>
+				</div>
+			</div>
+		</div>
+			<div class="module">
+			<div>
+				<div>
+					<div>
+													<h3>Programs</h3>
+											
+<table width="100%" border="0" cellpadding="0" cellspacing="0">
+<tr><td><a href="/web/20101115190144/http://www.wcci2010.org/wcci-2010-final-program" class="mainlevel" id="active_menu">WCCI 2010 Final Program</a></td></tr>
+<tr><td><a href="/web/20101115190144/http://www.wcci2010.org/plenary-sessions" class="mainlevel">Plenary Sessions</a></td></tr>
+<tr><td><a href="/web/20101115190144/http://www.wcci2010.org/ijcnn-2010-invited-sessions" class="mainlevel">IJCNN 2010 Invited Sessions</a></td></tr>
+<tr><td><a href="/web/20101115190144/http://www.wcci2010.org/fuzz-ieee-2010-invited-sessions" class="mainlevel">FUZZ-IEEE 2010 Invited Sessions</a></td></tr>
+<tr><td><a href="/web/20101115190144/http://www.wcci2010.org/ieee-cec-2010-invited-sessions" class="mainlevel">IEEE CEC 2010 Invited Sessions</a></td></tr>
+<tr><td><a href="/web/20101115190144/http://www.wcci2010.org/tutorials" class="mainlevel">Tutorials</a></td></tr>
+<tr><td><a href="/web/20101115190144/http://www.wcci2010.org/workshops" class="mainlevel">Workshops</a></td></tr>
+<tr><td><a href="/web/20101115190144/http://www.wcci2010.org/panels" class="mainlevel">Panels</a></td></tr>
+<tr><td><a href="/web/20101115190144/http://www.wcci2010.org/poster-sessions" class="mainlevel">Poster Sessions</a></td></tr>
+<tr><td><a href="/web/20101115190144/http://www.wcci2010.org/special-sessions" class="mainlevel">Special Sessions</a></td></tr>
+<tr><td><a href="/web/20101115190144/http://www.wcci2010.org/competition-program" class="mainlevel">Competition Program</a></td></tr>
+<tr><td><a href="/web/20101115190144/http://www.wcci2010.org/social-events" class="mainlevel">Social Events</a></td></tr>
+<tr><td><a href="/web/20101115190144/http://www.wcci2010.org/reviewers-list" class="mainlevel">Reviewers List</a></td></tr>
+</table>					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+  <div id="content_middle"><table class="contentpaneopen">
+<tr>
+		<td class="contentheading" width="100%">
+					WCCI 2010 Final Program			</td>
+				
+		
+					</tr>
+</table>
+
+<table class="contentpaneopen">
+
+
+
+<tr>
+<td valign="top">
+<p>To the right of this text you can find the PDF version of the Final Program for each of the conferences (IEEE-CEC 2010, IJCNN 2010, FUZZ-IEEE 2010).</p>
+<p>You should keep in mind that the program can still change.</p>
+<p><span style="color: rgb(226, 0, 26);"><strong>NOTE:</strong><br/>
+The file «WCCI 2010 Hybrid Program» contains papers included in Hybrid sessions (related to more than one conference). Please have a look at it if your paper doesn't appear at the PDF file corresponding to the conference you sent the paper.</span></p>
+
+</td>
+</tr>
+
+</table>
+<span class="article_separator">&nbsp;</span>
+</div>
+  <div id="content_right">		<div class="module">
+			<div>
+				<div>
+					<div>
+											<h3>Download programs</h3>
+<div style="font-size:0.85em;"><table cellpadding="0" cellspacing="0"><tr valign="top"><td style="padding:10px 2px;"><img src="/web/20101115190144im_/http://www.wcci2010.org/pics/icons/pdf.gif" alt=""/> </td><td style="padding:10px 2px;"><a href="https://web.archive.org/web/20101115190144/http://www.wcci2010.org/download/20100721_PROGRAM.pdf">Program at a Glance<br/>
+<em>[Updated 2010-07-21]</em></a></td></tr><tr valign="top"><td style="padding:10px 2px;"><img src="/web/20101115190144im_/http://www.wcci2010.org/pics/icons/pdf.gif" alt=""/> </td><td style="padding:10px 2px;"><a href="https://web.archive.org/web/20101115190144/http://www.wcci2010.org/download/Final_Program_CEC.pdf">IEEE-CEC 2010 Program<br/>
+<em>[Updated  2010-07-04]</em></a></td></tr><tr valign="top"><td style="padding:10px 2px;"><img src="/web/20101115190144im_/http://www.wcci2010.org/pics/icons/pdf.gif" alt=""/> </td><td style="padding:10px 2px;"><a href="https://web.archive.org/web/20101115190144/http://www.wcci2010.org/download/Final_Program_IJCNN.pdf">IJCNN 2010 Program<br/>
+<em>[Updated 2010-06-30]</em></a></td></tr><tr valign="top"><td style="padding:10px 2px;"><img src="/web/20101115190144im_/http://www.wcci2010.org/pics/icons/pdf.gif" alt=""/> </td><td style="padding:10px 2px;"><a href="https://web.archive.org/web/20101115190144/http://www.wcci2010.org/download/Final_Program_FUZZY.pdf">FUZZ-IEEE 2010 Program<br/>
+<em>[Updated 2010-07-04]</em></a></td></tr><tr valign="top"><td style="padding:10px 2px;"><img src="/web/20101115190144im_/http://www.wcci2010.org/pics/icons/pdf.gif" alt=""/> </td><td style="padding:10px 2px;"><a href="https://web.archive.org/web/20101115190144/http://www.wcci2010.org/download/Final_Program_HYBRID.pdf">WCCI 2010 Hybrid Program<br/>
+<em>[Updated 2010-07-04]</em></a></td></tr></table></div>					</div>
+				</div>
+			</div>
+		</div>
+	</div>
+</div>
+
+<div id="bottom">
+<table border="0" cellpadding="0" cellspacing="0" width="100%">
+  <tr>
+    <td align="left" valign="top"></td>
+    <td align="left" valign="top"></td>
+	<td align="left" valign="top"></td>
+
+  </tr>
+</table>
+</div>
+
+
+<div id="footer"><div align="right">
+	&copy; WCCI 2010 | Powered by: <a href="https://web.archive.org/web/20101115190144/http://www.biagonal.com/"><img style="vertical-align:middle" src="/web/20101115190144im_/http://www.wcci2010.org/pics/logos/biagonal.png" alt="biagonal solutions"/></a>
+</div>
+
+</div>
+
+<script type="text/javascript">
+var gaJsHost = (("https:" == document.location.protocol) ? "https://web.archive.org/web/20101115190144/https://ssl." : "https://web.archive.org/web/20101115190144/http://www.");
+document.write(unescape("%3Cscript src='" + gaJsHost + "google-analytics.com/ga.js' type='text/javascript'%3E%3C/script%3E"));
+</script>
+<script type="text/javascript">
+var pageTracker = _gat._getTracker("UA-4573747-1");
+pageTracker._initData();
+pageTracker._trackPageview();
+</script>
+</body>
+</html>
+<!--
+     FILE ARCHIVED ON 19:01:44 Nov 15, 2010 AND RETRIEVED FROM THE
+     INTERNET ARCHIVE ON 15:39:23 Nov 28, 2026.
+     JAVASCRIPT APPENDED BY WAYBACK MACHINE, COPYRIGHT INTERNET ARCHIVE.
+
+     ALL OTHER CONTENT MAY ALSO BE PROTECTED BY COPYRIGHT (17 U.S.C.
+     SECTION 108(a)(3)).
+-->
+<!--
+playback timings (ms):
+  captures_list: 0.633
+  exclusion.robots: 0.053
+  exclusion.robots.policy: 0.038
+  esindex: 0.009
+  cdx.remote: 5.151
+  LoadShardBlock: 205.191 (3)
+  PetaboxLoader3.resolve: 105.677 (3)
+  PetaboxLoader3.datanode: 110.38 (4)
+  load_resource: 113.937
+  nav: 0.377 (6)
+-->

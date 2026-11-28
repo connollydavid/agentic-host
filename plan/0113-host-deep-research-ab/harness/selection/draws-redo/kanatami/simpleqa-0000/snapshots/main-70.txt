@@ -1,0 +1,9 @@
+org,ieee)/about/awards/bios/rosenblatt 20240418071934 https://www.ieee.org/about/awards/bios/rosenblatt text/html 302 HHWILXCG2EQPRXVT27C4VQTCCCCYW7LA 751
+org,ieee)/about/awards/bios/rosenblatt-recipients.html 20180915202424 https://www.ieee.org/about/awards/bios/rosenblatt-recipients.html text/html 200 BLFODFM2M4CXN6ZQQ6W6U35O4WXQNYRH 22817
+org,ieee)/about/awards/bios/rosenblatt_ 20220214103341 http://www.ieee.org/about/awards/bios/rosenblatt_ unk 302 3I42H3S6NNFQ2MSVX7XZKYAYSCX5QBYJ 272
+org,ieee)/about/awards/bios/rosenblatt_recipients.html 20100408000423 http://www.ieee.org/about/awards/bios/rosenblatt_recipients.html text/html 200 SLWIQSB6LHNVQMYKWNKGHLAJ6RGPC25P 9793
+org,ieee)/about/awards/secure/rosenblatt/index.html 20101106055757 http://www.ieee.org/about/awards/secure/rosenblatt/index.html text/html 401 5JW2KZMWGLABLEIDIMCYHYWNEI7CF34D 533
+org,ieee)/about/awards/technical-field-awards/rosenblatt.html 20190415094340 https://www.ieee.org/about/awards/technical-field-awards/rosenblatt.html text/html 200 ZKCZ246PIVP6QPR6NDP4PVRHS2TQ3NHG 17761
+org,ieee)/about/awards/tfas/rosenblatt.html 20100406071910 http://www.ieee.org:80/about/awards/tfas/rosenblatt.html text/html 200 HC5L33K5XERBRAACWE27MGDWKXZMXTMD 7603
+org,ieee)/about/awards/tfas/rosenblatt.html[3 20231127200858 https://www.ieee.org/about/awards/tfas/rosenblatt.html[3 text/html 404 RLAP2PIXJMA75SV7Q47GA2J5B7K5AZSS 671
+org,ieee)/about/awards/tfas/rosenblatt.htmlnormal 20160915044839 http://www.ieee.org/about/awards/tfas/rosenblatt.htmlNormal text/html 404 GSHS6XRDRNCLB6KMUE2P3IHKMKCBPI4G 10152

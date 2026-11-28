@@ -1,0 +1,417 @@
+[Skip to content](#start-of-content)
+
+## Navigation Menu
+
+[](/)
+
+[Sign in](/login?return_to=https%3A%2F%2Fgithub.com%2Fast-grep%2Fast-grep%2Fissues%2F2388)
+
+-
+
+  Products
+
+  -
+
+    Platform
+
+    - [GitHubRepository hosting, code review, and collaboration](https://github.com/platform)
+
+    - [CopilotAI coding agent for tasks, projects, and automated work](https://github.com/features/copilot)
+
+  -
+
+    Build & Ship
+
+    - [ActionsCI/CD and automation](https://github.com/features/actions)
+
+    - [Code QualityQuality analysis, fixes, and enforcement](https://github.com/features/code-quality)
+
+    - [CodespacesCloud development environments](https://github.com/features/codespaces)
+
+  -
+
+    Secure
+
+    - [Code SecurityVulnerability detection and remediation](https://github.com/security/advanced-security/code-security)
+
+    - [Secret ProtectionSecret scanning and leak prevention](https://github.com/security/advanced-security/secret-protection)
+
+  [All Features](https://github.com/features)
+
+-
+
+  Developers
+
+  -
+
+    Learn
+
+    - [Documentation](https://docs.github.com/en)
+
+    - [Training](https://learn.github.com/skills)
+
+    - [Certifications](https://learn.github.com/credentials)
+
+  -
+
+    Build
+
+    - [Build with Copilot](https://github.com/features/ai)
+
+    - [Customize Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-copilot-overview)
+
+    - [Integrations](https://github.com/marketplace)
+
+  -
+
+    Explore
+
+    - [Trending repos](https://github.com/trending)
+
+    - [GitHub Sponsors](https://github.com/open-source/sponsors)
+
+    - [Developer articles](https://github.com/resources/articles)
+
+  -
+
+    Changelog
+
+    - [ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.](https://github.blog/changelog/)
+
+-
+
+  Businesses
+
+  -
+
+    By Stage
+
+    - [Enterprises](https://github.com/enterprise)
+
+    - [Team](https://github.com/team)
+
+    - [Startups](https://github.com/enterprise/startups)
+
+    - [Nonprofits](https://github.com/solutions/industry/nonprofits)
+
+  -
+
+    By Industry
+
+    - [Healthcare](https://github.com/solutions/industry/healthcare)
+
+    - [Financial services](https://github.com/solutions/industry/financial-services)
+
+    - [Manufacturing](https://github.com/solutions/industry/manufacturing)
+
+    - [Government](https://github.com/solutions/industry/government)
+
+    - [See all industries](https://github.com/solutions/industry)
+
+  -
+
+    Evaluate GitHub
+
+    - [Why GitHub](https://github.com/why-github)
+
+    - [Customer Stories](https://github.com/customer-stories)
+
+    - [Business insights](https://github.com/solutions/executive-insights)
+
+    - [Trust Center](https://github.com/trust-center)
+
+  -
+
+    Add-ons
+
+    - [GitHub Advanced SecurityEnterprise-grade code security](https://github.com/security/advanced-security)
+
+    - [Copilot for businessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+
+    - [Premium SupportEnterprise-grade 24/7 support](https://github.com/enterprise/premium-support)
+
+-
+
+  Resources
+
+  -
+
+    Learn & Connect
+
+    - [Documentation](https://docs.github.com/en)
+
+    - [Resource center](https://github.com/resources)
+
+    - [Blog](https://github.blog/)
+
+    - [Events & webinars](https://github.com/resources/events)
+
+    - [Community Forum](https://github.com/orgs/community/discussions)
+
+    - [Customer Stories](https://github.com/customer-stories)
+
+    - [Integrations](https://github.com/marketplace)
+
+  -
+
+    Support
+
+    - [Customer support](https://help.github.com/)
+
+    - [Training](https://learn.github.com/skills)
+
+    - [GitHub Status](https://www.githubstatus.com/)
+
+  -
+
+    Company
+
+    - [About](https://github.com/about)
+
+    - [Partners](https://github.com/partners)
+
+    - [Changelog](https://github.blog/changelog/)
+
+  -
+
+    GitHub Universe
+
+    - [GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.](https://githubuniverse.com/)
+
+- [Pricing](https://github.com/pricing)
+
+Search
+
+[Sign in](/login?return_to=https%3A%2F%2Fgithub.com%2Fast-grep%2Fast-grep%2Fissues%2F2388)
+
+[Sign up](/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E%2Fvoltron%2Fissues_fragments%2Fissue_layout&source=header-repo&source_repo=ast-grep%2Fast-grep)
+
+1. [ast-grep](/ast-grep)
+
+2. [ast-grep](/ast-grep/ast-grep)
+
+## Repository navigation
+
+- [Code](/ast-grep/ast-grep)
+
+- [Issues (36)](/ast-grep/ast-grep/issues)
+
+- [Pull requests (3)](/ast-grep/ast-grep/pulls)
+
+- [Discussions](/ast-grep/ast-grep/discussions)
+
+- [Actions](/ast-grep/ast-grep/actions)
+
+- [Projects](/ast-grep/ast-grep/projects)
+
+- [Wiki](/ast-grep/ast-grep/wiki)
+
+- [Security and quality (3)](/ast-grep/ast-grep/security)
+
+- [Insights](/ast-grep/ast-grep/insights)
+
+More items
+
+# \[bug\] ast-grep run exit with the status 0 if no match \#2388
+
+[New issue](/login?return_to=https://github.com/ast-grep/ast-grep/issues/2388)
+
+[New issue](/login?return_to=https://github.com/ast-grep/ast-grep/issues/2388)
+
+Closed
+
+[\#2392](https://github.com/ast-grep/ast-grep/pull/2392)
+
+Closed
+
+[\[bug\] ast-grep run exit with the status 0 if no match](/ast-grep/ast-grep/issues/2388#top)\#2388
+
+[\#2392](https://github.com/ast-grep/ast-grep/pull/2392)
+
+Assignees
+
+[![Dsaquel](https://avatars.githubusercontent.com/u/91417411?s=64&u=7f3bc245a62bddd06959a4ae7703face4cd685f2&v=4)](/Dsaquel)
+
+Labels
+
+[bug](https://github.com/ast-grep/ast-grep/issues?q=state%3Aopen%20label%3A%22bug%22)
+
+## Description
+
+[![@Dsaquel](https://avatars.githubusercontent.com/u/91417411?u=7f3bc245a62bddd06959a4ae7703face4cd685f2&v=4&size=48)](https://github.com/Dsaquel)
+
+[Dsaquel](https://github.com/Dsaquel)
+
+opened [on Dec 13, 2025](https://github.com/ast-grep/ast-grep/issues/2388#issue-3726477863)
+
+### Please read the FAQ for the bug you encountered.
+
+- I have read the existing FAQ
+
+### ⏯ Playground Link
+
+[https://ast-grep.github.io/playground.html#eyJtb2RlIjoiUGF0Y2giLCJsYW5nIjoiamF2YXNjcmlwdCIsInF1ZXJ5IjoiIiwicmV3cml0ZSI6IiIsInN0cmljdG5lc3MiOiJzbWFydCIsInNlbGVjdG9yIjoiIiwiY29uZmlnIjoiIiwic291cmNlIjoiZm9vKCkifQ==](https://ast-grep.github.io/playground.html#eyJtb2RlIjoiUGF0Y2giLCJsYW5nIjoiamF2YXNjcmlwdCIsInF1ZXJ5IjoiIiwicmV3cml0ZSI6IiIsInN0cmljdG5lc3MiOiJzbWFydCIsInNlbGVjdG9yIjoiIiwiY29uZmlnIjoiIiwic291cmNlIjoiZm9vKCkifQ==)
+
+### 💻 Code
+
+```
+//test.ts
+
+foo()
+```
+
+If i run the command `ast-grep run --pattern 'bar' test.ts` there will be no match and the exit status will be 0\.
+
+### 🙁 Actual behavior
+
+```
+echo 'foo' > test.ts
+ast-grep run -p 'bar' test.ts
+
+echo $status // 0
+```
+
+In other search binary like grep or ripgrep it will exit with the status 1 when there is no match.
+
+### 🙂 Expected behavior
+
+```
+echo 'foo' > test.ts
+ast-grep run -p 'bar' test.ts
+
+echo $status // 1
+```
+
+### Additional information about the issue
+
+*No response*
+
+## Activity
+
+1.
+
+   [![](https://avatars.githubusercontent.com/u/91417411?s=64&u=7f3bc245a62bddd06959a4ae7703face4cd685f2&v=4)Dsaquel](/Dsaquel)
+
+   added
+
+   [bug](/ast-grep/ast-grep/issues?q=state%3Aopen%20label%3A%22bug%22)
+
+   [on Dec 13, 2025](https://github.com/ast-grep/ast-grep/issues/2388#event-21544789659)
+
+2.
+
+   ### HerringtonDarkholme commented on Dec 13, 2025
+
+   [![@HerringtonDarkholme](https://avatars.githubusercontent.com/u/2883231?u=f4cc9a27d78043b9dade6198ba39b8f0d1a93d2a&v=4&size=48)](/HerringtonDarkholme)
+
+   [HerringtonDarkholme](/HerringtonDarkholme)
+
+   [on Dec 13, 2025](https://github.com/ast-grep/ast-grep/issues/2388#issuecomment-3649897037)
+
+   Last edited by HerringtonDarkholme
+
+   Member
+
+   Yes, ast-grep's `run` should keep the similar behavior as grep/ripgrep.
+
+   If any one want to grab this
+
+   - please add test cases
+
+   - make sure other commands not be impacted, especially `scan`. that is, scan should return 0 if no match, since there is no error
+
+   - update doc in [https://github.com/ast-grep/ast-grep.github.io](https://github.com/ast-grep/ast-grep.github.io)
+
+3.
+
+   ### Dsaquel commented on Dec 13, 2025
+
+   [![@Dsaquel](https://avatars.githubusercontent.com/u/91417411?u=7f3bc245a62bddd06959a4ae7703face4cd685f2&v=4&size=48)](/Dsaquel)
+
+   [Dsaquel](/Dsaquel)
+
+   [on Dec 13, 2025](https://github.com/ast-grep/ast-grep/issues/2388#issuecomment-3649898321)
+
+   ContributorAuthor
+
+   Thanks for your quick response, i can work on this 😃 .
+
+4.
+
+   [![](https://avatars.githubusercontent.com/u/2883231?s=64&u=f4cc9a27d78043b9dade6198ba39b8f0d1a93d2a&v=4)HerringtonDarkholme](/HerringtonDarkholme)
+
+   assigned
+
+   [Dsaquel](/Dsaquel)
+
+   [on Dec 13, 2025](https://github.com/ast-grep/ast-grep/issues/2388#event-21544808123)
+
+5.
+
+   [![](https://avatars.githubusercontent.com/u/2883231?s=64&u=f4cc9a27d78043b9dade6198ba39b8f0d1a93d2a&v=4)HerringtonDarkholme](/HerringtonDarkholme)
+
+   closed this as [completed](/ast-grep/ast-grep/issues?q=is%3Aissue%20state%3Aclosed%20archived%3Afalse%20reason%3Acompleted)in [\#2392](https://github.com/ast-grep/ast-grep/pull/2392)[on Dec 14, 2025](https://github.com/ast-grep/ast-grep/issues/2388#event-21552578016)
+
+[Sign up for free](/signup?return_to=https://github.com/ast-grep/ast-grep/issues/2388) **to join this conversation on GitHub.** Already have an account? [Sign in to comment](/login?return_to=https://github.com/ast-grep/ast-grep/issues/2388)
+
+## Metadata
+
+## Metadata
+
+### Assignees
+
+- [![@Dsaquel](https://avatars.githubusercontent.com/u/91417411?s=64&u=7f3bc245a62bddd06959a4ae7703face4cd685f2&v=4)](/Dsaquel)
+
+  Dsaquel
+
+### Labels
+
+[bug](https://github.com/ast-grep/ast-grep/issues?q=state%3Aopen%20label%3A%22bug%22)
+
+### Type
+
+No type
+
+### Projects
+
+No projects
+
+### Milestone
+
+No milestone
+
+### Relationships
+
+None yet
+
+### Development
+
+No branches or pull requests
+
+## Issue actions
+
+- ![](https://github.githubassets.com/assets/github-copilot-app-light-15ad5534265eeacd.svg)Open in GitHub Copilot app
+
+## Footer
+
+[](https://github.com) © 2026 GitHub, Inc.
+
+### Footer navigation
+
+- [Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
+
+- [Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
+
+- [Security](https://github.com/security)
+
+- [Status](https://www.githubstatus.com/)
+
+- [Community](https://github.community/)
+
+- [Docs](https://docs.github.com/)
+
+- [Contact](https://support.github.com?tags=dotcom-footer)
+
+- Manage cookies
+
+- Do not share my personal information

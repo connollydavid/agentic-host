@@ -1,0 +1,86 @@
+Releases - Docs.rs
+        
+    
+
+    
+
+    
+        
+            
+
+                
+                
+                    
+                    Docs.rs
+                
+                
+                
+
+                
+                    
+                        docs.rs
+                         About docs.rs Badges Builds Metadata Shorthand URLs Download Rustdoc JSON Build queue Privacy policy
+                        
+                    
+                
+                
+                        Rust
+                        
+                            Rust website
+                            The Book
+
+                            Standard Library API Reference
+
+                            Rust by Example
+
+                            The Cargo Guide
+
+                            Clippy Documentation
+                        
+                    
+                
+                
+                
+                    
+                        
+                    
+
+                    
+                    
+                    
+                
+            
+        
+    
+
+
+
+
+    
+        
+            
+                Search results for 'BPath'
+            
+        
+    
+
+    
+        
+
+    
+        Sort by
+        
+            
+        
+        
+        
+                Relevance
+                All-Time Downloads
+                Recent Downloads
+                Recent Updates
+                Newly Added
+        
+    
+
+
+                talk-rs-0.11.0Voice dictation for Linux -- record, transcribe, and pasteNov 07, 2026libpath-0.0.4Path parsing library (for Rust)Nov 04, 2026

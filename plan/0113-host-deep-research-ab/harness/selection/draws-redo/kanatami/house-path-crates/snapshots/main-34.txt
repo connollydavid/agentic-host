@@ -1,0 +1,247 @@
+OsUnit in os_str_bytes - Rust
+
+
+
+
+
+    
+        
+            
+
+                
+                
+                    
+                    Docs.rs
+                
+    
+            
+                
+                os_str_bytes-7.2.1
+            
+                
+                
+                    
+                        os_str_bytes 7.2.1
+                        
+                    
+                         Permalink
+                        
+                    
+                        
+                             Docs.rs crate page
+                        
+                    
+                            
+                            MIT OR Apache-2.0
+                        
+                            
+                                 22 November 2026
+                            
+                        
+
+                
+                    
+                        
+                            Links
+
+                            
+                                    
+                                         Repository
+                                    
+                                
+                                
+                                     crates.io
+                                
+                            
+
+                            
+                            
+                                
+                                     Source
+                                
+                            
+                        
+                    
+                        
+                            Owners
+                                    
+                                         dylni
+                                    
+                                
+                    
+                
+
+                
+                    
+                        
+                            Dependencies
+
+                            
+                            
+                                
+                                    
+                                        
+                memchr ^2.3.5
+                
+                    normal
+                    
+                        optional
+                    
+                
+            
+        
+                fastrand ^2.0
+                
+                    dev
+                    
+                
+            
+        
+                lazy_static ^1.0.3
+                
+                    dev
+                    
+                
+            
+        
+                tempfile ^3.8
+                
+                    dev
+                    
+                
+            
+        
+                                    
+                                
+                            
+                        
+                    
+
+                    
+                        
+                            Versions
+
+                            
+                                
+                                    
+                                
+                            
+                        
+                    
+                
+                    
+                    
+                    
+                        
+                            
+                                
+                                    
+                                        100%
+                                        of the crate is documented
+                                    
+                                
+                            
+                        
+                    
+        
+                
+                    
+                    Platform
+                
+
+                
+                
+            x86_64-unknown-linux-gnu
+        
+            
+                
+                    
+                    Feature flags
+                
+            
+        
+    
+    
+
+                
+                
+
+                
+                    
+                        docs.rs
+                         About docs.rs Badges Builds Metadata Shorthand URLs Download Rustdoc JSON Build queue Privacy policy
+                        
+                    
+                
+                
+                        Rust
+                        
+                            Rust website
+                            The Book
+
+                            Standard Library API Reference
+
+                            Rust by Example
+
+                            The Cargo Guide
+
+                            Clippy Documentation
+                        
+                    
+                
+                
+                
+                    
+                        
+                    
+
+                    
+                    
+                    
+                
+            
+        
+    
+
+
+
+
+
+
+Skip to main contentOsUnitos_str_bytes7.2.1OsUnitMethodsto_u64Trait ImplementationsCloneCopyDebugFrom<OsUnit>HashPartialEqPartialOrdStructuralPartialEqAuto Trait ImplementationsForgetFreezeMoveRefUnwindSafeSendSyncUnpinUnsafeUnpinUnwindSafeBlanket ImplementationsAnyBorrow<T>BorrowMut<T>CloneToUninitFrom<T>Into<U>ToOwnedTryFrom<U>TryInto<U>In crate os_str_bytesos_str_bytesStruct OsUnit Copy item pathSource pub struct OsUnit(/* private fields */);Available on crate feature raw_os_str only.Expand descriptionThe smallest unit of an unspecified platform-specific encoding permissible
+for interchange.
+Unlike the results of OsStr::as_encoded_bytes and similar methods, this
+unit may be stored and displayed to users in errors.
+Instances are usually constructed using OsUnits.
+Implementations§Source§impl OsUnitSourcepub fn to_u64(&self) -> u64Returns a unique integer unambiguously representing the unit.
+The returned value can be useful for display to users in escaped form
+but should otherwise be treated as meaningless.
+§Implementation
+Currently, this method can return:
+
+bytes (0x00 - 0xFF) – typically represented as \xFF.
+multi-byte units (0x100 - 0x10F_FFF) – typically represented as
+\u10FFFF.
+
+Future updates may return greater values, so callers are expected to
+handle them as well.
+However, the implementation is subject to change. This section is only
+informative.
+Trait Implementations§Source§impl Clone for OsUnitSource§fn clone(&self) -> SelfReturns a duplicate of the value. Read more1.0.0 (const: unstable) · Source§fn clone_from(&mut self, source: &Self)Performs copy-assignment from source. Read moreSource§impl Copy for OsUnitSource§impl Debug for OsUnitSource§fn fmt(&self, f: &mut Formatter<'_>) -> ResultFormats the value using the given formatter. Read moreSource§impl From<OsUnit> for u64Source§fn from(value: OsUnit) -> SelfConverts to this type from the input type.Source§impl Hash for OsUnitSource§fn hash<__H: Hasher>(&self, state: &mut __H)Feeds this value into the given Hasher. Read more1.3.0 · Source§fn hash_slice<H>(data: &[Self], state: &mut H)where
+    H: Hasher,
+    Self: Sized,Feeds a slice of this type into the given Hasher. Read moreSource§impl PartialEq for OsUnitSource§fn eq(&self, other: &Self) -> boolEquality operator ==. Read more1.0.0 (const: unstable) · Source§fn ne(&self, other: &Rhs) -> boolInequality operator !=. Read moreSource§impl PartialOrd for OsUnitSource§fn partial_cmp(&self, other: &Self) -> Option<Ordering>This method returns an ordering between self and other values if one exists. Read more1.0.0 (const: unstable) · Source§fn lt(&self, other: &Rhs) -> boolTests less than (for self and other) and is used by the < operator. Read more1.0.0 (const: unstable) · Source§fn le(&self, other: &Rhs) -> boolTests less than or equal to (for self and other) and is used by the
+<= operator. Read more1.0.0 (const: unstable) · Source§fn gt(&self, other: &Rhs) -> boolTests greater than (for self and other) and is used by the >
+operator. Read more1.0.0 (const: unstable) · Source§fn ge(&self, other: &Rhs) -> boolTests greater than or equal to (for self and other) and is used by
+the >= operator. Read moreSource§impl StructuralPartialEq for OsUnitAuto Trait Implementations§§impl Forget for OsUnit§impl Freeze for OsUnit§impl Move for OsUnit§impl RefUnwindSafe for OsUnit§impl Send for OsUnit§impl Sync for OsUnit§impl Unpin for OsUnit§impl UnsafeUnpin for OsUnit§impl UnwindSafe for OsUnitBlanket Implementations§Source§impl<T> Any for Twhere
+    T: 'static + ?Sized,Source§fn type_id(&self) -> TypeIdGets the TypeId of self. Read moreSource§impl<T> Borrow<T> for Twhere
+    T: ?Sized,Source§fn borrow(&self) -> &TImmutably borrows from an owned value. Read moreSource§impl<T> BorrowMut<T> for Twhere
+    T: ?Sized,Source§fn borrow_mut(&mut self) -> &mut TMutably borrows from an owned value. Read moreSource§impl<T> CloneToUninit for Twhere
+    T: Clone,Source§unsafe fn clone_to_uninit(&self, dest: *mut u8)🔬This is a nightly-only experimental API. (clone_to_uninit)Performs copy-assignment from self to dest. Read moreSource§impl<T> From<T> for TSource§fn from(t: T) -> TReturns the argument unchanged.
+Source§impl<T, U> Into<U> for Twhere
+    U: From<T>,Source§fn into(self) -> UCalls U::from(self).
+That is, this conversion is whatever the implementation of
+From<T> for U chooses to do.
+Source§impl<T> ToOwned for Twhere
+    T: Clone,Source§type Owned = TThe resulting type after obtaining ownership.Source§fn to_owned(&self) -> TCreates owned data from borrowed data, usually by cloning. Read moreSource§fn clone_into(&self, target: &mut T)Uses borrowed data to replace owned data, usually by cloning. Read moreSource§impl<T, U> TryFrom<U> for Twhere
+    U: Into<T>,Source§type Error = !The type returned in the event of a conversion error.Source§fn try_from(value: U) -> Result<T, !>Performs the conversion.Source§impl<T, U> TryInto<U> for Twhere
+    U: TryFrom<T>,Source§type Error = <U as TryFrom<T>>::ErrorThe type returned in the event of a conversion error.Source§fn try_into(self) -> Result<U, <U as TryFrom<T>>::Error>Performs the conversion.

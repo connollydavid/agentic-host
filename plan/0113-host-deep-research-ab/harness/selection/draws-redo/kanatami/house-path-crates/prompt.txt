@@ -1,0 +1,3 @@
+Use the installed web-search-deep skill: follow its protocol over the question. Write your output in the current working directory. Do not ask clarifying questions; proceed with stated assumptions.
+
+Question: For a Rust CLI that must classify file paths that are not valid UTF-8, compare the bstr and os_str_bytes crates and decide which the house should adopt. Name the byte-path type each exposes and the license each carries.

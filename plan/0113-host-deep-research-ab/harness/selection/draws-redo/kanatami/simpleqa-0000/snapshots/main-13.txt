@@ -1,0 +1,56 @@
+{{Short description|Science award}}
+{{More citations needed|date=July 2020}}
+{{Infobox award
+
+| image_size  = 140
+| name        = IEEE Frank Rosenblatt Award
+| awarded_for = Outstanding contribution(s) to the advancement of the design, practice, techniques, or theory in biologically and linguistically motivated computational paradigms, including but not limited to neural networks, connectionist systems, evolutionary computation, fuzzy systems, and hybrid intelligent systems in which these paradigms are contained 
+| presenter   = [[Institute of Electrical and Electronics Engineers]]
+| country     = 
+| first_award = 2004
+| website     = [https://corporate-awards.ieee.org/award/ieee-frank-rosenblatt-award/ IEEE Frank Rosenblatt Award]
+}}
+
+The '''IEEE Frank Rosenblatt Award''' is  a [[Institute of Electrical and Electronics Engineers#Technical field awards|Technical Field Award]] established by the [[Institute of Electrical and Electronics Engineers]] Board of Directors in 2004.  This award is presented for outstanding contributions to the advancement of the design, practice, techniques, or theory in biologically and linguistically motivated computational paradigms and systems, including neural networks, connectionist systems, evolutionary computation, fuzzy systems, and hybrid intelligent systems in which these paradigms are contained.  
+
+The award may be presented to an individual, multiple recipients, or a team of up to three people. It is named for [[Frank Rosenblatt]], creator of the [[perceptron]].
+
+Recipients of this award receive a bronze medal, certificate, and honorarium.
+
+== Recipients ==
+* 2027: [[Shun-Ichi Amari]]
+* 2026: [[Andrew G. Barto]] & [[Richard S. Sutton]]
+* 2025: [[Yaochu Jin]]
+* 2024: [[Bernadette Bouchon-Meunier]]
+* 2023: Marios Polycarpou
+* 2022: [[Paul Werbos]]
+* 2021: James M. Keller
+* 2020: [[Xin Yao]]
+* 2019: [[Erkki Oja]]<ref>{{Cite web|url=https://www.ijcnn.org/rosenblatt-award|title = 2019 IEEE Frank Rosenblatt Award}}</ref><ref>{{Cite web|url=https://www.aalto.fi/en/news/erkki-oja-has-been-awarded-the-frank-rosenblatt-award-for-his-achievements-in-artificial|title=Erkki Oja has been awarded the Frank Rosenblatt Award for his achievements in artificial intelligence research &#124; Aalto University}}</ref>
+* 2018: [[Enrique H. Ruspini]]
+* 2017: [[Stephen Grossberg]]
+* 2016: [[Ronald R. Yager]]
+* 2015: [[Marco Dorigo]]
+* 2014: [[Geoffrey E. Hinton]]
+* 2013: [[Terrence Sejnowski]]
+* 2012: [[Vladimir Vapnik]]
+* 2011: [[Hans-Paul Schwefel]]
+* 2010: [[Michio Sugeno]]
+* 2009: [[John Joseph Hopfield|John J. Hopfield]]
+* 2008: [[Teuvo Kohonen]]
+* 2007: [[James C. Bezdek]]
+* 2006: [[Lawrence Fogel|Lawrence J. Fogel]]
+
+== References ==
+{{reflist}}
+
+== External links ==
+*[https://corporate-awards.ieee.org/award/ieee-frank-rosenblatt-award/ IEEE Frank Rosenblatt Award page at IEEE Computational Intelligence Society]
+*[https://web.archive.org/web/20211216193822/https://www.ieee.org/content/dam/ieee-org/ieee/web/org/about/awards/recipients/rosenblatt-rl.pdf List of IEEE Frank Rosenblatt Award recipients]
+
+{{List of IEEE awards}}
+
+[[Category:IEEE technical field awards|Frank Rosenblatt Award]]
+
+
+{{sci-award-stub}}

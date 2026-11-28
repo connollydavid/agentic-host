@@ -1,0 +1,7 @@
+{
+  "arm": "samber",
+  "task": "selection/house-path-crates",
+  "status": "excluded",
+  "reason": "The report cites 88 source URL(s), but the run fetched 18 of them; the ledger cannot carry a quote for a page the run never fetched.",
+  "evidence": "report.md cites 88 URL(s); the fetch log carries 28 URL(s). Missing snapshots: https://crates.io/crates/bstr, https://docs.rs/bstr/latest/bstr/#file-paths-and-os-strings, https://crates.io/crates/os_str_bytes, https://docs.rs/os_str_bytes/latest/os_str_bytes/trait.OsStrBytes.html, https://docs.rs/os_str_bytes/latest/os_str_bytes/struct.RawOsStr.html, https://docs.rs/os_str_bytes/latest/os_str_bytes/#encoding-conversions."
+}

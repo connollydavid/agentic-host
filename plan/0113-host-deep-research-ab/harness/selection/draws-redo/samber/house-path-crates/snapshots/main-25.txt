@@ -1,0 +1,284 @@
+[ Docs.rs](/)
+
+- [ regex-1.13.2](# "An implementation of regular expressions for Rust. This implementation uses finite automata and guarantees linear time matching on all inputs.")
+
+  - regex 1\.13.2
+
+  - [ Permalink](/regex/1.13.2/regex/bytes/ "Get a link to this specific version")
+
+  - [ Docs.rs crate page](/crate/regex/latest "See regex in docs.rs")
+
+  - [MIT](https://spdx.org/licenses/MIT) OR [Apache-2.0](https://spdx.org/licenses/Apache-2.0)
+
+  - 18 November 2026
+
+  - Links
+
+  - [ Homepage](https://github.com/rust-lang/regex)
+
+  - [ Repository](https://github.com/rust-lang/regex)
+
+  - [ crates.io](https://crates.io/crates/regex "See regex in crates.io")
+
+  - [ Source](/crate/regex/latest/source/ "Browse source of regex-1.13.2")
+
+  - Owners
+
+  - [ BurntSushi](https://crates.io/users/BurntSushi)
+
+  - [ github:rust-lang-nursery:regex-owners](https://crates.io/teams/github:rust-lang-nursery:regex-owners)
+
+  - [ rust-lang-owner](https://crates.io/users/rust-lang-owner)
+
+  - Dependencies
+
+  -
+
+    - [ aho-corasick ^1.0.0 *normal* *optional*](/aho-corasick/^1.0.0/)
+
+    - [ memchr ^2.6.0 *normal* *optional*](/memchr/^2.6.0/)
+
+    - [ regex-automata ^0.4.19 *normal*](/regex-automata/^0.4.19/)
+
+    - [ regex-syntax ^0.8.12 *normal*](/regex-syntax/^0.8.12/)
+
+    - [ anyhow ^1.0.69 *dev*](/anyhow/^1.0.69/)
+
+    - [ doc-comment ^0.3 *dev*](/doc-comment/^0.3/)
+
+    - [ env\_logger ^0.9.3 *dev*](/env_logger/^0.9.3/)
+
+    - [ quickcheck ^1.0.3 *dev*](/quickcheck/^1.0.3/)
+
+    - [ regex-test ^0.1.0 *dev*](/regex-test/^0.1.0/)
+
+  - Versions
+
+  -
+
+  - [ **100%** of the crate is documented](/crate/regex/latest)
+
+- [ Platform](#)
+
+  - [x86\_64-unknown-linux-gnu](/crate/regex/latest/target-redirect/regex/bytes/)
+
+- [ Feature flags](/crate/regex/latest/features "Browse available feature flags of regex-1.13.2")
+
+-
+
+- [docs.rs](#)
+
+  - [ About docs.rs](/about)
+
+  - [ Badges](/about/badges)
+
+  - [ Builds](/about/builds)
+
+  - [ Metadata](/about/metadata)
+
+  - [ Shorthand URLs](/about/redirections)
+
+  - [ Download](/about/download)
+
+  - [ Rustdoc JSON](/about/rustdoc-json)
+
+  - [ Build queue](/releases/queue)
+
+  - [ Privacy policy](https://foundation.rust-lang.org/policies/privacy-policy/#docs.rs)
+
+- [Rust](#)
+
+  - [Rust website](https://www.rust-lang.org/)
+
+  - [The Book](https://doc.rust-lang.org/book/)
+
+  - [Standard Library API Reference](https://doc.rust-lang.org/std/)
+
+  - [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+
+  - [The Cargo Guide](https://doc.rust-lang.org/cargo/guide/)
+
+  - [Clippy Documentation](https://doc.rust-lang.org/nightly/clippy)
+
+[Skip to main content](#main-content)
+
+## [Module bytes](#)
+
+## [regex](../../regex/index.html)1\.13.2
+
+## [Module bytes](#)
+
+### [Sections](#)
+
+- [Example: match null terminated string](#example-match-null-terminated-string "Example: match null terminated string")
+
+- [Example: selectively enable Unicode support](#example-selectively-enable-unicode-support "Example: selectively enable Unicode support")
+
+- [Syntax](#syntax "Syntax")
+
+- [Performance](#performance "Performance")
+
+### [Module Items](#macros)
+
+- [Macros](#macros "Macros")
+
+- [Structs](#structs "Structs")
+
+- [Traits](#traits "Traits")
+
+- [Type Aliases](#types "Type Aliases")
+
+## [In crate regex](../index.html)
+
+[regex](../index.html)
+
+# Module bytes Copy item path
+
+[Source](../../src/regex/bytes.rs.html#1-95)
+
+Expand description
+
+Search for regex matches in `&[u8]` haystacks.
+
+This module provides a nearly identical API via [`Regex`](struct.Regex.html "struct regex::bytes::Regex") to the one found in the top-level of this crate. There are two important differences:
+
+1. Matching is done on `&[u8]` instead of `&str`. Additionally, `Vec<u8>` is used where `String` would have been used in the top-level API.
+
+2. Unicode support can be disabled even when disabling it would result in matching invalid UTF-8 bytes.
+
+## [§](#example-match-null-terminated-string)Example: match null terminated string
+
+This shows how to find all null-terminated strings in a slice of bytes. This works even if a C string contains invalid UTF-8.
+
+~~~
+use regex::bytes::Regex;
+
+let re = Regex::new(r"(?-u)(?<cstr>[^\x00]+)\x00").unwrap();
+let hay = b"foo\x00qu\xFFux\x00baz\x00";
+
+// Extract all of the strings without the NUL terminator from each match.
+// The unwrap is OK here since a match requires the `cstr` capture to match.
+let cstrs: Vec<&[u8]> =
+    re.captures_iter(hay)
+      .map(|c| c.name("cstr").unwrap().as_bytes())
+      .collect();
+assert_eq!(cstrs, vec![&b"foo"[..], &b"qu\xFFux"[..], &b"baz"[..]]);
+~~~
+
+## [§](#example-selectively-enable-unicode-support)Example: selectively enable Unicode support
+
+This shows how to match an arbitrary byte pattern followed by a UTF-8 encoded string (e.g., to extract a title from a Matroska file):
+
+~~~
+use regex::bytes::Regex;
+
+let re = Regex::new(
+    r"(?-u)\x7b\xa9(?:[\x80-\xfe]|[\x40-\xff].)(?u:(.*))"
+).unwrap();
+let hay = b"\x12\xd0\x3b\x5f\x7b\xa9\x85\xe2\x98\x83\x80\x98\x54\x76\x68\x65";
+
+// Notice that despite the `.*` at the end, it will only match valid UTF-8
+// because Unicode mode was enabled with the `u` flag. Without the `u` flag,
+// the `.*` would match the rest of the bytes regardless of whether they were
+// valid UTF-8.
+let (_, [title]) = re.captures(hay).unwrap().extract();
+assert_eq!(title, b"\xE2\x98\x83");
+// We can UTF-8 decode the title now. And the unwrap here
+// is correct because the existence of a match guarantees
+// that `title` is valid UTF-8.
+let title = std::str::from_utf8(title).unwrap();
+assert_eq!(title, "☃");
+~~~
+
+In general, if the Unicode flag is enabled in a capture group and that capture is part of the overall match, then the capture is *guaranteed* to be valid UTF-8.
+
+## [§](#syntax)Syntax
+
+The supported syntax is pretty much the same as the syntax for Unicode regular expressions with a few changes that make sense for matching arbitrary bytes:
+
+1. The `u` flag can be disabled even when disabling it might cause the regex to match invalid UTF-8. When the `u` flag is disabled, the regex is said to be in “ASCII compatible” mode.
+
+2. In ASCII compatible mode, Unicode character classes are not allowed. Literal Unicode scalar values outside of character classes are allowed.
+
+3. In ASCII compatible mode, Perl character classes (`\w`, `\d` and `\s`) revert to their typical ASCII definition. `\w` maps to `[[:word:]]`, `\d` maps to `[[:digit:]]` and `\s` maps to `[[:space:]]`.
+
+4. In ASCII compatible mode, word boundaries use the ASCII compatible `\w` to determine whether a byte is a word byte or not.
+
+5. Hexadecimal notation can be used to specify arbitrary bytes instead of Unicode codepoints. For example, in ASCII compatible mode, `\xFF` matches the literal byte `\xFF`, while in Unicode mode, `\xFF` is the Unicode codepoint `U+00FF` that matches its UTF-8 encoding of `\xC3\xBF`. Similarly for octal notation when enabled.
+
+6. In ASCII compatible mode, `.` matches any *byte* except for `\n`. When the `s` flag is additionally enabled, `.` matches any byte.
+
+## [§](#performance)Performance
+
+In general, one should expect performance on `&[u8]` to be roughly similar to performance on `&str`.
+
+## Macros[§](#macros)
+
+**[regex](macro.regex.html "macro regex::bytes::regex")**
+: A convenient way to construct regex patterns from string literals.
+
+## Structs[§](#structs)
+
+**[CaptureLocations](struct.CaptureLocations.html "struct regex::bytes::CaptureLocations")**
+: A low level representation of the byte offsets of each capture group.
+
+**[CaptureMatches](struct.CaptureMatches.html "struct regex::bytes::CaptureMatches")**
+: An iterator over all non-overlapping capture matches in a haystack.
+
+**[CaptureNames](struct.CaptureNames.html "struct regex::bytes::CaptureNames")**
+: An iterator over the names of all capture groups in a regex.
+
+**[Captures](struct.Captures.html "struct regex::bytes::Captures")**
+: Represents the capture groups for a single match.
+
+**[Match](struct.Match.html "struct regex::bytes::Match")**
+: Represents a single match of a regex in a haystack.
+
+**[Matches](struct.Matches.html "struct regex::bytes::Matches")**
+: An iterator over all non-overlapping matches in a haystack.
+
+**[NoExpand](struct.NoExpand.html "struct regex::bytes::NoExpand")**
+: A helper type for forcing literal string replacement.
+
+**[Regex](struct.Regex.html "struct regex::bytes::Regex")**
+: A compiled regular expression for searching Unicode haystacks.
+
+**[RegexBuilder](struct.RegexBuilder.html "struct regex::bytes::RegexBuilder")**
+: A configurable builder for a [`Regex`](struct.Regex.html "struct regex::bytes::Regex").
+
+**[RegexSet](struct.RegexSet.html "struct regex::bytes::RegexSet")**
+: Match multiple, possibly overlapping, regexes in a single search.
+
+**[RegexSetBuilder](struct.RegexSetBuilder.html "struct regex::bytes::RegexSetBuilder")**
+: A configurable builder for a [`RegexSet`](struct.RegexSet.html "struct regex::bytes::RegexSet").
+
+**[ReplacerRef](struct.ReplacerRef.html "struct regex::bytes::ReplacerRef")**
+: A by-reference adaptor for a [`Replacer`](trait.Replacer.html "trait regex::bytes::Replacer").
+
+**[SetMatches](struct.SetMatches.html "struct regex::bytes::SetMatches")**
+: A set of matches returned by a regex set.
+
+**[SetMatchesIntoIter](struct.SetMatchesIntoIter.html "struct regex::bytes::SetMatchesIntoIter")**
+: An owned iterator over the set of matches from a regex set.
+
+**[SetMatchesIter](struct.SetMatchesIter.html "struct regex::bytes::SetMatchesIter")**
+: A borrowed iterator over the set of matches from a regex set.
+
+**[Split](struct.Split.html "struct regex::bytes::Split")**
+: An iterator over all substrings delimited by a regex match.
+
+**[SplitN](struct.SplitN.html "struct regex::bytes::SplitN")**
+: An iterator over at most `N` substrings delimited by a regex match.
+
+**[SubCaptureMatches](struct.SubCaptureMatches.html "struct regex::bytes::SubCaptureMatches")**
+: An iterator over all group matches in a [`Captures`](struct.Captures.html "struct regex::bytes::Captures") value.
+
+## Traits[§](#traits)
+
+**[Replacer](trait.Replacer.html "trait regex::bytes::Replacer")**
+: A trait for types that can be used to replace matches in a haystack.
+
+## Type Aliases[§](#types)
+
+**[Locations](type.Locations.html "type regex::bytes::Locations")**
+: A type alias for `CaptureLocations` for backwards compatibility.

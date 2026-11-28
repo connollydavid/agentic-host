@@ -1,0 +1,302 @@
+OsStrBytes in os_str_bytes - Rust
+
+
+
+
+
+    
+        
+            
+
+                
+                
+                    
+                    Docs.rs
+                
+    
+            
+                
+                os_str_bytes-7.2.1
+            
+                
+                
+                    
+                        os_str_bytes 7.2.1
+                        
+                    
+                         Permalink
+                        
+                    
+                        
+                             Docs.rs crate page
+                        
+                    
+                            
+                            MIT OR Apache-2.0
+                        
+                            
+                                 22 November 2026
+                            
+                        
+
+                
+                    
+                        
+                            Links
+
+                            
+                                    
+                                         Repository
+                                    
+                                
+                                
+                                     crates.io
+                                
+                            
+
+                            
+                            
+                                
+                                     Source
+                                
+                            
+                        
+                    
+                        
+                            Owners
+                                    
+                                         dylni
+                                    
+                                
+                    
+                
+
+                
+                    
+                        
+                            Dependencies
+
+                            
+                            
+                                
+                                    
+                                        
+                memchr ^2.3.5
+                
+                    normal
+                    
+                        optional
+                    
+                
+            
+        
+                fastrand ^2.0
+                
+                    dev
+                    
+                
+            
+        
+                lazy_static ^1.0.3
+                
+                    dev
+                    
+                
+            
+        
+                tempfile ^3.8
+                
+                    dev
+                    
+                
+            
+        
+                                    
+                                
+                            
+                        
+                    
+
+                    
+                        
+                            Versions
+
+                            
+                                
+                                    
+                                
+                            
+                        
+                    
+                
+                    
+                    
+                    
+                        
+                            
+                                
+                                    
+                                        100%
+                                        of the crate is documented
+                                    
+                                
+                            
+                        
+                    
+        
+                
+                    
+                    Platform
+                
+
+                
+                
+            x86_64-unknown-linux-gnu
+        
+            
+                
+                    
+                    Feature flags
+                
+            
+        
+    
+    
+
+                
+                
+
+                
+                    
+                        docs.rs
+                         About docs.rs Badges Builds Metadata Shorthand URLs Download Rustdoc JSON Build queue Privacy policy
+                        
+                    
+                
+                
+                        Rust
+                        
+                            Rust website
+                            The Book
+
+                            Standard Library API Reference
+
+                            Rust by Example
+
+                            The Cargo Guide
+
+                            Clippy Documentation
+                        
+                    
+                
+                
+                
+                    
+                        
+                    
+
+                    
+                    
+                    
+                
+            
+        
+    
+
+
+
+
+
+
+Skip to main contentOsStrBytesos_str_bytes7.2.1OsStrBytesRequired Methodsassert_from_raw_bytesfrom_io_bytesfrom_raw_bytesto_io_bytesto_io_bytes_lossyto_raw_bytesDyn CompatibilityImplementations on Foreign TypesOsStrPathImplementorsIn crate os_str_bytesos_str_bytesTrait OsStrBytes Copy item pathSource pub trait OsStrBytes: Sealed + ToOwned {
+    // Required methods
+    fn assert_from_raw_bytes<'a, S>(string: S) -> Cow<'a, Self>
+       where S: Into<Cow<'a, [u8]>>;
+    fn from_io_bytes(string: &[u8]) -> Option<&Self>;
+    fn from_raw_bytes<'a, S>(string: S) -> Result<Cow<'a, Self>, EncodingError>
+       where S: Into<Cow<'a, [u8]>>;
+    fn to_io_bytes(&self) -> Option<&[u8]>;
+    fn to_io_bytes_lossy(&self) -> Cow<'_, [u8]>;
+    fn to_raw_bytes(&self) -> Cow<'_, [u8]>;
+}Expand descriptionA platform agnostic variant of OsStrExt.
+For more information, see the module-level documentation.
+Required Methods§Sourcefn assert_from_raw_bytes<'a, S>(string: S) -> Cow<'a, Self>where
+    S: Into<Cow<'a, [u8]>>,Available on crate feature conversions only.Converts a byte string into an equivalent platform-native string.
+§Panics
+Panics if the string is not valid for the unspecified encoding
+used by this crate.
+§Examples
+use std::env;
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytes;
+
+let os_string = env::current_exe()?;
+let os_bytes = os_string.to_raw_bytes();
+assert_eq!(os_string, OsStr::assert_from_raw_bytes(os_bytes));Sourcefn from_io_bytes(string: &[u8]) -> Option<&Self>Converts a byte string into an equivalent platform-native string, if it
+is IO-safe.
+§Examples
+use std::ffi::OsStr;
+use std::io;
+use std::io::Read;
+
+use os_str_bytes::OsStrBytes;
+
+let mut io_string = Vec::new();
+let _ = io::stdin().read_to_end(&mut io_string)?;
+let os_string = OsStr::from_io_bytes(&io_string).ok_or_else(|| {
+    io::Error::new(io::ErrorKind::InvalidInput, "invalid input")
+})?;
+println!("{:?}", os_string);Sourcefn from_raw_bytes<'a, S>(string: S) -> Result<Cow<'a, Self>, EncodingError>where
+    S: Into<Cow<'a, [u8]>>,Available on crate feature checked_conversions only.Converts a byte string into an equivalent platform-native string.
+assert_from_raw_bytes should almost always be used instead. For
+more information, see EncodingError.
+§Errors
+See documentation for EncodingError.
+§Examples
+use std::env;
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytes;
+
+let os_string = env::current_exe()?;
+let os_bytes = os_string.to_raw_bytes();
+assert_eq!(os_string, OsStr::from_raw_bytes(os_bytes).unwrap());Sourcefn to_io_bytes(&self) -> Option<&[u8]>Converts a platform-native string into an equivalent byte string, if it
+is IO-safe.
+§Examples
+use std::env;
+use std::io;
+use std::io::Write;
+
+use os_str_bytes::OsStrBytes;
+
+let os_string = env::current_exe()?;
+let io_string = os_string.to_io_bytes().ok_or_else(|| {
+    io::Error::new(io::ErrorKind::InvalidInput, "invalid input")
+})?;
+io::stdout().write_all(io_string)?;Sourcefn to_io_bytes_lossy(&self) -> Cow<'_, [u8]>Converts a platform-native string into an equivalent byte string.
+If the string is not IO-safe, invalid characters will be replaced
+with REPLACEMENT_CHARACTER.
+§Examples
+use std::env;
+use std::io;
+use std::io::Write;
+
+use os_str_bytes::OsStrBytes;
+
+let os_string = env::current_exe()?;
+let io_string = os_string.to_io_bytes_lossy();
+io::stdout().write_all(&io_string)?;Sourcefn to_raw_bytes(&self) -> Cow<'_, [u8]>Available on crate feature conversions only.Converts a platform-native string into an equivalent byte string.
+The returned string will use an unspecified encoding.
+§Examples
+use std::ffi::OsStr;
+
+use os_str_bytes::OsStrBytes;
+
+let string = "foobar";
+let os_string = OsStr::new(string);
+assert_eq!(string.as_bytes(), &*os_string.to_raw_bytes());Dyn Compatibility§This trait is not dyn compatible.In older versions of Rust, dyn compatibility was called "object safety".Implementations on Foreign Types§Source§impl OsStrBytes for OsStrSource§fn assert_from_raw_bytes<'a, S>(string: S) -> Cow<'a, Self>where
+    S: Into<Cow<'a, [u8]>>,Available on crate feature conversions only.Source§fn from_io_bytes(string: &[u8]) -> Option<&Self>Source§fn from_raw_bytes<'a, S>(string: S) -> Result<Cow<'a, Self>, EncodingError>where
+    S: Into<Cow<'a, [u8]>>,Available on crate feature checked_conversions only.Source§fn to_io_bytes(&self) -> Option<&[u8]>Source§fn to_io_bytes_lossy(&self) -> Cow<'_, [u8]>Source§fn to_raw_bytes(&self) -> Cow<'_, [u8]>Available on crate feature conversions only.Source§impl OsStrBytes for PathSource§fn assert_from_raw_bytes<'a, S>(string: S) -> Cow<'a, Self>where
+    S: Into<Cow<'a, [u8]>>,Available on crate feature conversions only.Source§fn from_io_bytes(string: &[u8]) -> Option<&Self>Source§fn from_raw_bytes<'a, S>(string: S) -> Result<Cow<'a, Self>, EncodingError>where
+    S: Into<Cow<'a, [u8]>>,Available on crate feature checked_conversions only.Source§fn to_io_bytes(&self) -> Option<&[u8]>Source§fn to_io_bytes_lossy(&self) -> Cow<'_, [u8]>Source§fn to_raw_bytes(&self) -> Cow<'_, [u8]>Available on crate feature conversions only.Implementors§

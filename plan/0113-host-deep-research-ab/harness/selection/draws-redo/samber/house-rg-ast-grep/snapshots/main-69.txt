@@ -1,0 +1,476 @@
+[Skip to content](#VPContent)
+
+[![](/logo.svg)ast-grep](/)
+
+SearchK
+
+Main Navigation [Guide](/guide/introduction)
+
+Reference
+
+[Command Line Interface](/reference/cli)
+
+[Rule Config](/reference/yaml)
+
+[Rule Object](/reference/rule)
+
+[Playground Manual](/reference/playground)
+
+Resources
+
+[FAQ](/advanced/faq)
+
+[Rule Examples](/catalog)
+
+[Custom Language](/advanced/custom-language)
+
+[Contributing](/contributing/how-to)
+
+[Blog](/blog)
+
+[Mastering ast-grep](https://leanpub.com/ast-grep)
+
+[Playground](/playground)
+
+[](https://github.com/ast-grep/ast-grep)[](https://discord.com/invite/4YZjf6htSQ)[](https://leanpub.com/ast-grep)
+
+Appearance
+
+[](https://github.com/ast-grep/ast-grep)[](https://discord.com/invite/4YZjf6htSQ)[](https://leanpub.com/ast-grep)
+
+Menu
+
+Return to top
+
+Sidebar Navigation
+
+[](/guide/introduction)
+
+[## Guide](/guide/introduction)
+
+[](/guide/quick-start)
+
+Quick Start
+
+[](/guide/pattern-syntax)
+
+Pattern Syntax
+
+[](/guide/rule-config)
+
+[### Rule Essentials](/guide/rule-config)
+
+[](/guide/rule-config/atomic-rule)
+
+Atomic Rule
+
+[](/guide/rule-config/relational-rule)
+
+Relational Rule
+
+[](/guide/rule-config/composite-rule)
+
+Composite Rule
+
+[](/guide/rule-config/utility-rule)
+
+Utility Rule
+
+[](/guide/scan-project)
+
+[### Project Setup](/guide/scan-project)
+
+[](/guide/project/project-config)
+
+Project Configuration
+
+[](/guide/project/lint-rule)
+
+Lint Rule
+
+[](/guide/test-rule)
+
+Test Your Rule
+
+[](/guide/project/severity)
+
+Error Report
+
+[](/guide/rewrite-code)
+
+[### Rewrite Code](/guide/rewrite-code)
+
+[](/guide/rewrite/transform)
+
+Transform Code
+
+[](/guide/rewrite/rewriter)
+
+Rewriter Rule
+
+[](/guide/tooling-overview)
+
+[### Tooling Overview](/guide/tooling-overview)
+
+[](/guide/outline-code)
+
+Outline Code
+
+[](/guide/tools/editors)
+
+Editor Integration
+
+[](/guide/tools/json)
+
+JSON mode
+
+[](/guide/api-usage)
+
+[### API Usage](/guide/api-usage)
+
+[](/guide/api-usage/js-api)
+
+JavaScript API
+
+[](/guide/api-usage/py-api)
+
+Python API
+
+[](/guide/api-usage/wasm-api)
+
+WebAssembly API
+
+[](/guide/api-usage/performance-tip)
+
+Performance Tip
+
+[](/catalog)
+
+[## Examples](/catalog)
+
+[](/catalog/c/)
+
+C
+
+[](/catalog/cpp/)
+
+C++
+
+[](/catalog/dart/)
+
+Dart
+
+[](/catalog/go/)
+
+Go
+
+[](/catalog/html/)
+
+HTML
+
+[](/catalog/java/)
+
+Java
+
+[](/catalog/kotlin/)
+
+Kotlin
+
+[](/catalog/python/)
+
+Python
+
+[](/catalog/ruby/)
+
+Ruby
+
+[](/catalog/rust/)
+
+Rust
+
+[](/catalog/typescript/)
+
+TypeScript
+
+[](/catalog/tsx/)
+
+TSX
+
+[](/catalog/yaml/)
+
+YAML
+
+## Cheat Sheet
+
+[](/cheatsheet/rule)
+
+Rule Cheat Sheet
+
+[](/cheatsheet/yaml)
+
+Config Cheat Sheet
+
+## Reference
+
+[](/reference/cli)
+
+[### Command Line Interface](/reference/cli)
+
+[](/reference/cli/run)
+
+ast-grep run
+
+[](/reference/cli/scan)
+
+ast-grep scan
+
+[](/reference/cli/test)
+
+ast-grep test
+
+[](/reference/cli/new)
+
+ast-grep new
+
+[](/reference/cli/outline)
+
+ast-grep outline
+
+[](/reference/sgconfig)
+
+Project Config
+
+[](/reference/yaml)
+
+[### Rule Config](/reference/yaml)
+
+[](/reference/yaml/fix)
+
+fix
+
+[](/reference/yaml/transformation)
+
+transformation
+
+[](/reference/yaml/rewriter)
+
+rewriter
+
+[](/reference/rule)
+
+[### Rule Object](/reference/rule)
+
+[](/reference/rule/esquery)
+
+ESQuery Style Kind
+
+[](/reference/outline-rules)
+
+[### Outline Extraction Rules](/reference/outline-rules)
+
+[](/reference/outline-rule-fields)
+
+Field Reference
+
+[](/reference/api)
+
+API Reference
+
+[](/reference/languages)
+
+Language List
+
+[](/reference/playground)
+
+Playground Manual
+
+## Advanced Topics
+
+[](/advanced/prompting)
+
+Using ast-grep with AI
+
+[](/advanced/faq)
+
+Frequently Asked Questions
+
+[](/advanced/how-ast-grep-works)
+
+[### How ast-grep Works](/advanced/how-ast-grep-works)
+
+[](/advanced/core-concepts)
+
+Core Concepts
+
+[](/advanced/pattern-parse)
+
+Pattern Syntax
+
+[](/advanced/match-algorithm)
+
+Pattern Match Algorithm
+
+[](/advanced/find-n-patch)
+
+How Rewrite Works
+
+[](/advanced/custom-language)
+
+Custom Language Support
+
+[](/advanced/language-injection)
+
+Multi-Language Documents
+
+[](/advanced/tool-comparison)
+
+Comparison with Other Tools
+
+## Contributing
+
+[](/contributing/how-to)
+
+Guide
+
+[](/contributing/development)
+
+Development
+
+[](/contributing/add-lang)
+
+Add New Language
+
+## Links
+
+[](https://leanpub.com/ast-grep)
+
+Mastering ast-grep
+
+[](/playground)
+
+Playground
+
+[](/blog)
+
+Blog
+
+[](https://marketplace.visualstudio.com/items?itemName=ast-grep.ast-grep-vscode)
+
+VSCode
+
+[](https://discord.com/invite/4YZjf6htSQ)
+
+Discord
+
+[](https://stackoverflow.com/questions/tagged/ast-grep)
+
+StackOverflow
+
+[](https://www.reddit.com/r/astgrep/)
+
+Reddit
+
+[](https://docs.rs/ast-grep-core/latest/ast_grep_core/)
+
+Docs.rs
+
+[](https://app.codemod.com/studio)
+
+Codemod Studio
+
+On this page
+
+# Project Configuration [​](#project-configuration)
+
+## Root Configuration File [​](#root-configuration-file)
+
+ast-grep supports using [YAML](https://yaml.org/) to configure its linting rules to scan your code repository. We need a root configuration file `sgconfig.yml` to specify directories where `ast-grep` can find all rules.
+
+In your project root, add `sgconfig.yml` with content as below.
+
+yaml
+
+```
+ruleDirs:
+  - rules
+```
+
+This instructs ast-grep to use all files *recursively* inside the `rules` folder as rule files.
+
+For example, suppose we have the following file structures.
+
+```
+my-awesome-project
+  |- rules
+  | |- no-var.yml
+  | |- no-bit-operation.yml
+  | |- my_custom_rules
+  |   |- custom-rule.yml
+  |   |- fancy-rule.yml
+  |- sgconfig.yml
+  |- not-a-rule.yml
+```
+
+All the YAML files under `rules` folder will be treated as rule files by `ast-grep`, while`not-a-rule.yml` is ignored.
+
+**Note, [`ast-grep scan`](/reference/cli/scan) requires a project configuration unless you supply `--rule` or `--inline-rules`.**
+
+Pro tip
+
+We can also use directories in `node_modules` to reuse preconfigured rules published on npm!
+
+More broadly speaking, any git hosted projects can be imported as rule sets by using [`git submodule`](https://www.git-scm.com/book/en/v2/Git-Tools-Submodules).
+
+## Project Discovery [​](#project-discovery)
+
+ast-grep will try to find the `sgconfig.yml` file in the current working directory. If it is not found, it will traverse up the directory tree until it finds one. You can also specify the path to the configuration file using the `--config` option.
+
+bash
+
+```
+ast-grep scan --config path/to/config.yml
+```
+
+Global Configuration
+
+You can put an `sgconfig.yml` in your home directory to set global configurations for `ast-grep`. XDG configuration directory is **NOT** supported yet.
+
+Project file discovery and the global `-c`/`--config` option also work with `ast-grep run`, including the implicit `ast-grep -p` form, and `ast-grep outline`. You can use settings such as [custom languages](/reference/sgconfig#customlanguages), [language globs](/reference/sgconfig#languageglobs), and [file ignores](/reference/sgconfig#noignore) with these commands. The `run` command works without `sgconfig.yml`, but `scan` requires a project config unless you supply `--rule` or `--inline-rules`.
+
+## Custom Language Loading [​](#custom-language-loading)
+
+Since 0\.50.0, native parsers listed in `customLanguages` require explicit loading permission or saved project trust. The global `--custom-languages` option controls this behavior. See the [custom language guide](/advanced/custom-language#enable-custom-language-loading) for setup, CI usage, and trust management.
+
+## Project Inspection [​](#project-inspection)
+
+You can use the [`--inspect summary`](/reference/cli/scan#inspect-granularity) flag to see the project directory ast-grep is using.
+
+bash
+
+```
+ast-grep scan --inspect summary
+```
+
+It will print the project directory and the configuration file path.
+
+bash
+
+```
+sg: summary|project: isProject=true,projectDir=/path/to/project
+```
+
+Output format can be found in the [GitHub issue](https://github.com/ast-grep/ast-grep/issues/1574).
+
+[ Edit this page](https://github.com/ast-grep/ast-grep.github.io/edit/main/website/guide/project/project-config.md)
+
+Last updated:
+
+Pager
+
+[Previous pageProject Setup](/guide/scan-project)
+
+[Next pageLint Rule](/guide/project/lint-rule)
+
+Made with ❤️ with Rust
+
+Copyright © 2022-present Herrington Darkholme

@@ -1,0 +1,45 @@
+{
+  "arm": "kanatami",
+  "task": "selection/simpleqa-1000",
+  "draw": "simpleqa-1000",
+  "adapter": "kanatami",
+  "adapter_result": "void",
+  "excluded": false,
+  "reused": false,
+  "rerun_of": "",
+  "break_class": "arm",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 1336.7,
+  "prompt_tokens": 60377,
+  "completion_tokens": 6735,
+  "tool_calls": 10,
+  "search_provider": "exa",
+  "native_search": [
+    "duckduckgo.com",
+    "html.duckduckgo.com",
+    "www.bing.com"
+  ],
+  "websearch_calls": 15,
+  "search_engine_fetches": [
+    "https://html.duckduckgo.com/html/?q=Canon+%22UHDgc%22+two+new+portable+zoom+lenses+announcement+2020+OR+2021",
+    "https://html.duckduckgo.com/html/?q=Canon+introduces+two+new+UHDgc+portable+zoom+lenses+press+release",
+    "https://www.bing.com/search?q=%22Canon%22+%22UHDgc%22+two+new+portable+zoom+lenses+announcement",
+    "https://html.duckduckgo.com/html/?q=Canon+UHDgc+broadcast+lens+announcement",
+    "https://duckduckgo.com/html/?q=%22UHDgc%22+Canon+press+release+portable+zoom+lens",
+    "https://duckduckgo.com/html/?q=site%3Acanon-europe.com+UHDgc+OR+%22CJ18ex28B%22",
+    "https://html.duckduckgo.com/html/?q=%22CJ18ex28B%22+%22CJ15ex8.5B%22+UHDgc+tvbeurope+OR+tvtvtech+OR+broadcast",
+    "https://html.duckduckgo.com/html/?q=Canon+%22UHDgc%22+two+new+portable+zoom+lenses+announcement+2020+OR+2021"
+  ],
+  "replies": 33,
+  "model_preflight": "ok",
+  "native_files": 2,
+  "contract_ok": false,
+  "contract_reason": "the report cites https://www.usa.canon.com/newsroom/2019/20190402-lens with no worker result",
+  "rubric": {
+    "status": "void",
+    "reason": "the report cites https://www.usa.canon.com/newsroom/2019/20190402-lens with no worker result"
+  },
+  "valid": false,
+  "score": 0
+}

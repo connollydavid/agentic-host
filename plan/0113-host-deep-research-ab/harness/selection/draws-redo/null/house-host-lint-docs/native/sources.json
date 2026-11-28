@@ -1,0 +1,84 @@
+{
+  "sources": [
+    {
+      "url": "https://api.github.com/search/repositories?q=host-lint&per_page=20",
+      "quote": "Anti-slop linter: detects phase-synonym agentic tells in commit messages, headers, and comments. Rust CLI + agent skill.",
+      "locator": "JSON items[] entry full_name \"connollydavid/host-lint\", description field"
+    },
+    {
+      "url": "https://api.github.com/repos/connollydavid/host-lint/releases/tags/v0.8.0",
+      "quote": "\"tag_name\":\"v0.8.0\",\"target_commitish\":\"main\",\"name\":\"v0.8.0\"",
+      "locator": "GitHub Release API response, tag_name/target_commitish/name fields (release v0.8.0, published_at 2026-06-21T23:45:23Z)"
+    },
+    {
+      "url": "https://api.github.com/repos/connollydavid/host-lint/releases/tags/v0.8.0",
+      "quote": "**Full Changelog**: https://github.com/connollydavid/host-lint/compare/v0.7.0...v0.8.0",
+      "locator": "GitHub Release API response, body field"
+    },
+    {
+      "url": "https://api.github.com/repos/connollydavid/host-lint/compare/v0.7.0...v0.8.0",
+      "quote": "host-lint 0.8.0: --docs repo-wide prose lane, plus located, fix-hinted, tiered output",
+      "locator": "JSON commits[1].commit.message, first line — release commit e652ffc3fb517ad1bf185e73a6d4a050d8365c7f"
+    },
+    {
+      "url": "https://api.github.com/repos/connollydavid/host-lint/compare/v0.7.0...v0.8.0",
+      "quote": "D1 (plan/0030): a single --docs mode walks authored markdown only (git ls-files, honors .host-lintignore, skips code/symlinks), the counterpart to the naming --all.",
+      "locator": "JSON commits[1].commit.message, body paragraph (line-wrapped in source; unwrapped here)"
+    },
+    {
+      "url": "https://api.github.com/repos/connollydavid/host-lint/compare/v0.7.0...v0.8.0",
+      "quote": "+// `--docs` is the repo-wide prose lane — the counterpart to the naming `--all`.",
+      "locator": "JSON files[] entry src/main.rs, added run_docs hunk of the patch"
+    },
+    {
+      "url": "https://api.github.com/repos/connollydavid/host-lint/compare/v0.7.0...v0.8.0",
+      "quote": "+fn run_docs(root: &str, ignore: &[String], matches: &mut Vec<Match>) {",
+      "locator": "JSON files[] entry src/main.rs, added run_docs hunk of the patch"
+    },
+    {
+      "url": "https://api.github.com/repos/connollydavid/host-lint/compare/v0.7.0...v0.8.0",
+      "quote": "+            \"--docs\" => docs_flag = true,",
+      "locator": "JSON files[] entry src/main.rs, argument-parsing hunk of the patch (JSON string escapes resolved)"
+    },
+    {
+      "url": "https://api.github.com/repos/connollydavid/host-lint/compare/v0.7.0...v0.8.0",
+      "quote": "+version = \"0.8.0\"",
+      "locator": "JSON files[] entry Cargo.toml, version-bump hunk of the patch, 0.7.0 → 0.8.0 (JSON string escapes resolved)"
+    },
+    {
+      "url": "https://api.github.com/repos/connollydavid/host-lint/compare/v0.7.0...v0.8.0",
+      "quote": "+# --- --docs: repo-wide prose lane (markdown only, honors .host-lintignore) ---",
+      "locator": "JSON files[] entry test-integration.sh, added --docs test section header in the patch"
+    },
+    {
+      "url": "https://api.github.com/repos/connollydavid/host-lint/compare/v0.7.0...v0.8.0",
+      "quote": "cite: \"tropes.fyi: many devices together\".to_string(),",
+      "locator": "JSON files[] entry src/lib.rs, density-diagnosis hunk of the patch, context line beside the added Severity::Note line (JSON string escapes resolved)"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/connollydavid/host-lint/main/README.md",
+      "quote": "An anti-slop linter that flags LLM-generated plan language bleeding into source code. Implements the detection rules from [VOCABULARY.md](VOCABULARY.md).",
+      "locator": "Opening paragraphs under the \"# host-lint\" title"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/connollydavid/host-lint/main/README.md",
+      "quote": "The engine lives in `host-grammar` and runs on titles and drafts (`--stdin`) and on documents (`--prose`, `--docs`); `--all` runs both the naming and the prose lane over the tracked-doc set, so one command matches the host-lifecycle gate. See [VOCABULARY.md](VOCABULARY.md) §6.",
+      "locator": "\"What It Detects\" section, closing paragraph on prose agentic tells"
+    },
+    {
+      "url": "https://api.github.com/repos/connollydavid/host-lint/contents/",
+      "quote": "\"name\":\"VOCABULARY.md\",\"path\":\"VOCABULARY.md\"",
+      "locator": "Root directory listing JSON, VOCABULARY.md entry"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/connollydavid/host-lint/main/VOCABULARY.md",
+      "quote": "## 6. Prose agentic tells (advisory): a token-free trope adaptation",
+      "locator": "Section 6 heading"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/connollydavid/host-lint/main/VOCABULARY.md",
+      "quote": "This is a token-free English adaptation of the trope catalog at tropes.fyi (Ossama): no model, no licensed lexicon, just public-domain phrases and explicit equations. It lives in `host-grammar`'s `tells` module and host-lint calls it.",
+      "locator": "Section 6 opening paragraph (line-wrapped in source; unwrapped here)"
+    }
+  ]
+}

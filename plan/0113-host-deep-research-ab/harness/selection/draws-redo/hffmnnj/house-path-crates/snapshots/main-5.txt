@@ -1,0 +1,1070 @@
+[Skip to main content](#main-content)
+
+## [Path](#)
+
+[![logo](../../static.files/rust-logo-9a9549ea.svg)](../../std/index.html)
+
+## [std](../../std/index.html)1\.100.1
+
+(20ddd0171 2026-11-25)
+
+## [Path](#)
+
+### [Sections](#)
+
+- [Examples](#examples "Examples")
+
+### [Associated Functions](#implementations)
+
+- [new](#method.new "new")
+
+### [Methods](#implementations)
+
+- [absolute](#method.absolute "absolute")
+
+- [ancestors](#method.ancestors "ancestors")
+
+- [as\_mut\_os\_str](#method.as_mut_os_str "as_mut_os_str")
+
+- [as\_os\_str](#method.as_os_str "as_os_str")
+
+- [as\_path](#method.as_path "as_path")
+
+- [canonicalize](#method.canonicalize "canonicalize")
+
+- [components](#method.components "components")
+
+- [display](#method.display "display")
+
+- [ends\_with](#method.ends_with "ends_with")
+
+- [exists](#method.exists "exists")
+
+- [extension](#method.extension "extension")
+
+- [file\_name](#method.file_name "file_name")
+
+- [file\_prefix](#method.file_prefix "file_prefix")
+
+- [file\_stem](#method.file_stem "file_stem")
+
+- [has\_root](#method.has_root "has_root")
+
+- [has\_trailing\_sep](#method.has_trailing_sep "has_trailing_sep")
+
+- [into\_path\_buf](#method.into_path_buf "into_path_buf")
+
+- [is\_absolute](#method.is_absolute "is_absolute")
+
+- [is\_dir](#method.is_dir "is_dir")
+
+- [is\_empty](#method.is_empty "is_empty")
+
+- [is\_file](#method.is_file "is_file")
+
+- [is\_relative](#method.is_relative "is_relative")
+
+- [is\_symlink](#method.is_symlink "is_symlink")
+
+- [iter](#method.iter "iter")
+
+- [join](#method.join "join")
+
+- [metadata](#method.metadata "metadata")
+
+- [normalize\_lexically](#method.normalize_lexically "normalize_lexically")
+
+- [parent](#method.parent "parent")
+
+- [read\_dir](#method.read_dir "read_dir")
+
+- [read\_link](#method.read_link "read_link")
+
+- [starts\_with](#method.starts_with "starts_with")
+
+- [strip\_prefix](#method.strip_prefix "strip_prefix")
+
+- [symlink\_metadata](#method.symlink_metadata "symlink_metadata")
+
+- [to\_path\_buf](#method.to_path_buf "to_path_buf")
+
+- [to\_str](#method.to_str "to_str")
+
+- [to\_string\_lossy](#method.to_string_lossy "to_string_lossy")
+
+- [trim\_prefix](#method.trim_prefix "trim_prefix")
+
+- [trim\_trailing\_sep](#method.trim_trailing_sep "trim_trailing_sep")
+
+- [try\_exists](#method.try_exists "try_exists")
+
+- [with\_added\_extension](#method.with_added_extension "with_added_extension")
+
+- [with\_extension](#method.with_extension "with_extension")
+
+- [with\_file\_name](#method.with_file_name "with_file_name")
+
+- [with\_trailing\_sep](#method.with_trailing_sep "with_trailing_sep")
+
+### [Trait Implementations](#trait-implementations)
+
+- [AsRef\<OsStr\>](#impl-AsRef%3COsStr%3E-for-Path "AsRef<OsStr>")
+
+- [AsRef\<Path\>](#impl-AsRef%3CPath%3E-for-Component%3C'_%3E "AsRef<Path>")
+
+- [AsRef\<Path\>](#impl-AsRef%3CPath%3E-for-Components%3C'_%3E "AsRef<Path>")
+
+- [AsRef\<Path\>](#impl-AsRef%3CPath%3E-for-Cow%3C'_,+OsStr%3E "AsRef<Path>")
+
+- [AsRef\<Path\>](#impl-AsRef%3CPath%3E-for-Iter%3C'_%3E "AsRef<Path>")
+
+- [AsRef\<Path\>](#impl-AsRef%3CPath%3E-for-OsStr "AsRef<Path>")
+
+- [AsRef\<Path\>](#impl-AsRef%3CPath%3E-for-OsString "AsRef<Path>")
+
+- [AsRef\<Path\>](#impl-AsRef%3CPath%3E-for-Path "AsRef<Path>")
+
+- [AsRef\<Path\>](#impl-AsRef%3CPath%3E-for-PathBuf "AsRef<Path>")
+
+- [AsRef\<Path\>](#impl-AsRef%3CPath%3E-for-String "AsRef<Path>")
+
+- [AsRef\<Path\>](#impl-AsRef%3CPath%3E-for-str "AsRef<Path>")
+
+- [Borrow\<Path\>](#impl-Borrow%3CPath%3E-for-PathBuf "Borrow<Path>")
+
+- [Clone](#impl-Clone-for-Box%3CPath,+A%3E "Clone")
+
+- [CloneToUninit](#impl-CloneToUninit-for-Path "CloneToUninit")
+
+- [Debug](#impl-Debug-for-Path "Debug")
+
+- [Eq](#impl-Eq-for-Path "Eq")
+
+- [From\<&'a Path\>](#impl-From%3C%26Path%3E-for-Cow%3C'a,+Path%3E "From<&'a Path>")
+
+- [From\<&Path\>](#impl-From%3C%26Path%3E-for-Arc%3CPath%3E "From<&Path>")
+
+- [From\<&Path\>](#impl-From%3C%26Path%3E-for-Box%3CPath%3E "From<&Path>")
+
+- [From\<&Path\>](#impl-From%3C%26Path%3E-for-Rc%3CPath%3E "From<&Path>")
+
+- [From\<&mut Path\>](#impl-From%3C%26mut+Path%3E-for-Arc%3CPath%3E "From<&mut Path>")
+
+- [From\<&mut Path\>](#impl-From%3C%26mut+Path%3E-for-Box%3CPath%3E "From<&mut Path>")
+
+- [From\<&mut Path\>](#impl-From%3C%26mut+Path%3E-for-Rc%3CPath%3E "From<&mut Path>")
+
+- [From\<Box\<Path\>\>](#impl-From%3CBox%3CPath%3E%3E-for-PathBuf "From<Box<Path>>")
+
+- [From\<Cow\<'\_, Path\>\>](#impl-From%3CCow%3C'_,+Path%3E%3E-for-Box%3CPath%3E "From<Cow<'_, Path>>")
+
+- [From\<PathBuf\>](#impl-From%3CPathBuf%3E-for-Box%3CPath%3E "From<PathBuf>")
+
+- [Hash](#impl-Hash-for-Path "Hash")
+
+- [IntoIterator](#impl-IntoIterator-for-%26Path "IntoIterator")
+
+- [Ord](#impl-Ord-for-Path "Ord")
+
+- [PartialEq](#impl-PartialEq-for-Path "PartialEq")
+
+- [PartialEq\<&OsStr\>](#impl-PartialEq%3C%26OsStr%3E-for-Path "PartialEq<&OsStr>")
+
+- [PartialEq\<&Path\>](#impl-PartialEq%3C%26Path%3E-for-Cow%3C'_,+OsStr%3E "PartialEq<&Path>")
+
+- [PartialEq\<&Path\>](#impl-PartialEq%3C%26Path%3E-for-Cow%3C'_,+Path%3E "PartialEq<&Path>")
+
+- [PartialEq\<&Path\>](#impl-PartialEq%3C%26Path%3E-for-OsStr "PartialEq<&Path>")
+
+- [PartialEq\<&Path\>](#impl-PartialEq%3C%26Path%3E-for-OsString "PartialEq<&Path>")
+
+- [PartialEq\<&Path\>](#impl-PartialEq%3C%26Path%3E-for-PathBuf "PartialEq<&Path>")
+
+- [PartialEq\<Cow\<'\_, OsStr\>\>](#impl-PartialEq%3CCow%3C'_,+OsStr%3E%3E-for-%26Path "PartialEq<Cow<'_, OsStr>>")
+
+- [PartialEq\<Cow\<'\_, OsStr\>\>](#impl-PartialEq%3CCow%3C'_,+OsStr%3E%3E-for-Path "PartialEq<Cow<'_, OsStr>>")
+
+- [PartialEq\<Cow\<'\_, Path\>\>](#impl-PartialEq%3CCow%3C'_,+Path%3E%3E-for-%26Path "PartialEq<Cow<'_, Path>>")
+
+- [PartialEq\<Cow\<'\_, Path\>\>](#impl-PartialEq%3CCow%3C'_,+Path%3E%3E-for-Path "PartialEq<Cow<'_, Path>>")
+
+- [PartialEq\<OsStr\>](#impl-PartialEq%3COsStr%3E-for-%26Path "PartialEq<OsStr>")
+
+- [PartialEq\<OsStr\>](#impl-PartialEq%3COsStr%3E-for-Path "PartialEq<OsStr>")
+
+- [PartialEq\<OsString\>](#impl-PartialEq%3COsString%3E-for-%26Path "PartialEq<OsString>")
+
+- [PartialEq\<OsString\>](#impl-PartialEq%3COsString%3E-for-Path "PartialEq<OsString>")
+
+- [PartialEq\<Path\>](#impl-PartialEq%3CPath%3E-for-%26OsStr "PartialEq<Path>")
+
+- [PartialEq\<Path\>](#impl-PartialEq%3CPath%3E-for-Cow%3C'_,+OsStr%3E "PartialEq<Path>")
+
+- [PartialEq\<Path\>](#impl-PartialEq%3CPath%3E-for-Cow%3C'_,+Path%3E "PartialEq<Path>")
+
+- [PartialEq\<Path\>](#impl-PartialEq%3CPath%3E-for-OsStr "PartialEq<Path>")
+
+- [PartialEq\<Path\>](#impl-PartialEq%3CPath%3E-for-OsString "PartialEq<Path>")
+
+- [PartialEq\<Path\>](#impl-PartialEq%3CPath%3E-for-PathBuf "PartialEq<Path>")
+
+- [PartialEq\<Path\>](#impl-PartialEq%3CPath%3E-for-String "PartialEq<Path>")
+
+- [PartialEq\<Path\>](#impl-PartialEq%3CPath%3E-for-str "PartialEq<Path>")
+
+- [PartialEq\<PathBuf\>](#impl-PartialEq%3CPathBuf%3E-for-%26Path "PartialEq<PathBuf>")
+
+- [PartialEq\<PathBuf\>](#impl-PartialEq%3CPathBuf%3E-for-Path "PartialEq<PathBuf>")
+
+- [PartialEq\<String\>](#impl-PartialEq%3CString%3E-for-Path "PartialEq<String>")
+
+- [PartialEq\<str\>](#impl-PartialEq%3Cstr%3E-for-Path "PartialEq<str>")
+
+- [PartialOrd](#impl-PartialOrd-for-Path "PartialOrd")
+
+- [PartialOrd\<&OsStr\>](#impl-PartialOrd%3C%26OsStr%3E-for-Path "PartialOrd<&OsStr>")
+
+- [PartialOrd\<&Path\>](#impl-PartialOrd%3C%26Path%3E-for-Cow%3C'_,+OsStr%3E "PartialOrd<&Path>")
+
+- [PartialOrd\<&Path\>](#impl-PartialOrd%3C%26Path%3E-for-Cow%3C'_,+Path%3E "PartialOrd<&Path>")
+
+- [PartialOrd\<&Path\>](#impl-PartialOrd%3C%26Path%3E-for-OsStr "PartialOrd<&Path>")
+
+- [PartialOrd\<&Path\>](#impl-PartialOrd%3C%26Path%3E-for-OsString "PartialOrd<&Path>")
+
+- [PartialOrd\<&Path\>](#impl-PartialOrd%3C%26Path%3E-for-PathBuf "PartialOrd<&Path>")
+
+- [PartialOrd\<Cow\<'\_, OsStr\>\>](#impl-PartialOrd%3CCow%3C'_,+OsStr%3E%3E-for-%26Path "PartialOrd<Cow<'_, OsStr>>")
+
+- [PartialOrd\<Cow\<'\_, OsStr\>\>](#impl-PartialOrd%3CCow%3C'_,+OsStr%3E%3E-for-Path "PartialOrd<Cow<'_, OsStr>>")
+
+- [PartialOrd\<Cow\<'\_, Path\>\>](#impl-PartialOrd%3CCow%3C'_,+Path%3E%3E-for-%26Path "PartialOrd<Cow<'_, Path>>")
+
+- [PartialOrd\<Cow\<'\_, Path\>\>](#impl-PartialOrd%3CCow%3C'_,+Path%3E%3E-for-Path "PartialOrd<Cow<'_, Path>>")
+
+- [PartialOrd\<OsStr\>](#impl-PartialOrd%3COsStr%3E-for-%26Path "PartialOrd<OsStr>")
+
+- [PartialOrd\<OsStr\>](#impl-PartialOrd%3COsStr%3E-for-Path "PartialOrd<OsStr>")
+
+- [PartialOrd\<OsString\>](#impl-PartialOrd%3COsString%3E-for-%26Path "PartialOrd<OsString>")
+
+- [PartialOrd\<OsString\>](#impl-PartialOrd%3COsString%3E-for-Path "PartialOrd<OsString>")
+
+- [PartialOrd\<Path\>](#impl-PartialOrd%3CPath%3E-for-%26OsStr "PartialOrd<Path>")
+
+- [PartialOrd\<Path\>](#impl-PartialOrd%3CPath%3E-for-Cow%3C'_,+OsStr%3E "PartialOrd<Path>")
+
+- [PartialOrd\<Path\>](#impl-PartialOrd%3CPath%3E-for-Cow%3C'_,+Path%3E "PartialOrd<Path>")
+
+- [PartialOrd\<Path\>](#impl-PartialOrd%3CPath%3E-for-OsStr "PartialOrd<Path>")
+
+- [PartialOrd\<Path\>](#impl-PartialOrd%3CPath%3E-for-OsString "PartialOrd<Path>")
+
+- [PartialOrd\<Path\>](#impl-PartialOrd%3CPath%3E-for-PathBuf "PartialOrd<Path>")
+
+- [PartialOrd\<PathBuf\>](#impl-PartialOrd%3CPathBuf%3E-for-%26Path "PartialOrd<PathBuf>")
+
+- [PartialOrd\<PathBuf\>](#impl-PartialOrd%3CPathBuf%3E-for-Path "PartialOrd<PathBuf>")
+
+- [ToOwned](#impl-ToOwned-for-Path "ToOwned")
+
+### [Auto Trait Implementations](#synthetic-implementations)
+
+- [!Sized](#impl-Sized-for-Path "!Sized")
+
+- [Freeze](#impl-Freeze-for-Path "Freeze")
+
+- [RefUnwindSafe](#impl-RefUnwindSafe-for-Path "RefUnwindSafe")
+
+- [Send](#impl-Send-for-Path "Send")
+
+- [Sync](#impl-Sync-for-Path "Sync")
+
+- [Unpin](#impl-Unpin-for-Path "Unpin")
+
+- [UnsafeUnpin](#impl-UnsafeUnpin-for-Path "UnsafeUnpin")
+
+- [UnwindSafe](#impl-UnwindSafe-for-Path "UnwindSafe")
+
+### [Blanket Implementations](#blanket-implementations)
+
+- [Any](#impl-Any-for-T "Any")
+
+- [Borrow\<T\>](#impl-Borrow%3CT%3E-for-T "Borrow<T>")
+
+- [BorrowMut\<T\>](#impl-BorrowMut%3CT%3E-for-T "BorrowMut<T>")
+
+## [In std::path](index.html)
+
+[std](../index.html)::[path](index.html)
+
+# Struct Path Copy item path
+
+1\.0.0 · [Source](../../src/std/path.rs.html#2357-2359)
+
+```
+pub struct Path { /* private fields */ }
+```
+
+Expand description
+
+A slice of a path (akin to [`str`](../primitive.str.html "primitive str")).
+
+This type supports a number of operations for inspecting a path, including breaking the path into its components (separated by `/` on Unix and by either `/` or `\` on Windows), extracting the file name, determining whether the path is absolute, and so on.
+
+This is an *unsized* type, meaning that it must always be used behind a pointer like `&` or [`Box`](../boxed/struct.Box.html "struct std::boxed::Box"). For an owned version of this type, see [`PathBuf`](struct.PathBuf.html "struct std::path::PathBuf").
+
+More details about the overall approach can be found in the [module documentation](index.html "mod std::path").
+
+## [§](#examples)Examples
+
+```
+use std::path::Path;
+use std::ffi::OsStr;
+
+// Note: this example does work on Windows
+let path = Path::new("./foo/bar.txt");
+
+let parent = path.parent();
+assert_eq!(parent, Some(Path::new("./foo")));
+
+let file_stem = path.file_stem();
+assert_eq!(file_stem, Some(OsStr::new("bar")));
+
+let extension = path.extension();
+assert_eq!(extension, Some(OsStr::new("txt")));
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::Path;%0A++++use+std::ffi::OsStr;%0A++++%0A++++//+Note:+this+example+does+work+on+Windows%0A++++let+path+=+Path::new\(%22./foo/bar.txt%22\);%0A++++%0A++++let+parent+=+path.parent\(\);%0A++++assert_eq!\(parent,+Some\(Path::new\(%22./foo%22\)\)\);%0A++++%0A++++let+file_stem+=+path.file_stem\(\);%0A++++assert_eq!\(file_stem,+Some\(OsStr::new\(%22bar%22\)\)\);%0A++++%0A++++let+extension+=+path.extension\(\);%0A++++assert_eq!\(extension,+Some\(OsStr::new\(%22txt%22\)\)\);%0A%7D&edition=2024 "Run code")
+
+## Implementations[§](#implementations)
+
+[Source](../../src/std/path.rs.html#2378-3690)[§](#impl-Path)
+
+### impl [Path](struct.Path.html "struct std::path::Path")
+
+1\.0.0 (const: [unstable](https://github.com/rust-lang/rust/issues/143773 "Tracking issue for const_convert")) · [Source](../../src/std/path.rs.html#2413-2415)
+
+#### pub fn [new](#method.new)\<S: [AsRef](../convert/trait.AsRef.html "trait std::convert::AsRef")\<[OsStr](../ffi/struct.OsStr.html "struct std::ffi::OsStr")\> \+ ?[Sized](../marker/trait.Sized.html "trait std::marker::Sized")\>(s: [&S](../primitive.reference.html)) \-\> &[Path](struct.Path.html "struct std::path::Path")
+
+Directly wraps a string slice as a `Path` slice.
+
+This is a cost-free conversion.
+
+##### [§](#examples-1)Examples
+
+```
+use std::path::Path;
+
+Path::new("foo.txt");
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::Path;%0A++++%0A++++Path::new\(%22foo.txt%22\);%0A%7D&edition=2024 "Run code")
+
+You can create `Path`s from `String`s, or even other `Path`s:
+
+```
+use std::path::Path;
+
+let string = String::from("foo.txt");
+let from_string = Path::new(&string);
+let from_path = Path::new(&from_string);
+assert_eq!(from_string, from_path);
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::Path;%0A++++%0A++++let+string+=+String::from\(%22foo.txt%22\);%0A++++let+from_string+=+Path::new\(%26string\);%0A++++let+from_path+=+Path::new\(%26from_string\);%0A++++assert_eq!\(from_string,+from_path\);%0A%7D&edition=2024 "Run code")
+
+1\.0.0 · [Source](../../src/std/path.rs.html#2437-2439)
+
+#### pub fn [as\_os\_str](#method.as_os_str)(&self) \-\> &[OsStr](../ffi/struct.OsStr.html "struct std::ffi::OsStr")
+
+Yields the underlying [`OsStr`](../ffi/struct.OsStr.html "struct std::ffi::OsStr") slice.
+
+##### [§](#examples-2)Examples
+
+```
+use std::path::Path;
+
+let os_str = Path::new("foo.txt").as_os_str();
+assert_eq!(os_str, std::ffi::OsStr::new("foo.txt"));
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::Path;%0A++++%0A++++let+os_str+=+Path::new\(%22foo.txt%22\).as_os_str\(\);%0A++++assert_eq!\(os_str,+std::ffi::OsStr::new\(%22foo.txt%22\)\);%0A%7D&edition=2024 "Run code")
+
+1\.70.0 · [Source](../../src/std/path.rs.html#2458-2460)
+
+#### pub fn [as\_mut\_os\_str](#method.as_mut_os_str)(&mut self) \-\> &mut [OsStr](../ffi/struct.OsStr.html "struct std::ffi::OsStr")
+
+Yields a mutable reference to the underlying [`OsStr`](../ffi/struct.OsStr.html "struct std::ffi::OsStr") slice.
+
+##### [§](#examples-3)Examples
+
+```
+use std::path::{Path, PathBuf};
+
+let mut path = PathBuf::from("Foo.TXT");
+
+assert_ne!(path, Path::new("foo.txt"));
+
+path.as_mut_os_str().make_ascii_lowercase();
+assert_eq!(path, Path::new("foo.txt"));
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::%7BPath,+PathBuf%7D;%0A++++%0A++++let+mut+path+=+PathBuf::from\(%22Foo.TXT%22\);%0A++++%0A++++assert_ne!\(path,+Path::new\(%22foo.txt%22\)\);%0A++++%0A++++path.as_mut_os_str\(\).make_ascii_lowercase\(\);%0A++++assert_eq!\(path,+Path::new\(%22foo.txt%22\)\);%0A%7D&edition=2024 "Run code")
+
+1\.0.0 · [Source](../../src/std/path.rs.html#2482-2484)
+
+#### pub fn [to\_str](#method.to_str)(&self) \-\> [Option](../option/enum.Option.html "enum std::option::Option")\<&[str](../primitive.str.html)\>
+
+Yields a [`&str`](../primitive.str.html "primitive str") slice if the `Path` is valid unicode.
+
+This conversion may entail doing a check for UTF-8 validity. Note that validation is performed because non-UTF-8 strings are perfectly valid for some OS.
+
+##### [§](#examples-4)Examples
+
+```
+use std::path::Path;
+
+let path = Path::new("foo.txt");
+assert_eq!(path.to_str(), Some("foo.txt"));
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::Path;%0A++++%0A++++let+path+=+Path::new\(%22foo.txt%22\);%0A++++assert_eq!\(path.to_str\(\),+Some\(%22foo.txt%22\)\);%0A%7D&edition=2024 "Run code")
+
+1\.0.0 · [Source](../../src/std/path.rs.html#2510-2512)
+
+#### pub fn [to\_string\_lossy](#method.to_string_lossy)(&self) \-\> [Cow](../borrow/enum.Cow.html "enum std::borrow::Cow")\<'\_, [str](../primitive.str.html)\>
+
+Converts a `Path` to a [`Cow<str>`](../borrow/enum.Cow.html "enum std::borrow::Cow").
+
+Any non-UTF-8 sequences are replaced with [`U+FFFD REPLACEMENT CHARACTER`](../primitive.char.html#associatedconstant.REPLACEMENT_CHARACTER "associated constant char::REPLACEMENT_CHARACTER").
+
+##### [§](#examples-5)Examples
+
+Calling `to_string_lossy` on a `Path` with valid unicode:
+
+```
+use std::path::Path;
+
+let path = Path::new("foo.txt");
+assert_eq!(path.to_string_lossy(), "foo.txt");
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::Path;%0A++++%0A++++let+path+=+Path::new\(%22foo.txt%22\);%0A++++assert_eq!\(path.to_string_lossy\(\),+%22foo.txt%22\);%0A%7D&edition=2024 "Run code")
+
+Had `path` contained invalid unicode, the `to_string_lossy` call might have returned `"fo�.txt"`.
+
+1\.0.0 · [Source](../../src/std/path.rs.html#2529-2531)
+
+#### pub fn [to\_path\_buf](#method.to_path_buf)(&self) \-\> [PathBuf](struct.PathBuf.html "struct std::path::PathBuf")
+
+Converts a `Path` to an owned [`PathBuf`](struct.PathBuf.html "struct std::path::PathBuf").
+
+##### [§](#examples-6)Examples
+
+```
+use std::path::{Path, PathBuf};
+
+let path_buf = Path::new("foo.txt").to_path_buf();
+assert_eq!(path_buf, PathBuf::from("foo.txt"));
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::%7BPath,+PathBuf%7D;%0A++++%0A++++let+path_buf+=+Path::new\(%22foo.txt%22\).to_path_buf\(\);%0A++++assert_eq!\(path_buf,+PathBuf::from\(%22foo.txt%22\)\);%0A%7D&edition=2024 "Run code")
+
+1\.0.0 · [Source](../../src/std/path.rs.html#2554-2556)
+
+#### pub fn [is\_absolute](#method.is_absolute)(&self) \-\> [bool](../primitive.bool.html)
+
+Returns `true` if the `Path` is absolute, i.e., if it is independent of the current directory.
+
+- On Unix, a path is absolute if it starts with the root, so `is_absolute` and [`has_root`](struct.Path.html#method.has_root "method std::path::Path::has_root") are equivalent.
+
+- On Windows, a path is absolute if it has a prefix and starts with the root: `c:\windows` is absolute, while `c:temp` and `\temp` are not.
+
+##### [§](#examples-7)Examples
+
+```
+use std::path::Path;
+
+assert!(!Path::new("foo.txt").is_absolute());
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::Path;%0A++++%0A++++assert!\(!Path::new\(%22foo.txt%22\).is_absolute\(\)\);%0A%7D&edition=2024 "Run code")
+
+1\.0.0 · [Source](../../src/std/path.rs.html#2574-2576)
+
+#### pub fn [is\_relative](#method.is_relative)(&self) \-\> [bool](../primitive.bool.html)
+
+Returns `true` if the `Path` is relative, i.e., not absolute.
+
+See [`is_absolute`](struct.Path.html#method.is_absolute "method std::path::Path::is_absolute")’s documentation for more details.
+
+##### [§](#examples-8)Examples
+
+```
+use std::path::Path;
+
+assert!(Path::new("foo.txt").is_relative());
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::Path;%0A++++%0A++++assert!\(Path::new\(%22foo.txt%22\).is_relative\(\)\);%0A%7D&edition=2024 "Run code")
+
+1\.0.0 · [Source](../../src/std/path.rs.html#2601-2603)
+
+#### pub fn [has\_root](#method.has_root)(&self) \-\> [bool](../primitive.bool.html)
+
+Returns `true` if the `Path` has a root.
+
+- On Unix, a path has a root if it begins with `/`.
+
+- On Windows, a path has a root if it:
+
+  - has no prefix and begins with a separator, e.g., `\windows`
+
+  - has a prefix followed by a separator, e.g., `c:\windows` but not `c:windows`
+
+  - has any non-disk prefix, e.g., `\\server\share`
+
+##### [§](#examples-9)Examples
+
+```
+use std::path::Path;
+
+assert!(Path::new("/etc/passwd").has_root());
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::Path;%0A++++%0A++++assert!\(Path::new\(%22/etc/passwd%22\).has_root\(\)\);%0A%7D&edition=2024 "Run code")
+
+1\.0.0 · [Source](../../src/std/path.rs.html#2636-2645)
+
+#### pub fn [parent](#method.parent)(&self) \-\> [Option](../option/enum.Option.html "enum std::option::Option")\<&[Path](struct.Path.html "struct std::path::Path")\>
+
+Returns the `Path` without its final component, if there is one.
+
+This means it returns `Some("")` for relative paths with one component.
+
+Returns [`None`](../option/enum.Option.html#variant.None "variant std::option::Option::None") if the path terminates in a root or prefix, or if it’s the empty string.
+
+##### [§](#examples-10)Examples
+
+```
+use std::path::Path;
+
+let path = Path::new("/foo/bar");
+let parent = path.parent().unwrap();
+assert_eq!(parent, Path::new("/foo"));
+
+let grand_parent = parent.parent().unwrap();
+assert_eq!(grand_parent, Path::new("/"));
+assert_eq!(grand_parent.parent(), None);
+
+let relative_path = Path::new("foo/bar");
+let parent = relative_path.parent();
+assert_eq!(parent, Some(Path::new("foo")));
+let grand_parent = parent.and_then(Path::parent);
+assert_eq!(grand_parent, Some(Path::new("")));
+let great_grand_parent = grand_parent.and_then(Path::parent);
+assert_eq!(great_grand_parent, None);
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::Path;%0A++++%0A++++let+path+=+Path::new\(%22/foo/bar%22\);%0A++++let+parent+=+path.parent\(\).unwrap\(\);%0A++++assert_eq!\(parent,+Path::new\(%22/foo%22\)\);%0A++++%0A++++let+grand_parent+=+parent.parent\(\).unwrap\(\);%0A++++assert_eq!\(grand_parent,+Path::new\(%22/%22\)\);%0A++++assert_eq!\(grand_parent.parent\(\),+None\);%0A++++%0A++++let+relative_path+=+Path::new\(%22foo/bar%22\);%0A++++let+parent+=+relative_path.parent\(\);%0A++++assert_eq!\(parent,+Some\(Path::new\(%22foo%22\)\)\);%0A++++let+grand_parent+=+parent.and_then\(Path::parent\);%0A++++assert_eq!\(grand_parent,+Some\(Path::new\(%22%22\)\)\);%0A++++let+great_grand_parent+=+grand_parent.and_then\(Path::parent\);%0A++++assert_eq!\(great_grand_parent,+None\);%0A%7D&edition=2024 "Run code")
+
+1\.28.0 · [Source](../../src/std/path.rs.html#2676-2678)
+
+#### pub fn [ancestors](#method.ancestors)(&self) \-\> [Ancestors](struct.Ancestors.html "struct std::path::Ancestors")\<'\_\> [ⓘ](#)
+
+Produces an iterator over `Path` and its ancestors.
+
+The iterator will yield the `Path` that is returned if the [`parent`](struct.Path.html#method.parent "method std::path::Path::parent") method is used zero or more times. If the [`parent`](struct.Path.html#method.parent "method std::path::Path::parent") method returns [`None`](../option/enum.Option.html#variant.None "variant std::option::Option::None"), the iterator will do likewise. The iterator will always yield at least one value, namely `Some(&self)`. Next it will yield `&self.parent()`, `&self.parent().and_then(Path::parent)` and so on.
+
+##### [§](#examples-11)Examples
+
+```
+use std::path::Path;
+
+let mut ancestors = Path::new("/foo/bar").ancestors();
+assert_eq!(ancestors.next(), Some(Path::new("/foo/bar")));
+assert_eq!(ancestors.next(), Some(Path::new("/foo")));
+assert_eq!(ancestors.next(), Some(Path::new("/")));
+assert_eq!(ancestors.next(), None);
+
+let mut ancestors = Path::new("../foo/bar").ancestors();
+assert_eq!(ancestors.next(), Some(Path::new("../foo/bar")));
+assert_eq!(ancestors.next(), Some(Path::new("../foo")));
+assert_eq!(ancestors.next(), Some(Path::new("..")));
+assert_eq!(ancestors.next(), Some(Path::new("")));
+assert_eq!(ancestors.next(), None);
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::Path;%0A++++%0A++++let+mut+ancestors+=+Path::new\(%22/foo/bar%22\).ancestors\(\);%0A++++assert_eq!\(ancestors.next\(\),+Some\(Path::new\(%22/foo/bar%22\)\)\);%0A++++assert_eq!\(ancestors.next\(\),+Some\(Path::new\(%22/foo%22\)\)\);%0A++++assert_eq!\(ancestors.next\(\),+Some\(Path::new\(%22/%22\)\)\);%0A++++assert_eq!\(ancestors.next\(\),+None\);%0A++++%0A++++let+mut+ancestors+=+Path::new\(%22../foo/bar%22\).ancestors\(\);%0A++++assert_eq!\(ancestors.next\(\),+Some\(Path::new\(%22../foo/bar%22\)\)\);%0A++++assert_eq!\(ancestors.next\(\),+Some\(Path::new\(%22../foo%22\)\)\);%0A++++assert_eq!\(ancestors.next\(\),+Some\(Path::new\(%22..%22\)\)\);%0A++++assert_eq!\(ancestors.next\(\),+Some\(Path::new\(%22%22\)\)\);%0A++++assert_eq!\(ancestors.next\(\),+None\);%0A%7D&edition=2024 "Run code")
+
+1\.0.0 · [Source](../../src/std/path.rs.html#2703-2708)
+
+#### pub fn [file\_name](#method.file_name)(&self) \-\> [Option](../option/enum.Option.html "enum std::option::Option")\<&[OsStr](../ffi/struct.OsStr.html "struct std::ffi::OsStr")\>
+
+Returns the final component of the `Path`, if there is one.
+
+If the path is a normal file, this is the file name. If it’s the path of a directory, this is the directory name.
+
+Returns [`None`](../option/enum.Option.html#variant.None "variant std::option::Option::None") if the path terminates in `..`.
+
+##### [§](#examples-12)Examples
+
+```
+use std::path::Path;
+use std::ffi::OsStr;
+
+assert_eq!(Some(OsStr::new("bin")), Path::new("/usr/bin/").file_name());
+assert_eq!(Some(OsStr::new("foo.txt")), Path::new("tmp/foo.txt").file_name());
+assert_eq!(Some(OsStr::new("foo.txt")), Path::new("foo.txt/.").file_name());
+assert_eq!(Some(OsStr::new("foo.txt")), Path::new("foo.txt/.//").file_name());
+assert_eq!(None, Path::new("foo.txt/..").file_name());
+assert_eq!(None, Path::new("/").file_name());
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::Path;%0A++++use+std::ffi::OsStr;%0A++++%0A++++assert_eq!\(Some\(OsStr::new\(%22bin%22\)\),+Path::new\(%22/usr/bin/%22\).file_name\(\)\);%0A++++assert_eq!\(Some\(OsStr::new\(%22foo.txt%22\)\),+Path::new\(%22tmp/foo.txt%22\).file_name\(\)\);%0A++++assert_eq!\(Some\(OsStr::new\(%22foo.txt%22\)\),+Path::new\(%22foo.txt/.%22\).file_name\(\)\);%0A++++assert_eq!\(Some\(OsStr::new\(%22foo.txt%22\)\),+Path::new\(%22foo.txt/.//%22\).file_name\(\)\);%0A++++assert_eq!\(None,+Path::new\(%22foo.txt/..%22\).file_name\(\)\);%0A++++assert_eq!\(None,+Path::new\(%22/%22\).file_name\(\)\);%0A%7D&edition=2024 "Run code")
+
+1\.7.0 · [Source](../../src/std/path.rs.html#2740-2745)
+
+#### pub fn [strip\_prefix](#method.strip_prefix)\<P\>(&self, base: P) \-\> [Result](../result/enum.Result.html "enum std::result::Result")\<&[Path](struct.Path.html "struct std::path::Path"), [StripPrefixError](struct.StripPrefixError.html "struct std::path::StripPrefixError")\>
+
+where P: [AsRef](../convert/trait.AsRef.html "trait std::convert::AsRef")\<[Path](struct.Path.html "struct std::path::Path")\>,
+
+Returns a path that, when joined onto `base`, yields `self`.
+
+##### [§](#errors)Errors
+
+If `base` is not a prefix of `self` (i.e., [`starts_with`](struct.Path.html#method.starts_with "method std::path::Path::starts_with") returns `false`), returns [`Err`](../result/enum.Result.html#variant.Err "variant std::result::Result::Err").
+
+##### [§](#examples-13)Examples
+
+```
+use std::path::{Path, PathBuf};
+
+let path = Path::new("/test/haha/foo.txt");
+
+assert_eq!(path.strip_prefix("/"), Ok(Path::new("test/haha/foo.txt")));
+assert_eq!(path.strip_prefix("/test"), Ok(Path::new("haha/foo.txt")));
+assert_eq!(path.strip_prefix("/test/"), Ok(Path::new("haha/foo.txt")));
+assert_eq!(path.strip_prefix("/test/haha/foo.txt"), Ok(Path::new("")));
+assert_eq!(path.strip_prefix("/test/haha/foo.txt/"), Ok(Path::new("")));
+
+assert!(path.strip_prefix("test").is_err());
+assert!(path.strip_prefix("/te").is_err());
+assert!(path.strip_prefix("/haha").is_err());
+
+let prefix = PathBuf::from("/test/");
+assert_eq!(path.strip_prefix(prefix), Ok(Path::new("haha/foo.txt")));
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::%7BPath,+PathBuf%7D;%0A++++%0A++++let+path+=+Path::new\(%22/test/haha/foo.txt%22\);%0A++++%0A++++assert_eq!\(path.strip_prefix\(%22/%22\),+Ok\(Path::new\(%22test/haha/foo.txt%22\)\)\);%0A++++assert_eq!\(path.strip_prefix\(%22/test%22\),+Ok\(Path::new\(%22haha/foo.txt%22\)\)\);%0A++++assert_eq!\(path.strip_prefix\(%22/test/%22\),+Ok\(Path::new\(%22haha/foo.txt%22\)\)\);%0A++++assert_eq!\(path.strip_prefix\(%22/test/haha/foo.txt%22\),+Ok\(Path::new\(%22%22\)\)\);%0A++++assert_eq!\(path.strip_prefix\(%22/test/haha/foo.txt/%22\),+Ok\(Path::new\(%22%22\)\)\);%0A++++%0A++++assert!\(path.strip_prefix\(%22test%22\).is_err\(\)\);%0A++++assert!\(path.strip_prefix\(%22/te%22\).is_err\(\)\);%0A++++assert!\(path.strip_prefix\(%22/haha%22\).is_err\(\)\);%0A++++%0A++++let+prefix+=+PathBuf::from\(%22/test/%22\);%0A++++assert_eq!\(path.strip_prefix\(prefix\),+Ok\(Path::new\(%22haha/foo.txt%22\)\)\);%0A%7D&edition=2024 "Run code")
+
+1\.100.0 · [Source](../../src/std/path.rs.html#2774-2779)
+
+#### pub fn [trim\_prefix](#method.trim_prefix)\<P\>(&self, base: P) \-\> &[Path](struct.Path.html "struct std::path::Path")
+
+where P: [AsRef](../convert/trait.AsRef.html "trait std::convert::AsRef")\<[Path](struct.Path.html "struct std::path::Path")\>,
+
+Returns a path with the optional prefix removed.
+
+If `base` is not a prefix of `self` (i.e., [`starts_with`](struct.Path.html#method.starts_with "method std::path::Path::starts_with") returns `false`), returns the original path (`self`)
+
+##### [§](#examples-14)Examples
+
+```
+use std::path::Path;
+
+let path = Path::new("/test/haha/foo.txt");
+
+// Prefix present - remove it
+assert_eq!(path.trim_prefix("/"), Path::new("test/haha/foo.txt"));
+assert_eq!(path.trim_prefix("/test"), Path::new("haha/foo.txt"));
+assert_eq!(path.trim_prefix("/test/"), Path::new("haha/foo.txt"));
+assert_eq!(path.trim_prefix("/test/haha/foo.txt"), Path::new(""));
+assert_eq!(path.trim_prefix("/test/haha/foo.txt/"), Path::new(""));
+
+// Prefix absent - return original
+assert_eq!(path.trim_prefix("test"), path);
+assert_eq!(path.trim_prefix("/te"), path);
+assert_eq!(path.trim_prefix("/haha"), path);
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::Path;%0A++++%0A++++let+path+=+Path::new\(%22/test/haha/foo.txt%22\);%0A++++%0A++++//+Prefix+present+-+remove+it%0A++++assert_eq!\(path.trim_prefix\(%22/%22\),+Path::new\(%22test/haha/foo.txt%22\)\);%0A++++assert_eq!\(path.trim_prefix\(%22/test%22\),+Path::new\(%22haha/foo.txt%22\)\);%0A++++assert_eq!\(path.trim_prefix\(%22/test/%22\),+Path::new\(%22haha/foo.txt%22\)\);%0A++++assert_eq!\(path.trim_prefix\(%22/test/haha/foo.txt%22\),+Path::new\(%22%22\)\);%0A++++assert_eq!\(path.trim_prefix\(%22/test/haha/foo.txt/%22\),+Path::new\(%22%22\)\);%0A++++%0A++++//+Prefix+absent+-+return+original%0A++++assert_eq!\(path.trim_prefix\(%22test%22\),+path\);%0A++++assert_eq!\(path.trim_prefix\(%22/te%22\),+path\);%0A++++assert_eq!\(path.trim_prefix\(%22/haha%22\),+path\);%0A%7D&edition=2024 "Run code")
+
+1\.0.0 · [Source](../../src/std/path.rs.html#2811-2813)
+
+#### pub fn [starts\_with](#method.starts_with)\<P: [AsRef](../convert/trait.AsRef.html "trait std::convert::AsRef")\<[Path](struct.Path.html "struct std::path::Path")\>\>(&self, base: P) \-\> [bool](../primitive.bool.html)
+
+Determines whether `base` is a prefix of `self`.
+
+Only considers whole path components to match.
+
+##### [§](#examples-15)Examples
+
+```
+use std::path::Path;
+
+let path = Path::new("/etc/passwd");
+
+assert!(path.starts_with("/etc"));
+assert!(path.starts_with("/etc/"));
+assert!(path.starts_with("/etc/passwd"));
+assert!(path.starts_with("/etc/passwd/")); // extra slash is okay
+assert!(path.starts_with("/etc/passwd///")); // multiple extra slashes are okay
+
+assert!(!path.starts_with("/e"));
+assert!(!path.starts_with("/etc/passwd.txt"));
+
+assert!(!Path::new("/etc/foo.rs").starts_with("/etc/foo"));
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::Path;%0A++++%0A++++let+path+=+Path::new\(%22/etc/passwd%22\);%0A++++%0A++++assert!\(path.starts_with\(%22/etc%22\)\);%0A++++assert!\(path.starts_with\(%22/etc/%22\)\);%0A++++assert!\(path.starts_with\(%22/etc/passwd%22\)\);%0A++++assert!\(path.starts_with\(%22/etc/passwd/%22\)\);+//+extra+slash+is+okay%0A++++assert!\(path.starts_with\(%22/etc/passwd///%22\)\);+//+multiple+extra+slashes+are+okay%0A++++%0A++++assert!\(!path.starts_with\(%22/e%22\)\);%0A++++assert!\(!path.starts_with\(%22/etc/passwd.txt%22\)\);%0A++++%0A++++assert!\(!Path::new\(%22/etc/foo.rs%22\).starts_with\(%22/etc/foo%22\)\);%0A%7D&edition=2024 "Run code")
+
+1\.0.0 · [Source](../../src/std/path.rs.html#2839-2841)
+
+#### pub fn [ends\_with](#method.ends_with)\<P: [AsRef](../convert/trait.AsRef.html "trait std::convert::AsRef")\<[Path](struct.Path.html "struct std::path::Path")\>\>(&self, child: P) \-\> [bool](../primitive.bool.html)
+
+Determines whether `child` is a suffix of `self`.
+
+Only considers whole path components to match.
+
+##### [§](#examples-16)Examples
+
+```
+use std::path::Path;
+
+let path = Path::new("/etc/resolv.conf");
+
+assert!(path.ends_with("resolv.conf"));
+assert!(path.ends_with("etc/resolv.conf"));
+assert!(path.ends_with("/etc/resolv.conf"));
+
+assert!(!path.ends_with("/resolv.conf"));
+assert!(!path.ends_with("conf")); // use .extension() instead
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::Path;%0A++++%0A++++let+path+=+Path::new\(%22/etc/resolv.conf%22\);%0A++++%0A++++assert!\(path.ends_with\(%22resolv.conf%22\)\);%0A++++assert!\(path.ends_with\(%22etc/resolv.conf%22\)\);%0A++++assert!\(path.ends_with\(%22/etc/resolv.conf%22\)\);%0A++++%0A++++assert!\(!path.ends_with\(%22/resolv.conf%22\)\);%0A++++assert!\(!path.ends_with\(%22conf%22\)\);%0A%7D&edition=2024 "Run code")
+
+1\.98.0 · [Source](../../src/std/path.rs.html#2868-2870)
+
+#### pub fn [is\_empty](#method.is_empty)(&self) \-\> [bool](../primitive.bool.html)
+
+Checks whether the `Path` is empty.
+
+Passing an empty path to most OS filesystem APIs will always result in an error.
+
+[Pushing](struct.PathBuf.html#method.push "method std::path::PathBuf::push") an empty path to an existing path will append a directory separator unless it already ends with a separator or the existing path is itself empty.
+
+##### [§](#examples-17)Examples
+
+```
+use std::path::Path;
+
+let path = Path::new("");
+assert!(path.is_empty());
+
+let path = Path::new("foo");
+assert!(!path.is_empty());
+
+let path = Path::new(".");
+assert!(!path.is_empty());
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::Path;%0A++++%0A++++let+path+=+Path::new\(%22%22\);%0A++++assert!\(path.is_empty\(\)\);%0A++++%0A++++let+path+=+Path::new\(%22foo%22\);%0A++++assert!\(!path.is_empty\(\)\);%0A++++%0A++++let+path+=+Path::new\(%22.%22\);%0A++++assert!\(!path.is_empty\(\)\);%0A%7D&edition=2024 "Run code")
+
+1\.0.0 · [Source](../../src/std/path.rs.html#2900-2902)
+
+#### pub fn [file\_stem](#method.file_stem)(&self) \-\> [Option](../option/enum.Option.html "enum std::option::Option")\<&[OsStr](../ffi/struct.OsStr.html "struct std::ffi::OsStr")\>
+
+Extracts the stem (non-extension) portion of [`self.file_name`](struct.Path.html#method.file_name "method std::path::Path::file_name").
+
+The stem is:
+
+- [`None`](../option/enum.Option.html#variant.None "variant std::option::Option::None"), if there is no file name;
+
+- The entire file name if there is no embedded `.`;
+
+- The entire file name if the file name begins with `.` and has no other `.`s within;
+
+- Otherwise, the portion of the file name before the final `.`
+
+##### [§](#examples-18)Examples
+
+```
+use std::path::Path;
+
+assert_eq!("foo", Path::new("foo.rs").file_stem().unwrap());
+assert_eq!("foo.tar", Path::new("foo.tar.gz").file_stem().unwrap());
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::Path;%0A++++%0A++++assert_eq!\(%22foo%22,+Path::new\(%22foo.rs%22\).file_stem\(\).unwrap\(\)\);%0A++++assert_eq!\(%22foo.tar%22,+Path::new\(%22foo.tar.gz%22\).file_stem\(\).unwrap\(\)\);%0A%7D&edition=2024 "Run code")
+
+##### [§](#see-also)See Also
+
+This method is similar to [`Path::file_prefix`](struct.Path.html#method.file_prefix "method std::path::Path::file_prefix"), which extracts the portion of the file name before the *first* `.`
+
+1\.91.0 · [Source](../../src/std/path.rs.html#2935-2937)
+
+#### pub fn [file\_prefix](#method.file_prefix)(&self) \-\> [Option](../option/enum.Option.html "enum std::option::Option")\<&[OsStr](../ffi/struct.OsStr.html "struct std::ffi::OsStr")\>
+
+Extracts the prefix of [`self.file_name`](struct.Path.html#method.file_name "method std::path::Path::file_name").
+
+The prefix is:
+
+- [`None`](../option/enum.Option.html#variant.None "variant std::option::Option::None"), if there is no file name;
+
+- The entire file name if there is no embedded `.`;
+
+- The portion of the file name before the first non-beginning `.`;
+
+- The entire file name if the file name begins with `.` and has no other `.`s within;
+
+- The portion of the file name before the second `.` if the file name begins with `.`
+
+##### [§](#examples-19)Examples
+
+```
+use std::path::Path;
+
+assert_eq!("foo", Path::new("foo.rs").file_prefix().unwrap());
+assert_eq!("foo", Path::new("foo.tar.gz").file_prefix().unwrap());
+assert_eq!(".config", Path::new(".config").file_prefix().unwrap());
+assert_eq!(".config", Path::new(".config.toml").file_prefix().unwrap());
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::Path;%0A++++%0A++++assert_eq!\(%22foo%22,+Path::new\(%22foo.rs%22\).file_prefix\(\).unwrap\(\)\);%0A++++assert_eq!\(%22foo%22,+Path::new\(%22foo.tar.gz%22\).file_prefix\(\).unwrap\(\)\);%0A++++assert_eq!\(%22.config%22,+Path::new\(%22.config%22\).file_prefix\(\).unwrap\(\)\);%0A++++assert_eq!\(%22.config%22,+Path::new\(%22.config.toml%22\).file_prefix\(\).unwrap\(\)\);%0A%7D&edition=2024 "Run code")
+
+##### [§](#see-also-1)See Also
+
+This method is similar to [`Path::file_stem`](struct.Path.html#method.file_stem "method std::path::Path::file_stem"), which extracts the portion of the file name before the *last* `.`
+
+1\.0.0 · [Source](../../src/std/path.rs.html#2960-2962)
+
+#### pub fn [extension](#method.extension)(&self) \-\> [Option](../option/enum.Option.html "enum std::option::Option")\<&[OsStr](../ffi/struct.OsStr.html "struct std::ffi::OsStr")\>
+
+Extracts the extension (without the leading dot) of [`self.file_name`](struct.Path.html#method.file_name "method std::path::Path::file_name"), if possible.
+
+The extension is:
+
+- [`None`](../option/enum.Option.html#variant.None "variant std::option::Option::None"), if there is no file name;
+
+- [`None`](../option/enum.Option.html#variant.None "variant std::option::Option::None"), if there is no embedded `.`;
+
+- [`None`](../option/enum.Option.html#variant.None "variant std::option::Option::None"), if the file name begins with `.` and has no other `.`s within;
+
+- Otherwise, the portion of the file name after the final `.`
+
+##### [§](#examples-20)Examples
+
+```
+use std::path::Path;
+
+assert_eq!("rs", Path::new("foo.rs").extension().unwrap());
+assert_eq!("gz", Path::new("foo.tar.gz").extension().unwrap());
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::Path;%0A++++%0A++++assert_eq!\(%22rs%22,+Path::new\(%22foo.rs%22\).extension\(\).unwrap\(\)\);%0A++++assert_eq!\(%22gz%22,+Path::new\(%22foo.tar.gz%22\).extension\(\).unwrap\(\)\);%0A%7D&edition=2024 "Run code")
+
+[Source](../../src/std/path.rs.html#2985-2988)
+
+#### pub fn [has\_trailing\_sep](#method.has_trailing_sep)(&self) \-\> [bool](../primitive.bool.html)
+
+🔬This is a nightly-only experimental API. (`path_trailing_sep` [\#142503](https://github.com/rust-lang/rust/issues/142503))
+
+Checks whether the path ends in a trailing [separator](constant.MAIN_SEPARATOR.html "constant std::path::MAIN_SEPARATOR").
+
+This is generally done to ensure that a path is treated as a directory, not a file, although it does not actually guarantee that such a path is a directory on the underlying file system.
+
+Despite this behavior, two paths are still considered the same in Rust whether they have a trailing separator or not.
+
+##### [§](#examples-21)Examples
+
+```
+#![feature(path_trailing_sep)]
+use std::path::Path;
+
+assert!(Path::new("dir/").has_trailing_sep());
+assert!(!Path::new("file.rs").has_trailing_sep());
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0A%23!%5Bfeature\(path_trailing_sep\)%5D%0A%0Afn+main\(\)+%7B%0A++++use+std::path::Path;%0A++++%0A++++assert!\(Path::new\(%22dir/%22\).has_trailing_sep\(\)\);%0A++++assert!\(!Path::new\(%22file.rs%22\).has_trailing_sep\(\)\);%0A%7D&version=nightly&edition=2024 "Run code")
+
+[Source](../../src/std/path.rs.html#3010-3012)
+
+#### pub fn [with\_trailing\_sep](#method.with_trailing_sep)(&self) \-\> [Cow](../borrow/enum.Cow.html "enum std::borrow::Cow")\<'\_, [Path](struct.Path.html "struct std::path::Path")\>
+
+🔬This is a nightly-only experimental API. (`path_trailing_sep` [\#142503](https://github.com/rust-lang/rust/issues/142503))
+
+Ensures that a path has a trailing [separator](constant.MAIN_SEPARATOR.html "constant std::path::MAIN_SEPARATOR"), allocating a [`PathBuf`](struct.PathBuf.html "struct std::path::PathBuf") if necessary.
+
+The resulting path will return true for [`has_trailing_sep`](struct.Path.html#method.has_trailing_sep "method std::path::Path::has_trailing_sep").
+
+##### [§](#examples-22)Examples
+
+```
+#![feature(path_trailing_sep)]
+use std::ffi::OsStr;
+use std::path::Path;
+
+assert_eq!(Path::new("dir//").with_trailing_sep().as_os_str(), OsStr::new("dir//"));
+assert_eq!(Path::new("dir/").with_trailing_sep().as_os_str(), OsStr::new("dir/"));
+assert!(!Path::new("dir").has_trailing_sep());
+assert!(Path::new("dir").with_trailing_sep().has_trailing_sep());
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0A%23!%5Bfeature\(path_trailing_sep\)%5D%0A%0Afn+main\(\)+%7B%0A++++use+std::ffi::OsStr;%0A++++use+std::path::Path;%0A++++%0A++++assert_eq!\(Path::new\(%22dir//%22\).with_trailing_sep\(\).as_os_str\(\),+OsStr::new\(%22dir//%22\)\);%0A++++assert_eq!\(Path::new\(%22dir/%22\).with_trailing_sep\(\).as_os_str\(\),+OsStr::new\(%22dir/%22\)\);%0A++++assert!\(!Path::new\(%22dir%22\).has_trailing_sep\(\)\);%0A++++assert!\(Path::new\(%22dir%22\).with_trailing_sep\(\).has_trailing_sep\(\)\);%0A%7D&version=nightly&edition=2024 "Run code")
+
+[Source](../../src/std/path.rs.html#3037-3052)
+
+#### pub fn [trim\_trailing\_sep](#method.trim_trailing_sep)(&self) \-\> &[Path](struct.Path.html "struct std::path::Path")
+
+🔬This is a nightly-only experimental API. (`path_trailing_sep` [\#142503](https://github.com/rust-lang/rust/issues/142503))
+
+Trims a trailing [separator](constant.MAIN_SEPARATOR.html "constant std::path::MAIN_SEPARATOR") from a path, if possible.
+
+The resulting path will return false for [`has_trailing_sep`](struct.Path.html#method.has_trailing_sep "method std::path::Path::has_trailing_sep") for most paths.
+
+Some paths, like `/`, cannot be trimmed in this way.
+
+##### [§](#examples-23)Examples
+
+```
+#![feature(path_trailing_sep)]
+use std::ffi::OsStr;
+use std::path::Path;
+
+assert_eq!(Path::new("dir//").trim_trailing_sep().as_os_str(), OsStr::new("dir"));
+assert_eq!(Path::new("dir/").trim_trailing_sep().as_os_str(), OsStr::new("dir"));
+assert_eq!(Path::new("dir").trim_trailing_sep().as_os_str(), OsStr::new("dir"));
+assert_eq!(Path::new("/").trim_trailing_sep().as_os_str(), OsStr::new("/"));
+assert_eq!(Path::new("//").trim_trailing_sep().as_os_str(), OsStr::new("//"));
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0A%23!%5Bfeature\(path_trailing_sep\)%5D%0A%0Afn+main\(\)+%7B%0A++++use+std::ffi::OsStr;%0A++++use+std::path::Path;%0A++++%0A++++assert_eq!\(Path::new\(%22dir//%22\).trim_trailing_sep\(\).as_os_str\(\),+OsStr::new\(%22dir%22\)\);%0A++++assert_eq!\(Path::new\(%22dir/%22\).trim_trailing_sep\(\).as_os_str\(\),+OsStr::new\(%22dir%22\)\);%0A++++assert_eq!\(Path::new\(%22dir%22\).trim_trailing_sep\(\).as_os_str\(\),+OsStr::new\(%22dir%22\)\);%0A++++assert_eq!\(Path::new\(%22/%22\).trim_trailing_sep\(\).as_os_str\(\),+OsStr::new\(%22/%22\)\);%0A++++assert_eq!\(Path::new\(%22//%22\).trim_trailing_sep\(\).as_os_str\(\),+OsStr::new\(%22//%22\)\);%0A%7D&version=nightly&edition=2024 "Run code")
+
+1\.0.0 · [Source](../../src/std/path.rs.html#3079-3081)
+
+#### pub fn [join](#method.join)\<P: [AsRef](../convert/trait.AsRef.html "trait std::convert::AsRef")\<[Path](struct.Path.html "struct std::path::Path")\>\>(&self, path: P) \-\> [PathBuf](struct.PathBuf.html "struct std::path::PathBuf")
+
+Creates an owned [`PathBuf`](struct.PathBuf.html "struct std::path::PathBuf") with `path` adjoined to `self`.
+
+If `path` is absolute, it replaces the current path.
+
+On Windows:
+
+- if `path` has a root but no prefix (e.g., `\windows`), it replaces and returns everything except for the prefix (if any) of `self`.
+
+- if `path` has a prefix but no root, `self` is ignored and `path` is returned.
+
+- if `self` has a verbatim prefix (e.g. `\\?\C:\windows`) and `path` is not empty, the new path is normalized: all references to `.` and `..` are removed.
+
+See [`PathBuf::push`](struct.PathBuf.html#method.push "method std::path::PathBuf::push") for more details on what it means to adjoin a path.
+
+##### [§](#examples-24)Examples
+
+```
+use std::path::{Path, PathBuf};
+
+assert_eq!(Path::new("/etc").join("passwd"), PathBuf::from("/etc/passwd"));
+assert_eq!(Path::new("/etc").join("/bin/sh"), PathBuf::from("/bin/sh"));
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::%7BPath,+PathBuf%7D;%0A++++%0A++++assert_eq!\(Path::new\(%22/etc%22\).join\(%22passwd%22\),+PathBuf::from\(%22/etc/passwd%22\)\);%0A++++assert_eq!\(Path::new\(%22/etc%22\).join\(%22/bin/sh%22\),+PathBuf::from\(%22/bin/sh%22\)\);%0A%7D&edition=2024 "Run code")
+
+1\.0.0 · [Source](../../src/std/path.rs.html#3107-3109)
+
+#### pub fn [with\_file\_name](#method.with_file_name)\<S: [AsRef](../convert/trait.AsRef.html "trait std::convert::AsRef")\<[OsStr](../ffi/struct.OsStr.html "struct std::ffi::OsStr")\>\>(&self, file\_name: S) \-\> [PathBuf](struct.PathBuf.html "struct std::path::PathBuf")
+
+Creates an owned [`PathBuf`](struct.PathBuf.html "struct std::path::PathBuf") like `self` but with the given file name.
+
+See [`PathBuf::set_file_name`](struct.PathBuf.html#method.set_file_name "method std::path::PathBuf::set_file_name") for more details.
+
+##### [§](#examples-25)Examples
+
+```
+use std::path::{Path, PathBuf};
+
+let path = Path::new("/tmp/foo.png");
+assert_eq!(path.with_file_name("bar"), PathBuf::from("/tmp/bar"));
+assert_eq!(path.with_file_name("bar.txt"), PathBuf::from("/tmp/bar.txt"));
+
+let path = Path::new("/tmp");
+assert_eq!(path.with_file_name("var"), PathBuf::from("/var"));
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::%7BPath,+PathBuf%7D;%0A++++%0A++++let+path+=+Path::new\(%22/tmp/foo.png%22\);%0A++++assert_eq!\(path.with_file_name\(%22bar%22\),+PathBuf::from\(%22/tmp/bar%22\)\);%0A++++assert_eq!\(path.with_file_name\(%22bar.txt%22\),+PathBuf::from\(%22/tmp/bar.txt%22\)\);%0A++++%0A++++let+path+=+Path::new\(%22/tmp%22\);%0A++++assert_eq!\(path.with_file_name\(%22var%22\),+PathBuf::from\(%22/var%22\)\);%0A%7D&edition=2024 "Run code")
+
+1\.0.0 · [Source](../../src/std/path.rs.html#3150-3152)
+
+#### pub fn [with\_extension](#method.with_extension)\<S: [AsRef](../convert/trait.AsRef.html "trait std::convert::AsRef")\<[OsStr](../ffi/struct.OsStr.html "struct std::ffi::OsStr")\>\>(&self, extension: S) \-\> [PathBuf](struct.PathBuf.html "struct std::path::PathBuf")
+
+Creates an owned [`PathBuf`](struct.PathBuf.html "struct std::path::PathBuf") like `self` but with the given extension.
+
+See [`PathBuf::set_extension`](struct.PathBuf.html#method.set_extension "method std::path::PathBuf::set_extension") for more details.
+
+##### [§](#examples-26)Examples
+
+```
+use std::path::Path;
+
+let path = Path::new("foo.rs");
+assert_eq!(path.with_extension("txt"), Path::new("foo.txt"));
+assert_eq!(path.with_extension(""), Path::new("foo"));
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::Path;%0A++++%0A++++let+path+=+Path::new\(%22foo.rs%22\);%0A++++assert_eq!\(path.with_extension\(%22txt%22\),+Path::new\(%22foo.txt%22\)\);%0A++++assert_eq!\(path.with_extension\(%22%22\),+Path::new\(%22foo%22\)\);%0A%7D&edition=2024 "Run code")
+
+Handling multiple extensions:
+
+```
+use std::path::Path;
+
+let path = Path::new("foo.tar.gz");
+assert_eq!(path.with_extension("xz"), Path::new("foo.tar.xz"));
+assert_eq!(path.with_extension("").with_extension("txt"), Path::new("foo.txt"));
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::Path;%0A++++%0A++++let+path+=+Path::new\(%22foo.tar.gz%22\);%0A++++assert_eq!\(path.with_extension\(%22xz%22\),+Path::new\(%22foo.tar.xz%22\)\);%0A++++assert_eq!\(path.with_extension\(%22%22\).with_extension\(%22txt%22\),+Path::new\(%22foo.txt%22\)\);%0A%7D&edition=2024 "Run code")
+
+Adding an extension where one did not exist:
+
+```
+use std::path::Path;
+
+let path = Path::new("foo");
+assert_eq!(path.with_extension("rs"), Path::new("foo.rs"));
+```
+
+[](https://play.rust-lang.org/?code=%23!%5Ballow\(unused\)%5D%0Afn+main\(\)+%7B%0A++++use+std::path::Path;%0A++++%0A++++let+path+=+Path::new\(%22foo%22\);%0A++++assert_eq!\(path.with_extension\(%22rs%22\),+Path::new\(%22foo.rs%22\)\);%0A%7D&edition=2024 "Run code")
+
+1\.91.0 · [Source](../../src/std/path.rs.html#3206-3210)
+
+#### pub fn [with\_added\_extension](#method.with_added_extension)\<S: [AsRef](../convert/trait.AsRef.html "trait std::convert::AsRef")\<[OsStr](../ffi/struct.OsStr.html "struct std::ffi::OsStr")\>\>(&self, extension: S) \-\> [PathBuf](struct.PathBuf.html "struct std::path::PathBuf")
+
+Creates an owned [`PathBuf`](struct.PathBuf.html "struct std::path::PathBuf") like `self` but with the extension added.
+
+See [`PathBuf::add_extension`](struct.PathBuf.html#method.add_extension "method std::path::PathBuf::add_extension") for more details. The return value of [`PathBuf::add_extension`](struct.PathBuf.html#method.add_extension "method std::path::PathBuf::add_extension") is ignored, which means no extension will be added to paths with no [`Path::file_name`](struct.Path.html#method.file_name "method std::path::Path::file_name").
+
+##### [§](#examples-27)Examples
+
+```
+use std::path::{Path, PathBuf};
+
+let path = Path::new("foo.rs");
+assert_eq!(path.with_added_extension("txt"), PathBuf::from("foo.rs.txt"));
+
+let path = Path::new("foo.tar.gz");
+assert_eq!(path.with_added_extension(""), PathBuf::from("foo.tar.gz"));
+assert_eq!(path.with_added_extension("xz"), PathBuf::from("foo.tar.gz.xz"));
+assert_eq!(path.with_added_extension("").with_added_extension("txt"), PathBuf::from("foo.tar.gz.txt"));
+
+let path = Path::new("/");
+assert_eq!(path.with_added_extension("gz"), PathBuf::from("/"));
+let path = Path::new("/dir/");
+assert_eq!(path.with_added_extension("gz"), PathBuf::from("/dir.gz"));
+let path = Path::new("/dir/..");
+assert_eq!(path.with_added_extension("gz"), PathBuf::from("/dir/.."));
+```
+
+[](https://play.rust-lang.org/?code=
+[showing lines 1-1069 of 3053 (last line cut); full output saved to /tmp/opencode/plan0113/selection/hffmnnj-house-path-crates/data/opencode/tool-output/tool_223a8838b001cWVO2c6cGfDr1Z]

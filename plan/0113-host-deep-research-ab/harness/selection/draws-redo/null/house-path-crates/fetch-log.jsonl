@@ -1,0 +1,7 @@
+{"url": "https://docs.rs/os_str_bytes/latest/os_str_bytes/", "status": 200, "snapshot": "snapshots/main-1.txt"}
+{"url": "https://docs.rs/bstr/latest/bstr/", "status": 200, "snapshot": "snapshots/main-2.txt"}
+{"url": "https://crates.io/api/v1/crates/bstr", "status": 200, "snapshot": "snapshots/main-3.txt"}
+{"url": "https://crates.io/api/v1/crates/os_str_bytes", "status": 200, "snapshot": "snapshots/main-4.txt"}
+{"url": "https://docs.rs/os_str_bytes/latest/os_str_bytes/struct.RawOsStr.html", "status": 200, "snapshot": "snapshots/main-5.txt"}
+{"url": "https://docs.rs/bstr/latest/bstr/struct.BStr.html", "status": 200, "snapshot": "snapshots/main-6.txt"}
+{"url": "https://doc.rust-lang.org/std/ffi/os_str/struct.OsStr.html", "status": 200, "snapshot": "snapshots/main-7.txt"}

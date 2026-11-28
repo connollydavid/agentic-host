@@ -1,0 +1,255 @@
+RelativePath in gix_path - Rust
+
+
+
+
+
+    
+        
+            
+
+                
+                
+                    
+                    Docs.rs
+                
+    
+            
+                
+                gix-path-0.14.2
+            
+                
+                
+                    
+                        gix-path 0.14.2
+                        
+                    
+                         Permalink
+                        
+                    
+                        
+                             Docs.rs crate page
+                        
+                    
+                            
+                            MIT OR Apache-2.0
+                        
+                            
+                                 22 November 2026
+                            
+                        
+
+                
+                    
+                        
+                            Links
+
+                            
+                                    
+                                         Repository
+                                    
+                                
+                                
+                                     crates.io
+                                
+                            
+
+                            
+                            
+                                
+                                     Source
+                                
+                            
+                        
+                    
+                        
+                            Owners
+                                    
+                                         Byron
+                                    
+                                
+                    
+                
+
+                
+                    
+                        
+                            Dependencies
+
+                            
+                            
+                                
+                                    
+                                        
+                bstr ^1.12.0
+                
+                    normal
+                    
+                
+            
+        
+                gix-error ^0.5.3
+                
+                    normal
+                    
+                
+            
+        
+                gix-trace ^0.3.2
+                
+                    normal
+                    
+                
+            
+        
+                gix-validate ^0.13.2
+                
+                    normal
+                    
+                
+            
+        
+                insta ^1.46.3
+                
+                    dev
+                    
+                
+            
+        
+                serial_test ^4.0.1
+                
+                    dev
+                    
+                
+            
+        
+                tempfile ^3.26.0
+                
+                    dev
+                    
+                
+            
+        
+                winreg ^0.56.0
+                
+                    normal
+                    
+                
+            
+        
+                windows ^0.62.1
+                
+                    dev
+                    
+                
+            
+        
+                                    
+                                
+                            
+                        
+                    
+
+                    
+                        
+                            Versions
+
+                            
+                                
+                                    
+                                
+                            
+                        
+                    
+                
+                    
+                    
+                    
+                        
+                            
+                                
+                                    
+                                        100%
+                                        of the crate is documented
+                                    
+                                
+                            
+                        
+                    
+        
+                
+                    
+                    Platform
+                
+
+                
+                
+            x86_64-unknown-linux-gnu
+        
+            
+                
+                    
+                    Feature flags
+                
+            
+        
+    
+    
+
+                
+                
+
+                
+                    
+                        docs.rs
+                         About docs.rs Badges Builds Metadata Shorthand URLs Download Rustdoc JSON Build queue Privacy policy
+                        
+                    
+                
+                
+                        Rust
+                        
+                            Rust website
+                            The Book
+
+                            Standard Library API Reference
+
+                            Rust by Example
+
+                            The Cargo Guide
+
+                            Clippy Documentation
+                        
+                    
+                
+                
+                
+                    
+                        
+                    
+
+                    
+                    
+                    
+                
+            
+        
+    
+
+
+
+
+
+
+Skip to main contentRelativePathgix_path0.14.2RelativePathTrait ImplementationsAsRef<[u8]>TryFrom<&'a BStr>TryFrom<&'a BString>TryFrom<&'a [u8; N]>TryFrom<&'a [u8]>TryFrom<&'a str>Auto Trait Implementations!SizedForgetFreezeMoveRefUnwindSafeSendSyncUnpinUnsafeUnpinUnwindSafeBlanket ImplementationsAnyBorrow<T>BorrowMut<T>In crate gix_pathgix_pathStruct RelativePath Copy item pathSource pub struct RelativePath { /* private fields */ }Expand descriptionA wrapper for BStr. It is used to enforce the following constraints:
+
+The path separator always is /, independent of the platform.
+Only normal components are allowed.
+It is always represented as a bunch of bytes.
+
+Conversion errors for invalid components include the component bytes as input
+metadata.
+Trait Implementations§Source§impl AsRef<[u8]> for RelativePathSource§fn as_ref(&self) -> &[u8] ⓘConverts this type into a shared reference of the (usually inferred) input type.Source§impl<'a> TryFrom<&'a BStr> for &'a RelativePathSource§type Error = ErrorThe type returned in the event of a conversion error.Source§fn try_from(value: &'a BStr) -> Result<Self>Performs the conversion.Source§impl<'a> TryFrom<&'a BString> for &'a RelativePathSource§type Error = ErrorThe type returned in the event of a conversion error.Source§fn try_from(value: &'a BString) -> Result<Self>Performs the conversion.Source§impl<'a, const N: usize> TryFrom<&'a [u8; N]> for &'a RelativePathSource§type Error = ErrorThe type returned in the event of a conversion error.Source§fn try_from(value: &'a [u8; N]) -> Result<Self>Performs the conversion.Source§impl<'a> TryFrom<&'a [u8]> for &'a RelativePathSource§type Error = ErrorThe type returned in the event of a conversion error.Source§fn try_from(value: &'a [u8]) -> Result<Self>Performs the conversion.Source§impl<'a> TryFrom<&'a str> for &'a RelativePathSource§type Error = ErrorThe type returned in the event of a conversion error.Source§fn try_from(value: &'a str) -> Result<Self>Performs the conversion.Auto Trait Implementations§§impl !Sized for RelativePath§impl Forget for RelativePath§impl Freeze for RelativePath§impl Move for RelativePath§impl RefUnwindSafe for RelativePath§impl Send for RelativePath§impl Sync for RelativePath§impl Unpin for RelativePath§impl UnsafeUnpin for RelativePath§impl UnwindSafe for RelativePathBlanket Implementations§Source§impl<T> Any for Twhere
+    T: 'static + ?Sized,Source§fn type_id(&self) -> TypeIdGets the TypeId of self. Read moreSource§impl<T> Borrow<T> for Twhere
+    T: ?Sized,Source§fn borrow(&self) -> &TImmutably borrows from an owned value. Read moreSource§impl<T> BorrowMut<T> for Twhere
+    T: ?Sized,Source§fn borrow_mut(&mut self) -> &mut TMutably borrows from an owned value. Read more

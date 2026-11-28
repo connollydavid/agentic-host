@@ -1,0 +1,189 @@
+[ Docs.rs](/)
+
+- [ os\_str\_bytes-2.4.0](# "Traits for converting between byte sequences and platform-native strings")
+
+  - os\_str\_bytes 2\.4.0
+
+  - [ Docs.rs crate page](/crate/os_str_bytes/2.4.0 "See os_str_bytes in docs.rs")
+
+  - [MIT](https://spdx.org/licenses/MIT) OR [Apache-2.0](https://spdx.org/licenses/Apache-2.0)
+
+  - 06 November 2020
+
+  - Links
+
+  - [ Repository](https://github.com/dylni/os_str_bytes)
+
+  - [ crates.io](https://crates.io/crates/os_str_bytes "See os_str_bytes in crates.io")
+
+  - [ Source](/crate/os_str_bytes/2.4.0/source/ "Browse source of os_str_bytes-2.4.0")
+
+  - Owners
+
+  - [ dylni](https://crates.io/users/dylni)
+
+  - Dependencies
+
+  -
+
+    - [ getrandom ^0.1 *dev*](/getrandom/^0.1/)
+
+  - Versions
+
+  -
+
+  - [ **100%** of the crate is documented](/crate/os_str_bytes/2.4.0)
+
+- [ Go to latest version](/crate/os_str_bytes/latest/target-redirect/os_str_bytes/ "You are seeing an outdated version of the os_str_bytes crate. Click here to go to the latest version.")
+
+- [ Platform](#)
+
+  - [i686-pc-windows-msvc](/crate/os_str_bytes/2.4.0/target-redirect/i686-pc-windows-msvc/os_str_bytes/)
+
+  - [i686-unknown-linux-gnu](/crate/os_str_bytes/2.4.0/target-redirect/i686-unknown-linux-gnu/os_str_bytes/)
+
+  - [x86\_64-apple-darwin](/crate/os_str_bytes/2.4.0/target-redirect/x86_64-apple-darwin/os_str_bytes/)
+
+  - [x86\_64-pc-windows-msvc](/crate/os_str_bytes/2.4.0/target-redirect/x86_64-pc-windows-msvc/os_str_bytes/)
+
+  - [x86\_64-unknown-linux-gnu](/crate/os_str_bytes/2.4.0/target-redirect/os_str_bytes/)
+
+- [ Feature flags](/crate/os_str_bytes/2.4.0/features "Browse available feature flags of os_str_bytes-2.4.0")
+
+-
+
+- [docs.rs](#)
+
+  - [ About docs.rs](/about)
+
+  - [ Badges](/about/badges)
+
+  - [ Builds](/about/builds)
+
+  - [ Metadata](/about/metadata)
+
+  - [ Shorthand URLs](/about/redirections)
+
+  - [ Download](/about/download)
+
+  - [ Rustdoc JSON](/about/rustdoc-json)
+
+  - [ Build queue](/releases/queue)
+
+  - [ Privacy policy](https://foundation.rust-lang.org/policies/privacy-policy/#docs.rs)
+
+- [Rust](#)
+
+  - [Rust website](https://www.rust-lang.org/)
+
+  - [The Book](https://doc.rust-lang.org/book/)
+
+  - [Standard Library API Reference](https://doc.rust-lang.org/std/)
+
+  - [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+
+  - [The Cargo Guide](https://doc.rust-lang.org/cargo/guide/)
+
+  - [Clippy Documentation](https://doc.rust-lang.org/nightly/clippy)
+
+☰
+
+[](../os_str_bytes/index.html)
+
+![logo](/rust-logo-20201024-1.49.0-nightly-ffa2e7ae8.png)
+
+Crate os\_str\_bytes
+
+Version 2\.4.0
+
+[](all.html)
+
+See all os\_str\_bytes's items
+
+- [Modules](#modules)
+
+- [Structs](#structs)
+
+- [Traits](#traits)
+
+![Pick another theme!](/brush-20201024-1.49.0-nightly-ffa2e7ae8.svg)
+
+? [![Change settings](/wheel-20201024-1.49.0-nightly-ffa2e7ae8.svg)](../settings.html)
+
+# [\[−\]](javascript:void\(0\) "collapse all docs")[\[src\]](../src/os_str_bytes/lib.rs.html#1-483 "goto source code")Crate [os\_str\_bytes]()
+
+This crate allows interacting with the data stored internally by [`OsStr`](https://doc.rust-lang.org/std/ffi/struct.OsStr.html) and [`OsString`](https://doc.rust-lang.org/std/ffi/struct.OsString.html), without resorting to panics or corruption for invalid UTF-8. Thus, methods can be used that are already defined on [`[u8]`](https://doc.rust-lang.org/std/primitive.slice.html) and [`Vec<u8>`](https://doc.rust-lang.org/std/vec/struct.Vec.html).
+
+Typically, the only way to losslessly construct [`OsStr`](https://doc.rust-lang.org/std/ffi/struct.OsStr.html) or [`OsString`](https://doc.rust-lang.org/std/ffi/struct.OsString.html) from a byte sequence is to use `OsStr::new(str::from_utf8(bytes)?)`, which requires the bytes to be valid in UTF-8. However, since this crate makes conversions directly between the platform encoding and raw bytes, even some strings invalid in UTF-8 can be converted.
+
+# [Encoding](#encoding)
+
+The encoding of bytes returned or accepted by methods of this crate is intentionally left unspecified. It may vary for different platforms, so defining it would run contrary to the goal of generic string handling. However, the following invariants will always be upheld:
+
+- The encoding will be compatible with UTF-8. In particular, splitting an encoded byte sequence by a UTF-8–encoded character always produces other valid byte sequences. They can be re-encoded without error using [`OsStrBytes::from_bytes`](trait.OsStrBytes.html#tymethod.from_bytes) and similar methods.
+
+- All characters valid in platform strings are representable. [`OsStr`](https://doc.rust-lang.org/std/ffi/struct.OsStr.html) and [`OsString`](https://doc.rust-lang.org/std/ffi/struct.OsString.html) can always be losslessly reconstructed from extracted bytes.
+
+Note that the chosen encoding may not match how Rust stores these strings internally, which is undocumented. For instance, the result of calling [`OsStr::len`](https://doc.rust-lang.org/std/ffi/struct.OsStr.html#method.len) will not necessarily match the number of bytes this crate uses to represent the same string.
+
+Additionally, concatenation may yield unexpected results without a UTF-8 separator. If two platform strings need to be concatenated, the only safe way to do so is using [`OsString::push`](https://doc.rust-lang.org/std/ffi/struct.OsString.html#method.push). This limitation also makes it undesirable to use the bytes in interchange unless absolutely necessary. If the strings need to be written as output, crate [print\_bytes](https://crates.io/crates/print_bytes) can do so more safely than directly writing the bytes.
+
+# [User Input](#user-input)
+
+Traits in this crate should ideally not be used to convert byte sequences that did not originate from [`OsStr`](https://doc.rust-lang.org/std/ffi/struct.OsStr.html) or a related struct. The encoding used by this crate is an implementation detail, so it does not make sense to expose it to users.
+
+Crate [bstr](https://crates.io/crates/bstr) offers some useful alternative methods, such as [`ByteSlice::to_os_str`](https://docs.rs/bstr/0.2.12/bstr/trait.ByteSlice.html#method.to_os_str) and [`ByteVec::into_os_string`](https://docs.rs/bstr/0.2.12/bstr/trait.ByteVec.html#method.into_os_string), that are meant for user input. But, they reject some byte sequences used to represent valid platform strings, which would be undesirable for reliable path handling. They are best used only when accepting unknown input.
+
+This crate is meant to help when you already have an instance of [`OsStr`](https://doc.rust-lang.org/std/ffi/struct.OsStr.html) and need to modify the data in a lossless way.
+
+# [Features](#features)
+
+These features are optional and can be enabled or disabled in a "Cargo.toml" file.
+
+### [Optional Features](#optional-features)
+
+- **raw** \- Enables use of the [`raw`](raw/index.html) module.
+
+# [Implementation](#implementation)
+
+Some methods return [`Cow`](https://doc.rust-lang.org/std/borrow/enum.Cow.html) to account for platform differences. However, no guarantee is made that the same variant of that enum will always be returned for the same platform. Whichever can be constructed most efficiently will be returned.
+
+All traits are [sealed](https://rust-lang.github.io/api-guidelines/future-proofing.html#c-sealed), meaning that they can only be implemented by this crate. Otherwise, backward compatibility would be more difficult to maintain for new features.
+
+# [Complexity](#complexity)
+
+The time complexities of methods will vary based on what functionality is available for the platform. The most efficient implementation will be used, but it is important to use the most applicable method. For example, [`OsStringBytes::from_vec`](trait.OsStringBytes.html#tymethod.from_vec) will be at least as efficient as [`OsStringBytes::from_bytes`](trait.OsStringBytes.html#tymethod.from_bytes), but the latter should be used when only a slice is available.
+
+# [Examples](#examples)
+
+```
+
+use std::env;
+use std::fs;
+
+use os_str_bytes::OsStrBytes;
+
+for file in env::args_os().skip(1) {
+    if file.to_bytes().first() != Some(&b'-') {
+        let string = "Hello, world!";
+        fs::write(&file, string)?;
+        assert_eq!(string, fs::read_to_string(file)?);
+    }
+}
+```
+
+## [Modules](#modules)
+
+| [raw](raw/index.html "os_str_bytes::raw mod") | `raw` Functions that cannot be implemented outside of this crate. |
+| --- | --- |
+
+## [Structs](#structs)
+
+| [EncodingError](struct.EncodingError.html "os_str_bytes::EncodingError struct") | The error that occurs when a byte sequence is not representable in the platform encoding. |
+| --- | --- |
+
+## [Traits](#traits)
+
+| [OsStrBytes](trait.OsStrBytes.html "os_str_bytes::OsStrBytes trait") | A platform agnostic variant of [`OsStrExt`](https://doc.rust-lang.org/std/os/unix/ffi/trait.OsStrExt.html). |
+| --- | --- |
+| [OsStringBytes](trait.OsStringBytes.html "os_str_bytes::OsStringBytes trait") | A platform agnostic variant of [`OsStringExt`](https://doc.rust-lang.org/std/os/unix/ffi/trait.OsStringExt.html). |

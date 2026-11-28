@@ -1,0 +1,1214 @@
+[ Docs.rs](/)
+
+- [ os\_str\_bytes-7.2.1](# "Lossless functionality for platform-native strings")
+
+  - os\_str\_bytes 7\.2.1
+
+  - [ Permalink](/os_str_bytes/7.2.1/os_str_bytes/struct.RawOsStr.html "Get a link to this specific version")
+
+  - [ Docs.rs crate page](/crate/os_str_bytes/latest "See os_str_bytes in docs.rs")
+
+  - [MIT](https://spdx.org/licenses/MIT) OR [Apache-2.0](https://spdx.org/licenses/Apache-2.0)
+
+  - 22 November 2026
+
+  - Links
+
+  - [ Repository](https://github.com/dylni/os_str_bytes)
+
+  - [ crates.io](https://crates.io/crates/os_str_bytes "See os_str_bytes in crates.io")
+
+  - [ Source](/crate/os_str_bytes/latest/source/ "Browse source of os_str_bytes-7.2.1")
+
+  - Owners
+
+  - [ dylni](https://crates.io/users/dylni)
+
+  - Dependencies
+
+  -
+
+    - [ memchr ^2.3.5 *normal* *optional*](/memchr/^2.3.5/)
+
+    - [ fastrand ^2.0 *dev*](/fastrand/^2.0/)
+
+    - [ lazy\_static ^1.0.3 *dev*](/lazy_static/^1.0.3/)
+
+    - [ tempfile ^3.8 *dev*](/tempfile/^3.8/)
+
+  - Versions
+
+  -
+
+  - [ **100%** of the crate is documented](/crate/os_str_bytes/latest)
+
+- [ Platform](#)
+
+  - [x86\_64-unknown-linux-gnu](/crate/os_str_bytes/latest/target-redirect/os_str_bytes/struct.RawOsStr.html)
+
+- [ Feature flags](/crate/os_str_bytes/latest/features "Browse available feature flags of os_str_bytes-7.2.1")
+
+-
+
+- [docs.rs](#)
+
+  - [ About docs.rs](/about)
+
+  - [ Badges](/about/badges)
+
+  - [ Builds](/about/builds)
+
+  - [ Metadata](/about/metadata)
+
+  - [ Shorthand URLs](/about/redirections)
+
+  - [ Download](/about/download)
+
+  - [ Rustdoc JSON](/about/rustdoc-json)
+
+  - [ Build queue](/releases/queue)
+
+  - [ Privacy policy](https://foundation.rust-lang.org/policies/privacy-policy/#docs.rs)
+
+- [Rust](#)
+
+  - [Rust website](https://www.rust-lang.org/)
+
+  - [The Book](https://doc.rust-lang.org/book/)
+
+  - [Standard Library API Reference](https://doc.rust-lang.org/std/)
+
+  - [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+
+  - [The Cargo Guide](https://doc.rust-lang.org/cargo/guide/)
+
+  - [Clippy Documentation](https://doc.rust-lang.org/nightly/clippy)
+
+[Skip to main content](#main-content)
+
+## [RawOsStr](#)
+
+## [os\_str\_bytes](../os_str_bytes/index.html)7\.2.1
+
+## [RawOsStr](#)
+
+### [Associated Functions](#implementations)
+
+- [assert\_cow\_from\_raw\_bytes](#method.assert_cow_from_raw_bytes "assert_cow_from_raw_bytes")
+
+- [cow\_from\_raw\_bytes](#method.cow_from_raw_bytes "cow_from_raw_bytes")
+
+- [cow\_from\_raw\_bytes\_unchecked](#method.cow_from_raw_bytes_unchecked "cow_from_raw_bytes_unchecked")
+
+- [from\_encoded\_bytes\_unchecked](#method.from_encoded_bytes_unchecked "from_encoded_bytes_unchecked")
+
+- [from\_os\_str](#method.from_os_str "from_os_str")
+
+- [from\_str](#method.from_str "from_str")
+
+- [new](#method.new "new")
+
+### [Methods](#implementations)
+
+- [as\_encoded\_bytes](#method.as_encoded_bytes "as_encoded_bytes")
+
+- [as\_os\_str](#method.as_os_str "as_os_str")
+
+- [contains](#method.contains "contains")
+
+- [ends\_with](#method.ends_with "ends_with")
+
+- [ends\_with\_os](#method.ends_with_os "ends_with_os")
+
+- [find](#method.find "find")
+
+- [get\_unchecked](#method.get_unchecked "get_unchecked")
+
+- [is\_empty](#method.is_empty "is_empty")
+
+- [repeat](#method.repeat "repeat")
+
+- [rfind](#method.rfind "rfind")
+
+- [rsplit](#method.rsplit "rsplit")
+
+- [rsplit\_once](#method.rsplit_once "rsplit_once")
+
+- [split](#method.split "split")
+
+- [split\_at](#method.split_at "split_at")
+
+- [split\_once](#method.split_once "split_once")
+
+- [starts\_with](#method.starts_with "starts_with")
+
+- [starts\_with\_os](#method.starts_with_os "starts_with_os")
+
+- [strip\_prefix](#method.strip_prefix "strip_prefix")
+
+- [strip\_suffix](#method.strip_suffix "strip_suffix")
+
+- [to\_os\_str](#method.to_os_str "to_os_str")
+
+- [to\_raw\_bytes](#method.to_raw_bytes "to_raw_bytes")
+
+- [to\_str](#method.to_str "to_str")
+
+- [to\_str\_lossy](#method.to_str_lossy "to_str_lossy")
+
+- [trim\_end\_matches](#method.trim_end_matches "trim_end_matches")
+
+- [trim\_matches](#method.trim_matches "trim_matches")
+
+- [trim\_start\_matches](#method.trim_start_matches "trim_start_matches")
+
+- [utf8\_chunks](#method.utf8_chunks "utf8_chunks")
+
+### [Trait Implementations](#trait-implementations)
+
+- [AsRef\<OsStr\>](#impl-AsRef%3COsStr%3E-for-RawOsStr "AsRef<OsStr>")
+
+- [AsRef\<RawOsStr\>](#impl-AsRef%3CRawOsStr%3E-for-OsStr "AsRef<RawOsStr>")
+
+- [AsRef\<RawOsStr\>](#impl-AsRef%3CRawOsStr%3E-for-OsString "AsRef<RawOsStr>")
+
+- [AsRef\<RawOsStr\>](#impl-AsRef%3CRawOsStr%3E-for-RawOsStr "AsRef<RawOsStr>")
+
+- [AsRef\<RawOsStr\>](#impl-AsRef%3CRawOsStr%3E-for-RawOsString "AsRef<RawOsStr>")
+
+- [AsRef\<RawOsStr\>](#impl-AsRef%3CRawOsStr%3E-for-String "AsRef<RawOsStr>")
+
+- [AsRef\<RawOsStr\>](#impl-AsRef%3CRawOsStr%3E-for-str "AsRef<RawOsStr>")
+
+- [Borrow\<RawOsStr\>](#impl-Borrow%3CRawOsStr%3E-for-RawOsString "Borrow<RawOsStr>")
+
+- [Debug](#impl-Debug-for-RawOsStr "Debug")
+
+- [Default](#impl-Default-for-%26RawOsStr "Default")
+
+- [Eq](#impl-Eq-for-RawOsStr "Eq")
+
+- [From\<&'a RawOsStr\>](#impl-From%3C%26RawOsStr%3E-for-Cow%3C'a,+RawOsStr%3E "From<&'a RawOsStr>")
+
+- [From\<Box\<RawOsStr\>\>](#impl-From%3CBox%3CRawOsStr%3E%3E-for-RawOsString "From<Box<RawOsStr>>")
+
+- [From\<Box\<str\>\>](#impl-From%3CBox%3Cstr%3E%3E-for-Box%3CRawOsStr%3E "From<Box<str>>")
+
+- [From\<RawOsString\>](#impl-From%3CRawOsString%3E-for-Box%3CRawOsStr%3E "From<RawOsString>")
+
+- [Hash](#impl-Hash-for-RawOsStr "Hash")
+
+- [Index\<Idx\>](#impl-Index%3CIdx%3E-for-RawOsStr "Index<Idx>")
+
+- [Ord](#impl-Ord-for-RawOsStr "Ord")
+
+- [PartialEq](#impl-PartialEq-for-RawOsStr "PartialEq")
+
+- [PartialEq\<&RawOsStr\>](#impl-PartialEq%3C%26RawOsStr%3E-for-OsString "PartialEq<&RawOsStr>")
+
+- [PartialEq\<&RawOsStr\>](#impl-PartialEq%3C%26RawOsStr%3E-for-RawOsString "PartialEq<&RawOsStr>")
+
+- [PartialEq\<&RawOsStr\>](#impl-PartialEq%3C%26RawOsStr%3E-for-String "PartialEq<&RawOsStr>")
+
+- [PartialEq\<OsStr\>](#impl-PartialEq%3COsStr%3E-for-RawOsStr "PartialEq<OsStr>")
+
+- [PartialEq\<OsString\>](#impl-PartialEq%3COsString%3E-for-%26RawOsStr "PartialEq<OsString>")
+
+- [PartialEq\<OsString\>](#impl-PartialEq%3COsString%3E-for-RawOsStr "PartialEq<OsString>")
+
+- [PartialEq\<RawOsStr\>](#impl-PartialEq%3CRawOsStr%3E-for-OsStr "PartialEq<RawOsStr>")
+
+- [PartialEq\<RawOsStr\>](#impl-PartialEq%3CRawOsStr%3E-for-OsString "PartialEq<RawOsStr>")
+
+- [PartialEq\<RawOsStr\>](#impl-PartialEq%3CRawOsStr%3E-for-RawOsString "PartialEq<RawOsStr>")
+
+- [PartialEq\<RawOsStr\>](#impl-PartialEq%3CRawOsStr%3E-for-String "PartialEq<RawOsStr>")
+
+- [PartialEq\<RawOsStr\>](#impl-PartialEq%3CRawOsStr%3E-for-str "PartialEq<RawOsStr>")
+
+- [PartialEq\<RawOsString\>](#impl-PartialEq%3CRawOsString%3E-for-%26RawOsStr "PartialEq<RawOsString>")
+
+- [PartialEq\<RawOsString\>](#impl-PartialEq%3CRawOsString%3E-for-RawOsStr "PartialEq<RawOsString>")
+
+- [PartialEq\<String\>](#impl-PartialEq%3CString%3E-for-%26RawOsStr "PartialEq<String>")
+
+- [PartialEq\<String\>](#impl-PartialEq%3CString%3E-for-RawOsStr "PartialEq<String>")
+
+- [PartialEq\<str\>](#impl-PartialEq%3Cstr%3E-for-RawOsStr "PartialEq<str>")
+
+- [PartialOrd](#impl-PartialOrd-for-RawOsStr "PartialOrd")
+
+- [StructuralPartialEq](#impl-StructuralPartialEq-for-RawOsStr "StructuralPartialEq")
+
+- [ToOwned](#impl-ToOwned-for-RawOsStr "ToOwned")
+
+### [Auto Trait Implementations](#synthetic-implementations)
+
+- [!Sized](#impl-Sized-for-RawOsStr "!Sized")
+
+- [Forget](#impl-Forget-for-RawOsStr "Forget")
+
+- [Freeze](#impl-Freeze-for-RawOsStr "Freeze")
+
+- [Move](#impl-Move-for-RawOsStr "Move")
+
+- [RefUnwindSafe](#impl-RefUnwindSafe-for-RawOsStr "RefUnwindSafe")
+
+- [Send](#impl-Send-for-RawOsStr "Send")
+
+- [Sync](#impl-Sync-for-RawOsStr "Sync")
+
+- [Unpin](#impl-Unpin-for-RawOsStr "Unpin")
+
+- [UnsafeUnpin](#impl-UnsafeUnpin-for-RawOsStr "UnsafeUnpin")
+
+- [UnwindSafe](#impl-UnwindSafe-for-RawOsStr "UnwindSafe")
+
+### [Blanket Implementations](#blanket-implementations)
+
+- [Any](#impl-Any-for-T "Any")
+
+- [Borrow\<T\>](#impl-Borrow%3CT%3E-for-T "Borrow<T>")
+
+- [BorrowMut\<T\>](#impl-BorrowMut%3CT%3E-for-T "BorrowMut<T>")
+
+## [In crate os\_str\_bytes](index.html)
+
+[os\_str\_bytes](index.html)
+
+# Struct RawOsStr Copy item path
+
+[Source](../src/os_str_bytes/raw_str.rs.html#56)
+
+```
+pub struct RawOsStr(/* private fields */);
+```
+
+Available on **crate feature `raw_os_str`** only.
+
+Expand description
+
+A container providing additional functionality for [`OsStr`](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html "struct std::ffi::os_str::OsStr").
+
+For more information, see [`OsStrBytesExt`](trait.OsStrBytesExt.html "trait os_str_bytes::OsStrBytesExt").
+
+## Implementations[§](#implementations)
+
+[Source](../src/os_str_bytes/raw_str.rs.html#58-818)[§](#impl-RawOsStr)
+
+### impl [RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")
+
+[Source](../src/os_str_bytes/raw_str.rs.html#76-84)
+
+#### pub fn [new](#method.new)\<S\>(string: [&S](https://doc.rust-lang.org/nightly/std/primitive.reference.html)) \-\> &Self
+
+where S: [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<[OsStr](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html "struct std::ffi::os_str::OsStr")\> \+ ?[Sized](https://doc.rust-lang.org/nightly/core/marker/trait.Sized.html "trait core::marker::Sized"),
+
+Wraps a platform-native string, without copying or encoding conversion.
+
+##### [§](#examples)Examples
+
+```
+use std::env;
+
+use os_str_bytes::RawOsStr;
+
+let os_string = env::current_exe()?.into_os_string();
+println!("{:?}", RawOsStr::new(&os_string));
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#110-112)
+
+#### pub fn [from\_os\_str](#method.from_os_str)(string: &[OsStr](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html "struct std::ffi::os_str::OsStr")) \-\> &Self
+
+👎Deprecated since 7\.0.0:
+
+use `new` instead
+
+Wraps a platform-native string, without copying or encoding conversion.
+
+##### [§](#examples-1)Examples
+
+```
+use std::env;
+
+use os_str_bytes::RawOsStr;
+
+let os_string = env::current_exe()?.into_os_string();
+println!("{:?}", RawOsStr::from_os_str(&os_string));
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#129-131)
+
+#### pub fn [from\_str](#method.from_str)(string: &[str](https://doc.rust-lang.org/nightly/std/primitive.str.html)) \-\> &Self
+
+👎Deprecated since 7\.0.0:
+
+use `new` instead
+
+Wraps a string, without copying or encoding conversion.
+
+##### [§](#examples-2)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let string = "foobar";
+let raw = RawOsStr::from_str(string);
+assert_eq!(string, raw);
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#155-158)
+
+#### pub unsafe fn [from\_encoded\_bytes\_unchecked](#method.from_encoded_bytes_unchecked)(string: &\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]) \-\> &Self
+
+Equivalent to [`OsStr::from_encoded_bytes_unchecked`](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html#method.from_encoded_bytes_unchecked "associated function std::ffi::os_str::OsStr::from_encoded_bytes_unchecked").
+
+##### [§](#examples-3)Examples
+
+```
+use std::env;
+
+use os_str_bytes::RawOsStr;
+
+let os_string = env::current_exe()?.into_os_string();
+let raw = RawOsStr::new(&os_string);
+let raw_bytes = raw.as_encoded_bytes();
+assert_eq!(raw, unsafe {
+    RawOsStr::from_encoded_bytes_unchecked(raw_bytes)
+});
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#182-184)
+
+#### pub fn [assert\_cow\_from\_raw\_bytes](#method.assert_cow_from_raw_bytes)(string: &\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]) \-\> [Cow](https://doc.rust-lang.org/nightly/alloc/borrow/enum.Cow.html "enum alloc::borrow::Cow")\<'\_, Self\>
+
+Available on **crate feature `conversions`** only.
+
+Equivalent to [`OsStrBytes::assert_from_raw_bytes`](trait.OsStrBytes.html#tymethod.assert_from_raw_bytes "associated function os_str_bytes::OsStrBytes::assert_from_raw_bytes").
+
+##### [§](#examples-4)Examples
+
+```
+use std::env;
+
+use os_str_bytes::RawOsStr;
+
+let os_string = env::current_exe()?.into_os_string();
+let raw = RawOsStr::new(&os_string);
+let raw_bytes = raw.to_raw_bytes();
+assert_eq!(raw, &*RawOsStr::assert_cow_from_raw_bytes(&raw_bytes));
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#213-215)
+
+#### pub fn [cow\_from\_raw\_bytes](#method.cow_from_raw_bytes)(string: &\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]) \-\> [Result](https://doc.rust-lang.org/nightly/core/result/enum.Result.html "enum core::result::Result")\<[Cow](https://doc.rust-lang.org/nightly/alloc/borrow/enum.Cow.html "enum alloc::borrow::Cow")\<'\_, Self\>, [EncodingError](struct.EncodingError.html "struct os_str_bytes::EncodingError")\>
+
+Available on **crate feature `checked_conversions`** only.
+
+Equivalent to [`OsStrBytes::from_raw_bytes`](trait.OsStrBytes.html#tymethod.from_raw_bytes "associated function os_str_bytes::OsStrBytes::from_raw_bytes").
+
+##### [§](#examples-5)Examples
+
+```
+use std::env;
+
+use os_str_bytes::RawOsStr;
+
+let os_string = env::current_exe()?.into_os_string();
+let raw = RawOsStr::new(&os_string);
+let raw_bytes = raw.to_raw_bytes();
+assert_eq!(
+    Ok(raw),
+    RawOsStr::cow_from_raw_bytes(&raw_bytes).as_deref(),
+);
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#254-258)
+
+#### pub unsafe fn [cow\_from\_raw\_bytes\_unchecked](#method.cow_from_raw_bytes_unchecked)(string: &\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]) \-\> [Cow](https://doc.rust-lang.org/nightly/alloc/borrow/enum.Cow.html "enum alloc::borrow::Cow")\<'\_, Self\>
+
+👎Deprecated since 6\.6.0:
+
+use `assert_cow_from_raw_bytes` or `from_encoded_bytes_unchecked` instead
+
+Available on **crate feature `conversions`** only.
+
+Converts and wraps a byte string.
+
+##### [§](#safety)Safety
+
+The string must be valid for the [unspecified encoding](index.html#encoding-conversions "mod os_str_bytes") used by this crate.
+
+##### [§](#examples-6)Examples
+
+```
+use std::env;
+
+use os_str_bytes::RawOsStr;
+
+let os_string = env::current_exe()?.into_os_string();
+let raw = RawOsStr::new(&os_string);
+let raw_bytes = raw.to_raw_bytes();
+assert_eq!(raw, unsafe {
+    &*RawOsStr::cow_from_raw_bytes_unchecked(&raw_bytes)
+});
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#281-283)
+
+#### pub fn [as\_encoded\_bytes](#method.as_encoded_bytes)(&self) \-\> &\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\] ⓘ
+
+Equivalent to [`OsStr::as_encoded_bytes`](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html#method.as_encoded_bytes "method std::ffi::os_str::OsStr::as_encoded_bytes").
+
+The returned string will not use the [unspecified encoding](index.html#encoding-conversions "mod os_str_bytes"). It can only be passed to methods accepting the internal encoding of [`OsStr`](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html "struct std::ffi::os_str::OsStr"), such as [`from_encoded_bytes_unchecked`](struct.RawOsStr.html#method.from_encoded_bytes_unchecked "associated function os_str_bytes::RawOsStr::from_encoded_bytes_unchecked").
+
+##### [§](#examples-7)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let string = "foobar";
+let raw = RawOsStr::new(string);
+assert_eq!(string.as_bytes(), raw.as_encoded_bytes());
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#304-308)
+
+#### pub fn [as\_os\_str](#method.as_os_str)(&self) \-\> &[OsStr](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html "struct std::ffi::os_str::OsStr")
+
+Converts this representation back to a platform-native string, without copying or encoding conversion.
+
+##### [§](#examples-8)Examples
+
+```
+use std::env;
+
+use os_str_bytes::RawOsStr;
+
+let os_string = env::current_exe()?.into_os_string();
+let raw = RawOsStr::new(&os_string);
+assert_eq!(os_string, raw.as_os_str());
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#323-328)
+
+#### pub fn [contains](#method.contains)\<P\>(&self, pat: P) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`OsStrBytesExt::contains`](trait.OsStrBytesExt.html#tymethod.contains "method os_str_bytes::OsStrBytesExt::contains").
+
+##### [§](#examples-9)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert!(raw.contains("oo"));
+assert!(!raw.contains("of"));
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#343-348)
+
+#### pub fn [ends\_with](#method.ends_with)\<P\>(&self, pat: P) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`OsStrBytesExt::ends_with`](trait.OsStrBytesExt.html#tymethod.ends_with "method os_str_bytes::OsStrBytesExt::ends_with").
+
+##### [§](#examples-10)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert!(raw.ends_with("bar"));
+assert!(!raw.ends_with("foo"));
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#365-367)
+
+#### pub fn [ends\_with\_os](#method.ends_with_os)(&self, pat: &Self) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+Available on **crate feature `conversions`** only.
+
+Equivalent to [`OsStrBytesExt::ends_with_os`](trait.OsStrBytesExt.html#tymethod.ends_with_os "method os_str_bytes::OsStrBytesExt::ends_with_os").
+
+##### [§](#examples-11)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert!(raw.ends_with_os(RawOsStr::new("bar")));
+assert!(!raw.ends_with_os(RawOsStr::new("foo")));
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#383-388)
+
+#### pub fn [find](#method.find)\<P\>(&self, pat: P) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)\>
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`OsStrBytesExt::find`](trait.OsStrBytesExt.html#tymethod.find "method os_str_bytes::OsStrBytesExt::find").
+
+##### [§](#examples-12)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert_eq!(Some(1), raw.find("o"));
+assert_eq!(None, raw.find("of"));
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#404-411)
+
+#### pub unsafe fn [get\_unchecked](#method.get_unchecked)\<I\>(&self, index: I) \-\> &Self
+
+where I: SliceIndex,
+
+Equivalent to [`OsStrBytesExt::get_unchecked`](trait.OsStrBytesExt.html#tymethod.get_unchecked "method os_str_bytes::OsStrBytesExt::get_unchecked").
+
+##### [§](#examples-13)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert_eq!("foo", unsafe { raw.get_unchecked(..3) });
+assert_eq!("bar", unsafe { raw.get_unchecked(3..) });
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#425-427)
+
+#### pub fn [is\_empty](#method.is_empty)(&self) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+Equivalent to [`OsStr::is_empty`](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html#method.is_empty "method std::ffi::os_str::OsStr::is_empty").
+
+##### [§](#examples-14)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+assert!(RawOsStr::new("").is_empty());
+assert!(!RawOsStr::new("foobar").is_empty());
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#441-443)
+
+#### pub fn [repeat](#method.repeat)(&self, n: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)) \-\> [RawOsString](struct.RawOsString.html "struct os_str_bytes::RawOsString")
+
+Equivalent to [`OsStrBytesExt::repeat`](trait.OsStrBytesExt.html#tymethod.repeat "method os_str_bytes::OsStrBytesExt::repeat").
+
+##### [§](#examples-15)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foo");
+assert_eq!("foofoofoo", raw.repeat(3));
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#458-463)
+
+#### pub fn [rfind](#method.rfind)\<P\>(&self, pat: P) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)\>
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`OsStrBytesExt::rfind`](trait.OsStrBytesExt.html#tymethod.rfind "method os_str_bytes::OsStrBytesExt::rfind").
+
+##### [§](#examples-16)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert_eq!(Some(2), raw.rfind("o"));
+assert_eq!(None, raw.rfind("of"));
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#477-482)
+
+#### pub fn [rsplit](#method.rsplit)\<P\>(&self, pat: P) \-\> [RawRSplit](iter/struct.RawRSplit.html "struct os_str_bytes::iter::RawRSplit")\<'\_, P\> ⓘ
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`OsStrBytesExt::rsplit`](trait.OsStrBytesExt.html#tymethod.rsplit "method os_str_bytes::OsStrBytesExt::rsplit").
+
+##### [§](#examples-17)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert!(raw.rsplit("o").eq(["bar", "", "f"]));
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#500-505)
+
+#### pub fn [rsplit\_once](#method.rsplit_once)\<P\>(&self, pat: P) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<(&Self, &Self)\>
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`OsStrBytesExt::rsplit_once`](trait.OsStrBytesExt.html#tymethod.rsplit_once "method os_str_bytes::OsStrBytesExt::rsplit_once").
+
+##### [§](#examples-18)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert_eq!(
+    Some((RawOsStr::new("fo"), RawOsStr::new("bar"))),
+    raw.rsplit_once("o"),
+);
+assert_eq!(None, raw.rsplit_once("of"));
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#519-524)
+
+#### pub fn [split](#method.split)\<P\>(&self, pat: P) \-\> [RawSplit](iter/struct.RawSplit.html "struct os_str_bytes::iter::RawSplit")\<'\_, P\> ⓘ
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`OsStrBytesExt::split`](trait.OsStrBytesExt.html#tymethod.split "method os_str_bytes::OsStrBytesExt::split").
+
+##### [§](#examples-19)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert!(raw.split("o").eq(["f", "", "bar"]));
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#542-544)
+
+#### pub fn [split\_at](#method.split_at)(&self, mid: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)) \-\> (&Self, &Self)
+
+Equivalent to [`OsStrBytesExt::split_at`](trait.OsStrBytesExt.html#tymethod.split_at "method os_str_bytes::OsStrBytesExt::split_at").
+
+##### [§](#examples-20)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert_eq!(
+    (RawOsStr::new("fo"), RawOsStr::new("obar")),
+    raw.split_at(2),
+);
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#562-567)
+
+#### pub fn [split\_once](#method.split_once)\<P\>(&self, pat: P) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<(&Self, &Self)\>
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`OsStrBytesExt::split_once`](trait.OsStrBytesExt.html#tymethod.split_once "method os_str_bytes::OsStrBytesExt::split_once").
+
+##### [§](#examples-21)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert_eq!(
+    Some((RawOsStr::new("f"), RawOsStr::new("obar"))),
+    raw.split_once("o"),
+);
+assert_eq!(None, raw.split_once("of"));
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#582-587)
+
+#### pub fn [starts\_with](#method.starts_with)\<P\>(&self, pat: P) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`OsStrBytesExt::starts_with`](trait.OsStrBytesExt.html#tymethod.starts_with "method os_str_bytes::OsStrBytesExt::starts_with").
+
+##### [§](#examples-22)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert!(raw.starts_with("foo"));
+assert!(!raw.starts_with("bar"));
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#604-606)
+
+#### pub fn [starts\_with\_os](#method.starts_with_os)(&self, pat: &Self) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+Available on **crate feature `conversions`** only.
+
+Equivalent to [`OsStrBytesExt::starts_with_os`](trait.OsStrBytesExt.html#tymethod.starts_with_os "method os_str_bytes::OsStrBytesExt::starts_with_os").
+
+##### [§](#examples-23)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("foobar");
+assert!(raw.starts_with_os(RawOsStr::new("foo")));
+assert!(!raw.starts_with_os(RawOsStr::new("bar")));
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#622-627)
+
+#### pub fn [strip\_prefix](#method.strip_prefix)\<P\>(&self, pat: P) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<&Self\>
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`OsStrBytesExt::strip_prefix`](trait.OsStrBytesExt.html#tymethod.strip_prefix "method os_str_bytes::OsStrBytesExt::strip_prefix").
+
+##### [§](#examples-24)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("111foo1bar111");
+assert_eq!(Some(RawOsStr::new("11foo1bar111")), raw.strip_prefix("1"));
+assert_eq!(None, raw.strip_prefix("o"));
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#642-647)
+
+#### pub fn [strip\_suffix](#method.strip_suffix)\<P\>(&self, pat: P) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<&Self\>
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`OsStrBytesExt::strip_suffix`](trait.OsStrBytesExt.html#tymethod.strip_suffix "method os_str_bytes::OsStrBytesExt::strip_suffix").
+
+##### [§](#examples-25)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("111foo1bar111");
+assert_eq!(Some(RawOsStr::new("111foo1bar11")), raw.strip_suffix("1"));
+assert_eq!(None, raw.strip_suffix("o"));
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#671-673)
+
+#### pub fn [to\_os\_str](#method.to_os_str)(&self) \-\> [Cow](https://doc.rust-lang.org/nightly/alloc/borrow/enum.Cow.html "enum alloc::borrow::Cow")\<'\_, [OsStr](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html "struct std::ffi::os_str::OsStr")\>
+
+👎Deprecated since 6\.6.0:
+
+use `as_os_str` instead
+
+Converts this representation back to a platform-native string.
+
+When possible, use [`RawOsStrCow::into_os_str`](trait.RawOsStrCow.html#tymethod.into_os_str "method os_str_bytes::RawOsStrCow::into_os_str") for a more efficient conversion on some platforms.
+
+##### [§](#examples-26)Examples
+
+```
+use std::env;
+
+use os_str_bytes::RawOsStr;
+
+let os_string = env::current_exe()?.into_os_string();
+let raw = RawOsStr::new(&os_string);
+assert_eq!(os_string, raw.to_os_str());
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#690-692)
+
+#### pub fn [to\_raw\_bytes](#method.to_raw_bytes)(&self) \-\> [Cow](https://doc.rust-lang.org/nightly/alloc/borrow/enum.Cow.html "enum alloc::borrow::Cow")\<'\_, \[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>
+
+Available on **crate feature `conversions`** only.
+
+Equivalent to [`OsStrBytes::to_raw_bytes`](trait.OsStrBytes.html#tymethod.to_raw_bytes "method os_str_bytes::OsStrBytes::to_raw_bytes").
+
+##### [§](#examples-27)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let string = "foobar";
+let raw = RawOsStr::new(string);
+assert_eq!(string.as_bytes(), &*raw.to_raw_bytes());
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#708-710)
+
+#### pub fn [to\_str](#method.to_str)(&self) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<&[str](https://doc.rust-lang.org/nightly/std/primitive.str.html)\>
+
+Equivalent to [`OsStr::to_str`](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html#method.to_str "method std::ffi::os_str::OsStr::to_str").
+
+##### [§](#examples-28)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let string = "foobar";
+let raw = RawOsStr::new(string);
+assert_eq!(Some(string), raw.to_str());
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#730-732)
+
+#### pub fn [to\_str\_lossy](#method.to_str_lossy)(&self) \-\> [Cow](https://doc.rust-lang.org/nightly/alloc/borrow/enum.Cow.html "enum alloc::borrow::Cow")\<'\_, [str](https://doc.rust-lang.org/nightly/std/primitive.str.html)\>
+
+Equivalent to [`OsStr::to_string_lossy`](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html#method.to_string_lossy "method std::ffi::os_str::OsStr::to_string_lossy").
+
+##### [§](#examples-29)Examples
+
+```
+use std::env;
+
+use os_str_bytes::RawOsStr;
+
+let os_string = env::current_exe()?.into_os_string();
+let raw = RawOsStr::new(&os_string);
+println!("{}", raw.to_str_lossy());
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#747-752)
+
+#### pub fn [trim\_end\_matches](#method.trim_end_matches)\<P\>(&self, pat: P) \-\> &Self
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`OsStrBytesExt::trim_end_matches`](trait.OsStrBytesExt.html#tymethod.trim_end_matches "method os_str_bytes::OsStrBytesExt::trim_end_matches").
+
+##### [§](#examples-30)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("111foo1bar111");
+assert_eq!("111foo1bar", raw.trim_end_matches("1"));
+assert_eq!("111foo1bar111", raw.trim_end_matches("o"));
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#767-772)
+
+#### pub fn [trim\_matches](#method.trim_matches)\<P\>(&self, pat: P) \-\> &Self
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`OsStrBytesExt::trim_matches`](trait.OsStrBytesExt.html#tymethod.trim_matches "method os_str_bytes::OsStrBytesExt::trim_matches").
+
+##### [§](#examples-31)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("111foo1bar111");
+assert_eq!("foo1bar", raw.trim_matches("1"));
+assert_eq!("111foo1bar111", raw.trim_matches("o"));
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#787-792)
+
+#### pub fn [trim\_start\_matches](#method.trim_start_matches)\<P\>(&self, pat: P) \-\> &Self
+
+where P: [Pattern](trait.Pattern.html "trait os_str_bytes::Pattern"),
+
+Equivalent to [`OsStrBytesExt::trim_start_matches`](trait.OsStrBytesExt.html#tymethod.trim_start_matches "method os_str_bytes::OsStrBytesExt::trim_start_matches").
+
+##### [§](#examples-32)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+let raw = RawOsStr::new("111foo1bar111");
+assert_eq!("foo1bar111", raw.trim_start_matches("1"));
+assert_eq!("111foo1bar111", raw.trim_start_matches("o"));
+```
+
+[Source](../src/os_str_bytes/raw_str.rs.html#815-817)
+
+#### pub fn [utf8\_chunks](#method.utf8_chunks)(&self) \-\> [Utf8Chunks](iter/struct.Utf8Chunks.html "struct os_str_bytes::iter::Utf8Chunks")\<'\_\> ⓘ
+
+Equivalent to [`OsStrBytesExt::utf8_chunks`](trait.OsStrBytesExt.html#tymethod.utf8_chunks "method os_str_bytes::OsStrBytesExt::utf8_chunks").
+
+##### [§](#examples-33)Examples
+
+```
+use os_str_bytes::RawOsStr;
+
+fn to_str_lossy<F>(raw: &RawOsStr, mut push: F)
+where
+    F: FnMut(&str),
+{
+    for (invalid, string) in raw.utf8_chunks() {
+        if !invalid.as_os_str().is_empty() {
+            push("\u{FFFD}");
+        }
+
+        push(string);
+    }
+}
+```
+
+## Trait Implementations[§](#trait-implementations)
+
+[Source](../src/os_str_bytes/raw_str.rs.html#827-832)[§](#impl-AsRef%3COsStr%3E-for-RawOsStr)
+
+### impl [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<[OsStr](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html "struct std::ffi::os_str::OsStr")\> for [RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")
+
+[Source](../src/os_str_bytes/raw_str.rs.html#829-831)[§](#method.as_ref)
+
+#### fn [as\_ref](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html#tymethod.as_ref)(&self) \-\> &[OsStr](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html "struct std::ffi::os_str::OsStr")
+
+Converts this type into a shared reference of the (usually inferred) input type.
+
+[Source](../src/os_str_bytes/raw_str.rs.html#820-825)[§](#impl-AsRef%3CRawOsStr%3E-for-RawOsStr)
+
+### impl [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<[RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")\> for [RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")
+
+[Source](../src/os_str_bytes/raw_str.rs.html#822-824)[§](#method.as_ref-1)
+
+#### fn [as\_ref](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html#tymethod.as_ref)(&self) \-\> &Self
+
+Converts this type into a shared reference of the (usually inferred) input type.
+
+[Source](../src/os_str_bytes/raw_str.rs.html#834-839)[§](#impl-AsRef%3CRawOsStr%3E-for-OsStr)
+
+### impl [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<[RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")\> for [OsStr](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html "struct std::ffi::os_str::OsStr")
+
+[Source](../src/os_str_bytes/raw_str.rs.html#836-838)[§](#method.as_ref-2)
+
+#### fn [as\_ref](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html#tymethod.as_ref)(&self) \-\> &[RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")
+
+Converts this type into a shared reference of the (usually inferred) input type.
+
+[Source](../src/os_str_bytes/raw_str.rs.html#841-846)[§](#impl-AsRef%3CRawOsStr%3E-for-OsString)
+
+### impl [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<[RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")\> for [OsString](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsString.html "struct std::ffi::os_str::OsString")
+
+[Source](../src/os_str_bytes/raw_str.rs.html#843-845)[§](#method.as_ref-3)
+
+#### fn [as\_ref](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html#tymethod.as_ref)(&self) \-\> &[RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")
+
+Converts this type into a shared reference of the (usually inferred) input type.
+
+[Source](../src/os_str_bytes/raw_str.rs.html#848-853)[§](#impl-AsRef%3CRawOsStr%3E-for-str)
+
+### impl [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<[RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")\> for [str](https://doc.rust-lang.org/nightly/std/primitive.str.html)
+
+[Source](../src/os_str_bytes/raw_str.rs.html#850-852)[§](#method.as_ref-4)
+
+#### fn [as\_ref](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html#tymethod.as_ref)(&self) \-\> &[RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")
+
+Converts this type into a shared reference of the (usually inferred) input type.
+
+[Source](../src/os_str_bytes/raw_str.rs.html#855-860)[§](#impl-AsRef%3CRawOsStr%3E-for-String)
+
+### impl [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<[RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")\> for [String](https://doc.rust-lang.org/nightly/alloc/string/struct.String.html "struct alloc::string::String")
+
+[Source](../src/os_str_bytes/raw_str.rs.html#857-859)[§](#method.as_ref-5)
+
+#### fn [as\_ref](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html#tymethod.as_ref)(&self) \-\> &[RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")
+
+Converts this type into a shared reference of the (usually inferred) input type.
+
+[Source](../src/os_str_bytes/raw_str.rs.html#1348-1353)[§](#impl-AsRef%3CRawOsStr%3E-for-RawOsString)
+
+### impl [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<[RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")\> for [RawOsString](struct.RawOsString.html "struct os_str_bytes::RawOsString")
+
+[Source](../src/os_str_bytes/raw_str.rs.html#1350-1352)[§](#method.as_ref-6)
+
+#### fn [as\_ref](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html#tymethod.as_ref)(&self) \-\> &[RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")
+
+Converts this type into a shared reference of the (usually inferred) input type.
+
+[Source](../src/os_str_bytes/raw_str.rs.html#1355-1360)[§](#impl-Borrow%3CRawOsStr%3E-for-RawOsString)
+
+### impl [Borrow](https://doc.rust-lang.org/nightly/core/borrow/trait.Borrow.html "trait core::borrow::Borrow")\<[RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")\> for [RawOsString](struct.RawOsString.html "struct os_str_bytes::RawOsString")
+
+[Source](../src/os_str_bytes/raw_str.rs.html#1357-1359)[§](#method.borrow)
+
+#### fn [borrow](https://doc.rust-lang.org/nightly/core/borrow/trait.Borrow.html#tymethod.borrow)(&self) \-\> &[RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")
+
+Immutably borrows from an owned value. [Read more](https://doc.rust-lang.org/nightly/core/borrow/trait.Borrow.html#tymethod.borrow)
+
+[Source](../src/os_str_bytes/raw_str.rs.html#1427)[§](#impl-Debug-for-RawOsStr)
+
+### impl [Debug](https://doc.rust-lang.org/nightly/core/fmt/trait.Debug.html "trait core::fmt::Debug") for [RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")
+
+[Source](../src/os_str_bytes/raw_str.rs.html#1427)[§](#method.fmt)
+
+#### fn [fmt](https://doc.rust-lang.org/nightly/core/fmt/trait.Debug.html#tymethod.fmt)(&self, f: &mut [Formatter](https://doc.rust-lang.org/nightly/core/fmt/struct.Formatter.html "struct core::fmt::Formatter")\<'\_\>) \-\> [Result](https://doc.rust-lang.org/nightly/core/fmt/type.Result.html "type core::fmt::Result")
+
+Formats the value using the given formatter. [Read more](https://doc.rust-lang.org/nightly/core/fmt/trait.Debug.html#tymethod.fmt)
+
+[Source](../src/os_str_bytes/raw_str.rs.html#862-867)[§](#impl-Default-for-%26RawOsStr)
+
+### impl [Default](https://doc.rust-lang.org/nightly/core/default/trait.Default.html "trait core::default::Default") for &[RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")
+
+[Source](../src/os_str_bytes/raw_str.rs.html#864-866)[§](#method.default)
+
+#### fn [default](https://doc.rust-lang.org/nightly/core/default/trait.Default.html#tymethod.default)() \-\> Self
+
+Returns the “default value” for a type. [Read more](https://doc.rust-lang.org/nightly/core/default/trait.Default.html#tymethod.default)
+
+[Source](../src/os_str_bytes/raw_str.rs.html#53)[§](#impl-Eq-for-RawOsStr)
+
+### impl [Eq](https://doc.rust-lang.org/nightly/core/cmp/trait.Eq.html "trait core::cmp::Eq") for [RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")
+
+[Source](../src/os_str_bytes/raw_str.rs.html#869-874)[§](#impl-From%3C%26RawOsStr%3E-for-Cow%3C'a,+RawOsStr%3E)
+
+### impl\<'a\> [From](https://doc.rust-lang.org/nightly/core/convert/trait.From.html "trait core::convert::From")\<&'a [RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")\> for [Cow](https://doc.rust-lang.org/nightly/alloc/borrow/enum.Cow.html "enum alloc::borrow::Cow")\<'a, [RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")\>
+
+[Source](../src/os_str_bytes/raw_str.rs.html#871-873)[§](#method.from)
+
+#### fn [from](https://doc.rust-lang.org/nightly/core/convert/trait.From.html#tymethod.from)(value: &'a [RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")) \-\> Self
+
+Converts to this type from the input type.
+
+[Source](../src/os_str_bytes/raw_str.rs.html#1380-1385)[§](#impl-From%3CBox%3CRawOsStr%3E%3E-for-RawOsString)
+
+### impl [From](https://doc.rust-lang.org/nightly/core/convert/trait.From.html "trait core::convert::From")\<[Box](https://doc.rust-lang.org/nightly/alloc/boxed/struct.Box.html "struct alloc::boxed::Box")\<[RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")\>\> for [RawOsString](struct.RawOsString.html "struct os_str_bytes::RawOsString")
+
+[Source](../src/os_str_bytes/raw_str.rs.html#1382-1384)[§](#method.from-1)
+
+#### fn [from](https://doc.rust-lang.org/nightly/core/convert/trait.From.html#tymethod.from)(value: [Box](https://doc.rust-lang.org/nightly/alloc/boxed/struct.Box.html "struct alloc::boxed::Box")\<[RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")\>) \-\> Self
+
+Converts to this type from the input type.
+
+[Source](../src/os_str_bytes/raw_str.rs.html#876-881)[§](#impl-From%3CBox%3Cstr%3E%3E-for-Box%3CRawOsStr%3E)
+
+### impl [From](https://doc.rust-lang.org/nightly/core/convert/trait.From.html "trait core::convert::From")\<[Box](https://doc.rust-lang.org/nightly/alloc/boxed/struct.Box.html "struct alloc::boxed::Box")\<[str](https://doc.rust-lang.org/nightly/std/primitive.str.html)\>\> for [Box](https://doc.rust-lang.org/nightly/alloc/boxed/struct.Box.html "struct alloc::boxed::Box")\<[RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")\>
+
+[Source](../src/os_str_bytes/raw_str.rs.html#878-880)[§](#method.from-2)
+
+#### fn [from](https://doc.rust-lang.org/nightly/core/convert/trait.From.html#tymethod.from)(value: [Box](https://doc.rust-lang.org/nightly/alloc/boxed/struct.Box.html "struct alloc::boxed::Box")\<[str](https://doc.rust-lang.org/nightly/std/primitive.str.html)\>) \-\> Self
+
+Converts to this type from the input type.
+
+[Source](../src/os_str_bytes/raw_str.rs.html#1373-1378)[§](#impl-From%3CRawOsString%3E-for-Box%3CRawOsStr%3E)
+
+### impl [From](https://doc.rust-lang.org/nightly/core/convert/trait.From.html "trait core::convert::From")\<[RawOsString](struct.RawOsString.html "struct os_str_bytes::RawOsString")\> for [Box](https://doc.rust-lang.org/nightly/alloc/boxed/struct.Box.html "struct alloc::boxed::Box")\<[RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")\>
+
+[Source](../src/os_str_bytes/raw_str.rs.html#1375-1377)[§](#method.from-3)
+
+#### fn [from](https://doc.rust-lang.org/nightly/core/convert/trait.From.html#tymethod.from)(value: [RawOsString](struct.RawOsString.html "struct os_str_bytes::RawOsString")) \-\> Self
+
+Converts to this type from the input type.
+
+[Source](../src/os_str_bytes/raw_str.rs.html#53)[§](#impl-Hash-for-RawOsStr)
+
+### impl [Hash](https://doc.rust-lang.org/nightly/core/hash/trait.Hash.html "trait core::hash::Hash") for [RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")
+
+[Source](../src/os_str_bytes/raw_str.rs.html#53)[§](#method.hash)
+
+#### fn [hash](https://doc.rust-lang.org/nightly/core/hash/trait.Hash.html#tymethod.hash)\<\_\_H: [Hasher](https://doc.rust-lang.org/nightly/core/hash/trait.Hasher.html "trait core::hash::Hasher")\>(&self, state: [&mut \_\_H](https://doc.rust-lang.org/nightly/std/primitive.reference.html))
+
+Feeds this value into the given [`Hasher`](https://doc.rust-lang.org/nightly/core/hash/trait.Hasher.html "trait core::hash::Hasher"). [Read more](https://doc.rust-lang.org/nightly/core/hash/trait.Hash.html#tymethod.hash)
+
+[Source](../src/os_str_bytes/raw_str.rs.html#883-893)[§](#impl-Index%3CIdx%3E-for-RawOsStr)
+
+### impl\<Idx\> [Index](https://doc.rust-lang.org/nightly/core/ops/index/trait.Index.html "trait core::ops::index::Index")\<Idx\> for [RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")
+
+where Idx: SliceIndex,
+
+[Source](../src/os_str_bytes/raw_str.rs.html#887)[§](#associatedtype.Output)
+
+#### type [Output](https://doc.rust-lang.org/nightly/core/ops/index/trait.Index.html#associatedtype.Output) = [RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")
+
+The returned type after indexing.
+
+[Source](../src/os_str_bytes/raw_str.rs.html#890-892)[§](#method.index)
+
+#### fn [index](https://doc.rust-lang.org/nightly/core/ops/index/trait.Index.html#tymethod.index)(&self, index: Idx) \-\> &Self::[Output](https://doc.rust-lang.org/nightly/core/ops/index/trait.Index.html#associatedtype.Output "type core::ops::index::Index::Output")
+
+Performs the indexing (`container[index]`) operation. [Read more](https://doc.rust-lang.org/nightly/core/ops/index/trait.Index.html#tymethod.index)
+
+[Source](../src/os_str_bytes/raw_str.rs.html#53)[§](#impl-Ord-for-RawOsStr)
+
+### impl [Ord](https://doc.rust-lang.org/nightly/core/cmp/trait.Ord.html "trait core::cmp::Ord") for [RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")
+
+[Source](../src/os_str_bytes/raw_str.rs.html#53)[§](#method.cmp)
+
+#### fn [cmp](https://doc.rust-lang.org/nightly/core/cmp/trait.Ord.html#tymethod.cmp)(&self, other: &Self) \-\> [Ordering](https://doc.rust-lang.org/nightly/core/cmp/enum.Ordering.html "enum core::cmp::Ordering")
+
+This method returns an [`Ordering`](https://doc.rust-lang.org/nightly/core/cmp/enum.Ordering.html "enum core::cmp::Ordering") between `self` and `other`. [Read more](https://doc.rust-lang.org/nightly/core/cmp/trait.Ord.html#tymethod.cmp)
+
+[Source](../src/os_str_bytes/raw_str.rs.html#53)[§](#impl-PartialEq-for-RawOsStr)
+
+### impl [PartialEq](https://doc.rust-lang.org/nightly/core/cmp/trait.PartialEq.html "trait core::cmp::PartialEq") for [RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")
+
+[Source](../src/os_str_bytes/raw_str.rs.html#53)[§](#method.eq)
+
+#### fn [eq](https://doc.rust-lang.org/nightly/core/cmp/trait.PartialEq.html#tymethod.eq)(&self, other: &Self) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+Equality operator `==`. [Read more](https://doc.rust-lang.org/nightly/core/cmp/trait.PartialEq.html#tymethod.eq)
+
+1\.0.0 (const: [unstable](https://github.com/rust-lang/rust/issues/143800 "Tracking issue for const_cmp")) · [Source](https://doc.rust-lang.org/nightly/src/core/cmp.rs.html#278)[§](#method.ne)
+
+#### fn [ne](https://doc.rust-lang.org/nightly/core/cmp/trait.PartialEq.html#method.ne)(&self, other: [&Rhs](https://doc.rust-lang.org/nightly/std/primitive.reference.html)) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+Inequality operator `!=`. [Read more](https://doc.rust-lang.org/nightly/core/cmp/trait.PartialEq.html#method.ne)
+
+[Source](../src/os_str_bytes/raw_str.rs.html#1466)[§](#impl-PartialEq%3C%26RawOsStr%3E-for-OsString)
+
+### impl [PartialEq](https://doc.rust-lang.org/nightly/core/cmp/trait.PartialEq.html "trait core::cmp::PartialEq")\<&[RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")\> for [OsString](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsString.html "struct std::ffi::os_str::OsString")
+
+[Source](../src/os_str_bytes/raw_str.rs.html#1466)[§](#method.eq-1)
+
+#### fn [eq](https://doc.rust-lang.org/nightly/core/cmp/trait.PartialEq.html#tymethod.eq)(&self, other: &&[RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+Equality operator `==`. [Read more](https://doc.rust-lang.org/nightly/core/cmp/trait.PartialEq.html#tymethod.eq)
+
+1\.0.0 (const: [unstable](https://github.com/rust-lang/rust/issues/143800 "Tracking issue for const_cmp")) · [Source](https://doc.rust-lang.org/nightly/src/core/cmp.rs.html#278)[§](#method.ne-1)
+
+#### fn [ne](https://doc.rust-lang.org/nightly/core/cmp/trait.PartialEq.html#method.ne)(&self, other: [&Rhs](https://doc.rust-lang.org/nightly/std/primitive.reference.html)) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+Inequality operator `!=`. [Read more](https://doc.rust-lang.org/nightly/core/cmp/trait.PartialEq.html#method.ne)
+
+[Source](../src/os_str_bytes/raw_str.rs.html#1467)[§](#impl-PartialEq%3C%26RawOsStr%3E-for-RawOsString)
+
+### impl [PartialEq](https://doc.rust-lang.org/nightly/core/cmp/trait.PartialEq.html "trait core::cmp::PartialEq")\<&[RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")\> for [RawOsString](struct.RawOsString.html "struct os_str_bytes::RawOsString")
+
+[Source](../src/os_str_bytes/raw_str.rs.html#1467)[§](#method.eq-2)
+
+#### fn [eq](https://doc.rust-lang.org/nightly/core/cmp/trait.PartialEq.html#tymethod.eq)(&self, other: &&[RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+Equality operator `==`. [Read more](https://doc.rust-lang.org/nightly/core/cmp/trait.PartialEq.html#tymethod.eq)
+
+1\.0.0 (const: [unstable](https://github.com/rust-lang/rust/issues/143800 "Tracking issue for const_cmp")) · [Source](https://doc.rust-lang.org/nightly/src/core/cmp.rs.html#278)[§](#method.ne-2)
+
+#### fn [ne](https://doc.rust-lang.org/nightly/core/cmp/trait.PartialEq.html#method.ne)(&self, other: [&Rhs](https://doc.rust-lang.org/nightly/std/primitive.reference.html)) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+Inequality operator `!=`. [Read more](https://doc.rust-lang.org/nightly/core/cmp/trait.PartialEq.html#method.ne)
+
+[Source](../src/os_str_bytes/raw_str.rs.html#1468)[§](#impl-PartialEq%3C%26RawOsStr%3E-for-String)
+
+### impl [PartialEq](https://doc.rust-lang.org/nightly/core/cmp/trait.PartialEq.html "trait core::cmp::PartialEq")\<&[RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")\> for [String](https://doc.rust-lang.org/nightly/alloc/string/struct.String.html "struct alloc::string::String")
+
+[Source](../src/os_str_bytes/raw_str.rs.html#1468)[§](#method.eq-3)
+
+#### fn [eq](https://doc.rust-lang.org/nightly/core/cmp/trait.PartialEq.html#tymethod.eq)(&self, other: &&[RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+Equality operator `==`. [Read more](https://doc.rust-lang.org/nightly/core/cmp/trait.PartialEq.html#tymethod.eq)
+
+1\.0.0 (const: [unstable](https://github.com/rust-lang/rust/issues/143800 "Tracking issue for const_cmp")) · [Source](https://doc.rust-lang.org/nightly/src/core/cmp.rs.html#278)[§](#method.ne-3)
+
+#### fn [ne](https://doc.rust-lang.org/nightly/core/cmp/trait.PartialEq.html#method.ne)(&self, other: [&Rhs](https://doc.rust-lang.org/nightly/std/primitive.reference.html)) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+Inequality operator `!=`. [Read more](https://doc.rust-lang.org/nightly/core/cmp/trait.PartialEq.html#method.ne)
+
+[Source](../src/os_str_bytes/raw_str.rs.html#1461)[§](#impl-PartialEq%3COsStr%3E-for-RawOsStr)
+
+### impl [PartialEq](https://doc.rust-lang.org/nightly/core/cmp/trait.PartialEq.html "trait core::cmp::PartialEq")\<[OsStr](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html "struct std::ffi::os_str::OsStr")\> for [RawOsStr](struct.RawOsStr.html "struct os_str_bytes::RawOsStr")
+
+[Source](../src/os_str_bytes/raw_str.rs.html#1461)[§](#method.eq-4)
+
+#### fn [eq](https://doc.rust-lang.org/nightly/core/cmp/trait.PartialEq.html#tymethod.eq)(&self, other: &[OsStr](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html "struct std::ffi::os_str::OsStr")) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+Equality operator `==`. [Read more](https://doc.rust-lang.org/nightly/core/cmp/trait.PartialEq.html#tymethod.eq)
+
+1\.0.0 (const: [unstable](https://github.com/rust-lang/rust/issues/143800 "Tracking issue for const_cmp")) · [Source](https://doc.rust-lang.org/nightly/src/core/cmp.rs.html#278)[§](#method.ne-4)
+
+#### fn [ne](https://doc.rust-lang.org/nightly/core/cmp/trait.PartialEq.html#method.ne)(&self, other: [&Rhs](https://doc.rust-lang.org/nightly/std/primitive.refer
+[showing lines 1-1213 of 1529 (last line cut); full output saved to /tmp/opencode/plan0113/selection/null-house-path-crates/data/opencode/tool-output/tool_222965b3b0019AGmVTJaW7dWk4]

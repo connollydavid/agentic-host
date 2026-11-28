@@ -1,0 +1,2134 @@
+[
+  {
+    "sha": "c9dd8aaf4f5964583322d62e4a625ed5767bc924",
+    "node_id": "C_kwDOSy11ZtoAKGM5ZGQ4YWFmNGY1OTY0NTgzMzIyZDYyZTRhNjI1ZWQ1NzY3YmM5MjQ",
+    "commit": {
+      "author": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-10-17T22:57:09Z"
+      },
+      "committer": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-10-17T22:57:09Z"
+      },
+      "message": "the paradigm oracle gains the address determiner row\n\nThe closed list pairs the address subject with its possessive\ndeterminer and its independent form. The oracle answers the two uses by\ncase (determiner before a thing, possessive alone), and the MCP table\ngains the determiner column beside the possessive that was serving both.\nVOCABULARY.md states the pair as listed forms with paired examples.\nNear-miss coverage assembles its token from paradigm parts, so the suite\ncarries no out-of-paradigm word as a literal anywhere.",
+      "tree": {
+        "sha": "906a169adb459987581be257eace351a00633df8",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/906a169adb459987581be257eace351a00633df8"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/c9dd8aaf4f5964583322d62e4a625ed5767bc924",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/c9dd8aaf4f5964583322d62e4a625ed5767bc924",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/c9dd8aaf4f5964583322d62e4a625ed5767bc924",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/c9dd8aaf4f5964583322d62e4a625ed5767bc924/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "f0fcd22f24ec20b85d4c20418e49a44ac1bb632a",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/f0fcd22f24ec20b85d4c20418e49a44ac1bb632a",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/f0fcd22f24ec20b85d4c20418e49a44ac1bb632a"
+      }
+    ]
+  },
+  {
+    "sha": "33851b17774a6e965c7e1c6b6489e8186425bcfb",
+    "node_id": "C_kwDOSy11ZtoAKDMzODUxYjE3Nzc0YTZlOTY1YzdlMWM2YjY0ODllODE4NjQyNWJjZmI",
+    "commit": {
+      "author": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-09-14T21:39:10Z"
+      },
+      "committer": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-09-14T21:39:10Z"
+      },
+      "message": "plan/0089: the lane, the oracle, the mcp mode, and their proofs and tests",
+      "tree": {
+        "sha": "f1d261fa67da405fa5db9501890db777a6a68917",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/f1d261fa67da405fa5db9501890db777a6a68917"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/33851b17774a6e965c7e1c6b6489e8186425bcfb",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/33851b17774a6e965c7e1c6b6489e8186425bcfb",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/33851b17774a6e965c7e1c6b6489e8186425bcfb",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/33851b17774a6e965c7e1c6b6489e8186425bcfb/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "75048b25e7dafd1f67f2454b7c13b3fd5c5c0d22",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/75048b25e7dafd1f67f2454b7c13b3fd5c5c0d22",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/75048b25e7dafd1f67f2454b7c13b3fd5c5c0d22"
+      }
+    ]
+  },
+  {
+    "sha": "261216bb824afc1801dbfbaf137eb833f3a58d06",
+    "node_id": "C_kwDOSy11ZtoAKDI2MTIxNmJiODI0YWZjMTgwMWRiZmJhZjEzN2ViODMzZjNhNThkMDY",
+    "commit": {
+      "author": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-09-14T18:55:02Z"
+      },
+      "committer": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-09-14T18:55:02Z"
+      },
+      "message": "plan/0087: the house-diction row records its corpus measurement",
+      "tree": {
+        "sha": "ecb17bb320890f7475c825e872a82c9ee369df58",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/ecb17bb320890f7475c825e872a82c9ee369df58"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/261216bb824afc1801dbfbaf137eb833f3a58d06",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/261216bb824afc1801dbfbaf137eb833f3a58d06",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/261216bb824afc1801dbfbaf137eb833f3a58d06",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/261216bb824afc1801dbfbaf137eb833f3a58d06/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "b2f20c0dbd5a7f302a4b110723b0bb44e927f9d8",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/b2f20c0dbd5a7f302a4b110723b0bb44e927f9d8",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/b2f20c0dbd5a7f302a4b110723b0bb44e927f9d8"
+      }
+    ]
+  },
+  {
+    "sha": "550aa87dca50f637aa0615f131a58a26971e8df6",
+    "node_id": "C_kwDOSy11ZtoAKDU1MGFhODdkY2E1MGY2MzdhYTA2MTVmMTMxYTU4YTI2OTcxZThkZjY",
+    "commit": {
+      "author": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-08-07T01:11:13Z"
+      },
+      "committer": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-08-07T21:00:31Z"
+      },
+      "message": "an ordinal-scaffold heading warns, so a designator can be declared\n\nThe whole-heading `<noun> <cardinal>` rule (94cfb35) reported a flag,\nwhich left a genuine designator heading no path except --no-verify or a\nrename. It now reports the advisory tier, the LEXICON masks a declared\ndesignator before classification, and under strict an undeclared one\nescalates carrying the declaration command as its remedy. This also\naligns a whole-heading advisory noun with its call/0037 disposition,\nwhich warns in prose and was hard-blocked as a heading.\n\nVOCABULARY.md gains the rule's entry, which 94cfb35 shipped without, so\nthe rule source states the shape, the tier, and the carve-out. A sweep\nof the tracked markdown in every materialized store found no heading\nmatching the shape, so the tier changes no current verdict\n(host-lint#24).",
+      "tree": {
+        "sha": "9e671f6092987c829a2132e4e544ea49b468606f",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/9e671f6092987c829a2132e4e544ea49b468606f"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/550aa87dca50f637aa0615f131a58a26971e8df6",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/550aa87dca50f637aa0615f131a58a26971e8df6",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/550aa87dca50f637aa0615f131a58a26971e8df6",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/550aa87dca50f637aa0615f131a58a26971e8df6/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "3a6af0aee6c7c5e2986243d728d1f516afcdadda",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/3a6af0aee6c7c5e2986243d728d1f516afcdadda",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/3a6af0aee6c7c5e2986243d728d1f516afcdadda"
+      }
+    ]
+  },
+  {
+    "sha": "3a6af0aee6c7c5e2986243d728d1f516afcdadda",
+    "node_id": "C_kwDOSy11ZtoAKDNhNmFmMGFlZTZjN2M1ZTI5ODYyNDNkNzI4ZDFmNTE2YWZjZGFkZGE",
+    "commit": {
+      "author": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-08-07T21:00:27Z"
+      },
+      "committer": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-08-07T21:00:27Z"
+      },
+      "message": "a commit message is checked against the diff it describes\n\nhost-lint commit takes the message and the staged diff as named files,\nruns the stdin path's checks unchanged, and warns when a sentence of\neight or more normalized words appears both in a comment the commit\nadds and in the message body. The warning names the direction: trim\nthe sentence from the message; keep the comment. Without a diff the\nmessage checks still verdict and the unrun check is disclosed as a\nnote.\n\nThe commit-msg hook captures the staged diff and hands both files to\nthe verb, and a warn is followed by the exact re-run line. Detection\nreads the no-argument usage banner; a binary without the verb, or a\nfailed capture, falls back to --stdin and names the unchecked fault.\nSKILL.md carries the guidance no rule enforces, labeled as such,\nbeside the verb usage and the new advisory exit forms.\n\nThe settings are calibrated against accepted history; the calibration\nand the convening that settled the design land with the milestone\nrecord. A precedent-phrase detector measured zero hits in the same\nhistory and was not built.\n\nProved by breaking it (call/0049 rule 16): subject inclusion and the\neight-word bar each redden exactly one test.\n\nhost-lint#28.",
+      "tree": {
+        "sha": "0eb7359541730e68863f991ff71a330752689e9b",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/0eb7359541730e68863f991ff71a330752689e9b"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/3a6af0aee6c7c5e2986243d728d1f516afcdadda",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/3a6af0aee6c7c5e2986243d728d1f516afcdadda",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/3a6af0aee6c7c5e2986243d728d1f516afcdadda",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/3a6af0aee6c7c5e2986243d728d1f516afcdadda/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "e1176a40ef778b0f017cd53065136a48d5132566",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/e1176a40ef778b0f017cd53065136a48d5132566",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/e1176a40ef778b0f017cd53065136a48d5132566"
+      }
+    ]
+  },
+  {
+    "sha": "e1176a40ef778b0f017cd53065136a48d5132566",
+    "node_id": "C_kwDOSy11ZtoAKGUxMTc2YTQwZWY3NzhiMGYwMTdjZDUzMDY1MTM2YTQ4ZDUxMzI1NjY",
+    "commit": {
+      "author": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-07-30T20:19:51Z"
+      },
+      "committer": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-07-30T20:22:17Z"
+      },
+      "message": "release v0.17.0: the reconciled word-choice rules\n\nTakes host-grammar v0.6.0, where one word-choice rule became three. Two\ncite the catalog's own two entries by name; the third holds the terms\nthis project added, which the catalog does not carry, and cites this\nproject instead. A verdict now names the rule it matched, and no term\nborrows a source that does not contain it.\n\n`harness` and `leverage` match as verbs rather than as bare words, so a\ntest harness, a proof harness and an agent harness clear. `framework`,\n`ecosystem` and `paradigm` are held out of the grandiose nouns: the\ncatalog describes prose in general, and this rule runs over software\ndocumentation, where each of the three names a real thing.\n\nThe fixture that demonstrates LEXICON masking moves onto `tapestry`,\nwhich the catalog lists and which is also a Java web framework a project\nmay legitimately declare. Its declared phrase sits off column one on\npurpose; masking it at the line start indents the line into a code block\nand clears every tell on it, filed as connollydavid/host-lint#26.\n\ndeps-bundle re-vendored as vendor-v8 for the new grammar revision. The\nv5 through v7 tags on this repo carry host-lifecycle bundles from before\nthat component owned its own, so the next free number is what this one\ntakes.\n\nRecorded as agentic-host call/0051.",
+      "tree": {
+        "sha": "766067dcc769f69897fd08117aaecab06320e1f4",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/766067dcc769f69897fd08117aaecab06320e1f4"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/e1176a40ef778b0f017cd53065136a48d5132566",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/e1176a40ef778b0f017cd53065136a48d5132566",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/e1176a40ef778b0f017cd53065136a48d5132566",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/e1176a40ef778b0f017cd53065136a48d5132566/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "071b42f4e0be8bf40e7c93fad66ce35af668ec1b",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/071b42f4e0be8bf40e7c93fad66ce35af668ec1b",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/071b42f4e0be8bf40e7c93fad66ce35af668ec1b"
+      }
+    ]
+  },
+  {
+    "sha": "071b42f4e0be8bf40e7c93fad66ce35af668ec1b",
+    "node_id": "C_kwDOSy11ZtoAKDA3MWI0MmY0ZTBiZThiZjQwZTdjOTNmYWQ2NmNlMzVhZjY2OGVjMWI",
+    "commit": {
+      "author": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-07-29T14:05:51Z"
+      },
+      "committer": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-07-29T14:05:51Z"
+      },
+      "message": "a lexicon governs from the document outward, not from the invocation\n\nThe lexicon came from the invocation root, so which phrases were declared\ndepended on where the command ran rather than on where the document sat. A\nrepository can contain another one, and linting the inner one's document from\nthe outer masked it with the outer project's phrases: a real report came back\nnaming a defect that belonged to neither repository.\n\nResolution now walks outward from the document's own directory, bounded by the\ntree under audit. Phrases accumulate, because an allowlist is additive and a\nnearer scope adds to what encloses it. `# host-lint: root` stops the walk,\nwhich is how a vendored repository declines the vocabulary around it.\n\n`strict` accumulates in the other direction: it holds if any scope declares it,\nso an inner scope may add vocabulary but never relax an escalation the\nenclosing project committed to. That asymmetry is now in the spec as\nStrictHoldsAcrossScopes, dispositioned on both sides.\n\nA bare filename and its dotted spelling once disagreed, because a bare name's\nparent is the empty path rather than none and an empty root reads no lexicon at\nall. The integration suite caught it; the unit tests, all using constructed\npaths, would not have.",
+      "tree": {
+        "sha": "31eeb178ff35767ebdea231202375c26695b6945",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/31eeb178ff35767ebdea231202375c26695b6945"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/071b42f4e0be8bf40e7c93fad66ce35af668ec1b",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/071b42f4e0be8bf40e7c93fad66ce35af668ec1b",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/071b42f4e0be8bf40e7c93fad66ce35af668ec1b",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/071b42f4e0be8bf40e7c93fad66ce35af668ec1b/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "cc3ec6a341b9c13c3a05365bb6e24c938a6d89e3",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/cc3ec6a341b9c13c3a05365bb6e24c938a6d89e3",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/cc3ec6a341b9c13c3a05365bb6e24c938a6d89e3"
+      }
+    ]
+  },
+  {
+    "sha": "c0877115ef56a5b45825cb9434221fc7b9ff2ab7",
+    "node_id": "C_kwDOSy11ZtoAKGMwODc3MTE1ZWY1NmE1YjQ1ODI1Y2I5NDM0MjIxZmM3YjlmZjJhYjc",
+    "commit": {
+      "author": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-07-08T22:01:09Z"
+      },
+      "committer": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-07-08T22:01:09Z"
+      },
+      "message": "document and spec the data-position numeral skip for host-lint#21",
+      "tree": {
+        "sha": "c301d82f61689489aeeb487cf8a352e024ebba30",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/c301d82f61689489aeeb487cf8a352e024ebba30"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/c0877115ef56a5b45825cb9434221fc7b9ff2ab7",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/c0877115ef56a5b45825cb9434221fc7b9ff2ab7",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/c0877115ef56a5b45825cb9434221fc7b9ff2ab7",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/c0877115ef56a5b45825cb9434221fc7b9ff2ab7/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "4cc04342ec2f3adfa2560ae8a9680630a856da6a",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/4cc04342ec2f3adfa2560ae8a9680630a856da6a",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/4cc04342ec2f3adfa2560ae8a9680630a856da6a"
+      }
+    ]
+  },
+  {
+    "sha": "6105008a8f55af7756171c49445bf0fba45677d0",
+    "node_id": "C_kwDOSy11ZtoAKDYxMDUwMDhhOGY1NWFmNzc1NjE3MWM0OTQ0NWJmMGZiYTQ1Njc3ZDA",
+    "commit": {
+      "author": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-07-06T19:25:22Z"
+      },
+      "committer": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-07-06T19:25:22Z"
+      },
+      "message": "release v0.14.0\n\nCo-Authored-By: Claude Opus 4.8 (1M context) <noreply@anthropic.com>",
+      "tree": {
+        "sha": "620b8ee4cd2dc9b0297dbd93911eb6f03cba246e",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/620b8ee4cd2dc9b0297dbd93911eb6f03cba246e"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/6105008a8f55af7756171c49445bf0fba45677d0",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/6105008a8f55af7756171c49445bf0fba45677d0",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/6105008a8f55af7756171c49445bf0fba45677d0",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/6105008a8f55af7756171c49445bf0fba45677d0/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "672049e7a4d535f23a480d3acb0844296ae2ae20",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/672049e7a4d535f23a480d3acb0844296ae2ae20",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/672049e7a4d535f23a480d3acb0844296ae2ae20"
+      }
+    ]
+  },
+  {
+    "sha": "c805e2eca70a15239e364d8d10e7a4932f27b285",
+    "node_id": "C_kwDOSy11ZtoAKGM4MDVlMmVjYTcwYTE1MjM5ZTM2NGQ4ZDEwZTdhNDkzMmYyN2IyODU",
+    "commit": {
+      "author": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-30T21:00:18Z"
+      },
+      "committer": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-30T21:00:18Z"
+      },
+      "message": "host-lint: VOCABULARY.md tracks the doctrine-gate contract\n\nUpdate the rule source to the shipped behaviour after the cast review: the\nblocking numeral is an arabic integer, a single decimal, an ascending checklist\nrange, or an uppercase Roman of ordinal value (<= XXXIX) — the larger Roman\nabbreviations (DC, CM, MM, XL) are excluded; a three-or-more-digit bare integer\nheading or label reads as a status code, not an ordinal; and the no-laundering\nguard refuses a phrase carrying a position noun or a bare review code, so the\nLEXICON legitimizes vocabulary but never silences a tell (call/0006).\n\nRefs plan/0055 (doctrine gate).\n\nCo-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>",
+      "tree": {
+        "sha": "b099fb4daa05f7d58a9d4022d33521406fb5bf3c",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/b099fb4daa05f7d58a9d4022d33521406fb5bf3c"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/c805e2eca70a15239e364d8d10e7a4932f27b285",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/c805e2eca70a15239e364d8d10e7a4932f27b285",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/c805e2eca70a15239e364d8d10e7a4932f27b285",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/c805e2eca70a15239e364d8d10e7a4932f27b285/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "5d6eb6a0d4aece7b106cfcab2af07d5023ab6ab4",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/5d6eb6a0d4aece7b106cfcab2af07d5023ab6ab4",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/5d6eb6a0d4aece7b106cfcab2af07d5023ab6ab4"
+      }
+    ]
+  },
+  {
+    "sha": "890c761add6c0827f7c4ff4ac1bb52751741135d",
+    "node_id": "C_kwDOSy11ZtoAKDg5MGM3NjFhZGQ2YzA4MjdmN2M0ZmY0YWMxYmI1Mjc1MTc0MTEzNWQ",
+    "commit": {
+      "author": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-30T18:15:47Z"
+      },
+      "committer": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-30T18:15:47Z"
+      },
+      "message": "host-lint: rewrite VOCABULARY.md to the recut contract, add a doc-to-code sync test\n\nThe rule source described a wider contract than ships. It is rewritten to the two\ntiers (a blocking work-unit set and an advisory domain-noun set), the immediate-\nadjacency rule, and the corpus-grounded disposition; the false \"restrict epoch to\nnumbered headers\" promise is dropped (epoch is advisory now). A canonical term\nblock lists both sets, and a new test asserts it equals FLAG_TERMS and\nWARN_ORDINAL_TERMS (made public), so the document cannot drift from the code.\n\nRefs plan/0055 (V1, V2, V3).\n\nCo-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>",
+      "tree": {
+        "sha": "2777a4792130baf5fd71a54fb860ba30770d9ce7",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/2777a4792130baf5fd71a54fb860ba30770d9ce7"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/890c761add6c0827f7c4ff4ac1bb52751741135d",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/890c761add6c0827f7c4ff4ac1bb52751741135d",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/890c761add6c0827f7c4ff4ac1bb52751741135d",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/890c761add6c0827f7c4ff4ac1bb52751741135d/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "38029ab0d4fbe8260378623ce679a22e7574782f",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/38029ab0d4fbe8260378623ce679a22e7574782f",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/38029ab0d4fbe8260378623ce679a22e7574782f"
+      }
+    ]
+  },
+  {
+    "sha": "666b0da00d2e9fefb86c711497d3c6e98d64e17d",
+    "node_id": "C_kwDOSy11ZtoAKDY2NmIwZGEwMGQyZTlmZWZiODZjNzExNDk3ZDNjNmU5OGQ2NGUxN2Q",
+    "commit": {
+      "author": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-23T21:48:14Z"
+      },
+      "committer": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-23T21:48:14Z"
+      },
+      "message": "release v0.9.0: flag positional checklist references (host#16)\n\nCo-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>",
+      "tree": {
+        "sha": "6eeb52746e8a40062eb4c6d6f7e7f52db1f23b87",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/6eeb52746e8a40062eb4c6d6f7e7f52db1f23b87"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/666b0da00d2e9fefb86c711497d3c6e98d64e17d",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/666b0da00d2e9fefb86c711497d3c6e98d64e17d",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/666b0da00d2e9fefb86c711497d3c6e98d64e17d",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/666b0da00d2e9fefb86c711497d3c6e98d64e17d/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "b943e2a06fbbd2b6d753f8077cbd1961531f05fe",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/b943e2a06fbbd2b6d753f8077cbd1961531f05fe",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/b943e2a06fbbd2b6d753f8077cbd1961531f05fe"
+      }
+    ]
+  },
+  {
+    "sha": "f56948ff1e2226267b9cadf4bf770a06fc7358f2",
+    "node_id": "C_kwDOSy11ZtoAKGY1Njk0OGZmMWUyMjI2MjY3YjljYWRmNGJmNzcwYTA2ZmM3MzU4ZjI",
+    "commit": {
+      "author": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-20T19:00:22Z"
+      },
+      "committer": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-20T19:00:22Z"
+      },
+      "message": "host-lint 0.7.0: host-lint:ignore fenced blocks skip literal tell-citations (call/0019)\n\nThe markdown naming scan skips a fenced code block whose info string is\nhost-lint:ignore, so a doc can reproduce a tell-shaped token literally (a\nretired-ordinal dictionary, an archived citation) without flagging — the idiomatic\nmarkdown info-string pattern (like a mermaid block), deliberate and source-visible,\nnever --no-verify. The prose scan already skipped fenced blocks. Boundaries: markdown\nonly; tagged blocks only (a regular fence, or a rust/text tag, is still scanned);\nblocks not inline (an inline backtick still flags, so a tell cannot be laundered).\nSpecced (below the spec, like masking), tested, documented per plan/0027.\n\nCo-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>",
+      "tree": {
+        "sha": "d1d1e1f972e55a3db6409d926c8f5d7ab0b80f62",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/d1d1e1f972e55a3db6409d926c8f5d7ab0b80f62"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/f56948ff1e2226267b9cadf4bf770a06fc7358f2",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/f56948ff1e2226267b9cadf4bf770a06fc7358f2",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/f56948ff1e2226267b9cadf4bf770a06fc7358f2",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/f56948ff1e2226267b9cadf4bf770a06fc7358f2/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "ae1d464d50a2025e445ef182651d64ae8129c4e2",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/ae1d464d50a2025e445ef182651d64ae8129c4e2",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/ae1d464d50a2025e445ef182651d64ae8129c4e2"
+      }
+    ]
+  },
+  {
+    "sha": "c2c6979ef3ddc3e58b70c357e4c074d847623366",
+    "node_id": "C_kwDOSy11ZtoAKGMyYzY5NzllZjNkZGMzZTU4YjcwYzM1N2U0YzA3NGQ4NDc2MjMzNjY",
+    "commit": {
+      "author": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-20T16:13:45Z"
+      },
+      "committer": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-20T16:13:45Z"
+      },
+      "message": "host-lint 0.6.0: opt-in jira-key citation-gating\n\nFollows 0.5.0's LEXICON: the jira-key PROJ-NNNN reference shape is now\ncitation-gated (must carry a URL), but ONLY for a project key the LEXICON\ndeclares via the `# host-lint: jira-key PROJ` directive. Off by default, so a\nstandards token of the same shape (RFC-2119, UTF-8) stays plain vocabulary and\nis never forced to cite a phantom URL.\n\nThe directive is comment-shaped (parsed like the strict directive) and accepts\nseveral keys at once. The loader is two-pass so an entry's validation sees every\ndeclared key regardless of line order. No spec change (LEXICON validation, not\ndetection). 93/93 integration green.\n\nImplements the jira-key part of connollydavid/host#13 per operator direction\n(gated but opt-in).\n\nCo-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>",
+      "tree": {
+        "sha": "3b76e02aed831d308e295c5a131a407b2b081b58",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/3b76e02aed831d308e295c5a131a407b2b081b58"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/c2c6979ef3ddc3e58b70c357e4c074d847623366",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/c2c6979ef3ddc3e58b70c357e4c074d847623366",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/c2c6979ef3ddc3e58b70c357e4c074d847623366",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/c2c6979ef3ddc3e58b70c357e4c074d847623366/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "ed00abcb7c0daab6b4356f856b70589595aa29e8",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/ed00abcb7c0daab6b4356f856b70589595aa29e8",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/ed00abcb7c0daab6b4356f856b70589595aa29e8"
+      }
+    ]
+  },
+  {
+    "sha": "ed00abcb7c0daab6b4356f856b70589595aa29e8",
+    "node_id": "C_kwDOSy11ZtoAKGVkMDBhYmNiN2MwZGFhYjZiNDM1NmY4NTZiNzA1ODk1OTVhYTI5ZTg",
+    "commit": {
+      "author": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-20T15:44:16Z"
+      },
+      "committer": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-20T15:44:16Z"
+      },
+      "message": "host-lint 0.5.0: LEXICON provenance allowlist + strict warn-to-flag escalation\n\nA LEXICON file (replacing .host-lint-allow) is the sole source of truth for\ntell-shaped tokens that are legitimate in a project. Each entry is the full\ncontextual phrase, masked before detection; a tracker reference carries its\nbacking URL as provenance. Because a sound, declarable escape now exists, the\ncommitted strict directive escalates the identifier/reference warn tier to a\nblocking flag, and the block names its remedy.\n\nThree guards keep the escape honest (the weak-agent thesis: the tool, not the\nprompt, owns the decision): a bare numeral master key is refused; a phrase that\nis itself a flag-tier tell is refused (rename it, do not allow-list it); a\ntracker reference with no URL is refused. The lexicon add/rm/list/--check CRUD\nvalidates every entry, and lexicon --check-urls re-derives URL liveness in a\nnetwork-having lane.\n\nSpec: host-lint.allium gains config.strict and the EscalateUnderStrict rule;\nobligations dispositioned; allium check/analyse clean. Implements the LEXICON\ndesign in connollydavid/host#13.\n\nCo-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>",
+      "tree": {
+        "sha": "dc37bfa44b403a72b3da5b6c69f367b37fffdc67",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/dc37bfa44b403a72b3da5b6c69f367b37fffdc67"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/ed00abcb7c0daab6b4356f856b70589595aa29e8",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/ed00abcb7c0daab6b4356f856b70589595aa29e8",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/ed00abcb7c0daab6b4356f856b70589595aa29e8",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/ed00abcb7c0daab6b4356f856b70589595aa29e8/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "83acb532861fdb51d1eed63896ebcc7b8701bc25",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/83acb532861fdb51d1eed63896ebcc7b8701bc25",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/83acb532861fdb51d1eed63896ebcc7b8701bc25"
+      }
+    ]
+  },
+  {
+    "sha": "1d0010c7f42aebc1dd97479eb992fcf357c6dd2f",
+    "node_id": "C_kwDOSy11ZtoAKDFkMDAxMGM3ZjQyYWViYzFkZDk3NDc5ZWI5OTJmY2YzNTdjNmRkMmY",
+    "commit": {
+      "author": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-18T19:39:32Z"
+      },
+      "committer": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-18T19:39:32Z"
+      },
+      "message": "host-lint: flag decoration tells on the commit subject line\n\nA decoration tell (em/en-dash, smart quote, arrow) is advisory prose\neverywhere except the first line of a --stdin scan: the commit subject\nor gh title, which becomes the squash-merge subject and front-door text.\nThere a single decoration char is the tell, not rhetoric, so it\nescalates from warn to flag (exit 1). Body prose and --prose docs are\nunchanged. Spec rule FlagSubjectDecoration + obligations + tests;\nVOCABULARY records the exception.\n\nCo-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>",
+      "tree": {
+        "sha": "e3a6652e7b158250a7397db85b9c7e69c77c0216",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/e3a6652e7b158250a7397db85b9c7e69c77c0216"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/1d0010c7f42aebc1dd97479eb992fcf357c6dd2f",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/1d0010c7f42aebc1dd97479eb992fcf357c6dd2f",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/1d0010c7f42aebc1dd97479eb992fcf357c6dd2f",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/1d0010c7f42aebc1dd97479eb992fcf357c6dd2f/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "a0472373bca052a665b75689436f27217fc49ac3",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/a0472373bca052a665b75689436f27217fc49ac3",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/a0472373bca052a665b75689436f27217fc49ac3"
+      }
+    ]
+  },
+  {
+    "sha": "c24ec8d8bd1579c928eab3f505abe833bb5c306a",
+    "node_id": "C_kwDOSy11ZtoAKGMyNGVjOGQ4YmQxNTc5YzkyOGVhYjNmNTA1YWJlODMzYmI1YzMwNmE",
+    "commit": {
+      "author": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-17T23:33:04Z"
+      },
+      "committer": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-17T23:33:04Z"
+      },
+      "message": "host-lint: wire the prose tell engine and add --prose mode\n\nPin host-grammar to 1366c8b (the tells engine) and surface it:\n--stdin now runs prose tells alongside naming tells, so an agent\nself-checking a title or commit subject sees both; --prose scans\ndocuments on demand. All prose findings are warn-tier (exit 3),\nadvisory, never blocking; naming tells keep their flag tier. JSON gains\na cite field. VOCABULARY.md section 6 documents the corpus and\nequations as the source of truth. Version 0.3.0.\n\nCo-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>",
+      "tree": {
+        "sha": "680ae8494f35ee38aa09ea32bd9c0459065af4bb",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/680ae8494f35ee38aa09ea32bd9c0459065af4bb"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/c24ec8d8bd1579c928eab3f505abe833bb5c306a",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/c24ec8d8bd1579c928eab3f505abe833bb5c306a",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/c24ec8d8bd1579c928eab3f505abe833bb5c306a",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/c24ec8d8bd1579c928eab3f505abe833bb5c306a/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "2361ae0b341296de4d101b8b139c2bca9dec33c8",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/2361ae0b341296de4d101b8b139c2bca9dec33c8",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/2361ae0b341296de4d101b8b139c2bca9dec33c8"
+      }
+    ]
+  },
+  {
+    "sha": "7be61012f8aaf7a8154175020fff9e52130ae949",
+    "node_id": "C_kwDOSy11ZtoAKDdiZTYxMDEyZjhhYWY3YTgxNTQxNzUwMjBmZmY5ZTUyMTMwYWU5NDk",
+    "commit": {
+      "author": {
+        "name": "david connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-16T16:06:46Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-06-16T16:06:46Z"
+      },
+      "message": "narrow the dotted-code warn: skip an all-caps version designator (#15)\n\nThe Tier-3 bare-dotted-code warn fired on a version string when the preceding\ntoken was an all-caps product/version designator (`NT 3.1`, `SDK 2.1`,\n`DOS 6.2`) — not a milestone code. With the gh-title gate now blocking only on\na flag, this was advisory rather than blocking, but it still nagged on a\nlegitimate title like \"Windows NT 3.1\".\n\nSkip the warn when the token immediately before the decimal is an all-caps\nacronym of two or more letters. A Title-case noun (`Decision 2.1`) or an\nordinary lowercase word (`in 2.1`) still warns, so the milestone-code register\nis unaffected. Extends the existing PREV_SKIP version/cross-reference guard with\none general signal rather than an open-ended product list.\n\nVOCABULARY.md documents the rule; property, deterministic, and integration tests\ncover the designator skip and the Title-case-still-warns boundary.\n\nCo-authored-by: Claude Opus 4.8 <noreply@anthropic.com>",
+      "tree": {
+        "sha": "ae2dcfa727b5e4c28f06b70f786dbf35f9487636",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/ae2dcfa727b5e4c28f06b70f786dbf35f9487636"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/7be61012f8aaf7a8154175020fff9e52130ae949",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqMXSWCRC1aQ7uu5UhlAAAeT0QAGha7dLufWvaUUNOnxPl/HRA\nTzgoAh+hH1TE3u6pD68cajKMMc3otzQD0sPiKYwK9kXKTZmv1LbeJYhzEgbGBc7+\nqKy9Z6kJc3UOCTw7dFiF3Wk0heIS8WCCIJh2q24daBmeztTfC5f/0KPr/J+bR9am\nTw0YfNgBpt1O/ZrWRzbnBCizMpbRIXP1hD5SpbSypk0ULig8lS1xMXhwVwRIMdob\nMn+Fl7mlCCHASmIT8pyYY3+VLttNOurLA7cZt4QzwQsUixqGI/76JzGgmCXu5SYH\nolKvdMiE8m2lU4UYR4Np5yKWf5eP+Voyt0QMzVo3oGg487l897233jPMYxVmtMVf\nMKCSMWPOC3eZ7xP7VMTFeJIEweB+cWf+8z4ZwnlCFW1cT/YOyzPidHmg2qHddH6X\nsnQwa8u1HOmIWw+Cdrz4sBmQstGImEDwqvXUmIbxx63FCVlEnFd3J829t98GHlRR\n52qpoTI2WMeFlcVVMXkeGFXYSa0LZ3trsE1l5orE/Dy/8CAm87CveDYBLD52wus2\n5lcIKsg6fcIxCV0jQGOi5XmZbW7M3w+uw/pkZHfTD+sk3ThGZVaJEAsukWemq0dD\nhbQcLvgvkjMHeRY1yFY0OvKmg5DWMhm2YHXsjaDFSeLySpBp2FxLcTAqX3LjqUNy\noREaUb0iOF1nDBcLaaXL\n=t+ZP\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree ae2dcfa727b5e4c28f06b70f786dbf35f9487636\nparent 09eeb9f66cac0ce51334ea9871b4d50c6a86e845\nauthor david connolly <david@connol.ly> 1781626006 +0100\ncommitter GitHub <noreply@github.com> 1781626006 +0100\n\nnarrow the dotted-code warn: skip an all-caps version designator (#15)\n\nThe Tier-3 bare-dotted-code warn fired on a version string when the preceding\ntoken was an all-caps product/version designator (`NT 3.1`, `SDK 2.1`,\n`DOS 6.2`) — not a milestone code. With the gh-title gate now blocking only on\na flag, this was advisory rather than blocking, but it still nagged on a\nlegitimate title like \"Windows NT 3.1\".\n\nSkip the warn when the token immediately before the decimal is an all-caps\nacronym of two or more letters. A Title-case noun (`Decision 2.1`) or an\nordinary lowercase word (`in 2.1`) still warns, so the milestone-code register\nis unaffected. Extends the existing PREV_SKIP version/cross-reference guard with\none general signal rather than an open-ended product list.\n\nVOCABULARY.md documents the rule; property, deterministic, and integration tests\ncover the designator skip and the Title-case-still-warns boundary.\n\nCo-authored-by: Claude Opus 4.8 <noreply@anthropic.com>",
+        "verified_at": "2026-06-16T16:06:47Z"
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/7be61012f8aaf7a8154175020fff9e52130ae949",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/7be61012f8aaf7a8154175020fff9e52130ae949",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/7be61012f8aaf7a8154175020fff9e52130ae949/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "09eeb9f66cac0ce51334ea9871b4d50c6a86e845",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/09eeb9f66cac0ce51334ea9871b4d50c6a86e845",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/09eeb9f66cac0ce51334ea9871b4d50c6a86e845"
+      }
+    ]
+  },
+  {
+    "sha": "09eeb9f66cac0ce51334ea9871b4d50c6a86e845",
+    "node_id": "C_kwDOSy11ZtoAKDA5ZWViOWY2NmNhYzBjZTUxMzM0ZWE5ODcxYjRkNTBjNmE4NmU4NDU",
+    "commit": {
+      "author": {
+        "name": "david connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-16T00:21:21Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-06-16T00:21:21Z"
+      },
+      "message": "warn on a bare leading code-as-name label (no preceding noun) (#14)\n\nThe section-5 code-as-name flag requires a review/finding/blocker noun in front\nof the code. The same tell also appears with no noun, as a leading label that\nstructures a write-up — a PR body whose fixes read \"F1 — ...\", \"F2 — ...\". Add\na Tier-3 warn (check_code_label_prefix): a one-letter-plus-digits code as the\nfirst non-bullet token of a line, immediately followed by a label delimiter (an\nem/en-dash token, a spaced hyphen, or a trailing colon). Leading bullets and\nemphasis are skipped, so a markdown list item reads like a bare line.\n\nWarn, not flag: the one-letter shape collides with legitimate single-letter\nidentifiers, most importantly hardware reference designators used the same way\n(a resistor or transistor label), which cannot be dropped. A multi-letter\ndevice noun is excluded for free by the one-letter code shape.\n\nVOCABULARY.md (the source of truth) documents the rule; property, deterministic,\nand integration tests cover the PR-body labels, the device-noun exclusion, and\nthe no-delimiter and GitHub-ref negatives.\n\nCo-authored-by: Claude Opus 4.8 <noreply@anthropic.com>",
+      "tree": {
+        "sha": "751900dd6fe71054ae7a8220cf40c33b2cff4489",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/751900dd6fe71054ae7a8220cf40c33b2cff4489"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/09eeb9f66cac0ce51334ea9871b4d50c6a86e845",
+      "comment_count": 0,
+      "verification": {
+        "verified": true,
+        "reason": "valid",
+        "signature": "-----BEGIN PGP SIGNATURE-----\n\nwsFcBAABCAAQBQJqMJcBCRC1aQ7uu5UhlAAADDkQAAfvQSvYAPHN8yUAONeUEJ7+\nT+0mSQCR60cvEeQ4+PSBo63inftkJjEl1UrSeSTam0kZ1VsPjujZWCU2wxzqXnhP\n2nD/L0CENUBCSe4Oc1mrG8IVQ1x6MjZBYscLrXfN4rOp6eqCgXWrwM3+Yq95tg72\nIXuk7nOzCmjKnXHrFMsiaeh+jnFGln4ATlhDDQExMeUR5A/IVFVJqxxR/kPMpszQ\nEb3/pNbVHCxQW1y+/PuErAB1Jf4tIWn9J4U8XKhkC7cfcOdTaPg2rjByE1AP4SMo\nw8F/SmKvn3tsCMMcFHgVHzSxMTjdPt5mTci+1xUXWdGVvKYiVQtovSA8bQiFn0UA\nES6BVw0ZRR+UWTDQejM1BRQa41wqycuIn7kQOCZAK6xelPcpQSQ/OC2aM4nocxfk\nehAHiODcfFMSoCpdEbo4ALDakLrGOx7JSvrnkRvUsBurOflryYREqGT45qi9RlXp\nnqS7AJS/oLovhPPW5PkWClRGEvdKAQbgTnxoVr65Ond4wui/fMXH8Xr7HA0Sgjgr\n54b6HCOKQ8OTXOyXA8evoPKukU28AGzAjrAIenRqyDilHZxtB5XUFN4Byz3jr/Nt\n84B0hBJ326BTRd/JlePXJL3wDkL4sDd3SQMFmzwjgRX58JM4sSngT2KTP7IohJQp\nOXodaV0xKeoLqyeukbtC\n=Hxos\n-----END PGP SIGNATURE-----\n",
+        "payload": "tree 751900dd6fe71054ae7a8220cf40c33b2cff4489\nparent 2ef53995855e4ec363ba5b587b176d49b9aad7a5\nauthor david connolly <david@connol.ly> 1781569281 +0100\ncommitter GitHub <noreply@github.com> 1781569281 +0100\n\nwarn on a bare leading code-as-name label (no preceding noun) (#14)\n\nThe section-5 code-as-name flag requires a review/finding/blocker noun in front\nof the code. The same tell also appears with no noun, as a leading label that\nstructures a write-up — a PR body whose fixes read \"F1 — ...\", \"F2 — ...\". Add\na Tier-3 warn (check_code_label_prefix): a one-letter-plus-digits code as the\nfirst non-bullet token of a line, immediately followed by a label delimiter (an\nem/en-dash token, a spaced hyphen, or a trailing colon). Leading bullets and\nemphasis are skipped, so a markdown list item reads like a bare line.\n\nWarn, not flag: the one-letter shape collides with legitimate single-letter\nidentifiers, most importantly hardware reference designators used the same way\n(a resistor or transistor label), which cannot be dropped. A multi-letter\ndevice noun is excluded for free by the one-letter code shape.\n\nVOCABULARY.md (the source of truth) documents the rule; property, deterministic,\nand integration tests cover the PR-body labels, the device-noun exclusion, and\nthe no-delimiter and GitHub-ref negatives.\n\nCo-authored-by: Claude Opus 4.8 <noreply@anthropic.com>",
+        "verified_at": "2026-06-16T00:21:22Z"
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/09eeb9f66cac0ce51334ea9871b4d50c6a86e845",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/09eeb9f66cac0ce51334ea9871b4d50c6a86e845",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/09eeb9f66cac0ce51334ea9871b4d50c6a86e845/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "2ef53995855e4ec363ba5b587b176d49b9aad7a5",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/2ef53995855e4ec363ba5b587b176d49b9aad7a5",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/2ef53995855e4ec363ba5b587b176d49b9aad7a5"
+      }
+    ]
+  },
+  {
+    "sha": "a9a7cd3c9db7989a57899e114df2a046fe4a07f8",
+    "node_id": "C_kwDOSy11ZtoAKGE5YTdjZDNjOWRiNzk4OWE1Nzg5OWUxMTRkZjJhMDQ2ZmU0YTA3Zjg",
+    "commit": {
+      "author": {
+        "name": "david connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-13T22:45:16Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-06-13T22:45:16Z"
+      },
+      "message": "Exempt Co-Authored-By trailers from detection (#13)\n\nCo-Authored-By is a discretionary attribution trailer: a co-author's name\nor a tool's version string (e.g. Claude Opus 4.8) is the author's to set,\nnot the linter's to police. classify_line now skips the line entirely\nbefore flag or warn. Without this the trailing 4.8 reads as a bare dotted\ncode and warns on every AI-assisted commit.\n\nCo-authored-by: Claude Opus 4.8 <noreply@anthropic.com>",
+      "tree": {
+        "sha": "1198b997a0cba9c6717a25f202733c034a526f88",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/1198b997a0cba9c6717a25f202733c034a526f88"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/a9a7cd3c9db7989a57899e114df2a046fe4a07f8",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/a9a7cd3c9db7989a57899e114df2a046fe4a07f8",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/a9a7cd3c9db7989a57899e114df2a046fe4a07f8",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/a9a7cd3c9db7989a57899e114df2a046fe4a07f8/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "795046fa273c033446ee88dc4d03ced8536e8144",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/795046fa273c033446ee88dc4d03ced8536e8144",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/795046fa273c033446ee88dc4d03ced8536e8144"
+      }
+    ]
+  },
+  {
+    "sha": "04b57b1ea40efdd6254424fbed49de887e97ac02",
+    "node_id": "C_kwDOSy11ZtoAKDA0YjU3YjFlYTQwZWZkZDYyNTQ0MjRmYmVkNDlkZTg4N2U5N2FjMDI",
+    "commit": {
+      "author": {
+        "name": "david connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-13T12:23:52Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-06-13T12:23:52Z"
+      },
+      "message": "feat: detect decimal numerals and warn on bare-numeral labels (#11)\n\n* feat: detect decimal numerals and warn on bare-numeral labels\n\nCloses #10. Three changes to the matcher, all backed by VOCABULARY.md:\n\nTier 1 (flag): the numeral gate now accepts a single-decimal numeral\n(N.N), so a flag noun followed by a decimal is caught at any position\n(e.g. a trailing parenthetical). A version-like N.N.N is still not a\nnumeral. This was the real cause of the missed worded-form decimal —\ncheck_line never had a position gate.\n\nTier 2 (flag): a bare numeral used as a label prefix at the start of a\nsubject, header, or comment, followed by a colon and whitespace\n(\"5.5: ...\", \"// 5.5: ...\"). The colon-then-space gate excludes clock\ntimes.\n\nTier 3 (warn, new exit code 3): the bare-numeral degenerate form with\nthe noun elided — a filing-code noun with a numbered label, or a bare\ndotted code used as a name outside version/quantity contexts. Advisory,\nnot blocking: the hook prints it and lets the commit through, and the\nagent-skill guidance is to reconsider rather than hard-stop. Version\nstrings (v2.1, Python 3.11), quantities (5.5 seconds, 2.1%), and\ncross-references (figure 2.1) are skipped.\n\nMatches now carry a Severity; output marks warnings with a 'warning:'\nprefix and JSON gains a severity field. VOCABULARY.md, the Allium spec,\nproptests, and integration tests all updated.\n\nCo-Authored-By: Claude Fable 5 <noreply@anthropic.com>\n\n* test: hoist format! out of single-arg prop_assert\n\nprop_assert! reinterprets {} braces in a stringified single-arg\ncondition, so an inline format! tripped a compile error. Bind the\nformatted string first and pass it as an explicit message.\n\nCo-Authored-By: Claude Fable 5 <noreply@anthropic.com>\n\n---------\n\nCo-authored-by: Claude Fable 5 <noreply@anthropic.com>",
+      "tree": {
+        "sha": "0c59587a33f0eae769c25514ca7f4a02e7482ac8",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/0c59587a33f0eae769c25514ca7f4a02e7482ac8"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/04b57b1ea40efdd6254424fbed49de887e97ac02",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/04b57b1ea40efdd6254424fbed49de887e97ac02",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/04b57b1ea40efdd6254424fbed49de887e97ac02",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/04b57b1ea40efdd6254424fbed49de887e97ac02/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "8e2a13c19dc22a674bad0f89e1a3b967ae91acf9",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/8e2a13c19dc22a674bad0f89e1a3b967ae91acf9",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/8e2a13c19dc22a674bad0f89e1a3b967ae91acf9"
+      }
+    ]
+  },
+  {
+    "sha": "92f21cead090a1c5253230f130a88e88a1082d19",
+    "node_id": "C_kwDOSy11ZtoAKDkyZjIxY2VhZDA5MGExYzUyNTMyMzBmMTMwYTg4ZTg4YTEwODJkMTk",
+    "commit": {
+      "author": {
+        "name": "david connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-12T20:48:40Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-06-12T20:48:40Z"
+      },
+      "message": "docs: document the fake-issue-ref blind spot of the offline matcher (#4)\n\nA bare #N from a private tracker is the code-as-name tell dressed as a\nGitHub reference; the offline engine cannot resolve numbers against the\nlive issue set, so it passes by design. Make the obligation (cite issue\nnumbers that exist) and the limitation explicit.\n\nFixes #3\n\nCo-authored-by: Claude Fable 5 <noreply@anthropic.com>",
+      "tree": {
+        "sha": "5f7b483ba322d5a411e135d084976517e8f0776f",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/5f7b483ba322d5a411e135d084976517e8f0776f"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/92f21cead090a1c5253230f130a88e88a1082d19",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/92f21cead090a1c5253230f130a88e88a1082d19",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/92f21cead090a1c5253230f130a88e88a1082d19",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/92f21cead090a1c5253230f130a88e88a1082d19/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "bfe7d2164cdf6c09c75842c8232436fbce4994f4",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/bfe7d2164cdf6c09c75842c8232436fbce4994f4",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/bfe7d2164cdf6c09c75842c8232436fbce4994f4"
+      }
+    ]
+  },
+  {
+    "sha": "bfe7d2164cdf6c09c75842c8232436fbce4994f4",
+    "node_id": "C_kwDOSy11ZtoAKGJmZTdkMjE2NGNkZjZjMDljNzU4NDJjODIzMjQzNmZiY2U0OTk0ZjQ",
+    "commit": {
+      "author": {
+        "name": "david connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-12T20:05:19Z"
+      },
+      "committer": {
+        "name": "GitHub",
+        "email": "noreply@github.com",
+        "date": "2026-06-12T20:05:19Z"
+      },
+      "message": "feat: flag internal tracking codes used as names (#2)\n\nAn internal review/triage label cited as a name in a commit subject is\na sibling tell to the phase numeral: a working-memory handle scoped to\none triage run, shipped into permanent history. Flag the three label\nnouns when immediately followed by a hash+digits or letter+digits code,\ntrimming punctuation around both tokens but keeping a leading hash.\nThe code gate keeps bare numerals clean, and GitHub refs never match\nbecause closes/fixes are not in the noun set - filing the issue and\nciting it is the sanctioned durable identity, which this commit's own\nfooter uses.\n\nPorts the proven shell wrapper rule from the downstream host hook into\nthe engine: detection in lib.rs, the vocabulary spec (token rule is\nauthoritative; the shell regex is documented as a looser\napproximation, with known gate limits recorded), Allium rules,\nproptests, and integration cases including the live subject that\npreviously sailed through.\n\nFixes #1\n\nCo-authored-by: Claude Fable 5 <noreply@anthropic.com>",
+      "tree": {
+        "sha": "3daf298e13b845580f8e9f83b0baed52065d991a",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/3daf298e13b845580f8e9f83b0baed52065d991a"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/bfe7d2164cdf6c09c75842c8232436fbce4994f4",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/bfe7d2164cdf6c09c75842c8232436fbce4994f4",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/bfe7d2164cdf6c09c75842c8232436fbce4994f4",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/bfe7d2164cdf6c09c75842c8232436fbce4994f4/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "web-flow",
+      "id": 19864447,
+      "node_id": "MDQ6VXNlcjE5ODY0NDQ3",
+      "avatar_url": "https://avatars.githubusercontent.com/u/19864447?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/web-flow",
+      "html_url": "https://github.com/web-flow",
+      "followers_url": "https://api.github.com/users/web-flow/followers",
+      "following_url": "https://api.github.com/users/web-flow/following{/other_user}",
+      "gists_url": "https://api.github.com/users/web-flow/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/web-flow/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/web-flow/subscriptions",
+      "organizations_url": "https://api.github.com/users/web-flow/orgs",
+      "repos_url": "https://api.github.com/users/web-flow/repos",
+      "events_url": "https://api.github.com/users/web-flow/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/web-flow/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "48e65049e6843a1690621cd6bc7dd7fae2255d8b",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/48e65049e6843a1690621cd6bc7dd7fae2255d8b",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/48e65049e6843a1690621cd6bc7dd7fae2255d8b"
+      }
+    ]
+  },
+  {
+    "sha": "09c1495181f65841759eee390673313f4e3de166",
+    "node_id": "C_kwDOSy11ZtoAKDA5YzE0OTUxODFmNjU4NDE3NTllZWUzOTA2NzMzMTNmNGUzZGUxNjY",
+    "commit": {
+      "author": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-09T23:13:54Z"
+      },
+      "committer": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-09T23:13:54Z"
+      },
+      "message": "docs: lead with constructive rewrite dictionary\n\nPositive rule first for weaker models: emit descriptive names, keep\nplan codes in an internal dictionary that never reaches output.\n\nCo-Authored-By: Claude Fable 5 <noreply@anthropic.com>",
+      "tree": {
+        "sha": "65109e0c5b52092ad83c86743758c86c828aff96",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/65109e0c5b52092ad83c86743758c86c828aff96"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/09c1495181f65841759eee390673313f4e3de166",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/09c1495181f65841759eee390673313f4e3de166",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/09c1495181f65841759eee390673313f4e3de166",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/09c1495181f65841759eee390673313f4e3de166/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "30893cb867fd46c7bc1b8cd666d749a929de56d3",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/30893cb867fd46c7bc1b8cd666d749a929de56d3",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/30893cb867fd46c7bc1b8cd666d749a929de56d3"
+      }
+    ]
+  },
+  {
+    "sha": "30893cb867fd46c7bc1b8cd666d749a929de56d3",
+    "node_id": "C_kwDOSy11ZtoAKDMwODkzY2I4NjdmZDQ2YzdiYzFiOGNkNjY2ZDc0OWE5MjlkZTU2ZDM",
+    "commit": {
+      "author": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-09T23:08:53Z"
+      },
+      "committer": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-09T23:08:53Z"
+      },
+      "message": "docs: sharpen flag boundary — register transplant, bare-numeral degeneration\n\nThe tell is the filing-system register (numbered codes as names in\nprose, headers, commit subjects), not the nouns in descriptive use.\nNote the noun-elided bare-numeral header as the same tell.\n\nCo-Authored-By: Claude Fable 5 <noreply@anthropic.com>",
+      "tree": {
+        "sha": "82ddc425971b599035b6809f5935b7cfd4b8cca7",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/82ddc425971b599035b6809f5935b7cfd4b8cca7"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/30893cb867fd46c7bc1b8cd666d749a929de56d3",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/30893cb867fd46c7bc1b8cd666d749a929de56d3",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/30893cb867fd46c7bc1b8cd666d749a929de56d3",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/30893cb867fd46c7bc1b8cd666d749a929de56d3/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "60b3931483372b067a14a49fa2980acb0157e92c",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/60b3931483372b067a14a49fa2980acb0157e92c",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/60b3931483372b067a14a49fa2980acb0157e92c"
+      }
+    ]
+  },
+  {
+    "sha": "00246a4c2d871af522709314c08d4d83976542d1",
+    "node_id": "C_kwDOSy11ZtoAKDAwMjQ2YTRjMmQ4NzFhZjUyMjcwOTMxNGMwOGQ0ZDgzOTc2NTQyZDE",
+    "commit": {
+      "author": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-07T14:30:59Z"
+      },
+      "committer": {
+        "name": "David Connolly",
+        "email": "david@connol.ly",
+        "date": "2026-06-07T14:30:59Z"
+      },
+      "message": "add phase-synonym vocabulary reference",
+      "tree": {
+        "sha": "e5ac909fbc4a31f642995c70990d173c12a6f2a9",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/git/trees/e5ac909fbc4a31f642995c70990d173c12a6f2a9"
+      },
+      "url": "https://api.github.com/repos/connollydavid/host-lint/git/commits/00246a4c2d871af522709314c08d4d83976542d1",
+      "comment_count": 0,
+      "verification": {
+        "verified": false,
+        "reason": "unsigned",
+        "signature": null,
+        "payload": null,
+        "verified_at": null
+      }
+    },
+    "url": "https://api.github.com/repos/connollydavid/host-lint/commits/00246a4c2d871af522709314c08d4d83976542d1",
+    "html_url": "https://github.com/connollydavid/host-lint/commit/00246a4c2d871af522709314c08d4d83976542d1",
+    "comments_url": "https://api.github.com/repos/connollydavid/host-lint/commits/00246a4c2d871af522709314c08d4d83976542d1/comments",
+    "author": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "committer": {
+      "login": "connollydavid",
+      "id": 266389644,
+      "node_id": "U_kgDOD-DIjA",
+      "avatar_url": "https://avatars.githubusercontent.com/u/266389644?v=4",
+      "gravatar_id": "",
+      "url": "https://api.github.com/users/connollydavid",
+      "html_url": "https://github.com/connollydavid",
+      "followers_url": "https://api.github.com/users/connollydavid/followers",
+      "following_url": "https://api.github.com/users/connollydavid/following{/other_user}",
+      "gists_url": "https://api.github.com/users/connollydavid/gists{/gist_id}",
+      "starred_url": "https://api.github.com/users/connollydavid/starred{/owner}{/repo}",
+      "subscriptions_url": "https://api.github.com/users/connollydavid/subscriptions",
+      "organizations_url": "https://api.github.com/users/connollydavid/orgs",
+      "repos_url": "https://api.github.com/users/connollydavid/repos",
+      "events_url": "https://api.github.com/users/connollydavid/events{/privacy}",
+      "received_events_url": "https://api.github.com/users/connollydavid/received_events",
+      "type": "User",
+      "user_view_type": "public",
+      "site_admin": false
+    },
+    "parents": [
+      {
+        "sha": "2edfcc2fb2997dc226d6a525605635b1564157e6",
+        "url": "https://api.github.com/repos/connollydavid/host-lint/commits/2edfcc2fb2997dc226d6a525605635b1564157e6",
+        "html_url": "https://github.com/connollydavid/host-lint/commit/2edfcc2fb2997dc226d6a525605635b1564157e6"
+      }
+    ]
+  }
+]

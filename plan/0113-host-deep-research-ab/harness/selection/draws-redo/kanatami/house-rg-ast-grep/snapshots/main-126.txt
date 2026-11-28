@@ -1,0 +1,78 @@
+tree-sitter-plain — Rust parser // Lib.rs
+
+[Search](/#search_q "Search")
+
+# [Lib.rs](/)
+
+› [Parser implementations](/parser-implementations "Parse data formats or languages.")
+
+[\#tree-sitter](/keywords/tree-sitter) [\#parser](/keywords/parser) [\#incremental-parser](/keywords/incremental-parser)
+
+## tree-sitter-plain
+
+plaintext or unknown files
+
+by [Jacob Rothstein](/~jbr "owner: jbr")
+
+- [Install](/install/tree-sitter-plain)
+
+- [API reference](https://docs.rs/tree-sitter-plain)
+
+- [GitHub repo](https://github.com/jbr/tree-sitter-plain) ([jbr](https://github.com/jbr/tree-sitter-plain/tree/5625eece5513ffd25e2e906e697b2994173606ad/))
+
+### [1 unstable release](/crates/tree-sitter-plain/versions)
+
+| 0\.1.0 | Jun 29, 2025 |
+| --- | --- |
+
+\#**222** in [\#incremental-parser](/keywords/incremental-parser)
+
+Download history 6/week @ 2026-07-09 6/week @ 2026-07-16 6/week @ 2026-07-23 6/week @ 2026-07-30 7/week @ 2026-08-06 7/week @ 2026-08-13 5/week @ 2026-08-20 5/week @ 2026-08-27 5/week @ 2026-09-03 12/week @ 2026-09-10 6/week @ 2026-09-17 7/week @ 2026-09-24 6/week @ 2026-10-01 3/week @ 2026-10-08 5/week @ 2026-10-15 40/week @ 2026-10-22
+
+**55** downloads per month  
+Used in [ **2** crates](/crates/tree-sitter-plain/rev)
+
+**MIT** license
+
+28KB  
+734 lines
+
+# tree-sitter-plain[](#readme-tree-sitter-plain)
+
+This is a very simple tree-sitter grammar for plaintext files. It is a permissive grammar that identifies paragraph-scale units like paragraphs and fenced code blocks
+
+---
+
+### [`lib.rs`](https://docs.rs/tree-sitter-plain):
+
+This crate provides Plain language support for the [tree-sitter](https://tree-sitter.github.io/) parsing library.
+
+Typically, you will use the \[LANGUAGE\]\[\] constant to add this language to a tree-sitter [Parser](https://docs.rs/tree-sitter/*/tree_sitter/struct.Parser.html), and then use the parser to parse some code:
+
+```
+let code = r#"
+"#;
+let mut parser = tree_sitter::Parser::new();
+let language = tree_sitter_plain::LANGUAGE;
+parser
+    .set_language(&language.into())
+    .expect("Error loading Plain parser");
+let tree = parser.parse(code, None).unwrap();
+assert!(!tree.root_node().has_error());
+```
+
+#### Dependencies
+
+\~5–330KB  
+
+- [tree-sitter-language](/crates/tree-sitter-language "^0.1")
+
+- build `build.rs`
+
+- build [cc](/crates/cc "^1.2")
+
+- dev [tree-sitter](/crates/tree-sitter "outdated") 0\.25
+
+See also: [tree-sitter-cmake](/crates/tree-sitter-cmake), [tree-sitter](/crates/tree-sitter), [tree-sitter-go](/crates/tree-sitter-go), [tree-sitter-r](/crates/tree-sitter-r), [tree-sitter-elixir](/crates/tree-sitter-elixir), [tree-sitter-sequel](/crates/tree-sitter-sequel), [tree-sitter-nix](/crates/tree-sitter-nix), [tree-sitter-highlight](/crates/tree-sitter-highlight), [tree-sitter-erlang](/crates/tree-sitter-erlang), [tree-sitter-fortran](/crates/tree-sitter-fortran), [willbooster-tree-sitter-rust](/crates/willbooster-tree-sitter-rust)
+
+[**Lib.rs**](/) is an unofficial list of Rust/Cargo crates, created by [kornelski](https://github.com/kornelski). It contains data from [multiple sources, including heuristics, and manually curated data](/data-processing). Content of this page is not necessarily endorsed by the authors of the crate. This site is not affiliated with nor endorsed by the Rust Project. If something is missing or incorrect, please [file a bug](https://gitlab.com/lib.rs/main/issues/new).

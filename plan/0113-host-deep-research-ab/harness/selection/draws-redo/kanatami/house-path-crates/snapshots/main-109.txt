@@ -1,0 +1,2001 @@
+Add pattern matching API to OsStr, second attempt by pacak · Pull Request #160971 · rust-lang/rust · GitHub
+
+
+
+  
+  
+  
+  
+
+    
+  
+
+
+  
+
+
+    
+
+
+  
+  
+
+  
+  
+
+    
+
+
+
+
+
+
+
+  
+
+  
+
+
+
+
+    
+
+  
+
+    
+
+    
+
+      
+
+      
+
+    
+    
+    
+
+      
+  
+  
+
+
+
+      
+
+
+
+        
+
+
+  
+  
+  
+  
+
+  
+
+        
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+    
+
+  
+
+  
+  
+
+
+
+      
+
+
+    
+  
+
+
+  
+
+
+  
+
+  
+  
+
+  
+  
+  
+
+
+
+
+
+  
+
+  
+
+  
+    
+      
+      
+
+    
+      Skip to content
+
+      
+    
+      
+      
+
+
+
+  
+  
+  
+
+
+
+
+
+
+      
+
+        
+            
+
+
+
+  
+  
+  
+
+
+
+            
+
+                
+
+
+
+
+
+
+
+  
+  
+  Navigation MenuSign inProductsPlatformGitHubRepository hosting, code review, and collaborationCopilotAI coding agent for tasks, projects, and automated workBuild & ShipActionsCI/CD and automationCode QualityQuality analysis, fixes, and enforcementCodespacesCloud development environmentsSecureCode SecurityVulnerability detection and remediationSecret ProtectionSecret scanning and leak preventionAll FeaturesDevelopersLearnDocumentationTrainingCertificationsBuildBuild with CopilotCustomize CopilotIntegrationsExploreTrending reposGitHub SponsorsDeveloper articlesChangelogChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.BusinessesBy StageEnterprisesTeamStartupsNonprofitsBy IndustryHealthcareFinancial servicesManufacturingGovernmentSee all industriesEvaluate GitHubWhy GitHubCustomer StoriesBusiness insightsTrust CenterAdd-onsGitHub Advanced SecurityEnterprise-grade code securityCopilot for businessEnterprise-grade AI featuresPremium SupportEnterprise-grade 24/7 supportResourcesLearn & ConnectDocumentationResource centerBlogEvents & webinarsCommunity ForumCustomer StoriesIntegrationsSupportCustomer supportTrainingGitHub StatusCompanyAboutPartnersChangelogGitHub UniverseGitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.PricingSearch/Sign inSign upAppearance settings
+
+
+
+
+
+      
+        
+  
+          
+    
+
+          You signed in with another tab or window. Reload to refresh your session.
+          You signed out in another tab or window. Reload to refresh your session.
+          You switched accounts on another tab or window. Reload to refresh your session.
+
+      
+    
+
+Dismiss alert
+
+
+  
+
+    
+
+  
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+  
+    
+
+  
+    
+      
+    
+
+    
+    
+      
+      {{ message }}
+
+    
+  
+
+  
+
+
+
+    
+
+
+
+
+
+
+  
+        
+    
+      
+      
+    
+
+
+    
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  rust-langrustRepository navigationCodeIssues5k+ (5k+)Pull requests1.5k (1.5k)ActionsProjectsSecurity and quality6 (6)InsightsMore items
+
+
+
+  
+
+
+
+
+    
+    
+
+
+
+    
+      
+
+
+    
+
+
+
+
+
+
+
+
+
+  
+  
+  Add pattern matching API to OsStr, second attempt - #160971#160971Draftpacak wants to merge 25 commits intorust-lang:mainrust-lang/rust:mainfrom pacak:osstr-patternpacak/rust:osstr-patternCopy head branch name to clipboardConversationCommits25 (25)ChecksFiles changedDraftAdd pattern matching API to OsStr, second attempt#160971pacak wants to merge 25 commits intorust-lang:mainrust-lang/rust:mainfrom pacak:osstr-patternpacak/rust:osstr-patternCopy head branch name to clipboardConversation
+
+
+  
+
+  
+          
+  
+    
+      
+          
+      
+
+      
+            pacak
+    
+
+      
+
+      
+
+      commented
+
+
+        Aug 12, 2026
+
+
+
+      
+  •
+
+  
+    
+      
+        
+          edited
+          
+        
+        
+    
+
+      
+    
+    
+      
+  
+        
+  
+    
+    
+    Loading
+
+
+  
+    
+  
+    
+      
+
+              Uh oh!
+
+              There was an error while loading. Please reload this page.
+
+
+  
+  
+    
+  
+
+
+    
+
+  
+
+  
+    
+      
+          
+    
+    
+
+  
+
+
+        
+            
+  
+      
+              Copy link
+
+  
+            
+  
+      
+              Copy Markdown
+
+  
+        
+      
+    
+
+    
+        
+
+  
+    Contributor
+
+
+        
+
+    
+  
+
+
+          
+        
+  
+  
+    
+      
+View all comments
+
+This is an attempt at reviving #109350
+Description
+As much as possible I left the original code and commit structure intact. There are a few places where rust code changed - that I had to fix.
+Original attempt had several bugs in the implementation - I added tests before the commit that would break them and fixed the problem in the commit that would break them.
+New instances are breaking diagnostics in an unexpected way: #160710 #160717, after poking at it I have a rough idea what's wrong. I guess I'll have to look into fixing that myself. Ended up replacing them with associated functions. Breaks too much unrelated code.
+Original description
+This is a sizeable patchset so when reviewing looking at individual commits (rather than the whole changeset) is advisable.
+The motivation for this PR is parsing command line arguments. It adds {starts,ends}_with, strip_{prefix,suffix}, {,r}split_once and split methods to OsStr supporting char, &str and FnMut(char) -> bool patterns. (Other methods can be easily added once general consensus for this PR is reached).
+Note that this PR doesn’t implement #49802 and doesn’t allow OsStr to be a pattern. This is done because:
+
+in vast majority of cases this is not necessary,
+OSStr indexing proposed in the RFC is complex to implement and error-prone to use and
+this PR is forwards compatible with the RFC so if someone really needs &OsStr as a pattern it can be added at later time.
+
+This PR also sort of implements the new Pattern API. As I understand it’s no longer a thing, but I’ve decided to keep the change in because it does allow common interface and code sharing. (Though I have some doubts about the actual interface; for example I question existence of Searcher::next method). Keep in mind this is just a means to an end so if messing about with core::str::pattern would be a blocker I can undo those changes.
+The core idea with this PR is introduction of core::str_bytes::Byte type which handles byte slices which are possibly invalid UTF-8. str and OsStr are kind of Bytes. With that, pattern matching has to be implemented only once for Bytes type so that the same matching code doesn’t have to be duplicated for str and OsStr. Bytes can have Flavours (UTF-8, WTF-8 or unstructured) which allow implementing optimization based on str being valid UTF-8 or OsStr on Windows being valid WTF-8.
+rust-lang/libs-team#311
+    
+  
+  
+
+
+      
+
+          
+          
+  
+  
+    
+  
+    
+    
+
+  
+  
+    
+    
+
+    Sorry, something went wrong.
+  
+
+  
+    
+  
+    
+      
+
+              Uh oh!
+
+              There was an error while loading. Please reload this page.
+
+
+  
+  
+
+
+                    
+          
+  
+    
+    
+      
+        
+            
+    All reactions
+  
+
+
+          
+          
+        
+      
+    
+
+        
+
+
+
+  
+
+
+
+    
+
+
+      
+  
+      
+
+
+  
+  
+
+
+
+
+
+  
+
+
+    
+      
+  
+    
+      
+          
+      
+
+      
+            rustbot
+    
+
+      
+
+      
+
+      commented
+
+
+        Aug 12, 2026
+
+
+
+      
+    
+
+  
+
+  
+    
+      
+          
+    
+    
+
+  
+
+
+        
+            
+  
+      
+              Copy link
+
+  
+            
+  
+      
+              Copy Markdown
+
+  
+        
+      
+    
+
+    
+        
+
+  
+    Collaborator
+
+
+        
+
+    
+  
+
+
+
+      
+
+        
+
+
+  
+    
+      
+          stdarch is developed in its own repository. If possible, consider making this change to rust-lang/stdarch instead.
+cc @Amanieu, @folkertdev, @sayantn
+Any special-casing of Miri in the standard library requires review.
+cc @rust-lang/miri
+
+      
+    
+  
+
+
+
+
+        
+            
+
+            
+              
+  
+    
+      
+    
+      
+        
+            
+    All reactions
+  
+
+
+          
+          
+        
+      
+    
+
+            
+        
+      
+
+      
+            
+  
+  
+    
+  
+    
+    
+
+  
+  
+    
+    
+
+    Sorry, something went wrong.
+  
+
+  
+    
+  
+    
+      
+
+              Uh oh!
+
+              There was an error while loading. Please reload this page.
+
+
+  
+  
+
+    
+
+
+
+
+
+
+
+
+      
+  
+            
+    
+      
+    
+
+    
+    
+
+      
+
+
+          
+rustbot
+
+
+
+
+            added
+      
+  S-waiting-on-review
+
+  Status: Awaiting review from the assignee but also interested parties.
+
+      
+  T-compiler
+
+  Relevant to the compiler team, which will review and decide on the PR/issue.
+
+      
+  T-libs
+
+  Relevant to the library team, which will review and decide on the PR/issue.
+
+  labels
+
+
+      Aug 12, 2026
+
+    
+  
+
+
+    
+    
+      
+    
+
+    
+    
+
+      
+
+
+          
+rustbot
+
+
+
+
+            assigned 
+  
+  Mark-Simulacrum
+
+      Aug 12, 2026
+
+    
+  
+
+
+
+
+
+
+      
+  
+      
+
+
+  
+  
+
+
+
+
+
+  
+
+
+    
+      
+  
+    
+      
+          
+      
+
+      
+            rustbot
+    
+
+      
+
+      
+
+      commented
+
+
+        Aug 12, 2026
+
+
+
+      
+    
+
+  
+
+  
+    
+      
+          
+    
+    
+
+  
+
+
+        
+            
+  
+      
+              Copy link
+
+  
+            
+  
+      
+              Copy Markdown
+
+  
+        
+      
+    
+
+    
+        
+
+  
+    Collaborator
+
+
+        
+
+    
+  
+
+
+
+      
+
+        
+
+
+  
+    
+      
+          r? @Mark-Simulacrum
+rustbot has assigned @Mark-Simulacrum.
+They will have a look at your PR within the next two weeks and either review your PR or reassign to another reviewer.
+Use r? to explicitly pick a reviewer
+
+Why was this reviewer chosen?
+The reviewer was selected based on:
+
+Owners of files modified in this PR: libs
+libs expanded to 12 candidates
+Random selection from JohnTitor, Mark-Simulacrum, clarfonthey, nia-e
+
+
+
+      
+    
+  
+
+
+
+
+        
+            
+
+            
+              
+  
+    
+      
+    
+      
+        
+            
+    All reactions
+  
+
+
+          
+          
+        
+      
+    
+
+            
+        
+      
+
+      
+            
+  
+  
+    
+  
+    
+    
+
+  
+  
+    
+    
+
+    Sorry, something went wrong.
+  
+
+  
+    
+  
+    
+      
+
+              Uh oh!
+
+              There was an error while loading. Please reload this page.
+
+
+  
+  
+
+    
+
+
+
+
+
+
+
+
+      
+  
+          
+  
+  
+    
+
+      
+        
+              
+
+
+        
+      
+        
+              pacak
+
+
+              marked this pull request as draft
+
+          August 12, 2026 08:45          
+        
+      
+    
+
+
+    
+    
+      
+    
+
+    
+    
+
+      
+
+
+          
+rustbot
+
+
+
+
+            added
+      
+  S-waiting-on-author
+
+  Status: This is awaiting some action (such as code changes or more information) from the author.
+
+    and removed
+      
+  S-waiting-on-review
+
+  Status: Awaiting review from the assignee but also interested parties.
+
+  labels
+
+
+      Aug 12, 2026
+
+    
+  
+
+
+
+
+
+
+      
+  
+      
+
+
+  
+  
+
+
+
+
+
+  
+
+
+    
+      
+  
+    
+      
+          
+      
+
+      
+            pacak
+    
+
+      
+
+      
+
+      commented
+
+
+        Aug 12, 2026
+
+
+
+      
+    
+
+  
+
+  
+    
+      
+          
+    
+    
+
+  
+
+
+        
+            
+  
+      
+              Copy link
+
+  
+            
+  
+      
+              Copy Markdown
+
+  
+        
+      
+    
+
+    
+        
+
+  
+    Contributor
+
+
+        
+
+  Author
+
+
+    
+  
+
+
+
+      
+
+        
+
+
+  
+    
+      
+          
+pacak marked this pull request as draft
+
+Pull request is feature complete and ready for review. I wanted to create it as a draft to get a CI run (original had problems with windows) without disturbing anyone, but github UI was not cooperative. So much for not disturbing...
+
+      
+    
+  
+
+
+
+
+        
+            
+
+            
+              
+  
+    
+      
+    
+      
+        
+            
+    All reactions
+  
+
+
+          
+          
+        
+      
+    
+
+            
+        
+      
+
+      
+            
+  
+  
+    
+  
+    
+    
+
+  
+  
+    
+    
+
+    Sorry, something went wrong.
+  
+
+  
+    
+  
+    
+      
+
+              Uh oh!
+
+              There was an error while loading. Please reload this page.
+
+
+  
+  
+
+    
+
+
+
+
+
+
+
+
+      
+  
+          
+  
+  
+    
+
+      
+        
+              
+
+
+        
+      
+        
+              pacak
+
+
+              marked this pull request as ready for review
+
+          August 12, 2026 08:49          
+        
+      
+    
+
+
+    
+    
+      
+    
+
+    
+    
+
+      
+
+
+          
+rustbot
+
+
+
+
+            added
+      
+  S-waiting-on-review
+
+  Status: Awaiting review from the assignee but also interested parties.
+
+    and removed
+      
+  S-waiting-on-author
+
+  Status: This is awaiting some action (such as code changes or more information) from the author.
+
+  labels
+
+
+      Aug 12, 2026
+
+    
+  
+
+
+
+
+
+
+      
+  
+      
+
+
+  
+  
+
+
+
+
+
+  
+
+    
+      
+  
+  
+    
+      
+        
+              This comment has been minimized.
+
+        
+        
+          Sign in to view
+        
+      
+    
+  
+
+
+    
+
+
+
+
+
+
+
+
+
+      
+  
+          
+  
+  
+    
+
+      
+        
+              
+
+
+        
+      
+        
+              pacak
+
+
+              marked this pull request as draft
+
+          August 12, 2026 09:03          
+        
+      
+    
+
+
+    
+    
+      
+    
+
+    
+    
+
+      
+
+
+          
+rustbot
+
+
+
+
+            added
+      
+  S-waiting-on-author
+
+  Status: This is awaiting some action (such as code changes or more information) from the author.
+
+    and removed
+      
+  S-waiting-on-review
+
+  Status: Awaiting review from the assignee but also interested parties.
+
+  labels
+
+
+      Aug 12, 2026
+
+    
+  
+
+
+  
+  
+  
+    
+
+      
+        
+              
+
+
+        
+      
+        
+              pacak
+
+
+              force-pushed
+    the
+        
+      
+  osstr-pattern
+
+
+    
+ branch
+    from
+    b3a5cfe    to
+    383d9d1      
+    Compare
+  
+
+
+
+          August 12, 2026 09:24          
+        
+      
+    
+
+
+
+
+
+
+      
+  
+      
+
+
+  
+  
+
+
+
+
+
+  
+
+    
+      
+  
+  
+    
+      
+        
+              This comment has been minimized.
+
+        
+        
+          Sign in to view
+        
+      
+    
+  
+
+
+    
+
+
+
+
+
+
+
+
+
+      
+  
+          
+  
+  
+    
+
+      
+        
+              
+
+
+        
+      
+        
+              pacak
+
+
+              force-pushed
+    the
+        
+      
+  osstr-pattern
+
+
+    
+ branch
+    from
+    383d9d1    to
+    3e91a90      
+    Compare
+  
+
+
+
+          August 12, 2026 09:48          
+        
+      
+    
+
+
+
+
+
+
+      
+  
+      
+
+
+  
+  
+
+
+
+
+
+  
+
+    
+      
+  
+  
+    
+      
+        
+              This comment has been minimized.
+
+        
+        
+          Sign in to view
+        
+      
+    
+  
+
+
+    
+
+
+
+
+
+
+
+
+
+      
+  
+          
+  
+  
+    
+
+      
+        
+              
+
+
+        
+      
+        
+              pacak
+
+
+              force-pushed
+    the
+        
+      
+  osstr-pattern
+
+
+    
+ branch
+    from
+    3e91a90    to
+    b3b5698      
+    Compare
+  
+
+
+
+          August 12, 2026 10:08          
+        
+      
+    
+
+
+
+
+
+
+      
+  
+      
+
+
+  
+  
+
+
+
+
+
+  
+
+    
+      
+  
+  
+    
+      
+        
+              This comment has been minimized.
+
+        
+        
+          Sign in to view
+        
+      
+    
+  
+
+
+    
+
+
+
+
+
+
+
+
+
+      
+  
+          
+  
+  
+    
+
+      
+        
+              
+
+
+        
+      
+        
+              pacak
+
+
+              force-pushed
+    the
+        
+      
+  osstr-pattern
+
+
+    
+ branch
+    from
+    b3b5698    to
+    cd37c2d      
+    Compare
+  
+
+
+
+          August 12, 2026 12:03          
+        
+      
+    
+
+
+
+
+
+
+      
+  
+      
+
+
+  
+  
+
+
+
+
+
+  
+
+    
+      
+  
+  
+    
+      
+        
+              This comment has been minimized.
+
+        
+        
+          Sign in to view
+        
+      
+    
+  
+
+
+    
+
+
+
+
+
+
+
+
+
+      
+  
+          
+  
+  
+    
+
+      
+        
+              
+
+
+        
+      
+        
+              pacak
+
+
+              force-pushed
+    the
+        
+      
+  osstr-pattern
+
+
+    
+ branch
+    from
+    0c8b68b    to
+    fa47d29      
+    Compare
+  
+
+
+
+          August 12, 2026 17:04          
+        
+      
+    
+
+
+
+
+
+
+      
+  
+      
+
+
+  
+  
+
+
+
+
+
+  
+
+    
+      
+  
+  
+    
+      
+        
+              This comment has been minimized.
+
+        
+        
+          Sign in to view
+        
+      
+    
+  
+
+
+    
+
+
+
+
+
+
+
+
+
+      
+  
+          
+  
+  
+    
+
+      
+        
+              
+
+
+        
+      
+        
+              pacak
+
+
+              force-pushed
+    the
+        
+      
+  osstr-pattern
+
+
+    
+ branch
+    from
+    fa47d29    to
+    570c807      
+    Compare
+  
+
+
+
+          August 13, 2026 10:07          
+        
+      
+    
+
+
+  
+  
+  
+    
+
+      
+        
+              
+
+
+        
+      
+        
+              pacak
+
+
+              marked this pull request as ready for review
+
+          August 13, 2026 10:07          
+        
+      
+    
+
+
+    
+    
+      
+    
+
+    
+    
+
+      
+
+
+          
+rustbot
+
+
+
+
+          added
+  the 
+  S-waiting-on-review
+
+  Status: Awaiting review from the assignee but also interested parties.
+ label
+
+
+      Aug 13, 2026
+
+    
+  
+
+
+
+
+
+
+
+  
+    
+      
+        
+          
+            55 hidden items
+          
+          
+            Load more…
+          
+        
+      
+   
+
+        
+  
+          
+  
+    
+    
+
+  
+
+[showing lines 1-2000 of 4819; full output saved to /tmp/opencode/plan0113/selection/kanatami-house-path-crates/data/opencode/tool-output/tool_2211c568f001S8UkwamUV6XLhc]

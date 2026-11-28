@@ -1,0 +1,1299 @@
+[ Docs.rs](/)
+
+- [ bstr-1.14.0](# "A string type that is not required to be valid UTF-8.")
+
+  - bstr 1\.14.0
+
+  - [ Permalink](/bstr/1.14.0/bstr/trait.ByteSlice.html "Get a link to this specific version")
+
+  - [ Docs.rs crate page](/crate/bstr/latest "See bstr in docs.rs")
+
+  - [MIT](https://spdx.org/licenses/MIT) OR [Apache-2.0](https://spdx.org/licenses/Apache-2.0)
+
+  - 18 November 2026
+
+  - Links
+
+  - [ Repository](https://github.com/BurntSushi/bstr)
+
+  - [ crates.io](https://crates.io/crates/bstr "See bstr in crates.io")
+
+  - [ Source](/crate/bstr/latest/source/ "Browse source of bstr-1.14.0")
+
+  - Owners
+
+  - [ BurntSushi](https://crates.io/users/BurntSushi)
+
+  - Dependencies
+
+  -
+
+    - [ memchr ^2.7.1 *normal*](/memchr/^2.7.1/)
+
+    - [ regex-automata ^0.4.1 *normal* *optional*](/regex-automata/^0.4.1/)
+
+    - [ serde\_core ^1.0.85 *normal* *optional*](/serde_core/^1.0.85/)
+
+    - [ quickcheck ^1 *dev*](/quickcheck/^1/)
+
+    - [ ucd-parse ^0.1.3 *dev*](/ucd-parse/^0.1.3/)
+
+    - [ unicode-segmentation ^1.2.1 *dev*](/unicode-segmentation/^1.2.1/)
+
+  - Versions
+
+  -
+
+  - [ **100%** of the crate is documented](/crate/bstr/latest)
+
+- [ Platform](#)
+
+  - [x86\_64-unknown-linux-gnu](/crate/bstr/latest/target-redirect/bstr/trait.ByteSlice.html)
+
+- [ Feature flags](/crate/bstr/latest/features "Browse available feature flags of bstr-1.14.0")
+
+-
+
+- [docs.rs](#)
+
+  - [ About docs.rs](/about)
+
+  - [ Badges](/about/badges)
+
+  - [ Builds](/about/builds)
+
+  - [ Metadata](/about/metadata)
+
+  - [ Shorthand URLs](/about/redirections)
+
+  - [ Download](/about/download)
+
+  - [ Rustdoc JSON](/about/rustdoc-json)
+
+  - [ Build queue](/releases/queue)
+
+  - [ Privacy policy](https://foundation.rust-lang.org/policies/privacy-policy/#docs.rs)
+
+- [Rust](#)
+
+  - [Rust website](https://www.rust-lang.org/)
+
+  - [The Book](https://doc.rust-lang.org/book/)
+
+  - [Standard Library API Reference](https://doc.rust-lang.org/std/)
+
+  - [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+
+  - [The Cargo Guide](https://doc.rust-lang.org/cargo/guide/)
+
+  - [Clippy Documentation](https://doc.rust-lang.org/nightly/clippy)
+
+[Skip to main content](#main-content)
+
+## [ByteSlice](#)
+
+## [bstr](../bstr/index.html)1\.14.0
+
+## [ByteSlice](#)
+
+### [Provided Methods](#provided-methods)
+
+- [as\_bstr](#method.as_bstr "as_bstr")
+
+- [as\_bstr\_mut](#method.as_bstr_mut "as_bstr_mut")
+
+- [bytes](#method.bytes "bytes")
+
+- [char\_indices](#method.char_indices "char_indices")
+
+- [chars](#method.chars "chars")
+
+- [contains\_str](#method.contains_str "contains_str")
+
+- [ends\_with\_str](#method.ends_with_str "ends_with_str")
+
+- [escape\_bytes](#method.escape_bytes "escape_bytes")
+
+- [fields](#method.fields "fields")
+
+- [fields\_with](#method.fields_with "fields_with")
+
+- [find](#method.find "find")
+
+- [find\_byte](#method.find_byte "find_byte")
+
+- [find\_byteset](#method.find_byteset "find_byteset")
+
+- [find\_char](#method.find_char "find_char")
+
+- [find\_iter](#method.find_iter "find_iter")
+
+- [find\_non\_ascii\_byte](#method.find_non_ascii_byte "find_non_ascii_byte")
+
+- [find\_not\_byteset](#method.find_not_byteset "find_not_byteset")
+
+- [from\_os\_str](#method.from_os_str "from_os_str")
+
+- [from\_path](#method.from_path "from_path")
+
+- [grapheme\_indices](#method.grapheme_indices "grapheme_indices")
+
+- [graphemes](#method.graphemes "graphemes")
+
+- [is\_ascii](#method.is_ascii "is_ascii")
+
+- [is\_utf8](#method.is_utf8 "is_utf8")
+
+- [last\_byte](#method.last_byte "last_byte")
+
+- [lines](#method.lines "lines")
+
+- [lines\_with\_terminator](#method.lines_with_terminator "lines_with_terminator")
+
+- [make\_ascii\_lowercase](#method.make_ascii_lowercase "make_ascii_lowercase")
+
+- [make\_ascii\_uppercase](#method.make_ascii_uppercase "make_ascii_uppercase")
+
+- [repeatn](#method.repeatn "repeatn")
+
+- [replace](#method.replace "replace")
+
+- [replace\_into](#method.replace_into "replace_into")
+
+- [replacen](#method.replacen "replacen")
+
+- [replacen\_into](#method.replacen_into "replacen_into")
+
+- [reverse\_bytes](#method.reverse_bytes "reverse_bytes")
+
+- [reverse\_chars](#method.reverse_chars "reverse_chars")
+
+- [reverse\_graphemes](#method.reverse_graphemes "reverse_graphemes")
+
+- [rfind](#method.rfind "rfind")
+
+- [rfind\_byte](#method.rfind_byte "rfind_byte")
+
+- [rfind\_byteset](#method.rfind_byteset "rfind_byteset")
+
+- [rfind\_char](#method.rfind_char "rfind_char")
+
+- [rfind\_iter](#method.rfind_iter "rfind_iter")
+
+- [rfind\_not\_byteset](#method.rfind_not_byteset "rfind_not_byteset")
+
+- [rsplit\_once\_str](#method.rsplit_once_str "rsplit_once_str")
+
+- [rsplit\_str](#method.rsplit_str "rsplit_str")
+
+- [rsplitn\_str](#method.rsplitn_str "rsplitn_str")
+
+- [sentence\_indices](#method.sentence_indices "sentence_indices")
+
+- [sentences](#method.sentences "sentences")
+
+- [split\_once\_str](#method.split_once_str "split_once_str")
+
+- [split\_str](#method.split_str "split_str")
+
+- [splitn\_str](#method.splitn_str "splitn_str")
+
+- [starts\_with\_str](#method.starts_with_str "starts_with_str")
+
+- [to\_ascii\_lowercase](#method.to_ascii_lowercase "to_ascii_lowercase")
+
+- [to\_ascii\_uppercase](#method.to_ascii_uppercase "to_ascii_uppercase")
+
+- [to\_lowercase](#method.to_lowercase "to_lowercase")
+
+- [to\_lowercase\_into](#method.to_lowercase_into "to_lowercase_into")
+
+- [to\_os\_str](#method.to_os_str "to_os_str")
+
+- [to\_os\_str\_lossy](#method.to_os_str_lossy "to_os_str_lossy")
+
+- [to\_path](#method.to_path "to_path")
+
+- [to\_path\_lossy](#method.to_path_lossy "to_path_lossy")
+
+- [to\_str](#method.to_str "to_str")
+
+- [to\_str\_lossy](#method.to_str_lossy "to_str_lossy")
+
+- [to\_str\_lossy\_into](#method.to_str_lossy_into "to_str_lossy_into")
+
+- [to\_str\_unchecked](#method.to_str_unchecked "to_str_unchecked")
+
+- [to\_uppercase](#method.to_uppercase "to_uppercase")
+
+- [to\_uppercase\_into](#method.to_uppercase_into "to_uppercase_into")
+
+- [trim](#method.trim "trim")
+
+- [trim\_end](#method.trim_end "trim_end")
+
+- [trim\_end\_with](#method.trim_end_with "trim_end_with")
+
+- [trim\_start](#method.trim_start "trim_start")
+
+- [trim\_start\_with](#method.trim_start_with "trim_start_with")
+
+- [trim\_with](#method.trim_with "trim_with")
+
+- [utf8\_chunks](#method.utf8_chunks "utf8_chunks")
+
+- [word\_indices](#method.word_indices "word_indices")
+
+- [words](#method.words "words")
+
+- [words\_with\_break\_indices](#method.words_with_break_indices "words_with_break_indices")
+
+- [words\_with\_breaks](#method.words_with_breaks "words_with_breaks")
+
+### [Dyn Compatibility](#dyn-compatibility)
+
+### [Implementations on Foreign Types](#foreign-impls)
+
+- [\[u8; N\]](#impl-ByteSlice-for-%5Bu8;+N%5D "[u8; N]")
+
+- [\[u8\]](#impl-ByteSlice-for-%5Bu8%5D "[u8]")
+
+### [Implementors](#implementors)
+
+## [In crate bstr](index.html)
+
+[bstr](index.html)
+
+# Trait ByteSlice Copy item path
+
+[Source](../src/bstr/ext_slice.rs.html#114-3078)
+
+```
+pub trait ByteSlice: Sealed {
+Show 76 methods    // Provided methods
+    fn as_bstr(&self) -> &BStr { ... }
+    fn as_bstr_mut(&mut self) -> &mut BStr { ... }
+    fn from_os_str(os_str: &OsStr) -> Option<&[u8]> { ... }
+    fn from_path(path: &Path) -> Option<&[u8]> { ... }
+    fn to_str(&self) -> Result<&str, Utf8Error> { ... }
+    unsafe fn to_str_unchecked(&self) -> &str { ... }
+    fn to_str_lossy(&self) -> Cow<'_, str> { ... }
+    fn to_str_lossy_into(&self, dest: &mut String) { ... }
+    fn to_os_str(&self) -> Result<&OsStr, Utf8Error> { ... }
+    fn to_os_str_lossy(&self) -> Cow<'_, OsStr> { ... }
+    fn to_path(&self) -> Result<&Path, Utf8Error> { ... }
+    fn to_path_lossy(&self) -> Cow<'_, Path> { ... }
+    fn repeatn(&self, n: usize) -> Vec<u8> ⓘ { ... }
+    fn contains_str<B: AsRef<[u8]>>(&self, needle: B) -> bool { ... }
+    fn starts_with_str<B: AsRef<[u8]>>(&self, prefix: B) -> bool { ... }
+    fn ends_with_str<B: AsRef<[u8]>>(&self, suffix: B) -> bool { ... }
+    fn find<B: AsRef<[u8]>>(&self, needle: B) -> Option<usize> { ... }
+    fn rfind<B: AsRef<[u8]>>(&self, needle: B) -> Option<usize> { ... }
+    fn find_iter<'h, 'n, B: ?Sized + AsRef<[u8]>>(
+        &'h self,
+        needle: &'n B,
+    ) -> Find<'h, 'n> ⓘ { ... }
+    fn rfind_iter<'h, 'n, B: ?Sized + AsRef<[u8]>>(
+        &'h self,
+        needle: &'n B,
+    ) -> FindReverse<'h, 'n> ⓘ { ... }
+    fn find_byte(&self, byte: u8) -> Option<usize> { ... }
+    fn rfind_byte(&self, byte: u8) -> Option<usize> { ... }
+    fn find_char(&self, ch: char) -> Option<usize> { ... }
+    fn rfind_char(&self, ch: char) -> Option<usize> { ... }
+    fn find_byteset<B: AsRef<[u8]>>(&self, byteset: B) -> Option<usize> { ... }
+    fn find_not_byteset<B: AsRef<[u8]>>(&self, byteset: B) -> Option<usize> { ... }
+    fn rfind_byteset<B: AsRef<[u8]>>(&self, byteset: B) -> Option<usize> { ... }
+    fn rfind_not_byteset<B: AsRef<[u8]>>(&self, byteset: B) -> Option<usize> { ... }
+    fn fields(&self) -> Fields<'_> ⓘ { ... }
+    fn fields_with<F: FnMut(char) -> bool>(&self, f: F) -> FieldsWith<'_, F> ⓘ { ... }
+    fn split_str<'h, 's, B: ?Sized + AsRef<[u8]>>(
+        &'h self,
+        splitter: &'s B,
+    ) -> Split<'h, 's> ⓘ { ... }
+    fn rsplit_str<'h, 's, B: ?Sized + AsRef<[u8]>>(
+        &'h self,
+        splitter: &'s B,
+    ) -> SplitReverse<'h, 's> ⓘ { ... }
+    fn split_once_str<'a, B: ?Sized + AsRef<[u8]>>(
+        &'a self,
+        splitter: &B,
+    ) -> Option<(&'a [u8], &'a [u8])> { ... }
+    fn rsplit_once_str<'a, B: ?Sized + AsRef<[u8]>>(
+        &'a self,
+        splitter: &B,
+    ) -> Option<(&'a [u8], &'a [u8])> { ... }
+    fn splitn_str<'h, 's, B: ?Sized + AsRef<[u8]>>(
+        &'h self,
+        limit: usize,
+        splitter: &'s B,
+    ) -> SplitN<'h, 's> ⓘ { ... }
+    fn rsplitn_str<'h, 's, B: ?Sized + AsRef<[u8]>>(
+        &'h self,
+        limit: usize,
+        splitter: &'s B,
+    ) -> SplitNReverse<'h, 's> ⓘ { ... }
+    fn replace<N: AsRef<[u8]>, R: AsRef<[u8]>>(
+        &self,
+        needle: N,
+        replacement: R,
+    ) -> Vec<u8> ⓘ { ... }
+    fn replacen<N: AsRef<[u8]>, R: AsRef<[u8]>>(
+        &self,
+        needle: N,
+        replacement: R,
+        limit: usize,
+    ) -> Vec<u8> ⓘ { ... }
+    fn replace_into<N: AsRef<[u8]>, R: AsRef<[u8]>>(
+        &self,
+        needle: N,
+        replacement: R,
+        dest: &mut Vec<u8>,
+    ) { ... }
+    fn replacen_into<N: AsRef<[u8]>, R: AsRef<[u8]>>(
+        &self,
+        needle: N,
+        replacement: R,
+        limit: usize,
+        dest: &mut Vec<u8>,
+    ) { ... }
+    fn bytes(&self) -> Bytes<'_> ⓘ { ... }
+    fn chars(&self) -> Chars<'_> ⓘ { ... }
+    fn char_indices(&self) -> CharIndices<'_> ⓘ { ... }
+    fn utf8_chunks(&self) -> Utf8Chunks<'_> ⓘ { ... }
+    fn graphemes(&self) -> Graphemes<'_> ⓘ { ... }
+    fn grapheme_indices(&self) -> GraphemeIndices<'_> ⓘ { ... }
+    fn words(&self) -> Words<'_> ⓘ { ... }
+    fn word_indices(&self) -> WordIndices<'_> ⓘ { ... }
+    fn words_with_breaks(&self) -> WordsWithBreaks<'_> ⓘ { ... }
+    fn words_with_break_indices(&self) -> WordsWithBreakIndices<'_> ⓘ { ... }
+    fn sentences(&self) -> Sentences<'_> ⓘ { ... }
+    fn sentence_indices(&self) -> SentenceIndices<'_> ⓘ { ... }
+    fn lines(&self) -> Lines<'_> ⓘ { ... }
+    fn lines_with_terminator(&self) -> LinesWithTerminator<'_> ⓘ { ... }
+    fn trim(&self) -> &[u8] ⓘ { ... }
+    fn trim_start(&self) -> &[u8] ⓘ { ... }
+    fn trim_end(&self) -> &[u8] ⓘ { ... }
+    fn trim_with<F: FnMut(char) -> bool>(&self, trim: F) -> &[u8] ⓘ { ... }
+    fn trim_start_with<F: FnMut(char) -> bool>(&self, trim: F) -> &[u8] ⓘ { ... }
+    fn trim_end_with<F: FnMut(char) -> bool>(&self, trim: F) -> &[u8] ⓘ { ... }
+    fn to_lowercase(&self) -> Vec<u8> ⓘ { ... }
+    fn to_lowercase_into(&self, buf: &mut Vec<u8>) { ... }
+    fn to_ascii_lowercase(&self) -> Vec<u8> ⓘ { ... }
+    fn make_ascii_lowercase(&mut self) { ... }
+    fn to_uppercase(&self) -> Vec<u8> ⓘ { ... }
+    fn to_uppercase_into(&self, buf: &mut Vec<u8>) { ... }
+    fn to_ascii_uppercase(&self) -> Vec<u8> ⓘ { ... }
+    fn make_ascii_uppercase(&mut self) { ... }
+    fn escape_bytes(&self) -> EscapeBytes<'_> ⓘ { ... }
+    fn reverse_bytes(&mut self) { ... }
+    fn reverse_chars(&mut self) { ... }
+    fn reverse_graphemes(&mut self) { ... }
+    fn is_ascii(&self) -> bool { ... }
+    fn is_utf8(&self) -> bool { ... }
+    fn last_byte(&self) -> Option<u8> { ... }
+    fn find_non_ascii_byte(&self) -> Option<usize> { ... }
+}
+```
+
+Expand description
+
+A trait that extends `&[u8]` with string oriented methods.
+
+This trait is sealed and cannot be implemented outside of `bstr`.
+
+## Provided Methods[§](#provided-methods)
+
+[Source](../src/bstr/ext_slice.rs.html#145-147)
+
+#### fn [as\_bstr](#method.as_bstr)(&self) \-\> &[BStr](struct.BStr.html "struct bstr::BStr")
+
+Return this byte slice as a `&BStr`.
+
+`&BStr` is useful because of its `fmt::Debug` representation and various other trait implementations (such as `PartialEq` and `PartialOrd`). In particular, the `Debug` implementation for `BStr` shows its bytes as a normal string. For invalid UTF-8, hex escape sequences are used.
+
+##### [§](#examples)Examples
+
+Basic usage:
+
+```
+use bstr::ByteSlice;
+
+println!("{:?}", b"foo\xFFbar".as_bstr());
+```
+
+[Source](../src/bstr/ext_slice.rs.html#168-170)
+
+#### fn [as\_bstr\_mut](#method.as_bstr_mut)(&mut self) \-\> &mut [BStr](struct.BStr.html "struct bstr::BStr")
+
+Return this byte slice as a `&mut BStr`.
+
+`&mut BStr` is useful because of its `fmt::Debug` representation and various other trait implementations (such as `PartialEq` and `PartialOrd`). In particular, the `Debug` implementation for `BStr` shows its bytes as a normal string. For invalid UTF-8, hex escape sequences are used.
+
+##### [§](#examples-1)Examples
+
+Basic usage:
+
+```
+use bstr::ByteSlice;
+
+let mut bytes = *b"foo\xFFbar";
+println!("{:?}", &mut bytes.as_bstr_mut());
+```
+
+[Source](../src/bstr/ext_slice.rs.html#196-212)
+
+#### fn [from\_os\_str](#method.from_os_str)(os\_str: &[OsStr](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html "struct std::ffi::os_str::OsStr")) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<&\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>
+
+Available on **crate feature `std`** only.
+
+Create an immutable byte string from an OS string slice.
+
+When the underlying bytes of OS strings are accessible, then this always succeeds and is zero cost. Otherwise, this returns `None` if the given OS string is not valid UTF-8. (For example, when the underlying bytes are inaccessible on Windows, file paths are allowed to be a sequence of arbitrary 16-bit integers. Not all such sequences can be transcoded to valid UTF-8.)
+
+##### [§](#examples-2)Examples
+
+Basic usage:
+
+```
+use std::ffi::OsStr;
+
+use bstr::{B, ByteSlice};
+
+let os_str = OsStr::new("foo");
+let bs = <[u8]>::from_os_str(os_str).expect("should be valid UTF-8");
+assert_eq!(bs, B("foo"));
+```
+
+[Source](../src/bstr/ext_slice.rs.html#238-240)
+
+#### fn [from\_path](#method.from_path)(path: &[Path](https://doc.rust-lang.org/nightly/std/path/struct.Path.html "struct std::path::Path")) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<&\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>
+
+Available on **crate feature `std`** only.
+
+Create an immutable byte string from a file path.
+
+When the underlying bytes of paths are accessible, then this always succeeds and is zero cost. Otherwise, this returns `None` if the given path is not valid UTF-8. (For example, when the underlying bytes are inaccessible on Windows, file paths are allowed to be a sequence of arbitrary 16-bit integers. Not all such sequences can be transcoded to valid UTF-8.)
+
+##### [§](#examples-3)Examples
+
+Basic usage:
+
+```
+use std::path::Path;
+
+use bstr::{B, ByteSlice};
+
+let path = Path::new("foo");
+let bs = <[u8]>::from_path(path).expect("should be valid UTF-8");
+assert_eq!(bs, B("foo"));
+```
+
+[Source](../src/bstr/ext_slice.rs.html#273-279)
+
+#### fn [to\_str](#method.to_str)(&self) \-\> [Result](https://doc.rust-lang.org/nightly/core/result/enum.Result.html "enum core::result::Result")\<&[str](https://doc.rust-lang.org/nightly/std/primitive.str.html), [Utf8Error](struct.Utf8Error.html "struct bstr::Utf8Error")\>
+
+Safely convert this byte string into a `&str` if it’s valid UTF-8.
+
+If this byte string is not valid UTF-8, then an error is returned. The error returned indicates the first invalid byte found and the length of the error.
+
+In cases where a lossy conversion to `&str` is acceptable, then use one of the [`to_str_lossy`](trait.ByteSlice.html#method.to_str_lossy) or [`to_str_lossy_into`](trait.ByteSlice.html#method.to_str_lossy_into) methods.
+
+##### [§](#examples-4)Examples
+
+Basic usage:
+
+```
+use bstr::{B, ByteSlice, ByteVec};
+
+let s = B("☃βツ").to_str()?;
+assert_eq!("☃βツ", s);
+
+let mut bstring = <Vec<u8>>::from("☃βツ");
+bstring.push(b'\xFF');
+let err = bstring.to_str().unwrap_err();
+assert_eq!(8, err.valid_up_to());
+```
+
+[Source](../src/bstr/ext_slice.rs.html#308-310)
+
+#### unsafe fn [to\_str\_unchecked](#method.to_str_unchecked)(&self) \-\> &[str](https://doc.rust-lang.org/nightly/std/primitive.str.html)
+
+Unsafely convert this byte string into a `&str`, without checking for valid UTF-8.
+
+##### [§](#safety)Safety
+
+Callers *must* ensure that this byte string is valid UTF-8 before calling this method. Converting a byte string into a `&str` that is not valid UTF-8 is considered undefined behavior.
+
+This routine is useful in performance sensitive contexts where the UTF-8 validity of the byte string is already known and it is undesirable to pay the cost of an additional UTF-8 validation check that [`to_str`](trait.ByteSlice.html#method.to_str) performs.
+
+##### [§](#examples-5)Examples
+
+Basic usage:
+
+```
+use bstr::{B, ByteSlice};
+
+// SAFETY: This is safe because string literals are guaranteed to be
+// valid UTF-8 by the Rust compiler.
+let s = unsafe { B("☃βツ").to_str_unchecked() };
+assert_eq!("☃βツ", s);
+```
+
+[Source](../src/bstr/ext_slice.rs.html#373-396)
+
+#### fn [to\_str\_lossy](#method.to_str_lossy)(&self) \-\> [Cow](https://doc.rust-lang.org/nightly/alloc/borrow/enum.Cow.html "enum alloc::borrow::Cow")\<'\_, [str](https://doc.rust-lang.org/nightly/std/primitive.str.html)\>
+
+Available on **crate feature `alloc`** only.
+
+Convert this byte string to a valid UTF-8 string by replacing invalid UTF-8 bytes with the Unicode replacement codepoint (`U+FFFD`).
+
+If the byte string is already valid UTF-8, then no copying or allocation is performed and a borrrowed string slice is returned. If the byte string is not valid UTF-8, then an owned string buffer is returned with invalid bytes replaced by the replacement codepoint.
+
+This method uses the “substitution of maximal subparts” (Unicode Standard, Chapter 3, Section 9) strategy for inserting the replacement codepoint. Specifically, a replacement codepoint is inserted whenever a byte is found that cannot possibly lead to a valid code unit sequence. If there were previous bytes that represented a prefix of a well-formed code unit sequence, then all of those bytes are substituted with a single replacement codepoint. The “substitution of maximal subparts” strategy is the same strategy used by [W3C’s Encoding standard](https://www.w3.org/TR/encoding/). For a more precise description of the maximal subpart strategy, see the Unicode Standard, Chapter 3, Section 9\. See also [Public Review Issue \#121](https://www.unicode.org/review/pr-121.html).
+
+N.B. Rust’s standard library also appears to use the same strategy, but it does not appear to be an API guarantee.
+
+##### [§](#examples-6)Examples
+
+Basic usage:
+
+```
+use std::borrow::Cow;
+
+use bstr::ByteSlice;
+
+let mut bstring = <Vec<u8>>::from("☃βツ");
+assert_eq!(Cow::Borrowed("☃βツ"), bstring.to_str_lossy());
+
+// Add a byte that makes the sequence invalid.
+bstring.push(b'\xFF');
+assert_eq!(Cow::Borrowed("☃βツ\u{FFFD}"), bstring.to_str_lossy());
+```
+
+This demonstrates the “maximal subpart” substitution logic.
+
+```
+use bstr::{B, ByteSlice};
+
+// \x61 is the ASCII codepoint for 'a'.
+// \xF1\x80\x80 is a valid 3-byte code unit prefix.
+// \xE1\x80 is a valid 2-byte code unit prefix.
+// \xC2 is a valid 1-byte code unit prefix.
+// \x62 is the ASCII codepoint for 'b'.
+//
+// In sum, each of the prefixes is replaced by a single replacement
+// codepoint since none of the prefixes are properly completed. This
+// is in contrast to other strategies that might insert a replacement
+// codepoint for every single byte.
+let bs = B(b"\x61\xF1\x80\x80\xE1\x80\xC2\x62");
+assert_eq!("a\u{FFFD}\u{FFFD}\u{FFFD}b", bs.to_str_lossy());
+```
+
+[Source](../src/bstr/ext_slice.rs.html#430-454)
+
+#### fn [to\_str\_lossy\_into](#method.to_str_lossy_into)(&self, dest: &mut [String](https://doc.rust-lang.org/nightly/alloc/string/struct.String.html "struct alloc::string::String"))
+
+Available on **crate feature `alloc`** only.
+
+Copy the contents of this byte string into the given owned string buffer, while replacing invalid UTF-8 code unit sequences with the Unicode replacement codepoint (`U+FFFD`).
+
+This method uses the same “substitution of maximal subparts” strategy for inserting the replacement codepoint as the [`to_str_lossy`](trait.ByteSlice.html#method.to_str_lossy) method.
+
+This routine is useful for amortizing allocation. However, unlike `to_str_lossy`, this routine will *always* copy the contents of this byte string into the destination buffer, even if this byte string is valid UTF-8.
+
+##### [§](#examples-7)Examples
+
+Basic usage:
+
+```
+use std::borrow::Cow;
+
+use bstr::ByteSlice;
+
+let mut bstring = <Vec<u8>>::from("☃βツ");
+// Add a byte that makes the sequence invalid.
+bstring.push(b'\xFF');
+
+let mut dest = String::new();
+bstring.to_str_lossy_into(&mut dest);
+assert_eq!("☃βツ\u{FFFD}", dest);
+```
+
+[Source](../src/bstr/ext_slice.rs.html#480-496)
+
+#### fn [to\_os\_str](#method.to_os_str)(&self) \-\> [Result](https://doc.rust-lang.org/nightly/core/result/enum.Result.html "enum core::result::Result")\<&[OsStr](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html "struct std::ffi::os_str::OsStr"), [Utf8Error](struct.Utf8Error.html "struct bstr::Utf8Error")\>
+
+Available on **crate feature `std`** only.
+
+Create an OS string slice from this byte string.
+
+When OS strings can be constructed from arbitrary byte sequences, this always succeeds and is zero cost. Otherwise, this returns a UTF-8 decoding error if this byte string is not valid UTF-8. (For example, assuming the representation of `OsStr` is opaque on Windows, file paths are allowed to be a sequence of arbitrary 16-bit integers. There is no obvious mapping from an arbitrary sequence of 8-bit integers to an arbitrary sequence of 16-bit integers. If the representation of `OsStr` is even opened up, then this will convert any sequence of bytes to an `OsStr` without cost.)
+
+##### [§](#examples-8)Examples
+
+Basic usage:
+
+```
+use bstr::{B, ByteSlice};
+
+let os_str = b"foo".to_os_str().expect("should be valid UTF-8");
+assert_eq!(os_str, "foo");
+```
+
+[Source](../src/bstr/ext_slice.rs.html#520-541)
+
+#### fn [to\_os\_str\_lossy](#method.to_os_str_lossy)(&self) \-\> [Cow](https://doc.rust-lang.org/nightly/alloc/borrow/enum.Cow.html "enum alloc::borrow::Cow")\<'\_, [OsStr](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html "struct std::ffi::os_str::OsStr")\>
+
+Available on **crate feature `std`** only.
+
+Lossily create an OS string slice from this byte string.
+
+When OS strings can be constructed from arbitrary byte sequences, this is zero cost and always returns a slice. Otherwise, this will perform a UTF-8 check and lossily convert this byte string into valid UTF-8 using the Unicode replacement codepoint.
+
+Note that this can prevent the correct roundtripping of file paths when the representation of `OsStr` is opaque.
+
+##### [§](#examples-9)Examples
+
+Basic usage:
+
+```
+use bstr::ByteSlice;
+
+let os_str = b"foo\xFFbar".to_os_str_lossy();
+assert_eq!(os_str.to_string_lossy(), "foo\u{FFFD}bar");
+```
+
+[Source](../src/bstr/ext_slice.rs.html#567-569)
+
+#### fn [to\_path](#method.to_path)(&self) \-\> [Result](https://doc.rust-lang.org/nightly/core/result/enum.Result.html "enum core::result::Result")\<&[Path](https://doc.rust-lang.org/nightly/std/path/struct.Path.html "struct std::path::Path"), [Utf8Error](struct.Utf8Error.html "struct bstr::Utf8Error")\>
+
+Available on **crate feature `std`** only.
+
+Create a path slice from this byte string.
+
+When paths can be constructed from arbitrary byte sequences, this always succeeds and is zero cost. Otherwise, this returns a UTF-8 decoding error if this byte string is not valid UTF-8. (For example, assuming the representation of `Path` is opaque on Windows, file paths are allowed to be a sequence of arbitrary 16-bit integers. There is no obvious mapping from an arbitrary sequence of 8-bit integers to an arbitrary sequence of 16-bit integers. If the representation of `Path` is even opened up, then this will convert any sequence of bytes to an `Path` without cost.)
+
+##### [§](#examples-10)Examples
+
+Basic usage:
+
+```
+use bstr::ByteSlice;
+
+let path = b"foo".to_path().expect("should be valid UTF-8");
+assert_eq!(path.as_os_str(), "foo");
+```
+
+[Source](../src/bstr/ext_slice.rs.html#594-601)
+
+#### fn [to\_path\_lossy](#method.to_path_lossy)(&self) \-\> [Cow](https://doc.rust-lang.org/nightly/alloc/borrow/enum.Cow.html "enum alloc::borrow::Cow")\<'\_, [Path](https://doc.rust-lang.org/nightly/std/path/struct.Path.html "struct std::path::Path")\>
+
+Available on **crate feature `std`** only.
+
+Lossily create a path slice from this byte string.
+
+When paths can be constructed from arbitrary byte sequences, this is zero cost and always returns a slice. Otherwise, this will perform a UTF-8 check and lossily convert this byte string into valid UTF-8 using the Unicode replacement codepoint.
+
+Note that this can prevent the correct roundtripping of file paths when the representation of `Path` is opaque.
+
+##### [§](#examples-11)Examples
+
+Basic usage:
+
+```
+use bstr::ByteSlice;
+
+let bs = b"foo\xFFbar";
+let path = bs.to_path_lossy();
+assert_eq!(path.to_string_lossy(), "foo\u{FFFD}bar");
+```
+
+[Source](../src/bstr/ext_slice.rs.html#622-624)
+
+#### fn [repeatn](#method.repeatn)(&self, n: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)) \-\> [Vec](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html "struct alloc::vec::Vec")\<[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\> ⓘ
+
+Available on **crate feature `alloc`** only.
+
+Create a new byte string by repeating this byte string `n` times.
+
+##### [§](#panics)Panics
+
+This function panics if the capacity of the new byte string would overflow.
+
+##### [§](#examples-12)Examples
+
+Basic usage:
+
+```
+use bstr::{B, ByteSlice};
+
+assert_eq!(b"foo".repeatn(4), B("foofoofoofoo"));
+assert_eq!(b"foo".repeatn(0), B(""));
+```
+
+[Source](../src/bstr/ext_slice.rs.html#640-642)
+
+#### fn [contains\_str](#method.contains_str)\<B: [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>\>(&self, needle: B) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+Returns true if and only if this byte string contains the given needle.
+
+##### [§](#examples-13)Examples
+
+Basic usage:
+
+```
+use bstr::ByteSlice;
+
+assert!(b"foo bar".contains_str("foo"));
+assert!(b"foo bar".contains_str("bar"));
+assert!(!b"foo".contains_str("foobar"));
+```
+
+[Source](../src/bstr/ext_slice.rs.html#658-660)
+
+#### fn [starts\_with\_str](#method.starts_with_str)\<B: [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>\>(&self, prefix: B) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+Returns true if and only if this byte string has the given prefix.
+
+##### [§](#examples-14)Examples
+
+Basic usage:
+
+```
+use bstr::ByteSlice;
+
+assert!(b"foo bar".starts_with_str("foo"));
+assert!(!b"foo bar".starts_with_str("bar"));
+assert!(!b"foo".starts_with_str("foobar"));
+```
+
+[Source](../src/bstr/ext_slice.rs.html#676-678)
+
+#### fn [ends\_with\_str](#method.ends_with_str)\<B: [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>\>(&self, suffix: B) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)
+
+Returns true if and only if this byte string has the given suffix.
+
+##### [§](#examples-15)Examples
+
+Basic usage:
+
+```
+use bstr::ByteSlice;
+
+assert!(b"foo bar".ends_with_str("bar"));
+assert!(!b"foo bar".ends_with_str("foo"));
+assert!(!b"bar".ends_with_str("foobar"));
+```
+
+[Source](../src/bstr/ext_slice.rs.html#711-713)
+
+#### fn [find](#method.find)\<B: [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>\>(&self, needle: B) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)\>
+
+Returns the index of the first occurrence of the given needle.
+
+The needle may be any type that can be cheaply converted into a `&[u8]`. This includes, but is not limited to, `&str` and `&[u8]`.
+
+Note that if you’re are searching for the same needle in many different small haystacks, it may be faster to initialize a [`Finder`](struct.Finder.html) once, and reuse it for each search.
+
+##### [§](#complexity)Complexity
+
+This routine is guaranteed to have worst case linear time complexity with respect to both the needle and the haystack. That is, this runs in `O(needle.len() + haystack.len())` time.
+
+This routine is also guaranteed to have worst case constant space complexity.
+
+##### [§](#examples-16)Examples
+
+Basic usage:
+
+```
+use bstr::ByteSlice;
+
+let s = b"foo bar baz";
+assert_eq!(Some(0), s.find("foo"));
+assert_eq!(Some(4), s.find("bar"));
+assert_eq!(None, s.find("quux"));
+```
+
+[Source](../src/bstr/ext_slice.rs.html#748-750)
+
+#### fn [rfind](#method.rfind)\<B: [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>\>(&self, needle: B) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)\>
+
+Returns the index of the last occurrence of the given needle.
+
+The needle may be any type that can be cheaply converted into a `&[u8]`. This includes, but is not limited to, `&str` and `&[u8]`.
+
+Note that if you’re are searching for the same needle in many different small haystacks, it may be faster to initialize a [`FinderReverse`](struct.FinderReverse.html) once, and reuse it for each search.
+
+##### [§](#complexity-1)Complexity
+
+This routine is guaranteed to have worst case linear time complexity with respect to both the needle and the haystack. That is, this runs in `O(needle.len() + haystack.len())` time.
+
+This routine is also guaranteed to have worst case constant space complexity.
+
+##### [§](#examples-17)Examples
+
+Basic usage:
+
+```
+use bstr::ByteSlice;
+
+let s = b"foo bar baz";
+assert_eq!(Some(0), s.rfind("foo"));
+assert_eq!(Some(4), s.rfind("bar"));
+assert_eq!(Some(8), s.rfind("ba"));
+assert_eq!(None, s.rfind("quux"));
+```
+
+[Source](../src/bstr/ext_slice.rs.html#790-795)
+
+#### fn [find\_iter](#method.find_iter)\<'h, 'n, B: ?[Sized](https://doc.rust-lang.org/nightly/core/marker/trait.Sized.html "trait core::marker::Sized") \+ [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>\>( &'h self, needle: [&'n B](https://doc.rust-lang.org/nightly/std/primitive.reference.html), ) \-\> [Find](struct.Find.html "struct bstr::Find")\<'h, 'n\> ⓘ
+
+Returns an iterator of the non-overlapping occurrences of the given needle. The iterator yields byte offset positions indicating the start of each match.
+
+##### [§](#complexity-2)Complexity
+
+This routine is guaranteed to have worst case linear time complexity with respect to both the needle and the haystack. That is, this runs in `O(needle.len() + haystack.len())` time.
+
+This routine is also guaranteed to have worst case constant space complexity.
+
+##### [§](#examples-18)Examples
+
+Basic usage:
+
+```
+use bstr::ByteSlice;
+
+let s = b"foo bar foo foo quux foo";
+let matches: Vec<usize> = s.find_iter("foo").collect();
+assert_eq!(matches, vec![0, 8, 12, 21]);
+```
+
+An empty string matches at every position, including the position immediately following the last byte:
+
+```
+use bstr::ByteSlice;
+
+let matches: Vec<usize> = b"foo".find_iter("").collect();
+assert_eq!(matches, vec![0, 1, 2, 3]);
+
+let matches: Vec<usize> = b"".find_iter("").collect();
+assert_eq!(matches, vec![0]);
+```
+
+[Source](../src/bstr/ext_slice.rs.html#835-840)
+
+#### fn [rfind\_iter](#method.rfind_iter)\<'h, 'n, B: ?[Sized](https://doc.rust-lang.org/nightly/core/marker/trait.Sized.html "trait core::marker::Sized") \+ [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>\>( &'h self, needle: [&'n B](https://doc.rust-lang.org/nightly/std/primitive.reference.html), ) \-\> [FindReverse](struct.FindReverse.html "struct bstr::FindReverse")\<'h, 'n\> ⓘ
+
+Returns an iterator of the non-overlapping occurrences of the given needle in reverse. The iterator yields byte offset positions indicating the start of each match.
+
+##### [§](#complexity-3)Complexity
+
+This routine is guaranteed to have worst case linear time complexity with respect to both the needle and the haystack. That is, this runs in `O(needle.len() + haystack.len())` time.
+
+This routine is also guaranteed to have worst case constant space complexity.
+
+##### [§](#examples-19)Examples
+
+Basic usage:
+
+```
+use bstr::ByteSlice;
+
+let s = b"foo bar foo foo quux foo";
+let matches: Vec<usize> = s.rfind_iter("foo").collect();
+assert_eq!(matches, vec![21, 12, 8, 0]);
+```
+
+An empty string matches at every position, including the position immediately following the last byte:
+
+```
+use bstr::ByteSlice;
+
+let matches: Vec<usize> = b"foo".rfind_iter("").collect();
+assert_eq!(matches, vec![3, 2, 1, 0]);
+
+let matches: Vec<usize> = b"".rfind_iter("").collect();
+assert_eq!(matches, vec![0]);
+```
+
+[Source](../src/bstr/ext_slice.rs.html#856-858)
+
+#### fn [find\_byte](#method.find_byte)(&self, byte: [u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)\>
+
+Returns the index of the first occurrence of the given byte. If the byte does not occur in this byte string, then `None` is returned.
+
+##### [§](#examples-20)Examples
+
+Basic usage:
+
+```
+use bstr::ByteSlice;
+
+assert_eq!(Some(10), b"foo bar baz".find_byte(b'z'));
+assert_eq!(None, b"foo bar baz".find_byte(b'y'));
+```
+
+[Source](../src/bstr/ext_slice.rs.html#874-876)
+
+#### fn [rfind\_byte](#method.rfind_byte)(&self, byte: [u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)\>
+
+Returns the index of the last occurrence of the given byte. If the byte does not occur in this byte string, then `None` is returned.
+
+##### [§](#examples-21)Examples
+
+Basic usage:
+
+```
+use bstr::ByteSlice;
+
+assert_eq!(Some(10), b"foo bar baz".rfind_byte(b'z'));
+assert_eq!(None, b"foo bar baz".rfind_byte(b'y'));
+```
+
+[Source](../src/bstr/ext_slice.rs.html#898-900)
+
+#### fn [find\_char](#method.find_char)(&self, ch: [char](https://doc.rust-lang.org/nightly/std/primitive.char.html)) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)\>
+
+Returns the index of the first occurrence of the given codepoint. If the codepoint does not occur in this byte string, then `None` is returned.
+
+Note that if one searches for the replacement codepoint, `\u{FFFD}`, then only explicit occurrences of that encoding will be found. Invalid UTF-8 sequences will not be matched.
+
+##### [§](#examples-22)Examples
+
+Basic usage:
+
+```
+use bstr::{B, ByteSlice};
+
+assert_eq!(Some(10), b"foo bar baz".find_char('z'));
+assert_eq!(Some(4), B("αβγγδ").find_char('γ'));
+assert_eq!(None, b"foo bar baz".find_char('y'));
+```
+
+[Source](../src/bstr/ext_slice.rs.html#922-924)
+
+#### fn [rfind\_char](#method.rfind_char)(&self, ch: [char](https://doc.rust-lang.org/nightly/std/primitive.char.html)) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)\>
+
+Returns the index of the last occurrence of the given codepoint. If the codepoint does not occur in this byte string, then `None` is returned.
+
+Note that if one searches for the replacement codepoint, `\u{FFFD}`, then only explicit occurrences of that encoding will be found. Invalid UTF-8 sequences will not be matched.
+
+##### [§](#examples-23)Examples
+
+Basic usage:
+
+```
+use bstr::{B, ByteSlice};
+
+assert_eq!(Some(10), b"foo bar baz".rfind_char('z'));
+assert_eq!(Some(6), B("αβγγδ").rfind_char('γ'));
+assert_eq!(None, b"foo bar baz".rfind_char('y'));
+```
+
+[Source](../src/bstr/ext_slice.rs.html#962-964)
+
+#### fn [find\_byteset](#method.find_byteset)\<B: [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>\>(&self, byteset: B) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)\>
+
+Returns the index of the first occurrence of any of the bytes in the provided set.
+
+The `byteset` may be any type that can be cheaply converted into a `&[u8]`. This includes, but is not limited to, `&str` and `&[u8]`, but note that passing a `&str` which contains multibyte characters may not behave as you expect: each byte in the `&str` is treated as an individual member of the byte set.
+
+Note that order is irrelevant for the `byteset` parameter, and duplicate bytes present in its body are ignored.
+
+##### [§](#complexity-4)Complexity
+
+This routine is guaranteed to have worst case linear time complexity with respect to both the set of bytes and the haystack. That is, this runs in `O(byteset.len() + haystack.len())` time.
+
+This routine is also guaranteed to have worst case constant space complexity.
+
+##### [§](#examples-24)Examples
+
+Basic usage:
+
+```
+use bstr::ByteSlice;
+
+assert_eq!(b"foo bar baz".find_byteset(b"zr"), Some(6));
+assert_eq!(b"foo baz bar".find_byteset(b"bzr"), Some(4));
+assert_eq!(None, b"foo baz bar".find_byteset(b"\t\n"));
+// The empty byteset never matches.
+assert_eq!(None, b"abc".find_byteset(b""));
+assert_eq!(None, b"".find_byteset(b""));
+```
+
+[Source](../src/bstr/ext_slice.rs.html#1003-1005)
+
+#### fn [find\_not\_byteset](#method.find_not_byteset)\<B: [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>\>(&self, byteset: B) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)\>
+
+Returns the index of the first occurrence of a byte that is not a member of the provided set.
+
+The `byteset` may be any type that can be cheaply converted into a `&[u8]`. This includes, but is not limited to, `&str` and `&[u8]`, but note that passing a `&str` which contains multibyte characters may not behave as you expect: each byte in the `&str` is treated as an individual member of the byte set.
+
+Note that order is irrelevant for the `byteset` parameter, and duplicate bytes present in its body are ignored.
+
+##### [§](#complexity-5)Complexity
+
+This routine is guaranteed to have worst case linear time complexity with respect to both the set of bytes and the haystack. That is, this runs in `O(byteset.len() + haystack.len())` time.
+
+This routine is also guaranteed to have worst case constant space complexity.
+
+##### [§](#examples-25)Examples
+
+Basic usage:
+
+```
+use bstr::ByteSlice;
+
+assert_eq!(b"foo bar baz".find_not_byteset(b"fo "), Some(4));
+assert_eq!(b"\t\tbaz bar".find_not_byteset(b" \t\r\n"), Some(2));
+assert_eq!(b"foo\nbaz\tbar".find_not_byteset(b"\t\n"), Some(0));
+// The negation of the empty byteset matches everything.
+assert_eq!(Some(0), b"abc".find_not_byteset(b""));
+// But an empty string never contains anything.
+assert_eq!(None, b"".find_not_byteset(b""));
+```
+
+[Source](../src/bstr/ext_slice.rs.html#1040-1042)
+
+#### fn [rfind\_byteset](#method.rfind_byteset)\<B: [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>\>(&self, byteset: B) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)\>
+
+Returns the index of the last occurrence of any of the bytes in the provided set.
+
+The `byteset` may be any type that can be cheaply converted into a `&[u8]`. This includes, but is not limited to, `&str` and `&[u8]`, but note that passing a `&str` which contains multibyte characters may not behave as you expect: each byte in the `&str` is treated as an individual member of the byte set.
+
+Note that order is irrelevant for the `byteset` parameter, and duplicate bytes present in its body are ignored.
+
+##### [§](#complexity-6)Complexity
+
+This routine is guaranteed to have worst case linear time complexity with respect to both the set of bytes and the haystack. That is, this runs in `O(byteset.len() + haystack.len())` time.
+
+This routine is also guaranteed to have worst case constant space complexity.
+
+##### [§](#examples-26)Examples
+
+Basic usage:
+
+```
+use bstr::ByteSlice;
+
+assert_eq!(b"foo bar baz".rfind_byteset(b"agb"), Some(9));
+assert_eq!(b"foo baz bar".rfind_byteset(b"rabz "), Some(10));
+assert_eq!(b"foo baz bar".rfind_byteset(b"\n123"), None);
+```
+
+[Source](../src/bstr/ext_slice.rs.html#1077-1079)
+
+#### fn [rfind\_not\_byteset](#method.rfind_not_byteset)\<B: [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>\>(&self, byteset: B) \-\> [Option](https://doc.rust-lang.org/nightly/core/option/enum.Option.html "enum core::option::Option")\<[usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)\>
+
+Returns the index of the last occurrence of a byte that is not a member of the provided set.
+
+The `byteset` may be any type that can be cheaply converted into a `&[u8]`. This includes, but is not limited to, `&str` and `&[u8]`, but note that passing a `&str` which contains multibyte characters may not behave as you expect: each byte in the `&str` is treated as an individual member of the byte set.
+
+Note that order is irrelevant for the `byteset` parameter, and duplicate bytes present in its body are ignored.
+
+##### [§](#complexity-7)Complexity
+
+This routine is guaranteed to have worst case linear time complexity with respect to both the set of bytes and the haystack. That is, this runs in `O(byteset.len() + haystack.len())` time.
+
+This routine is also guaranteed to have worst case constant space complexity.
+
+##### [§](#examples-27)Examples
+
+Basic usage:
+
+```
+use bstr::ByteSlice;
+
+assert_eq!(b"foo bar baz,\t".rfind_not_byteset(b",\t"), Some(10));
+assert_eq!(b"foo baz bar".rfind_not_byteset(b"rabz "), Some(2));
+assert_eq!(None, b"foo baz bar".rfind_not_byteset(b"barfoz "));
+```
+
+[Source](../src/bstr/ext_slice.rs.html#1107-1109)
+
+#### fn [fields](#method.fields)(&self) \-\> [Fields](struct.Fields.html "struct bstr::Fields")\<'\_\> ⓘ
+
+Available on **crate feature `unicode`** only.
+
+Returns an iterator over the fields in a byte string, separated by contiguous whitespace (according to the Unicode property `White_Space`).
+
+##### [§](#example)Example
+
+Basic usage:
+
+```
+use bstr::{B, ByteSlice};
+
+let s = B("  foo\tbar\t\u{2003}\nquux   \n");
+let fields: Vec<&[u8]> = s.fields().collect();
+assert_eq!(fields, vec![B("foo"), B("bar"), B("quux")]);
+```
+
+A byte string consisting of just whitespace yields no elements:
+
+```
+use bstr::{B, ByteSlice};
+
+assert_eq!(0, B("  \n\t\u{2003}\n  \t").fields().count());
+```
+
+[Source](../src/bstr/ext_slice.rs.html#1139-1141)
+
+#### fn [fields\_with](#method.fields_with)\<F: [FnMut](https://doc.rust-lang.org/nightly/core/ops/function/trait.FnMut.html "trait core::ops::function::FnMut")([char](https://doc.rust-lang.org/nightly/std/primitive.char.html)) \-\> [bool](https://doc.rust-lang.org/nightly/std/primitive.bool.html)\>(&self, f: F) \-\> [FieldsWith](struct.FieldsWith.html "struct bstr::FieldsWith")\<'\_, F\> ⓘ
+
+Returns an iterator over the fields in a byte string, separated by contiguous codepoints satisfying the given predicate.
+
+If this byte string is not valid UTF-8, then the given closure will be called with a Unicode replacement codepoint when invalid UTF-8 bytes are seen.
+
+##### [§](#example-1)Example
+
+Basic usage:
+
+```
+use bstr::{B, ByteSlice};
+
+let s = b"123foo999999bar1quux123456";
+let fields: Vec<&[u8]> = s.fields_with(|c| c.is_numeric()).collect();
+assert_eq!(fields, vec![B("foo"), B("bar"), B("quux")]);
+```
+
+A byte string consisting of all codepoints satisfying the predicate yields no elements:
+
+```
+use bstr::ByteSlice;
+
+assert_eq!(0, b"1911354563".fields_with(|c| c.is_numeric()).count());
+```
+
+[Source](../src/bstr/ext_slice.rs.html#1232-1237)
+
+#### fn [split\_str](#method.split_str)\<'h, 's, B: ?[Sized](https://doc.rust-lang.org/nightly/core/marker/trait.Sized.html "trait core::marker::Sized") \+ [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>\>( &'h self, splitter: [&'s B](https://doc.rust-lang.org/nightly/std/primitive.reference.html), ) \-\> [Split](struct.Split.html "struct bstr::Split")\<'h, 's\> ⓘ
+
+Returns an iterator over substrings of this byte string, separated by the given byte string. Each element yielded is guaranteed not to include the splitter substring.
+
+The splitter may be any type that can be cheaply converted into a `&[u8]`. This includes, but is not limited to, `&str` and `&[u8]`.
+
+##### [§](#examples-28)Examples
+
+Basic usage:
+
+```
+use bstr::{B, ByteSlice};
+
+let x: Vec<&[u8]> = b"Mary had a little lamb".split_str(" ").collect();
+assert_eq!(x, vec![
+    B("Mary"), B("had"), B("a"), B("little"), B("lamb"),
+]);
+
+let x: Vec<&[u8]> = b"".split_str("X").collect();
+assert_eq!(x, vec![b""]);
+
+let x: Vec<&[u8]> = b"lionXXtigerXleopard".split_str("X").collect();
+assert_eq!(x, vec![B("lion"), B(""), B("tiger"), B("leopard")]);
+
+let x: Vec<&[u8]> = b"lion::tiger::leopard".split_str("::").collect();
+assert_eq!(x, vec![B("lion"), B("tiger"), B("leopard")]);
+```
+
+If a string contains multiple contiguous separators, you will end up with empty strings yielded by the iterator:
+
+```
+use bstr::{B, ByteSlice};
+
+let x: Vec<&[u8]> = b"||||a||b|c".split_str("|").collect();
+assert_eq!(x, vec![
+    B(""), B(""), B(""), B(""), B("a"), B(""), B("b"), B("c"),
+]);
+
+let x: Vec<&[u8]> = b"(///)".split_str("/").collect();
+assert_eq!(x, vec![B("("), B(""), B(""), B(")")]);
+```
+
+Separators at the start or end of a string are neighbored by empty strings.
+
+```
+use bstr::{B, ByteSlice};
+
+let x: Vec<&[u8]> = b"010".split_str("0").collect();
+assert_eq!(x, vec![B(""), B("1"), B("")]);
+```
+
+When the empty string is used as a separator, it splits every **byte** in the byte string, along with the beginning and end of the byte string.
+
+```
+use bstr::{B, ByteSlice};
+
+let x: Vec<&[u8]> = b"rust".split_str("").collect();
+assert_eq!(x, vec![
+    B(""), B("r"), B("u"), B("s"), B("t"), B(""),
+]);
+
+// Splitting by an empty string is not UTF-8 aware. Elements yielded
+// may not be valid UTF-8!
+let x: Vec<&[u8]> = B("☃").split_str("").collect();
+assert_eq!(x, vec![
+    B(""), B(b"\xE2"), B(b"\x98"), B(b"\x83"), B(""),
+]);
+```
+
+Contiguous separators, especially whitespace, can lead to possibly surprising behavior. For example, this code is correct:
+
+```
+use bstr::{B, ByteSlice};
+
+let x: Vec<&[u8]> = b"    a  b c".split_str(" ").collect();
+assert_eq!(x, vec![
+    B(""), B(""), B(""), B(""), B("a"), B(""), B("b"), B("c"),
+]);
+```
+
+It does *not* give you `["a", "b", "c"]`. For that behavior, use [`fields`](#method.fields) instead.
+
+[Source](../src/bstr/ext_slice.rs.html#1326-1331)
+
+#### fn [rsplit\_str](#method.rsplit_str)\<'h, 's, B: ?[Sized](https://doc.rust-lang.org/nightly/core/marker/trait.Sized.html "trait core::marker::Sized") \+ [AsRef](https://doc.rust-lang.org/nightly/core/convert/trait.AsRef.html "trait core::convert::AsRef")\<\[[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\]\>\>( &'h self, splitter: [&'s B](https://doc.rust-lang.org/nightly/std/primitive.reference.html), ) \-\> [SplitReverse](struct.SplitReverse.html "struct bstr::SplitReverse")\<'h, 's\> ⓘ
+
+Returns an iterator over substrings of this byte string, separated by the given byte string, in reverse. Each element yielded is guaranteed not to include the splitter substring.
+
+The splitter may be any type that can be cheaply converted into a `&[u8]`. This includes, but is not limited to, `&str` and `&[u8]`.
+
+##### [§](#examples-29)Examples
+
+Basic usage:
+
+```
+use bstr::{B, ByteSlice};
+
+let x: Vec<&[u8]> =
+    b"Mary had a little lamb".rsplit_str(" ").collect();
+assert_eq!(x, vec![
+    B("lamb"), B("little"), B("a"), B("had"), B("Mary"),
+]);
+
+let x: Vec<&[u8]> = b"".rsplit_str("X").collect();
+assert_eq!(x, vec![b""]);
+
+let x: Vec<&[u8]> = b"lionXXtigerXleopard".rsplit_str("X").collect();
+assert_eq!(x, vec![B("leopard"), B("tiger"), B(""), B("lion")]);
+
+let x: Vec<&[u8]> = b"lion::tiger::leopard".rsplit_str("::").collect();
+assert_eq!(x, vec![B("leopard"), B("tiger"), B("lion")]);
+```
+
+If a string contains multiple contiguous separators, you will end up with empty strings yielded by the iterator:
+
+```
+use bstr::{B, ByteSlice};
+
+let x: Vec<&[u8]> = b"||||a||b|c".rsplit_str("|").collect();
+assert_eq!(x, vec![
+    B("c"), B("b"), B(""), B("a"), B(""), B(""), B(""), B(""),
+]);
+
+let x: Vec<&[u8]> = b"(///)".rsplit_str("/").collect();
+assert_eq!(x, vec![B(")"), B(""), B(""), B("(")]);
+```
+
+Separat
+[showing lines 1-1298 of 2776 (last line cut); full output saved to /tmp/opencode/plan0113/selection/samber-house-path-crates/data/opencode/tool-output/tool_2219193e7001RbwcF8F0rbyCE2]

@@ -763,6 +763,12 @@ def run_draw(arm: str, task: dict, force: bool = False, suffix: str = "", reuse:
     score = result.get("score", 0) if valid else 0
     if timed_out or over:
         break_class = "budget"
+    elif provider_reason:
+        # The configured search provider was rate-limited; the arm's fallback
+        # to search-engine fetches is the arm's route, and the one-provider
+        # rule voids that draw as an arm result. The provider itself did not
+        # break, so this is not a re-runnable harness break.
+        break_class = "arm"
     elif exit_code not in (0,):
         break_class = "harness"
     elif valid:

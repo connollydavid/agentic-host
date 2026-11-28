@@ -1,0 +1,14 @@
+{"url": "https://doc.rust-lang.org/std/ffi/struct.OsStr.html", "status": 200, "snapshot": "snapshots/main-1.txt"}
+{"url": "https://doc.rust-lang.org/std/os/unix/ffi/trait.OsStrExt.html", "status": 200, "snapshot": "snapshots/main-2.txt"}
+{"url": "https://doc.rust-lang.org/std/path/struct.Path.html", "status": 200, "snapshot": "snapshots/main-5.txt"}
+{"url": "https://docs.rs/globset/latest/globset/", "status": 200, "snapshot": "snapshots/main-6.txt"}
+{"url": "https://docs.rs/bstr/latest/bstr/trait.ByteSlice.html", "status": 200, "snapshot": "snapshots/main-7.txt"}
+{"url": "https://docs.rs/os_str_bytes/latest/os_str_bytes/", "status": 200, "snapshot": "snapshots/main-8.txt"}
+{"url": "https://doc.rust-lang.org/std/ffi/index.html", "status": 200, "snapshot": "snapshots/main-9.txt"}
+{"url": "https://crates.io/api/v1/crates/os_str_bytes", "status": 200, "snapshot": "snapshots/main-10.txt"}
+{"url": "https://docs.rs/os_str_bytes", "status": 200, "snapshot": "snapshots/main-11.txt"}
+{"url": "https://docs.rs/os_str_bytes/latest/os_str_bytes/trait.OsStrBytes.html", "status": 200, "snapshot": "snapshots/main-12.txt"}
+{"url": "https://raw.githubusercontent.com/clap-rs/clap/master/clap_builder/Cargo.toml", "status": 200, "snapshot": "snapshots/main-13.txt"}
+{"url": "https://github.com/dylni/os_str_bytes", "status": 200, "snapshot": "snapshots/main-14.txt"}
+{"url": "https://docs.rs/os_str_bytes/2.4.0/os_str_bytes/index.html", "status": 200, "snapshot": "snapshots/main-15.txt"}
+{"url": "https://crates.io/api/v1/crates/os_str_bytes/reverse_dependencies", "status": 200, "snapshot": "snapshots/main-16.txt"}

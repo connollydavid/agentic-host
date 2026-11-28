@@ -1,0 +1,13 @@
+{
+  "valid": true,
+  "route": "claude-agent/opus",
+  "model": "claude-opus-5-5",
+  "prompt_sha256": "f96f6c88f6b340e4d74227632841a961936617d588199760dc1305aeff172d54",
+  "reply_sha256": "054b92e7f7022255a8be6f54857bb22a2c0a157b2664d681f6e25138c0cc316a",
+  "cost_usd": 0.1911206,
+  "completeness": 4,
+  "creativity": 4,
+  "score": 8,
+  "rationale": "The report answers the question directly: it recommends adopting os_str_bytes and keeping bstr for raw-byte text matching. It names the byte-path type each crate exposes (BStr/BString for bstr, RawOsStr/RawOsString for os_str_bytes) and gives both licenses as MIT OR Apache-2.0. It also grounds the problem in std's OsStr. Every must-cover entity is supported by a ledger entry. The ledger has crates.io license fields for both crates, docs.rs quotes for both type definitions, and the std OsStr page. A few secondary claims are backed only by ledger locators or by pages cited in the report, not by quoted text: bstr's dependency list, the 'rigorously zero cost' Unix conversions, and OsStrBytes as a variant of OsStrExt. None of these carries the core answer. The synthesis is strong. It identifies the real axis of difference: bstr's bytes are a plain, defined [u8] encoding but lose information on Windows, while os_str_bytes is lossless and stays on OsStr but its encoding is unstable. It maps that trade-off onto concrete classifier scenarios: re-opening the classified path, glob or regex matching, and persisting path keys. It then turns this into house rules and an explicit flip condition. The observation that persistence calls for bstr or a defined encoding, while classification itself calls for os_str_bytes, is an insight a plain list of facts would not give.",
+  "task": "selection/house-path-crates"
+}

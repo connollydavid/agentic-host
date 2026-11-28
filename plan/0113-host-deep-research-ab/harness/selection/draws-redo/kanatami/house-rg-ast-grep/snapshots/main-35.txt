@@ -1,0 +1,21 @@
+List of Languages with Built-in Support | ast-grep
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+    
+  
+  
+    Skip to contentast-grepSearchK Main Navigation GuideReferenceCommand Line InterfaceRule ConfigRule ObjectPlayground ManualResourcesFAQRule ExamplesCustom LanguageContributingBlogMastering ast-grepPlaygroundAppearanceMenuReturn to top Sidebar Navigation GuideQuick StartPattern SyntaxRule EssentialsAtomic RuleRelational RuleComposite RuleUtility RuleProject SetupProject ConfigurationLint RuleTest Your RuleError ReportRewrite CodeTransform CodeRewriter RuleTooling OverviewOutline CodeEditor IntegrationJSON modeAPI UsageJavaScript APIPython APIWebAssembly APIPerformance TipExamplesCC++DartGoHTMLJavaKotlinPythonRubyRustTypeScriptTSXYAMLCheat SheetRule Cheat SheetConfig Cheat SheetReferenceCommand Line Interfaceast-grep runast-grep scanast-grep testast-grep newast-grep outlineProject ConfigRule ConfigfixtransformationrewriterRule ObjectESQuery Style KindOutline Extraction RulesField ReferenceAPI ReferenceLanguage ListPlayground ManualAdvanced TopicsUsing ast-grep with AIFrequently Asked QuestionsHow ast-grep WorksCore ConceptsPattern SyntaxPattern Match AlgorithmHow Rewrite WorksCustom Language SupportMulti-Language DocumentsComparison with Other ToolsContributingGuideDevelopmentAdd New LanguageLinksMastering ast-grepPlaygroundBlogVSCodeDiscordStackOverflowRedditDocs.rsCodemod StudioOn this pageList of Languages with Built-in Support ​The table below lists all languages that are supported by ast-grep.Alias is the name you can use as an argument in ast-grep run --lang [alias] or as a value in YAML rule with language: [alias].Extension specifies the file extensions that ast-grep will look for when scanning the file system. By default, ast-grep uses the file extensions to determine the language.Language NameAliasFile ExtensionBashbashbash, bats, cgi, command, env, fcgi, ksh, sh, sh.in, tmux, tool, zshCcc,hCppcc, c++, cpp, cxxcc, hpp, cpp, c++, hh, cxx, cu, inoCSharpcs, csharpcsCsscsscssElixirex, elixirex, exsGogo, golanggoHaskellhs, haskellhsHclhclhclHtmlhtmlhtml, htm, xhtmlJavajavajavaJavaScriptjavascript, js, jsxcjs, js, mjs, jsxJsonjsonjsonKotlinkotlin, ktkt, ktm, ktsLualualuaMarkdownmarkdown, mdmarkdown, mdNixnixnixPhpphpphpPythonpy, pythonpy, py3, pyi, bzlRubyrb, rubyrb, rbw, gemspecRustrs, rustrsScalascalascala, sc, sbtSoliditysolidity, solsolSwiftswiftswiftTypeScriptts, typescriptts, cts, mtsTsxtsxtsxYamlymlyml, yamlZigzigzigPro TipsYou can use languageGlobs to customize languages' extension mapping. Edit this pageLast updated: PagerPrevious pageAPI ReferenceNext pagePlayground ManualMade with ❤️  with RustCopyright © 2022-present Herrington Darkholme

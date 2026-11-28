@@ -1,0 +1,416 @@
+[Skip to content](#start-of-content)
+
+## Navigation Menu
+
+[](/)
+
+[Sign in](/login?return_to=https%3A%2F%2Fgithub.com%2Fplainlang%2Ftree-sitter-plain)
+
+-
+
+  Products
+
+  -
+
+    Platform
+
+    - [GitHubRepository hosting, code review, and collaboration](https://github.com/platform)
+
+    - [CopilotAI coding agent for tasks, projects, and automated work](https://github.com/features/copilot)
+
+  -
+
+    Build & Ship
+
+    - [ActionsCI/CD and automation](https://github.com/features/actions)
+
+    - [Code QualityQuality analysis, fixes, and enforcement](https://github.com/features/code-quality)
+
+    - [CodespacesCloud development environments](https://github.com/features/codespaces)
+
+  -
+
+    Secure
+
+    - [Code SecurityVulnerability detection and remediation](https://github.com/security/advanced-security/code-security)
+
+    - [Secret ProtectionSecret scanning and leak prevention](https://github.com/security/advanced-security/secret-protection)
+
+  [All Features](https://github.com/features)
+
+-
+
+  Developers
+
+  -
+
+    Learn
+
+    - [Documentation](https://docs.github.com/en)
+
+    - [Training](https://learn.github.com/skills)
+
+    - [Certifications](https://learn.github.com/credentials)
+
+  -
+
+    Build
+
+    - [Build with Copilot](https://github.com/features/ai)
+
+    - [Customize Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-copilot-overview)
+
+    - [Integrations](https://github.com/marketplace)
+
+  -
+
+    Explore
+
+    - [Trending repos](https://github.com/trending)
+
+    - [GitHub Sponsors](https://github.com/open-source/sponsors)
+
+    - [Developer articles](https://github.com/resources/articles)
+
+  -
+
+    Changelog
+
+    - [ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.](https://github.blog/changelog/)
+
+-
+
+  Businesses
+
+  -
+
+    By Stage
+
+    - [Enterprises](https://github.com/enterprise)
+
+    - [Team](https://github.com/team)
+
+    - [Startups](https://github.com/enterprise/startups)
+
+    - [Nonprofits](https://github.com/solutions/industry/nonprofits)
+
+  -
+
+    By Industry
+
+    - [Healthcare](https://github.com/solutions/industry/healthcare)
+
+    - [Financial services](https://github.com/solutions/industry/financial-services)
+
+    - [Manufacturing](https://github.com/solutions/industry/manufacturing)
+
+    - [Government](https://github.com/solutions/industry/government)
+
+    - [See all industries](https://github.com/solutions/industry)
+
+  -
+
+    Evaluate GitHub
+
+    - [Why GitHub](https://github.com/why-github)
+
+    - [Customer Stories](https://github.com/customer-stories)
+
+    - [Business insights](https://github.com/solutions/executive-insights)
+
+    - [Trust Center](https://github.com/trust-center)
+
+  -
+
+    Add-ons
+
+    - [GitHub Advanced SecurityEnterprise-grade code security](https://github.com/security/advanced-security)
+
+    - [Copilot for businessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+
+    - [Premium SupportEnterprise-grade 24/7 support](https://github.com/enterprise/premium-support)
+
+-
+
+  Resources
+
+  -
+
+    Learn & Connect
+
+    - [Documentation](https://docs.github.com/en)
+
+    - [Resource center](https://github.com/resources)
+
+    - [Blog](https://github.blog/)
+
+    - [Events & webinars](https://github.com/resources/events)
+
+    - [Community Forum](https://github.com/orgs/community/discussions)
+
+    - [Customer Stories](https://github.com/customer-stories)
+
+    - [Integrations](https://github.com/marketplace)
+
+  -
+
+    Support
+
+    - [Customer support](https://help.github.com/)
+
+    - [Training](https://learn.github.com/skills)
+
+    - [GitHub Status](https://www.githubstatus.com/)
+
+  -
+
+    Company
+
+    - [About](https://github.com/about)
+
+    - [Partners](https://github.com/partners)
+
+    - [Changelog](https://github.blog/changelog/)
+
+  -
+
+    GitHub Universe
+
+    - [GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.](https://githubuniverse.com/)
+
+- [Pricing](https://github.com/pricing)
+
+Search
+
+[Sign in](/login?return_to=https%3A%2F%2Fgithub.com%2Fplainlang%2Ftree-sitter-plain)
+
+[Sign up](/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=plainlang%2Ftree-sitter-plain)
+
+1. [plainlang](/plainlang)
+
+2. [tree-sitter-plain](/plainlang/tree-sitter-plain)
+
+## Repository navigation
+
+- [Code](/plainlang/tree-sitter-plain)
+
+- [Issues](/plainlang/tree-sitter-plain/issues)
+
+- [Pull requests](/plainlang/tree-sitter-plain/pulls)
+
+- [Actions](/plainlang/tree-sitter-plain/actions)
+
+- [Projects](/plainlang/tree-sitter-plain/projects)
+
+- [Security and quality](/plainlang/tree-sitter-plain/security)
+
+- [Insights](/plainlang/tree-sitter-plain/insights)
+
+More items
+
+![plainlang](https://avatars.githubusercontent.com/u/163576565?s=60&v=4)
+
+**[tree-sitter-plain](/plainlang/tree-sitter-plain)**
+
+Public
+
+- [Notifications](/login?return_to=%2Fplainlang%2Ftree-sitter-plain)
+
+- [Fork (0)](/login?return_to=%2Fplainlang%2Ftree-sitter-plain)
+
+- [Star (1)](/login?return_to=%2Fplainlang%2Ftree-sitter-plain)
+
+## About
+
+Tree-sitter grammar for the \*\*\*plain spec-driven language
+
+### Resources
+
+[Readme](#readme-ov-file)
+
+[Activity](/plainlang/tree-sitter-plain/activity)
+
+[Custom properties](/plainlang/tree-sitter-plain/custom-properties)
+
+### Stars
+
+**1** star
+
+### Watchers
+
+**0** watching
+
+### Forks
+
+[**0** forks](/plainlang/tree-sitter-plain/forks)
+
+[Report repository](/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fplainlang%2Ftree-sitter-plain&report=plainlang+%28user%29)
+
+main
+
+[Branches](/plainlang/tree-sitter-plain/branches)[Tags](/plainlang/tree-sitter-plain/tags)
+
+[](/plainlang/tree-sitter-plain/branches)[](/plainlang/tree-sitter-plain/tags)
+
+Go to file
+
+Code
+
+## Latest commit
+
+ 
+
+## History
+
+[7 Commits](/plainlang/tree-sitter-plain/commits/main/)
+
+[](/plainlang/tree-sitter-plain/commits/main/)
+
+## Folders and files
+
+Name | Name | Last commit message | Last commit date
+
+[queries](/plainlang/tree-sitter-plain/tree/main/queries "queries") | [queries](/plainlang/tree-sitter-plain/tree/main/queries "queries") |  |
+
+[src](/plainlang/tree-sitter-plain/tree/main/src "src") | [src](/plainlang/tree-sitter-plain/tree/main/src "src") |  |
+
+[test](/plainlang/tree-sitter-plain/tree/main/test "test") | [test](/plainlang/tree-sitter-plain/tree/main/test "test") |  |
+
+[.gitignore](/plainlang/tree-sitter-plain/blob/main/.gitignore ".gitignore") | [.gitignore](/plainlang/tree-sitter-plain/blob/main/.gitignore ".gitignore") |  |
+
+[README.md](/plainlang/tree-sitter-plain/blob/main/README.md "README.md") | [README.md](/plainlang/tree-sitter-plain/blob/main/README.md "README.md") |  |
+
+[grammar.js](/plainlang/tree-sitter-plain/blob/main/grammar.js "grammar.js") | [grammar.js](/plainlang/tree-sitter-plain/blob/main/grammar.js "grammar.js") |  |
+
+[package.json](/plainlang/tree-sitter-plain/blob/main/package.json "package.json") | [package.json](/plainlang/tree-sitter-plain/blob/main/package.json "package.json") |  |
+
+[tree-sitter.json](/plainlang/tree-sitter-plain/blob/main/tree-sitter.json "tree-sitter.json") | [tree-sitter.json](/plainlang/tree-sitter-plain/blob/main/tree-sitter.json "tree-sitter.json") |  |
+
+View all files
+
+## Repository files navigation
+
+- [README](#)
+
+More items
+
+# tree-sitter-plain
+
+[](#tree-sitter-plain)
+
+[Tree-sitter](https://tree-sitter.github.io/tree-sitter/) grammar for the **`***plain`** spec-driven language ([Codeplain](https://github.com/plainlang)). It powers `.plain` syntax highlighting in editors — it's the grammar behind the [**plyn**](https://github.com/plainlang/plyn) editor tooling (Zed, VS Code, Cursor).
+
+- **Language scope:** `source.plain`
+
+- **File extension:** `.plain`
+
+- **Grammar id:** `plain`
+
+## The language in one minute
+
+[](#the-language-in-one-minute)
+
+`***plain` is a prose-heavy, line-oriented spec format: mostly free natural-language text with a few special constructs.
+
+- **Concepts** — `:concept_name:` tokens.
+
+- **Section headers** — `***definitions***`, `***functional specs***`, `***test reqs***`, `***implementation reqs***`, and (indented) `***acceptance tests***`.
+
+- **Frontmatter** — a `---` … `---` block with keys like `import`, `requires`, `description`, `required_concepts`, `exported_concepts`.
+
+- **Comments** — lines starting with ` >  `.
+
+- Bullets (` -  `), template expressions (`{{ … }}`), include directives, markdown links, and strings.
+
+See [`test/sample.plain`](/plainlang/tree-sitter-plain/blob/main/test/sample.plain) for a full example.
+
+## Using the grammar
+
+[](#using-the-grammar)
+
+Editors normally consume this grammar through the relevant **plyn** extension, which references it by Git URL \+ commit. To work with it directly:
+
+```
+npm install
+npx tree-sitter generate     # regenerate src/parser.c from grammar.js
+npx tree-sitter test         # run the corpus tests in test/corpus/
+npx tree-sitter parse test/sample.plain   # print the parse tree for a file
+```
+
+## Development
+
+[](#development)
+
+- The grammar source of truth is **`grammar.js`**. After editing it you **must** run `npx tree-sitter generate` — `src/parser.c` (and `src/grammar.json`, `src/node-types.json`) are committed and do not regenerate automatically.
+
+- Disambiguation is driven entirely by lexer token precedence (no external scanner, no `conflicts`). Place a new construct's token precedence correctly or it loses the longest-match race to the catch-all `text` token.
+
+- New top-level section names and frontmatter keys are added to the `TOP_SECTION_NAMES` / `FRONTMATTER_KEYS` constants at the top of `grammar.js`.
+
+- Highlight queries live in [`queries/highlights.scm`](/plainlang/tree-sitter-plain/blob/main/queries/highlights.scm); add an entry whenever you introduce a node that should be highlighted. The `injections.scm` and `brackets.scm` queries are intentionally empty placeholders.
+
+- Add a case to `test/corpus/` for any grammar change and keep `npx tree-sitter test` green.
+
+## License
+
+[](#license)
+
+MIT
+
+## About
+
+Tree-sitter grammar for the \*\*\*plain spec-driven language
+
+### Resources
+
+[Readme](#readme-ov-file)
+
+[Activity](/plainlang/tree-sitter-plain/activity)
+
+[Custom properties](/plainlang/tree-sitter-plain/custom-properties)
+
+### Stars
+
+**1** star
+
+### Watchers
+
+**0** watching
+
+### Forks
+
+[**0** forks](/plainlang/tree-sitter-plain/forks)
+
+[Report repository](/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fplainlang%2Ftree-sitter-plain&report=plainlang+%28user%29)
+
+## Releases
+
+## Packages
+
+## Contributors
+
+## Languages
+
+## Footer
+
+[](https://github.com) © 2026 GitHub, Inc.
+
+### Footer navigation
+
+- [Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
+
+- [Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
+
+- [Security](https://github.com/security)
+
+- [Status](https://www.githubstatus.com/)
+
+- [Community](https://github.community/)
+
+- [Docs](https://docs.github.com/)
+
+- [Contact](https://support.github.com?tags=dotcom-footer)
+
+- Manage cookies
+
+- Do not share my personal information

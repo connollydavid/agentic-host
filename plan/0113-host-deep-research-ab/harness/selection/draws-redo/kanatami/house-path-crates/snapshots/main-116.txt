@@ -1,0 +1,599 @@
+wtf8 crate vs os_str_bytes rust paths at DuckDuckGo
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+
+
+  
+
+  
+    
+  
+
+  
+    
+
+    
+      
+
+      
+        
+          
+          
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+              All Regions
+            
+              Argentina
+            
+              Australia
+            
+              Austria
+            
+              Belgium (fr)
+            
+              Belgium (nl)
+            
+              Brazil
+            
+              Bulgaria
+            
+              Canada (en)
+            
+              Canada (fr)
+            
+              Catalonia
+            
+              Chile
+            
+              China
+            
+              Colombia
+            
+              Croatia
+            
+              Czech Republic
+            
+              Denmark
+            
+              Estonia
+            
+              Finland
+            
+              France
+            
+              Germany
+            
+              Greece
+            
+              Hong Kong
+            
+              Hungary
+            
+              Iceland
+            
+              India (en)
+            
+              Indonesia (en)
+            
+              Ireland
+            
+              Israel (en)
+            
+              Italy
+            
+              Japan
+            
+              Korea
+            
+              Latvia
+            
+              Lithuania
+            
+              Malaysia (en)
+            
+              Mexico
+            
+              Netherlands
+            
+              New Zealand
+            
+              Norway
+            
+              Pakistan (en)
+            
+              Peru
+            
+              Philippines (en)
+            
+              Poland
+            
+              Portugal
+            
+              Romania
+            
+              Russia
+            
+              Saudi Arabia
+            
+              Singapore
+            
+              Slovakia
+            
+              Slovenia
+            
+              South Africa
+            
+              Spain (ca)
+            
+              Spain (es)
+            
+              Sweden
+            
+              Switzerland (de)
+            
+              Switzerland (fr)
+            
+              Taiwan
+            
+              Thailand (en)
+            
+              Turkey
+            
+              US (English)
+            
+              US (Spanish)
+            
+              Ukraine
+            
+              United Kingdom
+            
+              Vietnam (en)
+            
+          
+        
+
+        
+          
+            
+              Any Time
+            
+              Past Day
+            
+              Past Week
+            
+              Past Month
+            
+              Past Year
+            
+          
+        
+      
+    
+
+    
+
+    
+      
+      
+        
+          
+            
+
+            
+              
+                
+                   
+                    
+                      
+                        wtf_string - Rust - Docs.rs
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            docs.rs/wtf-string
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        This crate provides an OsString -shaped type whose canonical storage is [u16] (WTF-16: arbitrary, ill-formed-surrogate-tolerant UTF-16, exactly what NTFS and the Win32 APIs traffic in), so the conversion happens once at the boundary from str/OsStr and never again.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        wtf8 - Rust - Docs.rs
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            docs.rs/wtf8/latest/wtf8/
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Since WTF-8 must not be used for interchange, this library deliberately does not provide access to the underlying bytes of WTF-8 strings, nor can it decode WTF-8 from arbitrary bytes.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        wtf8.rs - source - Learn Rust
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            doc.rust-lang.org/stable/src/core/wtf8.rs.html
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Source of the Rust file `library/core/src/wtf8.rs`.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        How can I get a Path from a raw C string (CStr or *const u8)?
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            stackoverflow.com/questions/46342644/how-can-i-get-a-path-from-a-raw-c-string-cstr-or-const-u8
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Here's what I've learned: Path / OsStr always use WTF-8 on Windows, and are an encoding-ignorant bag of bytes on Unix. They never ever store any paths using any "wide" encoding like UTF-16 or UCS-2. The Windows-only masquerade of OsStr is to hide the WTF-8 encoding, nothing more.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        string - Whats the most direct way to convert a Path to a *c_char ...
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            stackoverflow.com/questions/38948669/whats-the-most-direct-way-to-convert-a-path-to-a-c-char
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Before you pass a path to a C function, you must determine what encoding it's expecting the string to be in, and if it doesn't match Rust's encoding, you'll have to convert it before wrapping it in a CString.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        os_str.rs - source - Learn Rust
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            doc.rust-lang.org/src/std/ffi/os_str.rs.html
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        For example, reconstructing an `OsStr` from bytes sent 850 /// over the network or stored in a file will likely violate these safety rules. 851 /// 852 /// Due to the encoding being self-synchronizing, the bytes from [`OsStr::as_encoded_bytes`] can be 853 /// split either immediately before or immediately after any valid non-empty UTF-8 ...
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        OsStr, WTF8, as_bytes, and to_string_unchecked - libs - Rust Internals
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            internals.rust-lang.org/t/osstr-wtf8-as-bytes-and-to-string-unchecked/12694
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        And of course that's how Rust's libstd works, so any Rust crates that export a C API involving paths probably also expect UTF-8. On the other hand, I'm sure there are also libraries that pass paths to native narrow-char APIs and hence expect the active code page.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        Why does Rust have both OsStr (ing) and Path (Buf) concepts?
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            www.reddit.com/r/rust/comments/u7gcmv/why_does_rust_have_both_osstring_and_pathbuf/
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        I'm aware of the WTF-8 problem, so I'm not asking about why the classes above exist :) However, I'm confused by why both OsStr (ing) and Path (Buf) are not represented by a single (two, if we consider the owned type) type.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        In the Rust standard library, we have String, str, OsString, Path, and ...
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            news.ycombinator.com/item?id=10519932
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Paths and OsStrs aren't guaranteed to be valid UTF8, and shouldn't be provided where a proper utf8 string is expected. Path is just a convenience wrapper over OsStr that understands the platform's seperator conventions and provides convenient utilities.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        rust/library/std/src/sys/os_str/wtf8.rs at main - GitHub
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            github.com/rust-lang/rust/blob/master/library/std/src/sys/os_str/wtf8.rs
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Empowering everyone to build reliable and efficient software. - rust/library/std/src/sys/os_str/wtf8.rs at main · rust-lang/rust
+                      
+                    
+
+                    
+                  
+                
+              
+            
+
+            
+              
+              
+                
+                  
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                      
+                    
+                    
+                    
+                    
+                  
+                
+              
+            
+
+            
+              Feedback

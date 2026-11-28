@@ -1,0 +1,1513 @@
+ripgrep package versions - Repology
+	
+	
+	
+	
+	
+
+
+
+
+
+
+	
+		
+			
+				Toggle navigation
+				
+				
+				
+			
+			
+				
+			
+		
+
+		
+			
+				Projects
+				Maintainers
+				Repositories
+				Tools
+				Security
+			
+			
+				News
+				Docs
+			
+		
+	
+
+
+
+
+	
+
+	
+	Versions
+	Packages
+	Information
+	
+	History
+	
+	
+	Related
+	
+	
+	Badges
+	
+	
+	Report
+
+
+	Versions for ripgrep
+
+
+
+
+
+
+
+
+177 package(s) known
+
+
+	
+		Repository
+		Package name
+		Version
+		Category
+		Maintainer(s)
+	
+	
+		
+			Adélie Linux currentuser
+		ripgrep
+		14.1.0
+		-
+		samuel@sholland.org
+	
+	
+		
+			Adélie Linux currentuser
+		ripgrep-dbg
+		14.1.0
+		-
+		samuel@sholland.org
+	
+	
+		
+			aerynOS
+		ripgrep
+		16.0.0
+		-
+		-
+	
+	
+		
+			AIX Toolbox
+		ripgrep
+		15.1.0
+		Applications/Text
+		-
+	
+	
+		
+			Alpine Linux 3.17community
+		ripgrep
+		13.0.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.17community
+		ripgrep-bash-completion
+		13.0.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.17community
+		ripgrep-doc
+		13.0.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.17community
+		ripgrep-fish-completion
+		13.0.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.17community
+		ripgrep-zsh-completion
+		13.0.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.18community
+		ripgrep
+		13.0.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.18community
+		ripgrep-bash-completion
+		13.0.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.18community
+		ripgrep-doc
+		13.0.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.18community
+		ripgrep-fish-completion
+		13.0.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.18community
+		ripgrep-zsh-completion
+		13.0.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.19community
+		ripgrep
+		14.0.3
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.19community
+		ripgrep-bash-completion
+		14.0.3
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.19community
+		ripgrep-doc
+		14.0.3
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.19community
+		ripgrep-fish-completion
+		14.0.3
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.19community
+		ripgrep-zsh-completion
+		14.0.3
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.20community
+		ripgrep
+		14.1.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.20community
+		ripgrep-bash-completion
+		14.1.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.20community
+		ripgrep-doc
+		14.1.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.20community
+		ripgrep-fish-completion
+		14.1.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.20community
+		ripgrep-zsh-completion
+		14.1.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.21community
+		ripgrep
+		14.1.1
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.21community
+		ripgrep-bash-completion
+		14.1.1
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.21community
+		ripgrep-doc
+		14.1.1
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.21community
+		ripgrep-fish-completion
+		14.1.1
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.21community
+		ripgrep-zsh-completion
+		14.1.1
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.22community
+		ripgrep
+		14.1.1
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.22community
+		ripgrep-bash-completion
+		14.1.1
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.22community
+		ripgrep-doc
+		14.1.1
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.22community
+		ripgrep-fish-completion
+		14.1.1
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.22community
+		ripgrep-zsh-completion
+		14.1.1
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.23community
+		ripgrep
+		15.1.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.23community
+		ripgrep-bash-completion
+		15.1.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.23community
+		ripgrep-doc
+		15.1.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.23community
+		ripgrep-fish-completion
+		15.1.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.23community
+		ripgrep-zsh-completion
+		15.1.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.24community
+		ripgrep
+		15.1.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.24community
+		ripgrep-bash-completion
+		15.1.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.24community
+		ripgrep-doc
+		15.1.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.24community
+		ripgrep-fish-completion
+		15.1.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux 3.24community
+		ripgrep-zsh-completion
+		15.1.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux Edgecommunity
+		ripgrep
+		16.0.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux Edgecommunity
+		ripgrep-bash-completion
+		16.0.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux Edgecommunity
+		ripgrep-doc
+		16.0.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux Edgecommunity
+		ripgrep-fish-completion
+		16.0.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			Alpine Linux Edgecommunity
+		ripgrep-zsh-completion
+		16.0.0
+		-
+		aklitzing@gmail.com
+	
+	
+		
+			ALT Linux p11
+		ripgrep
+		15.2.0
+		File tools
+		amakeenk@altlinux.org
+	
+	
+		
+			ALT Sisyphus
+		ripgrep
+		16.0.0
+		File tools
+		amakeenk@altlinux.org
+	
+	
+		
+			AOSC
+		ripgrep
+		15.1.0
+		utils
+		fallback-mnt-aosc@repology
+	
+	
+		
+			Arch Linuxextra
+		ripgrep
+		16.0.0
+		-
+		-
+	
+	
+		
+			AUR
+		ripgrep-git
+		15.1.0.r4.57c190d5
+		-
+		ilovemikael@aur
+	
+	
+		
+			Artixworld
+		ripgrep
+		15.2.0
+		-
+		-
+	
+	
+		
+			Baulk
+		ripgrep
+		16.0.0
+		-
+		-
+	
+	
+		
+			Chimera Linuxuser
+		ripgrep
+		16.0.0
+		-
+		-
+	
+	
+		
+			Chimera Linuxuser
+		ripgrep-bashcomp
+		16.0.0
+		-
+		-
+	
+	
+		
+			Chimera Linuxuser
+		ripgrep-doc
+		16.0.0
+		-
+		-
+	
+	
+		
+			Chimera Linuxuser
+		ripgrep-fishcomp
+		16.0.0
+		-
+		-
+	
+	
+		
+			Chimera Linuxuser
+		ripgrep-man
+		16.0.0
+		-
+		-
+	
+	
+		
+			Chimera Linuxuser
+		ripgrep-zshcomp
+		16.0.0
+		-
+		-
+	
+	
+		
+			Chocolatey
+		ripgrep
+		15.2.0
+		-
+		-
+	
+	
+		
+			Chromebrew
+		ripgrep
+		15.2.0
+		-
+		-
+	
+	
+		
+			crates.io
+		ripgrep
+		16.0.0
+		-
+		-
+	
+	
+		
+			CRUX 3.7contrib
+		ripgrep
+		14.1.1
+		-
+		tbier@posteo.de
+	
+	
+		
+			CRUX 3.8contrib
+		ripgrep
+		16.0.0
+		-
+		tbier@posteo.de
+	
+	
+		
+			Debian 11bullseye/main
+		rust-ripgrep
+		12.1.1
+		misc
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			Debian 12bookworm/main
+		rust-ripgrep
+		13.0.0
+		misc
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			Debian 13trixie/main
+		rust-ripgrep
+		14.1.1
+		misc
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			Debian 14forky/main
+		rust-ripgrep
+		15.2.0
+		misc
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			Debian Unstablesid/main
+		rust-ripgrep
+		15.2.0
+		misc
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			deepin 23main
+		rust-ripgrep
+		14.1.1
+		misc
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			deepin 25main
+		rust-ripgrep
+		14.1.1
+		-
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			Devuan 4.0chimaera/main
+		rust-ripgrep
+		12.1.1
+		misc
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			Devuan Unstableunstable/main
+		rust-ripgrep
+		15.2.0
+		misc
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			EPEL 8
+		rust-ripgrep
+		14.1.1
+		Unspecified
+		-
+	
+	
+		
+			EPEL 9
+		rust-ripgrep
+		15.2.0
+		Unspecified
+		-
+	
+	
+		
+			EPEL 10
+		rust-ripgrep
+		15.2.0
+		Unspecified
+		-
+	
+	
+		
+			Exherborust
+		dev-rust/ripgrep
+		15.2.0
+		dev-rust
+		fallback-mnt-exherbo@repology
+	
+	
+		
+			Fedora 39updates
+		rust-ripgrep
+		14.1.1
+		Unspecified
+		-
+	
+	
+		
+			Fedora 39release
+		rust-ripgrep
+		13.0.0
+		Unspecified
+		-
+	
+	
+		
+			Fedora 40updates
+		rust-ripgrep
+		14.1.1
+		Unspecified
+		-
+	
+	
+		
+			Fedora 40release
+		rust-ripgrep
+		14.1.0
+		Unspecified
+		-
+	
+	
+		
+			Fedora 41updates
+		rust-ripgrep
+		14.1.1
+		Unspecified
+		-
+	
+	
+		
+			Fedora 41release
+		rust-ripgrep
+		14.1.0
+		Unspecified
+		-
+	
+	
+		
+			Fedora 42release
+		rust-ripgrep
+		14.1.1
+		Unspecified
+		-
+	
+	
+		
+			Fedora 43updates
+		rust-ripgrep
+		15.2.0
+		Unspecified
+		-
+	
+	
+		
+			Fedora 43release
+		rust-ripgrep
+		14.1.1
+		Unspecified
+		-
+	
+	
+		
+			Fedora 44updates
+		rust-ripgrep
+		15.2.0
+		Unspecified
+		-
+	
+	
+		
+			Fedora 44release
+		rust-ripgrep
+		14.1.1
+		Unspecified
+		-
+	
+	
+		
+			Fedora 45release
+		rust-ripgrep
+		15.2.0
+		Unspecified
+		-
+	
+	
+		
+			Fedora Rawhidedevelopment
+		rust-ripgrep
+		15.2.0
+		Unspecified
+		-
+	
+	
+		
+			FreeBSD Ports
+		textproc/ripgrep
+		16.0.0
+		textproc
+		petteri.valkonen@iki.fi
+	
+	
+		
+			Gentoo
+		sys-apps/ripgrep
+		16.0.0
+		sys-apps
+		mgorny@gentoo.org
+	
+	
+		
+			Gentoo
+		sys-apps/ripgrep
+		15.2.0
+		sys-apps
+		mgorny@gentoo.org
+	
+	
+		
+			GNU Guix
+		ripgrep
+		15.2.0
+		-
+		-
+	
+	
+		
+			HaikuPorts master
+		sys-apps/ripgrep
+		14.0.1
+		sys-apps
+		-
+	
+	
+		
+			Homebrew
+		ripgrep
+		HEAD
+		-
+		-
+	
+	
+		
+			Homebrew
+		ripgrep
+		16.0.0
+		-
+		-
+	
+	
+		
+			Kali Linux Rollingmain
+		rust-ripgrep
+		15.2.0
+		misc
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			KISS Community - communitycommunity
+		ripgrep
+		13.0.0
+		-
+		jslick@gmail.com
+	
+	
+		
+			LiGurOS stable
+		sys-apps/ripgrep
+		14.1.1
+		sys-apps
+		mgorny@gentoo.org
+	
+	
+		
+			LiGurOS develop
+		sys-apps/ripgrep
+		16.0.0
+		sys-apps
+		mgorny@gentoo.org
+	
+	
+		
+			LiGurOS develop
+		sys-apps/ripgrep
+		15.2.0
+		sys-apps
+		mgorny@gentoo.org
+	
+	
+		
+			MacPorts
+		ripgrep
+		16.0.0
+		textproc
+		herbygillot@github
+	
+	
+		
+			Mageia 10core/release
+		rust-ripgrep
+		15.1.0
+		Development/Rust
+		-
+	
+	
+		
+			Mageia cauldroncore/release
+		rust-ripgrep
+		15.1.0
+		Development/Rust
+		-
+	
+	
+		
+			Manjaro Stableextra
+		ripgrep
+		15.2.0
+		-
+		-
+	
+	
+		
+			Manjaro Testingextra
+		ripgrep
+		15.2.0
+		-
+		-
+	
+	
+		
+			Manjaro Unstableextra
+		ripgrep
+		16.0.0
+		-
+		-
+	
+	
+		
+			MSYS2 clang64
+		mingw-w64-clang-x86_64-ripgrep
+		16.0.0
+		-
+		-
+	
+	
+		
+			MSYS2 clangarm64
+		mingw-w64-clang-aarch64-ripgrep
+		16.0.0
+		-
+		-
+	
+	
+		
+			MSYS2 ucrt64
+		mingw-w64-ucrt-x86_64-ripgrep
+		16.0.0
+		-
+		-
+	
+	
+		
+			nixpkgs stable 24.05
+		ripgrep
+		14.1.0
+		-
+		mail@glob.in, maximilian@mbosch.me, zowoq@github
+	
+	
+		
+			nixpkgs stable 24.11
+		ripgrep
+		14.1.1
+		-
+		mail@glob.in, maximilian@mbosch.me, zowoq@github
+	
+	
+		
+			nixpkgs stable 25.05
+		ripgrep
+		14.1.1
+		-
+		mail@glob.in, maximilian@mbosch.me, zowoq@github
+	
+	
+		
+			nixpkgs stable 25.11
+		ripgrep
+		15.1.0
+		-
+		mail@glob.in, maximilian@mbosch.me, zowoq@github
+	
+	
+		
+			nixpkgs stable 26.05
+		ripgrep
+		15.1.0
+		-
+		mail@glob.in, maximilian@mbosch.me, zowoq@github
+	
+	
+		
+			nixpkgs unstable
+		ripgrep
+		15.2.0
+		-
+		mail@glob.in, maximilian@mbosch.me, zowoq@github
+	
+	
+		
+			OpenBSD Ports
+		textproc/ripgrep
+		16.0.0
+		textproc
+		tb@openbsd.org
+	
+	
+		
+			openEuler 25.03
+		rust-ripgrep
+		14.1.0
+		Unspecified
+		-
+	
+	
+		
+			OpenIndiana packageshipster
+		ripgrep
+		16.0.0
+		Applications/System Utilities
+		-
+	
+	
+		
+			OpenIndiana packageshipster
+		ripgrep
+		15.2.0
+		Applications/System Utilities
+		-
+	
+	
+		
+			OpenIndiana packageshipster
+		ripgrep
+		15.1.0
+		Applications/System Utilities
+		-
+	
+	
+		
+			openmambabase
+		ripgrep
+		16.0.0
+		Applications/Text
+		claude@openmamba.org
+	
+	
+		
+			OpenMandriva 6.0unsupported/release
+		rust-ripgrep
+		14.1.1
+		Development/Rust
+		chrols@chrols.se
+	
+	
+		
+			OpenMandriva Rollingunsupported/release
+		rust-ripgrep
+		14.1.1
+		Productivity/Text/Utilities
+		studebakerguy@thetinkeringengineer.com
+	
+	
+		
+			OpenMandriva Cookerunsupported/release
+		rust-ripgrep
+		14.1.1
+		Productivity/Text/Utilities
+		studebakerguy@thetinkeringengineer.com
+	
+	
+		
+			openSUSE Leap 15.5main/oss
+		ripgrep
+		13.0.0
+		Productivity/Text/Utilities
+		-
+	
+	
+		
+			openSUSE Leap 15.6main/oss
+		ripgrep
+		13.0.0
+		Productivity/Text/Utilities
+		-
+	
+	
+		
+			openSUSE Tumbleweedsrc-oss
+		ripgrep
+		15.2.0
+		Productivity/Text/Utilities
+		-
+	
+	
+		
+			OpenWrt 23.05 x86_64packages
+		ripgrep
+		13.0.0
+		utils
+		lu_zero@luminem.org
+	
+	
+		
+			Parabolaextra
+		ripgrep
+		15.2.0
+		-
+		-
+	
+	
+		
+			Pardus 21main
+		rust-ripgrep
+		12.1.1
+		misc
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			Parrotparrot-updates/main
+		rust-ripgrep
+		14.1.1
+		utils
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			Parrotparrot/main
+		rust-ripgrep
+		14.1.1
+		misc
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			pkgsrc-2026Q2
+		textproc/ripgrep
+		15.1.0
+		textproc
+		pkgsrc-users@netbsd.org
+	
+	
+		
+			pkgsrc-2026Q3
+		textproc/ripgrep
+		15.2.0
+		textproc
+		pkgsrc-users@netbsd.org
+	
+	
+		
+			pkgsrc current
+		textproc/ripgrep
+		16.0.0
+		textproc
+		pkgsrc-users@netbsd.org
+	
+	
+		
+			PLD Linux
+		ripgrep
+		15.2.0
+		-
+		-
+	
+	
+		
+			PureOS byzantiumbyzantium/main
+		rust-ripgrep
+		12.1.1
+		utils
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			PureOS landinglanding/main
+		rust-ripgrep
+		14.1.1
+		utils
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			Raspbian Oldstablemain
+		rust-ripgrep
+		13.0.0
+		misc
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			Raspbian Stablemain
+		rust-ripgrep
+		14.1.1
+		misc
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			Raspbian Testingmain
+		rust-ripgrep
+		15.2.0
+		misc
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			Ravenports
+		ripgrep
+		16.0.0
+		rust
+		kraileth@elderlinux.org
+	
+	
+		
+			Rosa 2021.1contrib/release
+		ripgrep
+		14.1.0
+		Text tools
+		a.proklov@rosalinux.ru
+	
+	
+		
+			Rosa 13contrib/release
+		ripgrep
+		15.2.0
+		Text tools
+		temap@mail.ru
+	
+	
+		
+			Salix 14.2
+		ripgrep
+		11.0.2
+		-
+		-
+	
+	
+		
+			Scoopmain
+		ripgrep
+		16.0.0
+		-
+		-
+	
+	
+		
+			SlackBuilds
+		system/ripgrep
+		15.2.0
+		system
+		andrew.clemons@gmail.com
+	
+	
+		
+			Solus
+		ripgrep
+		16.0.0
+		programming.tools
+		david@davidjharder.ca
+	
+	
+		
+			Solus
+		ripgrep-dbginfo
+		16.0.0
+		debug
+		david@davidjharder.ca
+	
+	
+		
+			Spack
+		ripgrep
+		15.2.0
+		-
+		alecbcs@spack, mcmehrtens@spack
+	
+	
+		
+			stal/IX
+		bin/rip/grep
+		15.2.0
+		bin
+		anton@samokhvalov.xyz
+	
+	
+		
+			stal/IX dev
+		bin/rip/grep
+		16.0.0
+		bin
+		anton@samokhvalov.xyz
+	
+	
+		
+			T2 SDE
+		ripgrep
+		16.0.0
+		base/development
+		rene@exactco.de
+	
+	
+		
+			Termux
+		ripgrep
+		16.0.0
+		-
+		termux@github
+	
+	
+		
+			Ubuntu 20.04focal-updates/universe
+		rust-ripgrep
+		11.0.2
+		universe/misc
+		ubuntu-devel-discuss@lists.ubuntu.com, sylvestre@debian.org
+	
+	
+		
+			Ubuntu 20.04focal/universe
+		rust-ripgrep
+		11.0.2
+		universe/misc
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			Ubuntu 22.04jammy-updates/universe
+		rust-ripgrep
+		13.0.0
+		universe/misc
+		ubuntu-devel-discuss@lists.ubuntu.com, sylvestre@debian.org
+	
+	
+		
+			Ubuntu 22.04jammy/universe
+		rust-ripgrep
+		13.0.0
+		universe/misc
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			Ubuntu 24.04noble/universe
+		rust-ripgrep
+		14.1.0
+		universe/misc
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			Ubuntu 25.04plucky/universe
+		rust-ripgrep
+		14.1.1
+		universe/misc
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			Ubuntu 25.10questing/universe
+		rust-ripgrep
+		14.1.1
+		universe/misc
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			Ubuntu 26.04resolute/universe
+		rust-ripgrep
+		15.1.0
+		universe/misc
+		ubuntu-devel-discuss@lists.ubuntu.com, sylvestre@debian.org
+	
+	
+		
+			Ubuntu 26.10stonking/universe
+		rust-ripgrep
+		15.2.0
+		universe/misc
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			Ubuntu 27.04tenacious/universe
+		rust-ripgrep
+		15.2.0
+		universe/misc
+		pkg-rust-maintainers@alioth-lists.debian.net, sylvestre@debian.org
+	
+	
+		
+			Void Linux x86_64x86_64
+		ripgrep
+		16.0.0
+		-
+		leah@vuxu.org
+	
+	
+		
+			WakeMeOpsterminal
+		ripgrep
+		15.2.0
+		-
+		ops2deb@upciti.com
+	
+	
+		
+			WakeMeOpsterminal
+		ripgrep
+		15.1.0
+		-
+		ops2deb@upciti.com
+	
+	
+		
+			WakeMeOpsterminal
+		ripgrep
+		15.0.0
+		-
+		ops2deb@upciti.com
+	
+	
+		
+			WakeMeOpsterminal
+		ripgrep
+		14.1.1
+		-
+		ops2deb@upciti.com
+	
+	
+		
+			WakeMeOpsterminal
+		ripgrep
+		14.1.0
+		-
+		ops2deb@upciti.com
+	
+	
+		
+			WakeMeOpsterminal
+		ripgrep
+		14.0.3
+		-
+		ops2deb@upciti.com
+	
+	
+		
+			Wikidata
+		ripgrep
+		16.0.0
+		-
+		-
+	
+
+
+
+
+
+
+	
+		
+			GitHub repositories:
+			webapp,
+			updater,
+			ruleset
+		
+		
+			Copyright (C) 2016-2026 Dmitry Marakasov
+			Code licensed under GPLv3+.

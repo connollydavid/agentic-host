@@ -1,0 +1,191 @@
+wtf8 - Rust
+
+
+
+
+
+    
+        
+            
+
+                
+                
+                    
+                    Docs.rs
+                
+    
+            
+                
+                wtf8-0.1.0
+            
+                
+                
+                    
+                        wtf8 0.1.0
+                        
+                    
+                         Permalink
+                        
+                    
+                        
+                             Docs.rs crate page
+                        
+                    
+                            
+                            MIT
+                        
+                            
+                                 21 November 2026
+                            
+                        
+
+                
+                    
+                        
+                            Links
+
+                            
+                                    
+                                         Repository
+                                    
+                                
+                                
+                                     crates.io
+                                
+                            
+
+                            
+                            
+                                
+                                     Source
+                                
+                            
+                        
+                    
+                        
+                            Owners
+                                    
+                                         SimonSapin
+                                    
+                                
+                    
+                
+
+                
+                    
+                        
+                            Dependencies
+
+                            
+                            
+                                
+                                    
+                                        
+                                    
+                                
+                            
+                        
+                    
+
+                    
+                        
+                            Versions
+
+                            
+                                
+                                    
+                                
+                            
+                        
+                    
+                
+                    
+                    
+                    
+                        
+                            
+                                
+                                    
+                                        97.22%
+                                        of the crate is documented
+                                    
+                                
+                            
+                        
+                    
+        
+                
+                    
+                    Platform
+                
+
+                
+                
+            x86_64-unknown-linux-gnu
+        
+            
+                
+                    
+                    Feature flags
+                
+            
+        
+    
+    
+
+                
+                
+
+                
+                    
+                        docs.rs
+                         About docs.rs Badges Builds Metadata Shorthand URLs Download Rustdoc JSON Build queue Privacy policy
+                        
+                    
+                
+                
+                        Rust
+                        
+                            Rust website
+                            The Book
+
+                            Standard Library API Reference
+
+                            Rust by Example
+
+                            The Cargo Guide
+
+                            Clippy Documentation
+                        
+                    
+                
+                
+                
+                    
+                        
+                    
+
+                    
+                    
+                    
+                
+            
+        
+    
+
+
+
+
+
+
+Skip to main contentCrate wtf8wtf80.1.0All ItemsCrate ItemsStructsCrate wtf8 Copy item pathSource Expand descriptionImplementation of the WTF-8 encoding.
+This library uses Rust’s type system to maintain
+well-formedness,
+like the String and &str types do for UTF-8.
+Since WTF-8 must not be used
+for interchange,
+this library deliberately does not provide access to the underlying bytes
+of WTF-8 strings,
+nor can it decode WTF-8 from arbitrary bytes.
+WTF-8 strings can be obtained from UTF-8, UTF-16, or code points.
+Structs§CodePointA Unicode code point: from U+0000 to U+10FFFF.IllFormedUtf16CodeUnitsWtf8A borrowed slice of well-formed WTF-8 data.Wtf8BufAn owned, growable string of well-formed WTF-8 data.Wtf8CodePointsIterator for the code points of a WTF-8 string.

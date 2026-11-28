@@ -1,0 +1,42 @@
+{
+  "arm": "samber",
+  "task": "selection/simpleqa-0002",
+  "draw": "simpleqa-0002",
+  "adapter": "samber",
+  "adapter_result": "excluded",
+  "excluded": true,
+  "reused": false,
+  "rerun_of": "",
+  "break_class": "arm",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 5631.2,
+  "prompt_tokens": 114792,
+  "completion_tokens": 13535,
+  "tool_calls": 12,
+  "search_provider": "exa",
+  "native_search": [
+    "html.duckduckgo.com",
+    "lite.duckduckgo.com",
+    "www.bing.com"
+  ],
+  "websearch_calls": 22,
+  "search_engine_fetches": [
+    "https://html.duckduckgo.com/html/?q=%22Radcliffe+College%22+women%27s+liberal+arts+college+Cambridge+Massachusetts+merged+Harvard+1999",
+    "https://html.duckduckgo.com/html/?q=%22non-merger+merger%22+Radcliffe+Harvard+1977",
+    "https://www.bing.com/search?q=Radcliffe+%22coordinate+college%22+Harvard+history",
+    "https://lite.duckduckgo.com/lite/?q=%22Radcliffe+College%22+women%27s+college+Cambridge+1999+Harvard+Gazette"
+  ],
+  "replies": 114,
+  "model_preflight": "ok",
+  "native_files": 5,
+  "contract_ok": false,
+  "contract_reason": "The report cites 36 source URL(s), but the run fetched 19 of them; the ledger cannot carry a quote for a page the run never fetched.",
+  "rubric": {
+    "status": "excluded",
+    "reason": "The report cites 36 source URL(s), but the run fetched 19 of them; the ledger cannot carry a quote for a page the run never fetched.",
+    "max": 16
+  },
+  "valid": false,
+  "score": 0
+}

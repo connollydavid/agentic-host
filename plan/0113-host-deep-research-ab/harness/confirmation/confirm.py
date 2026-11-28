@@ -218,8 +218,8 @@ def main(argv: list[str]) -> int:
         return 0
     if not args.key:
         parser.error("--key is required; the operator holds the fresh-2 key")
-    tasks, _summary, record = load_tasks(sealed, sets, Path(args.key))
     arm = locked_arm()
+    tasks, _summary, record = load_tasks(sealed, sets, Path(args.key))
     arms = [arm, "null"]
     if DRAWS.exists() and any(DRAWS.rglob("score.json")) and not args.force:
         fail(f"confirmation draws already exist under {DRAWS}; a re-run needs --force")

@@ -1,0 +1,33 @@
+{
+  "arm": "weizhena",
+  "task": "selection/house-path-crates",
+  "draw": "house-path-crates",
+  "adapter": "weizhena",
+  "adapter_result": "excluded",
+  "excluded": true,
+  "reused": false,
+  "rerun_of": "",
+  "break_class": "arm",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 4257.6,
+  "prompt_tokens": 53740,
+  "completion_tokens": 7125,
+  "tool_calls": 22,
+  "search_provider": "none",
+  "native_search": [],
+  "websearch_calls": 0,
+  "search_engine_fetches": [],
+  "replies": 90,
+  "model_preflight": "ok",
+  "native_files": 4,
+  "contract_ok": false,
+  "contract_reason": "The result JSON carries 2 source URL(s) but the report cites no quote or locator; the ledger cannot be populated.",
+  "rubric": {
+    "status": "excluded",
+    "reason": "The result JSON carries 2 source URL(s) but the report cites no quote or locator; the ledger cannot be populated.",
+    "max": 16
+  },
+  "valid": false,
+  "score": 0
+}

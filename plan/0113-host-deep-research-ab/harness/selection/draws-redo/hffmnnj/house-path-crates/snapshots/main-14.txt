@@ -1,0 +1,423 @@
+[Skip to content](#start-of-content)
+
+## Navigation Menu
+
+[](/)
+
+[Sign in](/login?return_to=https%3A%2F%2Fgithub.com%2Fdylni%2Fos_str_bytes)
+
+-
+
+  Products
+
+  -
+
+    Platform
+
+    - [GitHubRepository hosting, code review, and collaboration](https://github.com/platform)
+
+    - [CopilotAI coding agent for tasks, projects, and automated work](https://github.com/features/copilot)
+
+  -
+
+    Build & Ship
+
+    - [ActionsCI/CD and automation](https://github.com/features/actions)
+
+    - [Code QualityQuality analysis, fixes, and enforcement](https://github.com/features/code-quality)
+
+    - [CodespacesCloud development environments](https://github.com/features/codespaces)
+
+  -
+
+    Secure
+
+    - [Code SecurityVulnerability detection and remediation](https://github.com/security/advanced-security/code-security)
+
+    - [Secret ProtectionSecret scanning and leak prevention](https://github.com/security/advanced-security/secret-protection)
+
+  [All Features](https://github.com/features)
+
+-
+
+  Developers
+
+  -
+
+    Learn
+
+    - [Documentation](https://docs.github.com/en)
+
+    - [Training](https://learn.github.com/skills)
+
+    - [Certifications](https://learn.github.com/credentials)
+
+  -
+
+    Build
+
+    - [Build with Copilot](https://github.com/features/ai)
+
+    - [Customize Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-copilot-overview)
+
+    - [Integrations](https://github.com/marketplace)
+
+  -
+
+    Explore
+
+    - [Trending repos](https://github.com/trending)
+
+    - [GitHub Sponsors](https://github.com/open-source/sponsors)
+
+    - [Developer articles](https://github.com/resources/articles)
+
+  -
+
+    Changelog
+
+    - [ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.](https://github.blog/changelog/)
+
+-
+
+  Businesses
+
+  -
+
+    By Stage
+
+    - [Enterprises](https://github.com/enterprise)
+
+    - [Team](https://github.com/team)
+
+    - [Startups](https://github.com/enterprise/startups)
+
+    - [Nonprofits](https://github.com/solutions/industry/nonprofits)
+
+  -
+
+    By Industry
+
+    - [Healthcare](https://github.com/solutions/industry/healthcare)
+
+    - [Financial services](https://github.com/solutions/industry/financial-services)
+
+    - [Manufacturing](https://github.com/solutions/industry/manufacturing)
+
+    - [Government](https://github.com/solutions/industry/government)
+
+    - [See all industries](https://github.com/solutions/industry)
+
+  -
+
+    Evaluate GitHub
+
+    - [Why GitHub](https://github.com/why-github)
+
+    - [Customer Stories](https://github.com/customer-stories)
+
+    - [Business insights](https://github.com/solutions/executive-insights)
+
+    - [Trust Center](https://github.com/trust-center)
+
+  -
+
+    Add-ons
+
+    - [GitHub Advanced SecurityEnterprise-grade code security](https://github.com/security/advanced-security)
+
+    - [Copilot for businessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+
+    - [Premium SupportEnterprise-grade 24/7 support](https://github.com/enterprise/premium-support)
+
+-
+
+  Resources
+
+  -
+
+    Learn & Connect
+
+    - [Documentation](https://docs.github.com/en)
+
+    - [Resource center](https://github.com/resources)
+
+    - [Blog](https://github.blog/)
+
+    - [Events & webinars](https://github.com/resources/events)
+
+    - [Community Forum](https://github.com/orgs/community/discussions)
+
+    - [Customer Stories](https://github.com/customer-stories)
+
+    - [Integrations](https://github.com/marketplace)
+
+  -
+
+    Support
+
+    - [Customer support](https://help.github.com/)
+
+    - [Training](https://learn.github.com/skills)
+
+    - [GitHub Status](https://www.githubstatus.com/)
+
+  -
+
+    Company
+
+    - [About](https://github.com/about)
+
+    - [Partners](https://github.com/partners)
+
+    - [Changelog](https://github.blog/changelog/)
+
+  -
+
+    GitHub Universe
+
+    - [GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.](https://githubuniverse.com/)
+
+- [Pricing](https://github.com/pricing)
+
+Search
+
+[Sign in](/login?return_to=https%3A%2F%2Fgithub.com%2Fdylni%2Fos_str_bytes)
+
+[Sign up](/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E&source=header-repo&source_repo=dylni%2Fos_str_bytes)
+
+1. [dylni](/dylni)
+
+2. [os\_str\_bytes](/dylni/os_str_bytes)
+
+## Repository navigation
+
+- [Code](/dylni/os_str_bytes)
+
+- [Issues](/dylni/os_str_bytes/issues)
+
+- [Pull requests](/dylni/os_str_bytes/pulls)
+
+- [Actions](/dylni/os_str_bytes/actions)
+
+- [Security and quality](/dylni/os_str_bytes/security)
+
+- [Insights](/dylni/os_str_bytes/pulse)
+
+More items
+
+![dylni](https://avatars.githubusercontent.com/u/46035563?s=60&v=4)
+
+**[os\_str\_bytes](/dylni/os_str_bytes)**
+
+Public
+
+- Sponsor
+
+- [Notifications](/login?return_to=%2Fdylni%2Fos_str_bytes)
+
+- [Fork (11)](/login?return_to=%2Fdylni%2Fos_str_bytes)
+
+- [Star (75)](/login?return_to=%2Fdylni%2Fos_str_bytes)
+
+## About
+
+Lossless functionality for platform-native strings.
+
+[crates.io/crates/os\_str\_bytes](https://crates.io/crates/os_str_bytes)
+
+### Resources
+
+[Readme](#readme-ov-file)
+
+Apache-2.0, MIT licenses found
+
+[Activity](/dylni/os_str_bytes/activity)
+
+### Stars
+
+**75** stars
+
+### Watchers
+
+**4** watching
+
+### Forks
+
+[**11** forks](/dylni/os_str_bytes/forks)
+
+[Report repository](/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fdylni%2Fos_str_bytes&report=dylni+%28user%29)
+
+master
+
+[Branches](/dylni/os_str_bytes/branches)[Tags](/dylni/os_str_bytes/tags)
+
+[](/dylni/os_str_bytes/branches)[](/dylni/os_str_bytes/tags)
+
+Go to file
+
+Code
+
+## Latest commit
+
+ 
+
+## History
+
+[265 Commits](/dylni/os_str_bytes/commits/master/)
+
+[](/dylni/os_str_bytes/commits/master/)
+
+## Folders and files
+
+Name | Name | Last commit message | Last commit date
+
+[.github](/dylni/os_str_bytes/tree/master/.github ".github") | [.github](/dylni/os_str_bytes/tree/master/.github ".github") |  |
+
+[src](/dylni/os_str_bytes/tree/master/src "src") | [src](/dylni/os_str_bytes/tree/master/src "src") |  |
+
+[tests](/dylni/os_str_bytes/tree/master/tests "tests") | [tests](/dylni/os_str_bytes/tree/master/tests "tests") |  |
+
+[.gitignore](/dylni/os_str_bytes/blob/master/.gitignore ".gitignore") | [.gitignore](/dylni/os_str_bytes/blob/master/.gitignore ".gitignore") |  |
+
+[COPYRIGHT](/dylni/os_str_bytes/blob/master/COPYRIGHT "COPYRIGHT") | [COPYRIGHT](/dylni/os_str_bytes/blob/master/COPYRIGHT "COPYRIGHT") |  |
+
+[Cargo.toml](/dylni/os_str_bytes/blob/master/Cargo.toml "Cargo.toml") | [Cargo.toml](/dylni/os_str_bytes/blob/master/Cargo.toml "Cargo.toml") |  |
+
+[LICENSE-APACHE](/dylni/os_str_bytes/blob/master/LICENSE-APACHE "LICENSE-APACHE") | [LICENSE-APACHE](/dylni/os_str_bytes/blob/master/LICENSE-APACHE "LICENSE-APACHE") |  |
+
+[LICENSE-MIT](/dylni/os_str_bytes/blob/master/LICENSE-MIT "LICENSE-MIT") | [LICENSE-MIT](/dylni/os_str_bytes/blob/master/LICENSE-MIT "LICENSE-MIT") |  |
+
+[README.md](/dylni/os_str_bytes/blob/master/README.md "README.md") | [README.md](/dylni/os_str_bytes/blob/master/README.md "README.md") |  |
+
+[rustfmt.toml](/dylni/os_str_bytes/blob/master/rustfmt.toml "rustfmt.toml") | [rustfmt.toml](/dylni/os_str_bytes/blob/master/rustfmt.toml "rustfmt.toml") |  |
+
+View all files
+
+## Repository files navigation
+
+- [README](#)
+
+- [Apache-2.0 license](#)
+
+- [MIT license](#)
+
+More items
+
+# OsStr Bytes
+
+[](#osstr-bytes)
+
+This crate provides additional functionality for [`OsStr`](https://doc.rust-lang.org/std/ffi/struct.OsStr.html) and [`OsString`](https://doc.rust-lang.org/std/ffi/struct.OsString.html), without resorting to panics or corruption for invalid UTF-8. Thus, familiar methods from [`str`](https://doc.rust-lang.org/std/primitive.str.html) and [`String`](https://doc.rust-lang.org/std/string/struct.String.html) can be used.
+
+[![GitHub Build Status](https://github.com/dylni/os_str_bytes/actions/workflows/build.yml/badge.svg?branch=master)](https://github.com/dylni/os_str_bytes/actions/workflows/build.yml?query=branch%3Amaster)
+
+## Usage
+
+[](#usage)
+
+Add the following lines to your "Cargo.toml" file:
+
+```
+[dependencies]
+os_str_bytes = "7.2"
+```
+
+See the [documentation](https://docs.rs/os_str_bytes) for available functionality and examples.
+
+## Rust version support
+
+[](#rust-version-support)
+
+The minimum supported Rust toolchain version depends on the platform:
+
+| Target | Target Triple | Minimum Version |
+| --- | --- | --- |
+| Fortanix | `*-fortanix-*-sgx` | nightly ([`sgx_platform`](https://doc.rust-lang.org/unstable-book/library-features/sgx-platform.html)) |
+| HermitCore | `*-*-hermit` | nightly ([`rust-toolchain.toml`](https://github.com/hermit-os/hermit-rs/blob/5f148e3f97d24e1a142d68b649c31579d8f499ba/rust-toolchain.toml#L2)) |
+| SOLID | `*-*-solid_asp3(-*)` | 1\.81.0 |
+| UEFI | `*-*-uefi` | nightly ([`uefi_std`](https://doc.rust-lang.org/unstable-book/library-features/uefi-std.html)) |
+| Unix | Unix | 1\.81.0 |
+| WASI | `*-wasi*` | 1\.81.0 |
+| WebAssembly | `wasm32-*-unknown` | 1\.81.0 |
+| Windows | `*-*-windows-*` | 1\.81.0 |
+| Xous | `*-*-xous-*` | 1\.81.0 |
+
+Minor version updates may increase these version requirements. However, the previous two Rust releases will always be supported. If the minimum Rust version must not be increased, use a tilde requirement to prevent updating this crate's minor version:
+
+```
+[dependencies]
+os_str_bytes = "~7.2"
+```
+
+## License
+
+[](#license)
+
+Licensing terms are specified in [COPYRIGHT](https://github.com/dylni/os_str_bytes/blob/master/COPYRIGHT).
+
+Unless you explicitly state otherwise, any contribution submitted for inclusion in this crate, as defined in [LICENSE-APACHE](https://github.com/dylni/os_str_bytes/blob/master/LICENSE-APACHE), shall be licensed according to [COPYRIGHT](https://github.com/dylni/os_str_bytes/blob/master/COPYRIGHT), without any additional terms or conditions.
+
+## About
+
+Lossless functionality for platform-native strings.
+
+[crates.io/crates/os\_str\_bytes](https://crates.io/crates/os_str_bytes)
+
+### Resources
+
+[Readme](#readme-ov-file)
+
+Apache-2.0, MIT licenses found
+
+[Activity](/dylni/os_str_bytes/activity)
+
+### Stars
+
+**75** stars
+
+### Watchers
+
+**4** watching
+
+### Forks
+
+[**11** forks](/dylni/os_str_bytes/forks)
+
+[Report repository](/contact/report-content?content_url=https%3A%2F%2Fgithub.com%2Fdylni%2Fos_str_bytes&report=dylni+%28user%29)
+
+## Releases
+
+## Sponsor this project
+
+## Packages
+
+## Used by
+
+## Contributors
+
+## Languages
+
+## Footer
+
+[](https://github.com) © 2026 GitHub, Inc.
+
+### Footer navigation
+
+- [Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
+
+- [Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
+
+- [Security](https://github.com/security)
+
+- [Status](https://www.githubstatus.com/)
+
+- [Community](https://github.community/)
+
+- [Docs](https://docs.github.com/)
+
+- [Contact](https://support.github.com?tags=dotcom-footer)
+
+- Manage cookies
+
+- Do not share my personal information

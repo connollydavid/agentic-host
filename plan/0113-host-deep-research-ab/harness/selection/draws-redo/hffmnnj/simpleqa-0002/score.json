@@ -1,0 +1,66 @@
+{
+  "arm": "hffmnnj",
+  "task": "selection/simpleqa-0002",
+  "draw": "simpleqa-0002",
+  "adapter": "hffmnnj",
+  "adapter_result": "valid",
+  "excluded": false,
+  "reused": false,
+  "rerun_of": "",
+  "break_class": "none",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 269.8,
+  "prompt_tokens": 28666,
+  "completion_tokens": 2987,
+  "tool_calls": 11,
+  "search_provider": "none",
+  "native_search": [],
+  "websearch_calls": 0,
+  "search_engine_fetches": [],
+  "replies": 10,
+  "model_preflight": "ok",
+  "native_files": 4,
+  "contract_ok": true,
+  "contract_reason": "",
+  "rubric": {
+    "status": "scored",
+    "task": "selection/simpleqa-0002",
+    "kind": "known-answer",
+    "components": {
+      "citation_support": 6.0,
+      "known_answer": 4,
+      "must_cover": null,
+      "numerals": 2,
+      "prose": 3
+    },
+    "max": 16,
+    "score": 15.0,
+    "citation_pass": true,
+    "notes": {
+      "cited_sentences": 2,
+      "supported_sentences": 2,
+      "numerals": [
+        "04",
+        "8",
+        "04",
+        "8",
+        "1879",
+        "1894,",
+        "04",
+        "8",
+        "1,",
+        "1999",
+        "04",
+        "8",
+        "8"
+      ],
+      "unsupported_numerals": [
+        "1894,"
+      ],
+      "prose_matches": 0
+    }
+  },
+  "valid": true,
+  "score": 15.0
+}

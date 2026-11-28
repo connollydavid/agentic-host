@@ -1,0 +1,13 @@
+{
+  "valid": true,
+  "route": "claude-agent/opus",
+  "model": "claude-opus-5-5",
+  "prompt_sha256": "eb5e333530e6bcdccec4e64a03cfee9c13eb550200c08b59eb11c2577080d136",
+  "reply_sha256": "c0d09cdac702648e3a158d6f7f73d8e9384494a786a0b32f7a13632b63d379d0",
+  "cost_usd": 0.1322006,
+  "completeness": 4,
+  "creativity": 3,
+  "score": 7,
+  "rationale": "The report answers the question directly: 2 April 2019. It gives the day, month and year separately. A source ledger entry backs the date, and the cited PR Newswire release carries the exact title from the question. There are no must-cover entities, so completeness depends only on whether the answer is correct and supported, and it is. On creativity, the report does more than list facts. It flags a similar Canon release from 2 April 2018 that launched three lenses and explains why the two-lens 2019 announcement is the right match. It also names the two models (CJ18ex28B and CJ15ex8.5B) and places the launch at NAB Show 2019. Weaknesses: a lot of the text is workflow narration (outline setup, validation status) that adds no value, and the claim about the 2018 release is not backed by any entry in the ledger. A single source is enough for a simple factual question but leaves little room for cross-checking.",
+  "task": "selection/simpleqa-1000"
+}

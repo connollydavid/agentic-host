@@ -1,0 +1,1354 @@
+[ Docs.rs](/)
+
+- [ bstr-1.14.0](# "A string type that is not required to be valid UTF-8.")
+
+  - bstr 1\.14.0
+
+  - [ Permalink](/bstr/1.14.0/bstr/struct.BString.html "Get a link to this specific version")
+
+  - [ Docs.rs crate page](/crate/bstr/latest "See bstr in docs.rs")
+
+  - [MIT](https://spdx.org/licenses/MIT) OR [Apache-2.0](https://spdx.org/licenses/Apache-2.0)
+
+  - 18 November 2026
+
+  - Links
+
+  - [ Repository](https://github.com/BurntSushi/bstr)
+
+  - [ crates.io](https://crates.io/crates/bstr "See bstr in crates.io")
+
+  - [ Source](/crate/bstr/latest/source/ "Browse source of bstr-1.14.0")
+
+  - Owners
+
+  - [ BurntSushi](https://crates.io/users/BurntSushi)
+
+  - Dependencies
+
+  -
+
+    - [ memchr ^2.7.1 *normal*](/memchr/^2.7.1/)
+
+    - [ regex-automata ^0.4.1 *normal* *optional*](/regex-automata/^0.4.1/)
+
+    - [ serde\_core ^1.0.85 *normal* *optional*](/serde_core/^1.0.85/)
+
+    - [ quickcheck ^1 *dev*](/quickcheck/^1/)
+
+    - [ ucd-parse ^0.1.3 *dev*](/ucd-parse/^0.1.3/)
+
+    - [ unicode-segmentation ^1.2.1 *dev*](/unicode-segmentation/^1.2.1/)
+
+  - Versions
+
+  -
+
+  - [ **100%** of the crate is documented](/crate/bstr/latest)
+
+- [ Platform](#)
+
+  - [x86\_64-unknown-linux-gnu](/crate/bstr/latest/target-redirect/bstr/struct.BString.html)
+
+- [ Feature flags](/crate/bstr/latest/features "Browse available feature flags of bstr-1.14.0")
+
+-
+
+- [docs.rs](#)
+
+  - [ About docs.rs](/about)
+
+  - [ Badges](/about/badges)
+
+  - [ Builds](/about/builds)
+
+  - [ Metadata](/about/metadata)
+
+  - [ Shorthand URLs](/about/redirections)
+
+  - [ Download](/about/download)
+
+  - [ Rustdoc JSON](/about/rustdoc-json)
+
+  - [ Build queue](/releases/queue)
+
+  - [ Privacy policy](https://foundation.rust-lang.org/policies/privacy-policy/#docs.rs)
+
+- [Rust](#)
+
+  - [Rust website](https://www.rust-lang.org/)
+
+  - [The Book](https://doc.rust-lang.org/book/)
+
+  - [Standard Library API Reference](https://doc.rust-lang.org/std/)
+
+  - [Rust by Example](https://doc.rust-lang.org/rust-by-example/)
+
+  - [The Cargo Guide](https://doc.rust-lang.org/cargo/guide/)
+
+  - [Clippy Documentation](https://doc.rust-lang.org/nightly/clippy)
+
+[Skip to main content](#main-content)
+
+## [BString](#)
+
+## [bstr](../bstr/index.html)1\.14.0
+
+## [BString](#)
+
+### [Sections](#)
+
+- [Examples](#examples "Examples")
+
+- [Deref](#deref "Deref")
+
+- [Representation](#representation "Representation")
+
+### [Associated Functions](#implementations)
+
+- [new](#method.new "new")
+
+### [Methods from Deref\<Target=Vec\<u8\>\>](#deref-methods-Vec%3Cu8%3E)
+
+- [allocator](#method.allocator "allocator")
+
+- [append](#method.append "append")
+
+- [as\_mut\_ptr](#method.as_mut_ptr "as_mut_ptr")
+
+- [as\_mut\_slice](#method.as_mut_slice "as_mut_slice")
+
+- [as\_non\_null](#method.as_non_null "as_non_null")
+
+- [as\_ptr](#method.as_ptr "as_ptr")
+
+- [as\_slice](#method.as_slice "as_slice")
+
+- [capacity](#method.capacity "capacity")
+
+- [clear](#method.clear "clear")
+
+- [dedup](#method.dedup "dedup")
+
+- [dedup\_by](#method.dedup_by "dedup_by")
+
+- [dedup\_by\_key](#method.dedup_by_key "dedup_by_key")
+
+- [drain](#method.drain "drain")
+
+- [extend\_from\_slice](#method.extend_from_slice "extend_from_slice")
+
+- [extend\_from\_within](#method.extend_from_within "extend_from_within")
+
+- [extract\_if](#method.extract_if "extract_if")
+
+- [insert](#method.insert "insert")
+
+- [insert\_mut](#method.insert_mut "insert_mut")
+
+- [is\_empty](#method.is_empty "is_empty")
+
+- [len](#method.len "len")
+
+- [peek\_mut](#method.peek_mut "peek_mut")
+
+- [pop](#method.pop "pop")
+
+- [pop\_if](#method.pop_if "pop_if")
+
+- [push](#method.push "push")
+
+- [push\_mut](#method.push_mut "push_mut")
+
+- [push\_within\_capacity](#method.push_within_capacity "push_within_capacity")
+
+- [remove](#method.remove "remove")
+
+- [reserve](#method.reserve "reserve")
+
+- [reserve\_exact](#method.reserve_exact "reserve_exact")
+
+- [resize](#method.resize "resize")
+
+- [resize\_with](#method.resize_with "resize_with")
+
+- [retain](#method.retain "retain")
+
+- [retain\_mut](#method.retain_mut "retain_mut")
+
+- [retain\_unstable](#method.retain_unstable "retain_unstable")
+
+- [set\_len](#method.set_len "set_len")
+
+- [shrink\_to](#method.shrink_to "shrink_to")
+
+- [shrink\_to\_fit](#method.shrink_to_fit "shrink_to_fit")
+
+- [spare\_capacity\_mut](#method.spare_capacity_mut "spare_capacity_mut")
+
+- [splice](#method.splice "splice")
+
+- [split\_at\_spare\_mut](#method.split_at_spare_mut "split_at_spare_mut")
+
+- [split\_off](#method.split_off "split_off")
+
+- [swap\_remove](#method.swap_remove "swap_remove")
+
+- [truncate](#method.truncate "truncate")
+
+- [try\_remove](#method.try_remove "try_remove")
+
+- [try\_reserve](#method.try_reserve "try_reserve")
+
+- [try\_reserve\_exact](#method.try_reserve_exact "try_reserve_exact")
+
+- [try\_shrink\_to](#method.try_shrink_to "try_shrink_to")
+
+- [try\_shrink\_to\_fit](#method.try_shrink_to_fit "try_shrink_to_fit")
+
+### [Methods from Deref\<Target=\[T\]\>](#deref-methods-%5BT%5D)
+
+- [align\_to](#method.align_to "align_to")
+
+- [align\_to\_mut](#method.align_to_mut "align_to_mut")
+
+- [array\_windows](#method.array_windows "array_windows")
+
+- [as\_array](#method.as_array "as_array")
+
+- [as\_chunks](#method.as_chunks "as_chunks")
+
+- [as\_chunks\_mut](#method.as_chunks_mut "as_chunks_mut")
+
+- [as\_chunks\_unchecked](#method.as_chunks_unchecked "as_chunks_unchecked")
+
+- [as\_chunks\_unchecked\_mut](#method.as_chunks_unchecked_mut "as_chunks_unchecked_mut")
+
+- [as\_mut\_array](#method.as_mut_array "as_mut_array")
+
+- [as\_mut\_ptr](#method.as_mut_ptr-1 "as_mut_ptr")
+
+- [as\_mut\_ptr\_range](#method.as_mut_ptr_range "as_mut_ptr_range")
+
+- [as\_mut\_slice](#method.as_mut_slice-1 "as_mut_slice")
+
+- [as\_ptr](#method.as_ptr-1 "as_ptr")
+
+- [as\_ptr\_range](#method.as_ptr_range "as_ptr_range")
+
+- [as\_rchunks](#method.as_rchunks "as_rchunks")
+
+- [as\_rchunks\_mut](#method.as_rchunks_mut "as_rchunks_mut")
+
+- [as\_simd](#method.as_simd "as_simd")
+
+- [as\_simd\_mut](#method.as_simd_mut "as_simd_mut")
+
+- [as\_slice](#method.as_slice-1 "as_slice")
+
+- [binary\_search](#method.binary_search "binary_search")
+
+- [binary\_search\_by](#method.binary_search_by "binary_search_by")
+
+- [binary\_search\_by\_key](#method.binary_search_by_key "binary_search_by_key")
+
+- [chunk\_by](#method.chunk_by "chunk_by")
+
+- [chunk\_by\_mut](#method.chunk_by_mut "chunk_by_mut")
+
+- [chunks](#method.chunks "chunks")
+
+- [chunks\_exact](#method.chunks_exact "chunks_exact")
+
+- [chunks\_exact\_mut](#method.chunks_exact_mut "chunks_exact_mut")
+
+- [chunks\_mut](#method.chunks_mut "chunks_mut")
+
+- [clone\_from\_slice](#method.clone_from_slice "clone_from_slice")
+
+- [concat](#method.concat "concat")
+
+- [connect](#method.connect "connect")
+
+- [contains](#method.contains "contains")
+
+- [copy\_from\_slice](#method.copy_from_slice "copy_from_slice")
+
+- [copy\_within](#method.copy_within "copy_within")
+
+- [element\_offset](#method.element_offset "element_offset")
+
+- [ends\_with](#method.ends_with "ends_with")
+
+- [fill](#method.fill "fill")
+
+- [fill\_with](#method.fill_with "fill_with")
+
+- [first](#method.first "first")
+
+- [first\_chunk](#method.first_chunk "first_chunk")
+
+- [first\_chunk\_mut](#method.first_chunk_mut "first_chunk_mut")
+
+- [first\_mut](#method.first_mut "first_mut")
+
+- [get](#method.get "get")
+
+- [get\_disjoint\_mut](#method.get_disjoint_mut "get_disjoint_mut")
+
+- [get\_disjoint\_unchecked\_mut](#method.get_disjoint_unchecked_mut "get_disjoint_unchecked_mut")
+
+- [get\_mut](#method.get_mut "get_mut")
+
+- [get\_unchecked](#method.get_unchecked "get_unchecked")
+
+- [get\_unchecked\_mut](#method.get_unchecked_mut "get_unchecked_mut")
+
+- [is\_empty](#method.is_empty-1 "is_empty")
+
+- [is\_sorted](#method.is_sorted "is_sorted")
+
+- [is\_sorted\_by](#method.is_sorted_by "is_sorted_by")
+
+- [is\_sorted\_by\_key](#method.is_sorted_by_key "is_sorted_by_key")
+
+- [iter](#method.iter "iter")
+
+- [iter\_mut](#method.iter_mut "iter_mut")
+
+- [join](#method.join "join")
+
+- [last](#method.last "last")
+
+- [last\_chunk](#method.last_chunk "last_chunk")
+
+- [last\_chunk\_mut](#method.last_chunk_mut "last_chunk_mut")
+
+- [last\_mut](#method.last_mut "last_mut")
+
+- [len](#method.len-1 "len")
+
+- [partial\_sort\_unstable](#method.partial_sort_unstable "partial_sort_unstable")
+
+- [partial\_sort\_unstable\_by](#method.partial_sort_unstable_by "partial_sort_unstable_by")
+
+- [partial\_sort\_unstable\_by\_key](#method.partial_sort_unstable_by_key "partial_sort_unstable_by_key")
+
+- [partition\_dedup](#method.partition_dedup "partition_dedup")
+
+- [partition\_dedup\_by](#method.partition_dedup_by "partition_dedup_by")
+
+- [partition\_dedup\_by\_key](#method.partition_dedup_by_key "partition_dedup_by_key")
+
+- [partition\_point](#method.partition_point "partition_point")
+
+- [rchunks](#method.rchunks "rchunks")
+
+- [rchunks\_exact](#method.rchunks_exact "rchunks_exact")
+
+- [rchunks\_exact\_mut](#method.rchunks_exact_mut "rchunks_exact_mut")
+
+- [rchunks\_mut](#method.rchunks_mut "rchunks_mut")
+
+- [repeat](#method.repeat "repeat")
+
+- [reverse](#method.reverse "reverse")
+
+- [rotate\_left](#method.rotate_left "rotate_left")
+
+- [rotate\_right](#method.rotate_right "rotate_right")
+
+- [rsplit](#method.rsplit "rsplit")
+
+- [rsplit\_mut](#method.rsplit_mut "rsplit_mut")
+
+- [rsplit\_once](#method.rsplit_once "rsplit_once")
+
+- [rsplitn](#method.rsplitn "rsplitn")
+
+- [rsplitn\_mut](#method.rsplitn_mut "rsplitn_mut")
+
+- [select\_nth\_unstable](#method.select_nth_unstable "select_nth_unstable")
+
+- [select\_nth\_unstable\_by](#method.select_nth_unstable_by "select_nth_unstable_by")
+
+- [select\_nth\_unstable\_by\_key](#method.select_nth_unstable_by_key "select_nth_unstable_by_key")
+
+- [shift\_left](#method.shift_left "shift_left")
+
+- [shift\_right](#method.shift_right "shift_right")
+
+- [sort](#method.sort "sort")
+
+- [sort\_by](#method.sort_by "sort_by")
+
+- [sort\_by\_cached\_key](#method.sort_by_cached_key "sort_by_cached_key")
+
+- [sort\_by\_key](#method.sort_by_key "sort_by_key")
+
+- [sort\_unstable](#method.sort_unstable "sort_unstable")
+
+- [sort\_unstable\_by](#method.sort_unstable_by "sort_unstable_by")
+
+- [sort\_unstable\_by\_key](#method.sort_unstable_by_key "sort_unstable_by_key")
+
+- [split](#method.split "split")
+
+- [split\_at](#method.split_at "split_at")
+
+- [split\_at\_checked](#method.split_at_checked "split_at_checked")
+
+- [split\_at\_mut](#method.split_at_mut "split_at_mut")
+
+- [split\_at\_mut\_checked](#method.split_at_mut_checked "split_at_mut_checked")
+
+- [split\_at\_mut\_unchecked](#method.split_at_mut_unchecked "split_at_mut_unchecked")
+
+- [split\_at\_unchecked](#method.split_at_unchecked "split_at_unchecked")
+
+- [split\_first](#method.split_first "split_first")
+
+- [split\_first\_chunk](#method.split_first_chunk "split_first_chunk")
+
+- [split\_first\_chunk\_mut](#method.split_first_chunk_mut "split_first_chunk_mut")
+
+- [split\_first\_mut](#method.split_first_mut "split_first_mut")
+
+- [split\_inclusive](#method.split_inclusive "split_inclusive")
+
+- [split\_inclusive\_mut](#method.split_inclusive_mut "split_inclusive_mut")
+
+- [split\_last](#method.split_last "split_last")
+
+- [split\_last\_chunk](#method.split_last_chunk "split_last_chunk")
+
+- [split\_last\_chunk\_mut](#method.split_last_chunk_mut "split_last_chunk_mut")
+
+- [split\_last\_mut](#method.split_last_mut "split_last_mut")
+
+- [split\_mut](#method.split_mut "split_mut")
+
+- [split\_off](#method.split_off-1 "split_off")
+
+- [split\_off\_first](#method.split_off_first "split_off_first")
+
+- [split\_off\_first\_mut](#method.split_off_first_mut "split_off_first_mut")
+
+- [split\_off\_last](#method.split_off_last "split_off_last")
+
+- [split\_off\_last\_mut](#method.split_off_last_mut "split_off_last_mut")
+
+- [split\_off\_mut](#method.split_off_mut "split_off_mut")
+
+- [split\_once](#method.split_once "split_once")
+
+- [splitn](#method.splitn "splitn")
+
+- [splitn\_mut](#method.splitn_mut "splitn_mut")
+
+- [starts\_with](#method.starts_with "starts_with")
+
+- [strip\_circumfix](#method.strip_circumfix "strip_circumfix")
+
+- [strip\_prefix](#method.strip_prefix "strip_prefix")
+
+- [strip\_suffix](#method.strip_suffix "strip_suffix")
+
+- [subslice\_range](#method.subslice_range "subslice_range")
+
+- [swap](#method.swap "swap")
+
+- [swap\_unchecked](#method.swap_unchecked "swap_unchecked")
+
+- [swap\_with\_slice](#method.swap_with_slice "swap_with_slice")
+
+- [to\_vec](#method.to_vec "to_vec")
+
+- [to\_vec\_in](#method.to_vec_in "to_vec_in")
+
+- [trim\_prefix](#method.trim_prefix "trim_prefix")
+
+- [trim\_suffix](#method.trim_suffix "trim_suffix")
+
+- [windows](#method.windows "windows")
+
+### [Trait Implementations](#trait-implementations)
+
+- [AsMut\<BStr\>](#impl-AsMut%3CBStr%3E-for-BString "AsMut<BStr>")
+
+- [AsMut\<\[u8\]\>](#impl-AsMut%3C%5Bu8%5D%3E-for-BString "AsMut<[u8]>")
+
+- [AsRef\<BStr\>](#impl-AsRef%3CBStr%3E-for-BString "AsRef<BStr>")
+
+- [AsRef\<\[u8\]\>](#impl-AsRef%3C%5Bu8%5D%3E-for-BString "AsRef<[u8]>")
+
+- [Borrow\<BStr\>](#impl-Borrow%3CBStr%3E-for-BString "Borrow<BStr>")
+
+- [Borrow\<\[u8\]\>](#impl-Borrow%3C%5Bu8%5D%3E-for-BString "Borrow<[u8]>")
+
+- [BorrowMut\<BStr\>](#impl-BorrowMut%3CBStr%3E-for-BString "BorrowMut<BStr>")
+
+- [BorrowMut\<\[u8\]\>](#impl-BorrowMut%3C%5Bu8%5D%3E-for-BString "BorrowMut<[u8]>")
+
+- [Clone](#impl-Clone-for-BString "Clone")
+
+- [Debug](#impl-Debug-for-BString "Debug")
+
+- [Default](#impl-Default-for-BString "Default")
+
+- [Deref](#impl-Deref-for-BString "Deref")
+
+- [DerefMut](#impl-DerefMut-for-BString "DerefMut")
+
+- [Deserialize\<'de\>](#impl-Deserialize%3C'de%3E-for-BString "Deserialize<'de>")
+
+- [Display](#impl-Display-for-BString "Display")
+
+- [Eq](#impl-Eq-for-BString "Eq")
+
+- [From\<&'a BStr\>](#impl-From%3C%26BStr%3E-for-BString "From<&'a BStr>")
+
+- [From\<&'a BString\>](#impl-From%3C%26BString%3E-for-Cow%3C'a,+BStr%3E "From<&'a BString>")
+
+- [From\<&'a \[u8; N\]\>](#impl-From%3C%26%5Bu8;+N%5D%3E-for-BString "From<&'a [u8; N]>")
+
+- [From\<&'a \[u8\]\>](#impl-From%3C%26%5Bu8%5D%3E-for-BString "From<&'a [u8]>")
+
+- [From\<&'a str\>](#impl-From%3C%26str%3E-for-BString "From<&'a str>")
+
+- [From\<BString\>](#impl-From%3CBString%3E-for-Cow%3C'a,+BStr%3E "From<BString>")
+
+- [From\<BString\>](#impl-From%3CBString%3E-for-Vec%3Cu8%3E "From<BString>")
+
+- [From\<String\>](#impl-From%3CString%3E-for-BString "From<String>")
+
+- [From\<Vec\<u8\>\>](#impl-From%3CVec%3Cu8%3E%3E-for-BString "From<Vec<u8>>")
+
+- [From\<\[u8; N\]\>](#impl-From%3C%5Bu8;+N%5D%3E-for-BString "From<[u8; N]>")
+
+- [FromIterator\<&'a BStr\>](#impl-FromIterator%3C%26BStr%3E-for-BString "FromIterator<&'a BStr>")
+
+- [FromIterator\<&'a \[u8\]\>](#impl-FromIterator%3C%26%5Bu8%5D%3E-for-BString "FromIterator<&'a [u8]>")
+
+- [FromIterator\<&'a str\>](#impl-FromIterator%3C%26str%3E-for-BString "FromIterator<&'a str>")
+
+- [FromIterator\<BString\>](#impl-FromIterator%3CBString%3E-for-BString "FromIterator<BString>")
+
+- [FromIterator\<char\>](#impl-FromIterator%3Cchar%3E-for-BString "FromIterator<char>")
+
+- [FromIterator\<u8\>](#impl-FromIterator%3Cu8%3E-for-BString "FromIterator<u8>")
+
+- [FromStr](#impl-FromStr-for-BString "FromStr")
+
+- [Hash](#impl-Hash-for-BString "Hash")
+
+- [Ord](#impl-Ord-for-BString "Ord")
+
+- [PartialEq](#impl-PartialEq-for-BString "PartialEq")
+
+- [PartialEq\<&'a BStr\>](#impl-PartialEq%3C%26BStr%3E-for-BString "PartialEq<&'a BStr>")
+
+- [PartialEq\<&'a \[u8; N\]\>](#impl-PartialEq%3C%26%5Bu8;+N%5D%3E-for-BString "PartialEq<&'a [u8; N]>")
+
+- [PartialEq\<&'a \[u8\]\>](#impl-PartialEq%3C%26%5Bu8%5D%3E-for-BString "PartialEq<&'a [u8]>")
+
+- [PartialEq\<&'a str\>](#impl-PartialEq%3C%26str%3E-for-BString "PartialEq<&'a str>")
+
+- [PartialEq\<BStr\>](#impl-PartialEq%3CBStr%3E-for-BString "PartialEq<BStr>")
+
+- [PartialEq\<BString\>](#impl-PartialEq%3CBString%3E-for-%26%5Bu8%5D "PartialEq<BString>")
+
+- [PartialEq\<BString\>](#impl-PartialEq%3CBString%3E-for-%26%5Bu8;+N%5D "PartialEq<BString>")
+
+- [PartialEq\<BString\>](#impl-PartialEq%3CBString%3E-for-%26BStr "PartialEq<BString>")
+
+- [PartialEq\<BString\>](#impl-PartialEq%3CBString%3E-for-%26str "PartialEq<BString>")
+
+- [PartialEq\<BString\>](#impl-PartialEq%3CBString%3E-for-%5Bu8%5D "PartialEq<BString>")
+
+- [PartialEq\<BString\>](#impl-PartialEq%3CBString%3E-for-%5Bu8;+N%5D "PartialEq<BString>")
+
+- [PartialEq\<BString\>](#impl-PartialEq%3CBString%3E-for-BStr "PartialEq<BString>")
+
+- [PartialEq\<BString\>](#impl-PartialEq%3CBString%3E-for-String "PartialEq<BString>")
+
+- [PartialEq\<BString\>](#impl-PartialEq%3CBString%3E-for-Vec%3Cu8%3E "PartialEq<BString>")
+
+- [PartialEq\<BString\>](#impl-PartialEq%3CBString%3E-for-str "PartialEq<BString>")
+
+- [PartialEq\<String\>](#impl-PartialEq%3CString%3E-for-BString "PartialEq<String>")
+
+- [PartialEq\<Vec\<u8\>\>](#impl-PartialEq%3CVec%3Cu8%3E%3E-for-BString "PartialEq<Vec<u8>>")
+
+- [PartialEq\<\[u8; N\]\>](#impl-PartialEq%3C%5Bu8;+N%5D%3E-for-BString "PartialEq<[u8; N]>")
+
+- [PartialEq\<\[u8\]\>](#impl-PartialEq%3C%5Bu8%5D%3E-for-BString "PartialEq<[u8]>")
+
+- [PartialEq\<str\>](#impl-PartialEq%3Cstr%3E-for-BString "PartialEq<str>")
+
+- [PartialOrd](#impl-PartialOrd-for-BString "PartialOrd")
+
+- [PartialOrd\<&'a BStr\>](#impl-PartialOrd%3C%26BStr%3E-for-BString "PartialOrd<&'a BStr>")
+
+- [PartialOrd\<&'a \[u8; N\]\>](#impl-PartialOrd%3C%26%5Bu8;+N%5D%3E-for-BString "PartialOrd<&'a [u8; N]>")
+
+- [PartialOrd\<&'a \[u8\]\>](#impl-PartialOrd%3C%26%5Bu8%5D%3E-for-BString "PartialOrd<&'a [u8]>")
+
+- [PartialOrd\<&'a str\>](#impl-PartialOrd%3C%26str%3E-for-BString "PartialOrd<&'a str>")
+
+- [PartialOrd\<BStr\>](#impl-PartialOrd%3CBStr%3E-for-BString "PartialOrd<BStr>")
+
+- [PartialOrd\<BString\>](#impl-PartialOrd%3CBString%3E-for-%26%5Bu8%5D "PartialOrd<BString>")
+
+- [PartialOrd\<BString\>](#impl-PartialOrd%3CBString%3E-for-%26%5Bu8;+N%5D "PartialOrd<BString>")
+
+- [PartialOrd\<BString\>](#impl-PartialOrd%3CBString%3E-for-%26BStr "PartialOrd<BString>")
+
+- [PartialOrd\<BString\>](#impl-PartialOrd%3CBString%3E-for-%26str "PartialOrd<BString>")
+
+- [PartialOrd\<BString\>](#impl-PartialOrd%3CBString%3E-for-%5Bu8%5D "PartialOrd<BString>")
+
+- [PartialOrd\<BString\>](#impl-PartialOrd%3CBString%3E-for-%5Bu8;+N%5D "PartialOrd<BString>")
+
+- [PartialOrd\<BString\>](#impl-PartialOrd%3CBString%3E-for-BStr "PartialOrd<BString>")
+
+- [PartialOrd\<BString\>](#impl-PartialOrd%3CBString%3E-for-String "PartialOrd<BString>")
+
+- [PartialOrd\<BString\>](#impl-PartialOrd%3CBString%3E-for-Vec%3Cu8%3E "PartialOrd<BString>")
+
+- [PartialOrd\<BString\>](#impl-PartialOrd%3CBString%3E-for-str "PartialOrd<BString>")
+
+- [PartialOrd\<String\>](#impl-PartialOrd%3CString%3E-for-BString "PartialOrd<String>")
+
+- [PartialOrd\<Vec\<u8\>\>](#impl-PartialOrd%3CVec%3Cu8%3E%3E-for-BString "PartialOrd<Vec<u8>>")
+
+- [PartialOrd\<\[u8; N\]\>](#impl-PartialOrd%3C%5Bu8;+N%5D%3E-for-BString "PartialOrd<[u8; N]>")
+
+- [PartialOrd\<\[u8\]\>](#impl-PartialOrd%3C%5Bu8%5D%3E-for-BString "PartialOrd<[u8]>")
+
+- [PartialOrd\<str\>](#impl-PartialOrd%3Cstr%3E-for-BString "PartialOrd<str>")
+
+- [Serialize](#impl-Serialize-for-BString "Serialize")
+
+- [TryFrom\<&'a BString\>](#impl-TryFrom%3C%26BString%3E-for-%26str "TryFrom<&'a BString>")
+
+- [TryFrom\<BString\>](#impl-TryFrom%3CBString%3E-for-String "TryFrom<BString>")
+
+### [Auto Trait Implementations](#synthetic-implementations)
+
+- [Forget](#impl-Forget-for-BString "Forget")
+
+- [Freeze](#impl-Freeze-for-BString "Freeze")
+
+- [Move](#impl-Move-for-BString "Move")
+
+- [RefUnwindSafe](#impl-RefUnwindSafe-for-BString "RefUnwindSafe")
+
+- [Send](#impl-Send-for-BString "Send")
+
+- [Sync](#impl-Sync-for-BString "Sync")
+
+- [Unpin](#impl-Unpin-for-BString "Unpin")
+
+- [UnsafeUnpin](#impl-UnsafeUnpin-for-BString "UnsafeUnpin")
+
+- [UnwindSafe](#impl-UnwindSafe-for-BString "UnwindSafe")
+
+### [Blanket Implementations](#blanket-implementations)
+
+- [Any](#impl-Any-for-T "Any")
+
+- [Borrow\<T\>](#impl-Borrow%3CT%3E-for-T "Borrow<T>")
+
+- [BorrowMut\<T\>](#impl-BorrowMut%3CT%3E-for-T "BorrowMut<T>")
+
+- [CloneToUninit](#impl-CloneToUninit-for-T "CloneToUninit")
+
+- [DeserializeOwned](#impl-DeserializeOwned-for-T "DeserializeOwned")
+
+- [From\<T\>](#impl-From%3CT%3E-for-T "From<T>")
+
+- [Into\<U\>](#impl-Into%3CU%3E-for-T "Into<U>")
+
+- [Receiver](#impl-Receiver-for-P "Receiver")
+
+- [ToOwned](#impl-ToOwned-for-T "ToOwned")
+
+- [ToString](#impl-ToString-for-T "ToString")
+
+- [TryFrom\<U\>](#impl-TryFrom%3CU%3E-for-T "TryFrom<U>")
+
+- [TryInto\<U\>](#impl-TryInto%3CU%3E-for-T "TryInto<U>")
+
+## [In crate bstr](index.html)
+
+[bstr](index.html)
+
+# Struct BString Copy item path
+
+[Source](../src/bstr/bstring.rs.html#43-45)
+
+```
+pub struct BString { /* private fields */ }
+```
+
+Available on **crate feature `alloc`** only.
+
+Expand description
+
+A wrapper for `Vec<u8>` that provides convenient string oriented trait impls.
+
+A `BString` has ownership over its contents and corresponds to a growable or shrinkable buffer. Its borrowed counterpart is a [`BStr`](struct.BStr.html), called a byte string slice.
+
+Using a `BString` is just like using a `Vec<u8>`, since `BString` implements `Deref` to `Vec<u8>`. So all methods available on `Vec<u8>` are also available on `BString`.
+
+## [§](#examples)Examples
+
+You can create a new `BString` from a `Vec<u8>` via a `From` impl:
+
+```
+use bstr::BString;
+
+let s = BString::from("Hello, world!");
+```
+
+## [§](#deref)Deref
+
+The `BString` type implements `Deref` and `DerefMut`, where the target types are `&Vec<u8>` and `&mut Vec<u8>`, respectively. `Deref` permits all of the methods defined on `Vec<u8>` to be implicitly callable on any `BString`.
+
+For more information about how deref works, see the documentation for the [`std::ops::Deref`](https://doc.rust-lang.org/std/ops/trait.Deref.html) trait.
+
+## [§](#representation)Representation
+
+A `BString` has the same representation as a `Vec<u8>` and a `String`. That is, it is made up of three word sized components: a pointer to a region of memory containing the bytes, a length and a capacity.
+
+## Implementations[§](#implementations)
+
+[Source](../src/bstr/bstring.rs.html#47-122)[§](#impl-BString)
+
+### impl [BString](struct.BString.html "struct bstr::BString")
+
+[Source](../src/bstr/bstring.rs.html#66-68)
+
+#### pub const fn [new](#method.new)(bytes: [Vec](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html "struct alloc::vec::Vec")\<[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\>) \-\> [BString](struct.BString.html "struct bstr::BString")
+
+Constructs a new `BString` from the given [`Vec`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html "struct alloc::vec::Vec").
+
+##### [§](#examples-1)Examples
+
+```
+use bstr::BString;
+
+let mut b = BString::new(Vec::with_capacity(10));
+```
+
+This function is `const`:
+
+```
+use bstr::BString;
+
+const B: BString = BString::new(vec![]);
+```
+
+## Methods from [Deref](https://doc.rust-lang.org/nightly/core/ops/deref/trait.Deref.html "trait core::ops::deref::Deref")\<Target = [Vec](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html "struct alloc::vec::Vec")\<[u8](https://doc.rust-lang.org/nightly/std/primitive.u8.html)\>\>[§](#deref-methods-Vec%3Cu8%3E)
+
+1\.0.0 · [Source](https://doc.rust-lang.org/nightly/src/alloc/vec/mod.rs.html#965)
+
+#### pub fn [push](#method.push)(&mut self, value: T)
+
+Available on **non-`no_global_oom_handling`** only.
+
+Appends an element to the back of a collection.
+
+##### [§](#panics)Panics
+
+Panics if the new capacity exceeds `isize::MAX` *bytes*.
+
+##### [§](#examples-2)Examples
+
+```
+let mut vec = vec![1, 2];
+vec.push(3);
+assert_eq!(vec, [1, 2, 3]);
+```
+
+##### [§](#time-complexity)Time complexity
+
+Takes amortized *O*(1) time. If the vector’s length would exceed its capacity after the push, *O*(*capacity*) time is taken to copy the vector’s elements to a larger allocation. This expensive operation is offset by the *capacity* *O*(1) insertions it allows.
+
+1\.95.0 · [Source](https://doc.rust-lang.org/nightly/src/alloc/vec/mod.rs.html#997)
+
+#### pub fn [push\_mut](#method.push_mut)(&mut self, value: T) \-\> [&mut T](https://doc.rust-lang.org/nightly/std/primitive.reference.html)
+
+Available on **non-`no_global_oom_handling`** only.
+
+Appends an element to the back of a collection, returning a reference to it.
+
+##### [§](#panics-1)Panics
+
+Panics if the new capacity exceeds `isize::MAX` *bytes*.
+
+##### [§](#examples-3)Examples
+
+```
+let mut vec = vec![1, 2];
+let last = vec.push_mut(3);
+assert_eq!(*last, 3);
+assert_eq!(vec, [1, 2, 3]);
+
+let last = vec.push_mut(3);
+*last += 1;
+assert_eq!(vec, [1, 2, 3, 4]);
+```
+
+##### [§](#time-complexity-1)Time complexity
+
+Takes amortized *O*(1) time. If the vector’s length would exceed its capacity after the push, *O*(*capacity*) time is taken to copy the vector’s elements to a larger allocation. This expensive operation is offset by the *capacity* *O*(1) insertions it allows.
+
+1\.0.0 · [Source](https://doc.rust-lang.org/nightly/src/alloc/vec/mod.rs.html#1359)
+
+#### pub fn [capacity](#method.capacity)(&self) \-\> [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)
+
+Returns the total number of elements the vector can hold without reallocating.
+
+##### [§](#examples-4)Examples
+
+```
+let mut vec: Vec<i32> = Vec::with_capacity(10);
+vec.push(42);
+assert!(vec.capacity() >= 10);
+```
+
+A vector with zero-sized elements will always have a capacity of usize::MAX:
+
+```
+#[derive(Clone)]
+struct ZeroSized;
+
+fn main() {
+    assert_eq!(std::mem::size_of::<ZeroSized>(), 0);
+    let v = vec![ZeroSized; 0];
+    assert_eq!(v.capacity(), usize::MAX);
+}
+```
+
+1\.0.0 · [Source](https://doc.rust-lang.org/nightly/src/alloc/vec/mod.rs.html#1383)
+
+#### pub fn [reserve](#method.reserve)(&mut self, additional: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html))
+
+Available on **non-`no_global_oom_handling`** only.
+
+Reserves capacity for at least `additional` more elements to be inserted in the given `Vec<T>`. The collection may reserve more space to speculatively avoid frequent reallocations. After calling `reserve`, capacity will be greater than or equal to `self.len() + additional`. Does nothing if capacity is already sufficient.
+
+##### [§](#panics-2)Panics
+
+Panics if the new capacity exceeds `isize::MAX` *bytes*.
+
+##### [§](#examples-5)Examples
+
+```
+let mut vec = vec![1];
+vec.reserve(10);
+assert!(vec.capacity() >= 11);
+```
+
+1\.0.0 · [Source](https://doc.rust-lang.org/nightly/src/alloc/vec/mod.rs.html#1413)
+
+#### pub fn [reserve\_exact](#method.reserve_exact)(&mut self, additional: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html))
+
+Available on **non-`no_global_oom_handling`** only.
+
+Reserves the minimum capacity for at least `additional` more elements to be inserted in the given `Vec<T>`. Unlike [`reserve`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.reserve "method alloc::vec::Vec::reserve"), this will not deliberately over-allocate to speculatively avoid frequent allocations. After calling `reserve_exact`, capacity will be greater than or equal to `self.len() + additional`. Does nothing if the capacity is already sufficient.
+
+Note that the allocator may give the collection more space than it requests. Therefore, capacity can not be relied upon to be precisely minimal. Prefer [`reserve`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.reserve "method alloc::vec::Vec::reserve") if future insertions are expected.
+
+##### [§](#panics-3)Panics
+
+Panics if the new capacity exceeds `isize::MAX` *bytes*.
+
+##### [§](#examples-6)Examples
+
+```
+let mut vec = vec![1];
+vec.reserve_exact(10);
+assert!(vec.capacity() >= 11);
+```
+
+1\.57.0 · [Source](https://doc.rust-lang.org/nightly/src/alloc/vec/mod.rs.html#1450)
+
+#### pub fn [try\_reserve](#method.try_reserve)(&mut self, additional: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)) \-\> [Result](https://doc.rust-lang.org/nightly/core/result/enum.Result.html "enum core::result::Result")\<[()](https://doc.rust-lang.org/nightly/std/primitive.unit.html), [TryReserveError](https://doc.rust-lang.org/nightly/alloc/collections/struct.TryReserveError.html "struct alloc::collections::TryReserveError")\>
+
+Tries to reserve capacity for at least `additional` more elements to be inserted in the given `Vec<T>`. The collection may reserve more space to speculatively avoid frequent reallocations. After calling `try_reserve`, capacity will be greater than or equal to `self.len() + additional` if it returns `Ok(())`. Does nothing if capacity is already sufficient. This method preserves the contents even if an error occurs.
+
+##### [§](#errors)Errors
+
+If the capacity overflows, or the allocator reports a failure, then an error is returned.
+
+##### [§](#examples-7)Examples
+
+```
+use std::collections::TryReserveError;
+
+fn process_data(data: &[u32]) -> Result<Vec<u32>, TryReserveError> {
+    let mut output = Vec::new();
+
+    // Pre-reserve the memory, exiting if we can't
+    output.try_reserve(data.len())?;
+
+    // Now we know this can't OOM in the middle of our complex work
+    output.extend(data.iter().map(|&val| {
+        val * 2 + 5 // very complicated
+    }));
+
+    Ok(output)
+}
+```
+
+1\.57.0 · [Source](https://doc.rust-lang.org/nightly/src/alloc/vec/mod.rs.html#1493)
+
+#### pub fn [try\_reserve\_exact](#method.try_reserve_exact)( &mut self, additional: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html), ) \-\> [Result](https://doc.rust-lang.org/nightly/core/result/enum.Result.html "enum core::result::Result")\<[()](https://doc.rust-lang.org/nightly/std/primitive.unit.html), [TryReserveError](https://doc.rust-lang.org/nightly/alloc/collections/struct.TryReserveError.html "struct alloc::collections::TryReserveError")\>
+
+Tries to reserve the minimum capacity for at least `additional` elements to be inserted in the given `Vec<T>`. Unlike [`try_reserve`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.try_reserve "method alloc::vec::Vec::try_reserve"), this will not deliberately over-allocate to speculatively avoid frequent allocations. After calling `try_reserve_exact`, capacity will be greater than or equal to `self.len() + additional` if it returns `Ok(())`. Does nothing if the capacity is already sufficient.
+
+Note that the allocator may give the collection more space than it requests. Therefore, capacity can not be relied upon to be precisely minimal. Prefer [`try_reserve`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.try_reserve "method alloc::vec::Vec::try_reserve") if future insertions are expected.
+
+##### [§](#errors-1)Errors
+
+If the capacity overflows, or the allocator reports a failure, then an error is returned.
+
+##### [§](#examples-8)Examples
+
+```
+use std::collections::TryReserveError;
+
+fn process_data(data: &[u32]) -> Result<Vec<u32>, TryReserveError> {
+    let mut output = Vec::new();
+
+    // Pre-reserve the memory, exiting if we can't
+    output.try_reserve_exact(data.len())?;
+
+    // Now we know this can't OOM in the middle of our complex work
+    output.extend(data.iter().map(|&val| {
+        val * 2 + 5 // very complicated
+    }));
+
+    Ok(output)
+}
+```
+
+1\.0.0 · [Source](https://doc.rust-lang.org/nightly/src/alloc/vec/mod.rs.html#1518)
+
+#### pub fn [shrink\_to\_fit](#method.shrink_to_fit)(&mut self)
+
+Available on **non-`no_global_oom_handling`** only.
+
+Shrinks the capacity of the vector as much as possible.
+
+When `vec.len() == vec.capacity()` the allocation is unchanged. Otherwise, the behavior of this method depends on the allocator, which may either shrink the vector in-place or reallocate. The resulting vector might still have some excess capacity, just as is the case for [`with_capacity`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.with_capacity "associated function alloc::vec::Vec::with_capacity"). See [`Allocator::shrink`](https://doc.rust-lang.org/nightly/core/alloc/trait.Allocator.html#method.shrink "method core::alloc::Allocator::shrink") for more details.
+
+##### [§](#examples-9)Examples
+
+```
+let mut vec = Vec::with_capacity(10);
+vec.extend([1, 2, 3]);
+assert!(vec.capacity() >= 10);
+vec.shrink_to_fit();
+assert!(vec.capacity() >= 3);
+```
+
+1\.56.0 · [Source](https://doc.rust-lang.org/nightly/src/alloc/vec/mod.rs.html#1547)
+
+#### pub fn [shrink\_to](#method.shrink_to)(&mut self, min\_capacity: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html))
+
+Available on **non-`no_global_oom_handling`** only.
+
+Shrinks the capacity of the vector with a lower bound.
+
+The capacity will remain at least as large as both the length and the supplied value.
+
+If the current capacity is less than the lower limit, this is a no-op.
+
+##### [§](#examples-10)Examples
+
+```
+let mut vec = Vec::with_capacity(10);
+vec.extend([1, 2, 3]);
+assert!(vec.capacity() >= 10);
+vec.shrink_to(4);
+assert!(vec.capacity() >= 4);
+vec.shrink_to(0);
+assert!(vec.capacity() >= 3);
+```
+
+[Source](https://doc.rust-lang.org/nightly/src/alloc/vec/mod.rs.html#1580)
+
+#### pub fn [try\_shrink\_to\_fit](#method.try_shrink_to_fit)(&mut self) \-\> [Result](https://doc.rust-lang.org/nightly/core/result/enum.Result.html "enum core::result::Result")\<[()](https://doc.rust-lang.org/nightly/std/primitive.unit.html), [TryReserveError](https://doc.rust-lang.org/nightly/alloc/collections/struct.TryReserveError.html "struct alloc::collections::TryReserveError")\>
+
+🔬This is a nightly-only experimental API. (`vec_fallible_shrink`)
+
+Tries to shrink the capacity of the vector as much as possible
+
+The behavior of this method depends on the allocator, which may either shrink the vector in-place or reallocate. The resulting vector might still have some excess capacity, just as is the case for [`with_capacity`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.with_capacity "associated function alloc::vec::Vec::with_capacity"). See [`Allocator::shrink`](https://doc.rust-lang.org/nightly/core/alloc/trait.Allocator.html#method.shrink "method core::alloc::Allocator::shrink") for more details.
+
+##### [§](#errors-2)Errors
+
+This function returns an error if the allocator fails to shrink the allocation, the vector thereafter is still safe to use, the capacity remains unchanged however. See [`Allocator::shrink`](https://doc.rust-lang.org/nightly/core/alloc/trait.Allocator.html#method.shrink "method core::alloc::Allocator::shrink").
+
+##### [§](#examples-11)Examples
+
+```
+#![feature(vec_fallible_shrink)]
+
+let mut vec = Vec::with_capacity(10);
+vec.extend([1, 2, 3]);
+assert!(vec.capacity() >= 10);
+vec.try_shrink_to_fit().expect("for this test, shrink shouldn't fail");
+assert!(vec.capacity() >= 3);
+```
+
+[Source](https://doc.rust-lang.org/nightly/src/alloc/vec/mod.rs.html#1612)
+
+#### pub fn [try\_shrink\_to](#method.try_shrink_to)( &mut self, min\_capacity: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html), ) \-\> [Result](https://doc.rust-lang.org/nightly/core/result/enum.Result.html "enum core::result::Result")\<[()](https://doc.rust-lang.org/nightly/std/primitive.unit.html), [TryReserveError](https://doc.rust-lang.org/nightly/alloc/collections/struct.TryReserveError.html "struct alloc::collections::TryReserveError")\>
+
+🔬This is a nightly-only experimental API. (`vec_fallible_shrink`)
+
+Shrinks the capacity of the vector with a lower bound.
+
+The capacity will remain at least as large as both the length and the supplied value.
+
+If the current capacity is less than the lower limit, this is a no-op.
+
+##### [§](#errors-3)Errors
+
+This function returns an error if the allocator fails to shrink the allocation, the vector thereafter is still safe to use, the capacity remains unchanged however. See [`Allocator::shrink`](https://doc.rust-lang.org/nightly/core/alloc/trait.Allocator.html#method.shrink "method core::alloc::Allocator::shrink").
+
+##### [§](#examples-12)Examples
+
+```
+#![feature(vec_fallible_shrink)]
+
+let mut vec = Vec::with_capacity(10);
+vec.extend([1, 2, 3]);
+assert!(vec.capacity() >= 10);
+vec.try_shrink_to(4).expect("for this test, shrink shouldn't fail");
+assert!(vec.capacity() >= 4);
+vec.try_shrink_to(0).expect("this is a no-op and thus the allocator isn't involved.");
+assert!(vec.capacity() >= 3);
+```
+
+1\.0.0 · [Source](https://doc.rust-lang.org/nightly/src/alloc/vec/mod.rs.html#1736)
+
+#### pub fn [truncate](#method.truncate)(&mut self, len: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html))
+
+Shortens the vector, keeping the first `len` elements and dropping the rest.
+
+If `len` is greater or equal to the vector’s current length, this has no effect.
+
+The [`drain`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.drain "method alloc::vec::Vec::drain") method can emulate `truncate`, but causes the excess elements to be returned instead of dropped.
+
+Note that this method has no effect on the allocated capacity of the vector.
+
+##### [§](#examples-13)Examples
+
+Truncating a five element vector to two elements:
+
+```
+let mut vec = vec![1, 2, 3, 4, 5];
+vec.truncate(2);
+assert_eq!(vec, [1, 2]);
+```
+
+No truncation occurs when `len` is greater than or equal to the vector’s current length:
+
+```
+let mut vec = vec![1, 2, 3];
+vec.truncate(8);
+assert_eq!(vec, [1, 2, 3]);
+```
+
+Truncating when `len == 0` is equivalent to calling the [`clear`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.clear "method alloc::vec::Vec::clear") method.
+
+```
+let mut vec = vec![1, 2, 3];
+vec.truncate(0);
+assert_eq!(vec, []);
+```
+
+1\.7.0 · [Source](https://doc.rust-lang.org/nightly/src/alloc/vec/mod.rs.html#1773)
+
+#### pub fn [as\_slice](#method.as_slice)(&self) \-\> &[\[T\]](https://doc.rust-lang.org/nightly/std/primitive.slice.html)
+
+Extracts a slice containing the entire vector.
+
+Equivalent to `&s[..]`.
+
+##### [§](#examples-14)Examples
+
+```
+use std::io::{self, Write};
+let buffer = vec![1, 2, 3, 5, 8];
+io::sink().write(buffer.as_slice()).unwrap();
+```
+
+1\.7.0 · [Source](https://doc.rust-lang.org/nightly/src/alloc/vec/mod.rs.html#1809)
+
+#### pub fn [as\_mut\_slice](#method.as_mut_slice)(&mut self) \-\> &mut [\[T\]](https://doc.rust-lang.org/nightly/std/primitive.slice.html)
+
+Extracts a mutable slice of the entire vector.
+
+Equivalent to `&mut s[..]`.
+
+##### [§](#examples-15)Examples
+
+```
+use std::io::{self, Read};
+let mut buffer = vec![0; 3];
+io::repeat(0b101).read_exact(buffer.as_mut_slice()).unwrap();
+```
+
+1\.37.0 · [Source](https://doc.rust-lang.org/nightly/src/alloc/vec/mod.rs.html#1892)
+
+#### pub fn [as\_ptr](#method.as_ptr)(&self) \-\> [\*const T](https://doc.rust-lang.org/nightly/std/primitive.pointer.html)
+
+Returns a raw pointer to the vector’s buffer, or a dangling raw pointer valid for zero sized reads if the vector [didn’t allocate](https://doc.rust-lang.org/nightly/alloc/vec/index.html#memory-layout "mod alloc::vec").
+
+The caller must ensure that the vector outlives the pointer this function returns, or else it will end up dangling. Modifying the vector may cause its buffer to be reallocated, which would also make any pointers to it invalid.
+
+The caller must also ensure that the memory the pointer (non-transitively) points to is never written to (except inside an `UnsafeCell`) using this pointer or any pointer derived from it. If you need to mutate the contents of the slice, use [`as_mut_ptr`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.as_mut_ptr "method alloc::vec::Vec::as_mut_ptr").
+
+This method guarantees that for the purpose of the aliasing model, this method does not materialize a reference to the underlying slice, and thus the returned pointer will remain valid when mixed with other calls to [`as_ptr`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.as_ptr "method alloc::vec::Vec::as_ptr"), [`as_mut_ptr`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.as_mut_ptr "method alloc::vec::Vec::as_mut_ptr"), and [`as_non_null`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.as_non_null "method alloc::vec::Vec::as_non_null"). Note that calling other methods that materialize mutable references to the slice, or mutable references to specific elements you are planning on accessing through this pointer, as well as writing to those elements, may still invalidate this pointer. See the second example below for how this guarantee can be used.
+
+##### [§](#examples-16)Examples
+
+```
+let x = vec![1, 2, 4];
+let x_ptr = x.as_ptr();
+
+unsafe {
+    for i in 0..x.len() {
+        assert_eq!(*x_ptr.add(i), 1 << i);
+    }
+}
+```
+
+Due to the aliasing guarantee, the following code is legal:
+
+~~~
+unsafe {
+    let mut v = vec![0, 1, 2];
+    let ptr1 = v.as_ptr();
+    let _ = ptr1.read();
+    let ptr2 = v.as_mut_ptr().offset(2);
+    ptr2.write(2);
+    // Notably, the write to `ptr2` did *not* invalidate `ptr1`
+    // because it mutated a different element:
+    let _ = ptr1.read();
+}
+~~~
+
+1\.37.0 · [Source](https://doc.rust-lang.org/nightly/src/alloc/vec/mod.rs.html#1977)
+
+#### pub fn [as\_mut\_ptr](#method.as_mut_ptr)(&mut self) \-\> [\*mut T](https://doc.rust-lang.org/nightly/std/primitive.pointer.html)
+
+Returns a raw mutable pointer to the vector’s buffer, or a dangling raw pointer valid for zero sized reads if the vector [didn’t allocate](https://doc.rust-lang.org/nightly/alloc/vec/index.html#memory-layout "mod alloc::vec").
+
+The caller must ensure that the vector outlives the pointer this function returns, or else it will end up dangling. Modifying the vector may cause its buffer to be reallocated, which would also make any pointers to it invalid.
+
+This method guarantees that for the purpose of the aliasing model, this method does not materialize a reference to the underlying slice, and thus the returned pointer will remain valid when mixed with other calls to [`as_ptr`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.as_ptr "method alloc::vec::Vec::as_ptr"), [`as_mut_ptr`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.as_mut_ptr "method alloc::vec::Vec::as_mut_ptr"), and [`as_non_null`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.as_non_null "method alloc::vec::Vec::as_non_null"). Note that calling other methods that materialize references to the slice, or references to specific elements you are planning on accessing through this pointer, may still invalidate this pointer. See the second example below for how this guarantee can be used.
+
+The method also guarantees that, as long as `T` is not zero-sized and the capacity is nonzero, the pointer may be passed into [`dealloc`](https://doc.rust-lang.org/nightly/core/alloc/global/trait.GlobalAlloc.html#tymethod.dealloc "method core::alloc::global::GlobalAlloc::dealloc") with a layout of `Layout::array::<T>(capacity)` in order to deallocate the backing memory. If this is done, be careful not to run the destructor of the `Vec`, as dropping it will result in double-frees. Wrapping the `Vec` in a [`ManuallyDrop`](https://doc.rust-lang.org/nightly/core/mem/manually_drop/struct.ManuallyDrop.html "struct core::mem::manually_drop::ManuallyDrop") is the typical way to achieve this.
+
+##### [§](#examples-17)Examples
+
+```
+// Allocate vector big enough for 4 elements.
+let size = 4;
+let mut x: Vec<i32> = Vec::with_capacity(size);
+let x_ptr = x.as_mut_ptr();
+
+// Initialize elements via raw pointer writes, then set length.
+unsafe {
+    for i in 0..size {
+        *x_ptr.add(i) = i as i32;
+    }
+    x.set_len(size);
+}
+assert_eq!(&*x, &[0, 1, 2, 3]);
+```
+
+Due to the aliasing guarantee, the following code is legal:
+
+~~~
+unsafe {
+    let mut v = vec![0];
+    let ptr1 = v.as_mut_ptr();
+    ptr1.write(1);
+    let ptr2 = v.as_mut_ptr();
+    ptr2.write(2);
+    // Notably, the write to `ptr2` did *not* invalidate `ptr1`:
+    ptr1.write(3);
+}
+~~~
+
+Deallocating a vector using [`Box`](https://doc.rust-lang.org/nightly/alloc/boxed/struct.Box.html "struct alloc::boxed::Box") (which uses [`dealloc`](https://doc.rust-lang.org/nightly/core/alloc/global/trait.GlobalAlloc.html#tymethod.dealloc "method core::alloc::global::GlobalAlloc::dealloc") internally):
+
+```
+use std::mem::{ManuallyDrop, MaybeUninit};
+
+let mut v = ManuallyDrop::new(vec![0, 1, 2]);
+let ptr = v.as_mut_ptr();
+let capacity = v.capacity();
+let slice_ptr: *mut [MaybeUninit<i32>] =
+    std::ptr::slice_from_raw_parts_mut(ptr.cast(), capacity);
+drop(unsafe { Box::from_raw(slice_ptr) });
+```
+
+[Source](https://doc.rust-lang.org/nightly/src/alloc/vec/mod.rs.html#2044)
+
+#### pub fn [as\_non\_null](#method.as_non_null)(&mut self) \-\> [NonNull](https://doc.rust-lang.org/nightly/core/ptr/non_null/struct.NonNull.html "struct core::ptr::non_null::NonNull")\<T\>
+
+🔬This is a nightly-only experimental API. (`vec_as_non_null`)
+
+Returns a `NonNull` pointer to the vector’s buffer, or a dangling `NonNull` pointer valid for zero sized reads if the vector [didn’t allocate](https://doc.rust-lang.org/nightly/alloc/vec/index.html#memory-layout "mod alloc::vec").
+
+The caller must ensure that the vector outlives the pointer this function returns, or else it will end up dangling. Modifying the vector may cause its buffer to be reallocated, which would also make any pointers to it invalid.
+
+This method guarantees that for the purpose of the aliasing model, this method does not materialize a reference to the underlying slice, and thus the returned pointer will remain valid when mixed with other calls to [`as_ptr`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.as_ptr "method alloc::vec::Vec::as_ptr"), [`as_mut_ptr`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.as_mut_ptr "method alloc::vec::Vec::as_mut_ptr"), and [`as_non_null`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.as_non_null "method alloc::vec::Vec::as_non_null"). Note that calling other methods that materialize references to the slice, or references to specific elements you are planning on accessing through this pointer, may still invalidate this pointer. See the second example below for how this guarantee can be used.
+
+##### [§](#examples-18)Examples
+
+```
+#![feature(vec_as_non_null)]
+
+// Allocate vector big enough for 4 elements.
+let size = 4;
+let mut x: Vec<i32> = Vec::with_capacity(size);
+let x_ptr = x.as_non_null();
+
+// Initialize elements via raw pointer writes, then set length.
+unsafe {
+    for i in 0..size {
+        x_ptr.add(i).write(i as i32);
+    }
+    x.set_len(size);
+}
+assert_eq!(&*x, &[0, 1, 2, 3]);
+```
+
+Due to the aliasing guarantee, the following code is legal:
+
+~~~
+#![feature(vec_as_non_null)]
+
+unsafe {
+    let mut v = vec![0];
+    let ptr1 = v.as_non_null();
+    ptr1.write(1);
+    let ptr2 = v.as_non_null();
+    ptr2.write(2);
+    // Notably, the write to `ptr2` did *not* invalidate `ptr1`:
+    ptr1.write(3);
+}
+~~~
+
+1\.100.0 · [Source](https://doc.rust-lang.org/nightly/src/alloc/vec/mod.rs.html#2052)
+
+#### pub fn [allocator](#method.allocator)(&self) \-\> [&A](https://doc.rust-lang.org/nightly/std/primitive.reference.html)
+
+Returns a reference to the underlying allocator.
+
+1\.0.0 · [Source](https://doc.rust-lang.org/nightly/src/alloc/vec/mod.rs.html#2145)
+
+#### pub unsafe fn [set\_len](#method.set_len)(&mut self, new\_len: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html))
+
+Forces the length of the vector to `new_len`.
+
+This is a low-level operation that maintains none of the normal invariants of the type. Normally changing the length of a vector is done using one of the safe operations instead, such as [`truncate`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.truncate "method alloc::vec::Vec::truncate"), [`resize`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.resize "method alloc::vec::Vec::resize"), [`extend`](https://doc.rust-lang.org/nightly/core/iter/traits/collect/trait.Extend.html#tymethod.extend "method core::iter::traits::collect::Extend::extend"), or [`clear`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.clear "method alloc::vec::Vec::clear").
+
+##### [§](#safety)Safety
+
+- `new_len` must be less than or equal to [`capacity()`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.capacity "method alloc::vec::Vec::capacity").
+
+- The elements at `old_len..new_len` must be initialized.
+
+##### [§](#examples-19)Examples
+
+See [`spare_capacity_mut()`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.spare_capacity_mut "method alloc::vec::Vec::spare_capacity_mut") for an example with safe initialization of capacity elements and use of this method.
+
+`set_len()` can be useful for situations in which the vector is serving as a buffer for other code, particularly over FFI:
+
+~~~
+pub fn get_dictionary(&self) -> Option<Vec<u8>> {
+    // Per the FFI method's docs, "32768 bytes is always enough".
+    let mut dict = Vec::with_capacity(32_768);
+    let mut dict_length = 0;
+    // SAFETY: When `deflateGetDictionary` returns `Z_OK`, it holds that:
+    // 1. `dict_length` elements were initialized.
+    // 2. `dict_length` <= the capacity (32_768)
+    // which makes `set_len` safe to call.
+    unsafe {
+        // Make the FFI call...
+        let r = deflateGetDictionary(self.strm, dict.as_mut_ptr(), &mut dict_length);
+        if r == Z_OK {
+            // ...and update the length to what was initialized.
+            dict.set_len(dict_length);
+            Some(dict)
+        } else {
+            None
+        }
+    }
+}
+~~~
+
+While the following example is sound, there is a memory leak since the inner vectors were not freed prior to the `set_len` call:
+
+~~~
+let mut vec = vec![vec![1, 0, 0],
+                   vec![0, 1, 0],
+                   vec![0, 0, 1]];
+// SAFETY:
+// 1. `old_len..0` is empty so no elements need to be initialized.
+// 2. `0 <= capacity` always holds whatever `capacity` is.
+unsafe {
+    vec.set_len(0);
+}
+~~~
+
+Normally, here, one would use [`clear`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.clear "method alloc::vec::Vec::clear") instead to correctly drop the contents and thus not leak memory.
+
+1\.0.0 · [Source](https://doc.rust-lang.org/nightly/src/alloc/vec/mod.rs.html#2181)
+
+#### pub fn [swap\_remove](#method.swap_remove)(&mut self, index: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html)) \-\> T
+
+Removes an element from the vector and returns it.
+
+The removed element is replaced by the last element of the vector.
+
+This does not preserve ordering of the remaining elements, but is *O*(1). If you need to preserve the element order, use [`remove`](https://doc.rust-lang.org/nightly/alloc/vec/struct.Vec.html#method.remove "method alloc::vec::Vec::remove") instead.
+
+##### [§](#panics-4)Panics
+
+Panics if `index` is out of bounds.
+
+##### [§](#examples-20)Examples
+
+```
+let mut v = vec!["foo", "bar", "baz", "qux"];
+
+assert_eq!(v.swap_remove(1), "bar");
+assert_eq!(v, ["foo", "qux", "baz"]);
+
+assert_eq!(v.swap_remove(0), "foo");
+assert_eq!(v, ["baz", "qux"]);
+```
+
+1\.0.0 · [Source](https://doc.rust-lang.org/nightly/src/alloc/vec/mod.rs.html#2231)
+
+#### pub fn [insert](#method.insert)(&mut self, index: [usize](https://doc.rust-lang.org/nightly/std/primitive.usize.html), element: T)
+
+Available on **non-`no_global_oom_handling`** only.
+
+Inserts an element at position `index` within the vector, shifting all elements after it to the right.
+
+##### [§](#panics-5)Pani
+[showing lines 1-1353 of 5433 (last line cut); full output saved to /tmp/opencode/plan0113/selection/samber-house-path-crates/data/opencode/tool-output/tool_221546f68001Y67MsQcQCPcCip]

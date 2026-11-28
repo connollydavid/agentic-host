@@ -1,0 +1,469 @@
+GitHub - dylni/os_str_bytes: Lossless functionality for platform-native strings. · GitHub
+
+
+
+  
+  
+  
+  
+
+    
+  
+
+
+  
+
+
+    
+
+
+  
+  
+
+  
+  
+
+    
+
+
+
+
+
+
+
+  
+
+  
+
+
+
+
+    
+
+  
+
+    
+
+    
+
+      
+
+      
+
+    
+    
+    
+
+      
+  
+  
+
+
+
+      
+
+
+
+        
+
+
+  
+  
+  
+  
+
+  
+
+      
+
+    
+
+  
+
+  
+  
+
+
+
+    
+
+    
+  
+
+
+  
+
+
+  
+
+  
+  
+
+  
+  
+  
+
+
+
+
+
+  
+
+  
+
+  
+    
+      
+      
+
+    
+      Skip to content
+
+      
+    
+      
+      
+
+
+
+  
+  
+  
+
+
+
+
+
+
+      
+
+        
+            
+
+
+
+  
+  
+  
+
+
+
+            
+
+                
+
+
+
+
+
+
+
+  
+  
+  Navigation MenuSign inProductsPlatformGitHubRepository hosting, code review, and collaborationCopilotAI coding agent for tasks, projects, and automated workBuild & ShipActionsCI/CD and automationCode QualityQuality analysis, fixes, and enforcementCodespacesCloud development environmentsSecureCode SecurityVulnerability detection and remediationSecret ProtectionSecret scanning and leak preventionAll FeaturesDevelopersLearnDocumentationTrainingCertificationsBuildBuild with CopilotCustomize CopilotIntegrationsExploreTrending reposGitHub SponsorsDeveloper articlesChangelogChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.BusinessesBy StageEnterprisesTeamStartupsNonprofitsBy IndustryHealthcareFinancial servicesManufacturingGovernmentSee all industriesEvaluate GitHubWhy GitHubCustomer StoriesBusiness insightsTrust CenterAdd-onsGitHub Advanced SecurityEnterprise-grade code securityCopilot for businessEnterprise-grade AI featuresPremium SupportEnterprise-grade 24/7 supportResourcesLearn & ConnectDocumentationResource centerBlogEvents & webinarsCommunity ForumCustomer StoriesIntegrationsSupportCustomer supportTrainingGitHub StatusCompanyAboutPartnersChangelogGitHub UniverseGitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.PricingSearch/Sign inSign upAppearance settings
+
+
+
+
+
+      
+        
+  
+          
+    
+
+          You signed in with another tab or window. Reload to refresh your session.
+          You signed out in another tab or window. Reload to refresh your session.
+          You switched accounts on another tab or window. Reload to refresh your session.
+
+      
+    
+
+Dismiss alert
+
+
+  
+
+    
+
+  
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+  
+    
+
+  
+    
+      
+    
+
+    
+    
+      
+      {{ message }}
+
+    
+  
+
+  
+
+
+
+    
+
+
+
+
+
+
+  
+        
+    
+      
+      
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  
+  dylnios_str_bytesRepository navigationCodeIssuesPull requestsActionsSecurity and qualityInsightsMore items
+
+
+
+  
+
+
+
+
+    
+    
+
+
+
+    
+      
+    
+
+
+
+
+
+
+
+
+
+  
+  
+     os_str_bytesPublicSponsorNotificationsYou must be signed in to change notification settingsFork11 (11)Star75 (75)You must be signed in to star a repositoryAboutLossless functionality for platform-native strings.crates.io/crates/os_str_bytesResourcesReadmeApache-2.0, MIT licenses foundActivityStars75 starsWatchers4 watchingForks11 forksReport repositorymasterBranchesTagsGo to fileCodeOpen more actions menuLatest commit History265 Commits265 CommitsFolders and filesNameNameLast commit messageLast commit date.github.github  srcsrc  teststests  .gitignore.gitignore  COPYRIGHTCOPYRIGHT  Cargo.tomlCargo.toml  LICENSE-APACHELICENSE-APACHE  LICENSE-MITLICENSE-MIT  README.mdREADME.md  rustfmt.tomlrustfmt.toml  View all filesRepository files navigationREADMEApache-2.0 licenseMIT licenseMore itemsOsStr Bytes
+This crate provides additional functionality for OsStr and OsString,
+without resorting to panics or corruption for invalid UTF-8. Thus, familiar
+methods from str and String can be used.
+
+Usage
+Add the following lines to your "Cargo.toml" file:
+[dependencies]
+os_str_bytes = "7.2"
+See the documentation for available functionality and examples.
+Rust version support
+The minimum supported Rust toolchain version depends on the platform:
+
+    
+        Target
+        Target Triple
+        Minimum Version
+    
+    
+        Fortanix
+        *-fortanix-*-sgx
+        nightly (sgx_platform)
+    
+    
+        HermitCore
+        *-*-hermit
+        nightly (rust-toolchain.toml)
+    
+    
+        SOLID
+        *-*-solid_asp3(-*)
+        1.81.0
+    
+    
+        UEFI
+        *-*-uefi
+        nightly (uefi_std)
+    
+    
+        Unix
+        Unix
+        1.81.0
+    
+    
+        WASI
+        *-wasi*
+        1.81.0
+    
+    
+        WebAssembly
+        wasm32-*-unknown
+        1.81.0
+    
+    
+        Windows
+        *-*-windows-*
+        1.81.0
+    
+    
+        Xous
+        *-*-xous-*
+        1.81.0
+    
+
+Minor version updates may increase these version requirements. However, the
+previous two Rust releases will always be supported. If the minimum Rust
+version must not be increased, use a tilde requirement to prevent updating this
+crate's minor version:
+[dependencies]
+os_str_bytes = "~7.2"
+License
+Licensing terms are specified in COPYRIGHT.
+Unless you explicitly state otherwise, any contribution submitted for inclusion
+in this crate, as defined in LICENSE-APACHE, shall be licensed according to
+COPYRIGHT, without any additional terms or conditions.
+AboutLossless functionality for platform-native strings.crates.io/crates/os_str_bytesResourcesReadmeApache-2.0, MIT licenses foundActivityStars75 starsWatchers4 watchingForks11 forksReport repositoryReleasesSponsor this projectPackagesUsed byContributorsLanguages   
+
+
+
+
+
+  
+
+
+
+    
+  
+
+  
+
+  
+            
+  Footer
+
+  
+
+
+  
+    
+      
+        
+    
+
+
+      
+        © 2026 GitHub, Inc.
+      
+    
+
+    
+      Footer navigation
+
+      
+
+
+          
+            Terms
+          
+
+          
+            Privacy
+          
+
+
+            
+              Security
+            
+
+            
+              Status
+            
+
+          
+            Community
+          
+
+          
+            Docs
+          
+
+          
+            Contact
+          
+
+          
+
+  
+    
+      Manage cookies
+    
+  
+
+
+  
+    
+      
+        Do not share my personal information
+      
+    
+  
+
+      
+    
+  
+
+
+
+
+    
+
+
+
+
+  
+    
+    
+
+    
+      
+    
+
+    
+    You can’t perform that action at this time.

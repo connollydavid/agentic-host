@@ -1,0 +1,7 @@
+{
+  "arm": "samber",
+  "task": "selection/house-rg-ast-grep",
+  "status": "excluded",
+  "reason": "The report cites 75 source URL(s), but the run fetched 26 of them; the ledger cannot carry a quote for a page the run never fetched.",
+  "evidence": "report.md cites 75 URL(s); the fetch log carries 71 URL(s). Missing snapshots: https://github.com/BurntSushi/ripgrep/blob/master/README.md, https://github.com/ast-grep/ast-grep/blob/main/README.md, https://github.com/BurntSushi/ripgrep/blob/master/Cargo.toml, https://crates.io/crates/ripgrep, https://github.com/BurntSushi/ripgrep/blob/master/UNLICENSE, https://github.com/BurntSushi/ripgrep/blob/master/LICENSE-MIT."
+}

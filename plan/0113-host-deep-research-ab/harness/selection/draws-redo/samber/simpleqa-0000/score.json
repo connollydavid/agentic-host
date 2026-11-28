@@ -1,0 +1,41 @@
+{
+  "arm": "samber",
+  "task": "selection/simpleqa-0000",
+  "draw": "simpleqa-0000",
+  "adapter": "samber",
+  "adapter_result": "excluded",
+  "excluded": false,
+  "reused": false,
+  "rerun_of": "",
+  "break_class": "budget",
+  "exit_code": 124,
+  "timed_out": true,
+  "wall_seconds": 10800.0,
+  "prompt_tokens": 153773,
+  "completion_tokens": 19437,
+  "tool_calls": 25,
+  "search_provider": "exa",
+  "native_search": [
+    "html.duckduckgo.com",
+    "www.bing.com",
+    "www.google.com"
+  ],
+  "websearch_calls": 23,
+  "search_engine_fetches": [
+    "https://html.duckduckgo.com/html/?q=%22Frank+Rosenblatt+Award%22+2010+Sugeno+IEEE",
+    "https://www.bing.com/search?q=%22Frank+Rosenblatt+Award%22+Sugeno+2010&count=20",
+    "https://www.google.com/search?q=%22Frank+Rosenblatt+Award%22+Sugeno+2010&num=20",
+    "https://www.google.com/search?q=%22Frank+Rosenblatt+Award%22+Sugeno+2010&sca_esv=fcd09c91a58280ee&ucbcb=1&num=20"
+  ],
+  "replies": 217,
+  "model_preflight": "ok",
+  "native_files": 31,
+  "contract_ok": false,
+  "contract_reason": "budget exhausted: wall_seconds 10800.0 reached 10800",
+  "rubric": {
+    "status": "void",
+    "reason": "budget exhausted: wall_seconds 10800.0 reached 10800"
+  },
+  "valid": false,
+  "score": 0
+}

@@ -1,0 +1,599 @@
+ast-grep txt file not supported plain text at DuckDuckGo
+  
+  
+  
+  
+  
+  
+  
+  
+  
+
+
+
+  
+
+  
+    
+  
+
+  
+    
+
+    
+      
+
+      
+        
+          
+          
+        
+
+        
+        
+        
+        
+
+        
+          
+            
+              All Regions
+            
+              Argentina
+            
+              Australia
+            
+              Austria
+            
+              Belgium (fr)
+            
+              Belgium (nl)
+            
+              Brazil
+            
+              Bulgaria
+            
+              Canada (en)
+            
+              Canada (fr)
+            
+              Catalonia
+            
+              Chile
+            
+              China
+            
+              Colombia
+            
+              Croatia
+            
+              Czech Republic
+            
+              Denmark
+            
+              Estonia
+            
+              Finland
+            
+              France
+            
+              Germany
+            
+              Greece
+            
+              Hong Kong
+            
+              Hungary
+            
+              Iceland
+            
+              India (en)
+            
+              Indonesia (en)
+            
+              Ireland
+            
+              Israel (en)
+            
+              Italy
+            
+              Japan
+            
+              Korea
+            
+              Latvia
+            
+              Lithuania
+            
+              Malaysia (en)
+            
+              Mexico
+            
+              Netherlands
+            
+              New Zealand
+            
+              Norway
+            
+              Pakistan (en)
+            
+              Peru
+            
+              Philippines (en)
+            
+              Poland
+            
+              Portugal
+            
+              Romania
+            
+              Russia
+            
+              Saudi Arabia
+            
+              Singapore
+            
+              Slovakia
+            
+              Slovenia
+            
+              South Africa
+            
+              Spain (ca)
+            
+              Spain (es)
+            
+              Sweden
+            
+              Switzerland (de)
+            
+              Switzerland (fr)
+            
+              Taiwan
+            
+              Thailand (en)
+            
+              Turkey
+            
+              US (English)
+            
+              US (Spanish)
+            
+              Ukraine
+            
+              United Kingdom
+            
+              Vietnam (en)
+            
+          
+        
+
+        
+          
+            
+              Any Time
+            
+              Past Day
+            
+              Past Week
+            
+              Past Month
+            
+              Past Year
+            
+          
+        
+      
+    
+
+    
+
+    
+      
+      
+        
+          
+            
+
+            
+              
+                
+                   
+                    
+                      
+                        Quick Start | ast-grep
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            ast-grep.github.io/guide/quick-start
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Think of patterns like those in our old friend grep, but instead of text, they match AST nodes. We can write patterns like we write ordinary code, and it will match all code that has the same syntactical structure.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        ast-grep | structural search/rewrite tool for many languages
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            ast-grep.github.io
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        ast-grep is a versatile and flexible tool for linting code with AST patterns. You can easily add new customized rules with intuitive syntax and enjoy pretty error reporting out of box.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        Non-UTF-8 source files are **silently skipped** — no matches ... - GitHub
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            github.com/ast-grep/ast-grep/issues/2990
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        When a source file is not valid UTF-8 (e.g. a GBK-encoded legacy .rs file on a Chinese Windows machine), ast-grep produces zero matches for that file and prints nothing — no error, no warning, exit code 0.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        abstract syntax tree - ast-grep `files` and `ignores` configuration not ...
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            stackoverflow.com/questions/79621051/ast-grep-files-and-ignores-configuration-not-filtering-properly-in-pattern-d
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        I'm using ast-grep to detect patterns in Java files, but the files and ignores filter configuration isn't working as expected. According to the documentation, we can apply pattern matching to specific files or ignore certain files using: - src/**/*.js. - src/**/*.ts. - test/**/*.js. - test/**/*.ts.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        GitHub - Aider-AI/grep-ast: Grep source code and see useful code ...
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            github.com/Aider-AI/grep-ast
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        By default, grep-AST recurses the current directory to search all source code files. It respects .gitignore, so it will usually "do the right thing" in most repos if you just do grep-ast <regex> without specifying any filenames.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        Ast Grep — AST-aware structural code search and rewrite via ast-grep ...
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            hermes-agent.nousresearch.com/docs/user-guide/skills/optional/software-development/software-development-ast-grep
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Switch to search_files (or plain rg) when the question is text-shaped (string literal contents, comments, license headers, file names, cross-language regex). When in doubt, ask: "does the answer depend on the language's syntax tree, or just on the file's bytes?"
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        Grep thinks text file is binary, but it isn't - Stack Overflow
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            stackoverflow.com/questions/35335128/grep-thinks-text-file-is-binary-but-it-isnt
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        When your locale is set to UTF-8 and grep detects invalid characters for that locale, it assumes that the file is binary. A quick way around this issue, is to get grep to use the C locale by temporarily modifying the LC_ALL environment variable when running the grep command:
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        ast-grep · GitHub
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            gist.github.com/eightHundreds/70c9ec82c2b7ba7140dc2cfaa311e8d1
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        By using ASTs, ast-grep can perform more accurate and powerful operations than regular expressions or plain text search. ast-grep supports multiple programming languages, such as JavaScript, TypeScript, Python, Ruby, Java, C#, Rust, and more.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        This tool lets you make magical code changes—without AI
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            www.howtogeek.com/this-tool-lets-you-make-magical-code-changes-without-ai/
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        Without any path arguments, ast-grep will search for files in the current directory, recursively. Unless you specify a language, ast-grep will infer it based on a file's extension.
+                      
+                    
+
+                    
+                  
+                
+              
+            
+              
+                
+                   
+                    
+                      
+                        AST-Grep Code Search & Replace | alvinunreal/oh-my-opencode-slim | DeepWiki
+                      
+
+                    
+
+                    
+                      
+                        
+                          
+                            
+                              
+                            
+                          
+                          
+                            deepwiki.com/alvinunreal/oh-my-opencode-slim/5.1-ast-grep-code-search-and-replace
+                          
+                          
+                        
+                      
+                    
+
+                    
+                      
+                        The AST-Grep integration provides agents with structural code search and replace capabilities. Unlike standard `grep` which operates on plain text, `ast-grep` (sg) uses abstract syntax trees (AST) to
+                      
+                    
+
+                    
+                  
+                
+              
+            
+
+            
+              
+              
+                
+                  
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+                    
+
+                    
+                    
+                    
+                      
+                    
+                    
+                    
+                    
+                  
+                
+              
+            
+
+            
+              Feedback

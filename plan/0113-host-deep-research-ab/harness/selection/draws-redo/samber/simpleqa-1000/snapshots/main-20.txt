@@ -1,0 +1,1 @@
+{"url": "usa.canon.com/newsroom/2019/20190402-lens", "archived_snapshots": {"closest": {"status": "200", "available": true, "url": "http://web.archive.org/web/20260510165949/https://www.usa.canon.com/newsroom/2019/20190402-lens", "timestamp": "20260510165949"}}}

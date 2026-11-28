@@ -1,0 +1,39 @@
+{
+  "sources": [
+    {
+      "url": "https://docs.rs/bstr/latest/bstr/",
+      "quote": "- [`BStr`](struct.BStr.html) is a byte string slice, analogous to `str`.\n\n- [`BString`](struct.BString.html) is an owned growable byte string buffer, analogous to `String`.",
+      "locator": "bstr 1.14.0 crate documentation, \"Overview\" section, bullet list introduced by \"Additionally, this crate provides two concrete byte string types that deref to `[u8]` and `Vec<u8>`\"; the same page also shows \"MIT OR Apache-2.0\" in the docs.rs crate sidebar and the \"On most Unix-like systems, file paths are an arbitrary sequence of bytes.\" / \"On Windows, file paths are an arbitrary sequence of 16-bit integers.\" bullets in the \"File paths and OS strings\" section"
+    },
+    {
+      "url": "https://docs.rs/bstr/latest/bstr/struct.BStr.html",
+      "quote": "A wrapper for `&[u8]` that provides convenient string oriented trait impls.",
+      "locator": "bstr::BStr struct page (bstr 1.14.0), opening \"Expand description\" paragraph; the same page's \"Representation\" and \"Trait implementations\" sections carry the \"Using a `&BStr` is just like using a `&[u8]`, since `BStr` implements `Deref` to `[u8]`\" and \"For invalid UTF-8, hex escape sequences are used.\" sentences cited in the report"
+    },
+    {
+      "url": "https://docs.rs/os_str_bytes/latest/os_str_bytes/",
+      "quote": "- [`RawOsStr`](struct.RawOsStr.html \"struct os_str_bytes::RawOsStr\") is a wrapper for [`OsStr`](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsStr.html \"struct std::ffi::os_str::OsStr\").\n\n- [`RawOsString`](struct.RawOsString.html \"struct os_str_bytes::RawOsString\") is a wrapper for [`OsString`](https://doc.rust-lang.org/nightly/std/ffi/os_str/struct.OsString.html \"struct std::ffi::os_str::OsString\").",
+      "locator": "os_str_bytes 7.2.1 crate documentation, \"Usage\" section, wrapper list following \"Additionally, the following wrappers are provided\"; the same page's \"Usage\" paragraph states the methods \"will never panic for invalid UTF-8 in a platform string\", the \"User Input\" section states \"The encoding used by this crate is an implementation detail, so it does not make sense to expose it to users.\", the \"Encoding Conversions\" section states \"Since this encoding can change between versions and platforms, it should not be used for storage.\", and the docs.rs sidebar shows \"MIT OR Apache-2.0\" with \"memchr ^2.3.5 normal optional\" as the only normal dependency"
+    },
+    {
+      "url": "https://docs.rs/os_str_bytes/latest/os_str_bytes/struct.RawOsStr.html",
+      "quote": "Wraps a platform-native string, without copying or encoding conversion.",
+      "locator": "os_str_bytes::RawOsStr struct page (7.2.1), documentation of `pub fn new<S: AsRef<OsStr> + ?Sized>(string: &S) -> &Self`; the same page marks the type \"Available on crate feature `raw_os_str` only.\" and documents `to_raw_bytes` as \"Available on crate feature `conversions` only.\" and `as_encoded_bytes` as \"Equivalent to `OsStr::as_encoded_bytes`\" that will \"not use the unspecified encoding\""
+    },
+    {
+      "url": "https://crates.io/api/v1/crates/bstr",
+      "quote": "\"license\":\"MIT OR Apache-2.0\"",
+      "locator": "crates.io API response for crate `bstr`, first element of the `versions` array (`\"num\":\"1.14.0\"`, `\"created_at\":\"2026-11-18T21:18:55.768412Z\"`); the crate object in the same response gives `\"description\":\"A string type that is not required to be valid UTF-8.\"`, `\"max_version\":\"1.14.0\"` and `\"downloads\":535916166`"
+    },
+    {
+      "url": "https://crates.io/api/v1/crates/os_str_bytes",
+      "quote": "\"license\":\"MIT OR Apache-2.0\"",
+      "locator": "crates.io API response for crate `os_str_bytes`, first element of the `versions` array (`\"num\":\"7.2.1\"`, `\"created_at\":\"2026-07-16T02:47:19.792003Z\"`, `\"crate_size\":28577`, Rust `\"code_lines\":2369`); the crate object in the same response gives `\"description\":\"Lossless functionality for platform-native strings\"`, `\"max_version\":\"7.2.1\"`, `\"downloads\":213272299` and `\"categories\":[\"development-tools::ffi\",\"os\",\"encoding\",\"command-line-interface\",\"rust-patterns\"]`"
+    },
+    {
+      "url": "https://doc.rust-lang.org/std/ffi/os_str/struct.OsStr.html",
+      "quote": "This type represents a borrowed reference to a string in the operating system’s preferred representation.",
+      "locator": "std 1.100.1 documentation, `struct OsStr` page, opening description after the type definition; the same page documents `OsStr::to_str` (\"Yields a `&str` slice if the `OsStr` is valid Unicode.\") and `OsStr::as_encoded_bytes` (\"The byte encoding is an unspecified, platform-specific, self-synchronizing superset of UTF-8.\", with non-UTF-8 sub-slices \"only comparable within the same Rust version built for the same target platform\")"
+    }
+  ]
+}

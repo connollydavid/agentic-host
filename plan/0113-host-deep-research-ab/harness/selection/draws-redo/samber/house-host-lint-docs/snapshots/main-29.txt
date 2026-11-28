@@ -1,0 +1,842 @@
+1. [agentic-host](../../index.html)
+
+2.
+
+3. Cast: who
+
+4. [ Cast, the project's Who](../../cast/index.html)
+
+5.
+
+   1. [ Applying personas during planning](../../cast/applying-personas.html)
+
+   2. [ Bly, the Adopter Agent (writes the stamp now, reads it cold later)](../../cast/bly.html)
+
+   3. [ Fen, the Low-Reliability Agent (qwen3.5-4b, Q8\_0)](../../cast/fen.html)
+
+   4. [ Mara, the Human Operator](../../cast/mara.html)
+
+   5. [ Orin, the Methodology Maintainer](../../cast/orin.html)
+
+   6. [ Wren, the Agentic LLM Developer](../../cast/wren.html)
+
+6.
+
+7. Plan: what & when
+
+8. [ PLAN.md](../../PLAN.html)
+
+9.
+
+   1. [ Migration protocol](../../plan/0001-migration-protocol/index.html)
+
+   2. [ Enforced remap dictionary](../../plan/0002-enforced-remap-dictionary/index.html)
+
+   3. [ Canonical doc-site publisher](../../plan/0003-doc-site-publisher/index.html)
+
+   4. [ Anti-ouroboros: methodology to the spine](../../plan/0004-anti-ouroboros/index.html)
+
+   5. [ Reproducible-build production anchor](../../plan/0005-reproducible-build-anchor/index.html)
+
+   6. [ host-lint reproducible build](../../plan/0006-host-lint-reproducible-build/index.html)
+
+   7. [ Agentic-tell grammar engine](../../plan/0007-agentic-tell-grammar/index.html)
+
+   8. [ Parallel prose scan for large documents](../../plan/0008-parallel-prose-scan/index.html)
+
+   9. [ Install commit hooks from the software recipe](../../plan/0009-install-hooks/index.html)
+
+   10. [ Markdown-aware prose scanning](../../plan/0010-markdown-aware-prose/index.html)
+
+   11. [ Per-platform builds in the software recipe](../../plan/0011-multi-platform-builds/index.html)
+
+   12. [ Specs live with the software (dogfood allium, relocate specula)](../../plan/0012-specs-live-with-software/index.html)
+
+   13. [ A real verdict lifecycle so allium analyse bites](../../plan/0013-verdict-lifecycle/index.html)
+
+   14. [ Verification lanes are mandatory when used: wire them, don't just reference](../../plan/0014-mandate-and-wire-the-lanes/index.html)
+
+   15. [ Close the obligation loop: use the skills, discharge allium plan](../../plan/0015-discharge-obligations/index.html)
+
+   16. [ Enforcement gate: a spec without its lane is a HAZARD](../../plan/0016-spec-lane-enforcement-gate/index.html)
+
+   17. [ Total obligation discharge, per component](../../plan/0017-obligation-discharge/index.html)
+
+   18. [ Wire host-lifecycle as phase skills; the phases are an unconditional MUST](../../plan/0018-wire-lifecycle-as-skill/index.html)
+
+   19. [ Refuse to adopt a software repository in place](../../plan/0019-refuse-adopt-in-place/index.html)
+
+   20. [ Flag decoration tells on the commit subject line](../../plan/0020-subject-decoration-flags/index.html)
+
+   21. [ Materialized worktrees must live under the host tree](../../plan/0021-worktrees-under-host-tree/index.html)
+
+   22. [ Honest partial upgrades: an applied-set stamp the tool carries](../../plan/0022-honest-partial-upgrades/index.html)
+
+   23.
+
+       1. [ plan/0022 design review — confirmed findings](../../plan/0022-honest-partial-upgrades/design-review.html)
+
+   24. [ plan/0023: Verification-ladder tiers: solver (#3) \+ code-conformance (#4)](../../plan/0023-verification-ladder-tiers/index.html)
+
+   25. [ plan/0024: Sound discharge by re-derivation in a pinned toolchain (no keys, no CI overfit)](../../plan/0024-sound-discharge/index.html)
+
+   26. [ plan/0025: Lifecycle receipts \+ a tool-readable phase manifest \+ a strict, tool-carried release phase](../../plan/0025-lifecycle-receipts-and-strict-release/index.html)
+
+   27.
+
+       1. [ plan/0025 — adversarial design review outcome (proceed-with-changes)](../../plan/0025-lifecycle-receipts-and-strict-release/design-review.html)
+
+   28. [ plan/0026, Open-bug closure: the full sequenced plan for every open issue](../../plan/0026-open-bug-closure/index.html)
+
+   29. [ plan/0027, host-lint:ignore fenced blocks: idiomatic literal-citation exclusion (call/0019)](../../plan/0027-host-lint-ignore-blocks/index.html)
+
+   30. [ plan/0028: The host-\* family as Where-room software components](../../plan/0028-host-family-as-where-components/index.html)
+
+   31.
+
+       1. [ plan/0028 — adversarial design review](../../plan/0028-host-family-as-where-components/design-review.html)
+
+   32. [ plan/0029: A first-class multi-component Where room: recipe-dispatched shapes, addressing, layout, and tool residency](../../plan/0029-where-room-component-model/index.html)
+
+   33.
+
+       1. [ plan/0029 — adversarial design review](../../plan/0029-where-room-component-model/design-review.html)
+
+   34. [ plan/0030: The prose-hygiene lane: a walking docs audit (--docs), weak-agent-fixable output, and re-derivable record exclusion](../../plan/0030-prose-hygiene-lane/index.html)
+
+   35.
+
+       1. [ plan/0030 — adversarial design review](../../plan/0030-prose-hygiene-lane/design-review.html)
+
+   36. [ plan/0031: Fixable prose output: one record per occurrence, a column, a mechanical fix, advisory tiers](../../plan/0031-fixable-prose-output/index.html)
+
+   37. [ plan/0032: Hermetic static builds, distribute equals certify, via a pinned dependency bundle](../../plan/0032-static-builds/index.html)
+
+   38.
+
+       1. [ plan/0032 delta design-review (the bundle, offline build, host-lifecycle feature, spine MUST)](../../plan/0032-static-builds/design-review-2.html)
+
+       2. [ plan/0032 design-review](../../plan/0032-static-builds/design-review.html)
+
+   39. [ plan/0033: the generated book is correct and obeys the prose-hygiene rule](../../plan/0033-self-consistent-book/index.html)
+
+   40. [ plan/0034: the hygiene grammar grows by reflective practice (fixes host#16)](../../plan/0034-grammar-grows-by-reflective-practice/index.html)
+
+   41. [ plan/0035: gather emergent tells](../../plan/0035-gather-emergent-tells/index.html)
+
+   42. [ Reconcile internal contradictions](../../plan/0036-reconcile-internal-contradictions/index.html)
+
+   43.
+
+       1. [ Design review: the migration reflective-practice doctrine (2026-06-24)](../../plan/0036-reconcile-internal-contradictions/design-review.html)
+
+   44. [ Re-home the receipts family, entirely tool-driven](../../plan/0037-tool-driven-receipts-rehoming/index.html)
+
+   45. [ Prose-gate the meta repos](../../plan/0038-prose-gate-meta-repos/index.html)
+
+   46. [ plan/0039: Concepts as URIs (reconcile by pointing, not annotating)](../../plan/0039-concepts-as-uris/index.html)
+
+   47. [ plan/0040: front-door from spine](../../plan/0040-front-door-from-spine/index.html)
+
+   48.
+
+       1. [ plan/0040 design review: front-door from spine](../../plan/0040-front-door-from-spine/design-review.html)
+
+   49. [ plan/0041: next fails closed](../../plan/0041-next-fails-closed/index.html)
+
+   50.
+
+       1. [ plan/0041 gather: the next failure form, set by Qwen-3.5-4B](../../plan/0041-next-fails-closed/gather-data.html)
+
+   51. [ plan/0042: receipted task graph](../../plan/0042-receipted-task-graph/index.html)
+
+   52.
+
+       1. [ plan/0042 design review](../../plan/0042-receipted-task-graph/design-review.html)
+
+   53. [ plan/0043: the entrance check (a reusable standalone-document check)](../../plan/0043-entrance-check/index.html)
+
+   54.
+
+       1. [ plan/0043 code review: the \[entrance\] stanza implementation](../../plan/0043-entrance-check/code-review.html)
+
+       2. [ plan/0043 design review: the entrance check](../../plan/0043-entrance-check/design-review.html)
+
+       3. [ plan/0043 gather-data: the declaration form and the exit-code convention (Qwen-3.5-4B)](../../plan/0043-entrance-check/gather-data.html)
+
+   55. [ plan/0044: LEXICON masking reaches the prose lane](../../plan/0044-prose-lexicon/index.html)
+
+   56.
+
+       1. [ gather-data: the prose-lane LEXICON approach at the weak-agent bar](../../plan/0044-prose-lexicon/gather-data.html)
+
+   57. [ plan/0045: The embedded prose engine catches up](../../plan/0045-shared-docs-engine/index.html)
+
+   58. [ plan/0046: the generated book moves to mdBook/, freeing docs/](../../plan/0046-book-to-mdbook-dir/index.html)
+
+   59. [ plan/0047: the prose lane audits the authored working tree, not just the tracked subset](../../plan/0047-prose-scans-working-tree/index.html)
+
+   60. [ plan/0048: a declared rung's re-deriver must be runnable, and its digest earned](../../plan/0048-runnable-rederivation/index.html)
+
+   61. [ plan/0049: external reference corpus](../../plan/0049-external-reference-corpus/index.html)
+
+   62.
+
+       1. [ plan/0049 reviewer's guide: the external reference corpus](../../plan/0049-external-reference-corpus/REVIEW.html)
+
+       2. [ gather-data: host-reference agent surfaces at the weak-agent bar](../../plan/0049-external-reference-corpus/gather-data.html)
+
+       3. [ plan/0049: reader and dependency pins](../../plan/0049-external-reference-corpus/readers.html)
+
+   63. [ plan/0050 host-reference review: findings from the reference-compiler audit](../../plan/0050-host-reference-review/index.html)
+
+   64. [ plan/0051 host-lifecycle review: findings and component remediation](../../plan/0051-host-lifecycle-review/index.html)
+
+   65. [ plan/0052 no-hollow-green: a lane that cannot check must not report clean](../../plan/0052-no-hollow-green/index.html)
+
+   66. [ plan/0053 host-grammar review: findings and remediation](../../plan/0053-host-grammar-review/index.html)
+
+   67. [ plan/0054 host-prove review: findings, and the on-demand verifier-plugin design](../../plan/0054-host-prove-review/index.html)
+
+   68. [ plan/0055 host-lint review: findings, the blocking-tier precision recut, and the no-hollow-green dogfood](../../plan/0055-host-lint-review/index.html)
+
+   69. [ plan/0056 recipe-and-materialisation-hardening: host-lifecycle legible and fail-safe to a heavily-quantized operator](../../plan/0056-recipe-and-materialisation-hardening/index.html)
+
+   70.
+
+       1. [ plan/0056 implementation: addressing \#6, \#7, \#8, \#9](../../plan/0056-recipe-and-materialisation-hardening/implementation.html)
+
+   71. [ plan/0057 deps-bundle-graduation: a tool-carried ramp out of onboarding, so the drift guard is never dormant behind a green check](../../plan/0057-deps-bundle-graduation/index.html)
+
+   72.
+
+       1. [ plan/0057 implementation](../../plan/0057-deps-bundle-graduation/implementation.html)
+
+   73. [ plan/0058 host-reference-family-ci: complete the reference family's continuous integration](../../plan/0058-host-reference-family-ci/index.html)
+
+   74. [ plan/0059 remap-and-allowlist-hardening: the migration tooling withstands the process it prescribes](../../plan/0059-remap-and-allowlist-hardening/index.html)
+
+   75.
+
+       1. [ plan/0059 implementation (audit of record)](../../plan/0059-remap-and-allowlist-hardening/implementation.html)
+
+   76. [ plan/0060 host-lint-pre-commit-hook: the hook skips a gitlink instead of failing closed on it](../../plan/0060-host-lint-pre-commit-hook/index.html)
+
+   77. [ plan/0061 adopt-elsewhere-and-elicit: adopt from an arbitrary folder by creating the host elsewhere and eliciting its name](../../plan/0061-adopt-elsewhere-and-elicit/index.html)
+
+   78. [ plan/0062 plan-index-coverage: gate that PLAN.md indexes every milestone directory](../../plan/0062-plan-index-coverage/index.html)
+
+   79. [ plan/0063 software-check-walk-safe: the software \--check tree walk must not follow a symlink into a cycle](../../plan/0063-software-check-walk-safe/index.html)
+
+   80. [ plan/0064 prose-audits-the-repo: \--prose with no files and \--all audit the tracked doc set](../../plan/0064-prose-audits-the-repo/index.html)
+
+   81. [ plan/0065 onboarding-and-mcp-layer: one engine, two human shims, a spawned MCP surface, one dual-mode entrance](../../plan/0065-onboarding-and-mcp-layer/index.html)
+
+   82.
+
+       1. [ plan/0065 code-review: adversarial review of the onboarding surface before release](../../plan/0065-onboarding-and-mcp-layer/code-review.html)
+
+       2. [ plan/0065 gather-data: grounding the onboarding-and-MCP build in measured data](../../plan/0065-onboarding-and-mcp-layer/gather-data.html)
+
+   83. [ plan/0066 task-band-and-ordinal-detection: a sanctioned task group, and the gate that catches its ordinal workaround](../../plan/0066-task-band-and-ordinal-detection/index.html)
+
+   84. [ plan/0067 book-mount-sub-path: publish the development book under a sub-path of an existing site](../../plan/0067-book-mount-sub-path/index.html)
+
+   85. [ plan/0068 host-reference-security: fix the DoS advisories and retire every unmaintained-crate advisory](../../plan/0068-host-reference-security/index.html)
+
+   86. [ plan/0069 release-gate-discharges-obligations: the release discharges the component it releases and prompts every carried pin](../../plan/0069-release-gate-discharges-obligations/index.html)
+
+   87. [ plan/0070 benchmark-data-numerals: the bare-numeral lane stops flagging measurement data](../../plan/0070-benchmark-data-numerals/index.html)
+
+   88.
+
+       1. [ plan/0070 gather-data: the data/label boundary, measured on the real qwen3.5-4b](../../plan/0070-benchmark-data-numerals/gather-data.html)
+
+   89. [ plan/0071 host-install-mode: the curl one-liner, the manifest, the receipt, the handoff](../../plan/0071-host-install-mode/index.html)
+
+   90.
+
+       1. [ plan/0071 fen-acceptance: install.sh output, read by the real qwen3.5-4b](../../plan/0071-host-install-mode/fen-acceptance.html)
+
+       2. [ gather-data: installer survey and harness names](../../plan/0071-host-install-mode/gather-data.html)
+
+   91. [ plan/0072 ffmpeg-commit-rule-pack: pack dispatch in the core and the first external pack](../../plan/0072-ffmpeg-commit-rule-pack/index.html)
+
+   92.
+
+       1. [ plan/0072 handover — adversarial-review outcome and the staged re-cut](../../plan/0072-ffmpeg-commit-rule-pack/handover.html)
+
+       2. [ ANGLE: ffmpeg-ai-policy](../../plan/0072-ffmpeg-commit-rule-pack/signals-digest.html)
+
+       3. [ plan/0072 source pins: the upstream corpus the registry encodes](../../plan/0072-ffmpeg-commit-rule-pack/source-pins.html)
+
+   93. [ plan/0073 host-lifecycle-dream: own the per-user memory store, then audit it](../../plan/0073-host-lifecycle-dream/index.html)
+
+   94.
+
+       1. [ cast-consult for plan/0073 (2026-07-19)](../../plan/0073-host-lifecycle-dream/design-review.html)
+
+       2. [ fen-acceptance: the 4B bar on routing and the MCP surface (2026-07-20)](../../plan/0073-host-lifecycle-dream/fen-acceptance.html)
+
+       3. [ gather-data: harness memory-store survey \+ Fen detector-phrasing probe](../../plan/0073-host-lifecycle-dream/gather-data.html)
+
+       4. [ spec review fable](../../plan/0073-host-lifecycle-dream/spec-review-fable.html)
+
+       5. [ weed-and-tend for plan/0073 (2026-07-19)](../../plan/0073-host-lifecycle-dream/weed-and-tend.html)
+
+   95. [ plan/0074 formal materialization: provenance, coherence, bootstrap, and completeness for the Where room](../../plan/0074-host-lifecycle-materialize-receipt-and-envhash/index.html)
+
+   96.
+
+       1. [ plan/0074 design-review: the cast reads the built diff](../../plan/0074-host-lifecycle-materialize-receipt-and-envhash/design-review.html)
+
+       2. [ plan/0074 fen-acceptance: the real qwen3.5-4b reads the built output](../../plan/0074-host-lifecycle-materialize-receipt-and-envhash/fen-acceptance.html)
+
+       3. [ gather-data: naming probe and settled conditionals (2026-07-20 / 2026-07-21)](../../plan/0074-host-lifecycle-materialize-receipt-and-envhash/gather-data.html)
+
+   97. [ plan/0075 host-reconcile: the merge-driver framework design](../../plan/0075-host-reconcile/index.html)
+
+   98. [ plan/0076 dream-store-model: the declared-tier build of the dream detector model](../../plan/0076-dream-store-model/index.html)
+
+   99.
+
+       1. [ plan/0076 fen-acceptance: the real qwen3.5-4b reads the built output](../../plan/0076-dream-store-model/fen-acceptance.html)
+
+       2. [ plan/0076 gather-data: the store-model convening record](../../plan/0076-dream-store-model/gather-data.html)
+
+   100. [ plan/0077 reference resolver: a register number resolves, and a bare issue number stops being dead text](../../plan/0077-reference-resolver/index.html)
+
+   101.
+
+        1. [ plan/0077 adversarial-review: four lenses read the built diff](../../plan/0077-reference-resolver/adversarial-review.html)
+
+        2. [ plan/0077 design-review: the cast reads the built diff](../../plan/0077-reference-resolver/design-review.html)
+
+        3. [ plan/0077 fen-acceptance: the real qwen3.5-4b reads the sweep](../../plan/0077-reference-resolver/fen-acceptance.html)
+
+        4. [ gather-data: the naming probe and the settled conditionals (2026-07-23)](../../plan/0077-reference-resolver/gather-data.html)
+
+   102. [ plan/0078 the sweep runs in the verify gate, and the clauses beside it stop failing open](../../plan/0078-sweep-in-the-verify-gate/index.html)
+
+   103.
+
+        1. [ plan/0078 fen-acceptance: the gate's output, read by the real qwen3.5-4b](../../plan/0078-sweep-in-the-verify-gate/fen-acceptance.html)
+
+   104. [ plan/0079 the spine is a rendered artifact, guarded where it is authored](../../plan/0079-spine-is-a-rendered-artifact/index.html)
+
+   105. [ plan/0080: commit-message faults](../../plan/0080-commit-message-faults/index.html)
+
+   106.
+
+        1. [ Briefing: the commit-message fault detectors (host-lint#28, plus host-lint#24's remainder)](../../plan/0080-commit-message-faults/briefing.html)
+
+        2. [ Convening record: commit-message fault detectors (host-lint#28 \+ \#24 remainder)](../../plan/0080-commit-message-faults/convening.html)
+
+        3. [ Real Fen results (direct unsloth endpoint, card params temp 0\.6 for ballots)](../../plan/0080-commit-message-faults/fen-results-spoiled-truncated.html)
+
+        4. [ Real Fen results (thinking protocol, card params; served model: qwen3.5-4b)](../../plan/0080-commit-message-faults/fen-results.html)
+
+   107. [ plan/0081 openwrt-style-pack: the OpenWrt package style rules as a second external pack](../../plan/0081-openwrt-style-pack/index.html)
+
+   108. [ plan/0082 suite-zero-open-bugs: every open issue across the suite closed or deferred with a reason](../../plan/0082-suite-zero-open-bugs/index.html)
+
+   109. [ plan/0083 lem-memory-recall: long-term memory as vector lookup, with a short map of its territory](../../plan/0083-lem-memory-recall/index.html)
+
+   110. [ plan/0084 foreign-register citation form: a citation of another project's register names its repository in a link](../../plan/0084-foreign-register-citation-form/index.html)
+
+   111.
+
+        1. [ adversarial-review: five lenses on the built diff (2026-09-05)](../../plan/0084-foreign-register-citation-form/adversarial-review.html)
+
+        2. [ design-review: the cast round on the accepted citation form (2026-09-05)](../../plan/0084-foreign-register-citation-form/design-review.html)
+
+        3. [ fen-acceptance: the weak-agent probes on the citation form (2026-09-05)](../../plan/0084-foreign-register-citation-form/fen-acceptance.html)
+
+        4. [ gather-data: the four-form re-run, the corpus, the URL bar, the protocol (2026-09-05)](../../plan/0084-foreign-register-citation-form/gather-data.html)
+
+   112. [ plan/0085 active-default surfaces: the always-loaded content is warn-free and named AGENTS.md](../../plan/0085-active-default-surfaces/index.html)
+
+   113.
+
+        1. [ adversarial-review: five lenses on the built diff (2026-09-05)](../../plan/0085-active-default-surfaces/adversarial-review.html)
+
+        2. [ design-review: the cast round on the declared corpus (2026-09-05)](../../plan/0085-active-default-surfaces/design-review.html)
+
+        3. [ fen-acceptance: the pointer and the strict tier (2026-09-05)](../../plan/0085-active-default-surfaces/fen-acceptance.html)
+
+        4. [ gather-data: the census, the surface list, the declaration, the pointer (2026-09-05)](../../plan/0085-active-default-surfaces/gather-data.html)
+
+   114. [ plan/0086 close host-lint#26: the shipped masking fix, verified and closed](../../plan/0086-close-host-lint-26/index.html)
+
+   115. [ plan/0087 word-choice lacuna: \#27 and \#24 verified-closed, the house-diction terms measured](../../plan/0087-word-choice-lacuna/index.html)
+
+   116.
+
+        1. [ Briefing: the word-choice lacuna (host-lint#27 close, host-lifecycle#24 close, the house-diction measurement)](../../plan/0087-word-choice-lacuna/briefing.html)
+
+        2. [ Convening record: the word-choice lacuna (host-lint#27 close, host-lifecycle#24 close, the house-diction measurement)](../../plan/0087-word-choice-lacuna/convening.html)
+
+        3. [ gather-data: the six-term measurement, the transcripts, the trio, the skill gap (2026-09-06)](../../plan/0087-word-choice-lacuna/gather-data.html)
+
+   117. [ plan/0088 prose-guidance A/B: does naming the banned words help, or do positive exemplars work better?](../../plan/0088-prose-guidance-ab/index.html)
+
+   118.
+
+        1. [ fen results](../../plan/0088-prose-guidance-ab/fen-results.html)
+
+        2. [ Sample fen-a-t1-1](../../plan/0088-prose-guidance-ab/fen-samples/fen-a-t1-1.html)
+
+        3. [ Sample fen-a-t1-2](../../plan/0088-prose-guidance-ab/fen-samples/fen-a-t1-2.html)
+
+        4. [ Sample fen-a-t1-3](../../plan/0088-prose-guidance-ab/fen-samples/fen-a-t1-3.html)
+
+        5. [ Sample fen-a-t2-1](../../plan/0088-prose-guidance-ab/fen-samples/fen-a-t2-1.html)
+
+        6. [ Sample fen-a-t2-2](../../plan/0088-prose-guidance-ab/fen-samples/fen-a-t2-2.html)
+
+        7. [ Sample fen-a-t2-3](../../plan/0088-prose-guidance-ab/fen-samples/fen-a-t2-3.html)
+
+        8. [ Sample fen-b-t1-1](../../plan/0088-prose-guidance-ab/fen-samples/fen-b-t1-1.html)
+
+        9. [ Sample fen-b-t1-2](../../plan/0088-prose-guidance-ab/fen-samples/fen-b-t1-2.html)
+
+        10. [ Sample fen-b-t1-3](../../plan/0088-prose-guidance-ab/fen-samples/fen-b-t1-3.html)
+
+        11. [ Sample fen-b-t2-1](../../plan/0088-prose-guidance-ab/fen-samples/fen-b-t2-1.html)
+
+        12. [ Sample fen-b-t2-2](../../plan/0088-prose-guidance-ab/fen-samples/fen-b-t2-2.html)
+
+        13. [ Sample fen-b-t2-3](../../plan/0088-prose-guidance-ab/fen-samples/fen-b-t2-3.html)
+
+        14. [ Sample fen-c-t1-1](../../plan/0088-prose-guidance-ab/fen-samples/fen-c-t1-1.html)
+
+        15. [ Sample fen-c-t1-2](../../plan/0088-prose-guidance-ab/fen-samples/fen-c-t1-2.html)
+
+        16. [ Sample fen-c-t1-3](../../plan/0088-prose-guidance-ab/fen-samples/fen-c-t1-3.html)
+
+        17. [ Sample fen-c-t2-1](../../plan/0088-prose-guidance-ab/fen-samples/fen-c-t2-1.html)
+
+        18. [ Sample fen-c-t2-2](../../plan/0088-prose-guidance-ab/fen-samples/fen-c-t2-2.html)
+
+        19. [ Sample fen-c-t2-3](../../plan/0088-prose-guidance-ab/fen-samples/fen-c-t2-3.html)
+
+        20. [ The prompts, verbatim](../../plan/0088-prose-guidance-ab/prompts.html)
+
+        21. [ Result: no measurable difference at this N: and the harness is the deliverable](../../plan/0088-prose-guidance-ab/results.html)
+
+   119. [ plan/0089 lem lane and MCP: the pronoun contract checked at every surface](../../plan/0089-lem-lane-and-mcp/index.html)
+
+   120. [ plan/0090 pronoun-inversion doctrine: can the lem section be rewritten so the weak model stops inverting address?](../../plan/0090-pronoun-inversion-doctrine/index.html)
+
+   121.
+
+        1. [ The plan/0090 echo-amplification harness](../../plan/0090-pronoun-inversion-doctrine/harness/index.html)
+
+        2. [ doctrine current](../../plan/0090-pronoun-inversion-doctrine/harness/doctrine_current.html)
+
+        3. [ seed1](../../plan/0090-pronoun-inversion-doctrine/harness/variants/seed1.html)
+
+        4. [ seed2](../../plan/0090-pronoun-inversion-doctrine/harness/variants/seed2.html)
+
+        5. [ seed3](../../plan/0090-pronoun-inversion-doctrine/harness/variants/seed3.html)
+
+   122. [ plan/0091 weak-model adherence: drive occurrence below 0\.005](../../plan/0091-weak-model-adherence/index.html)
+
+   123.
+
+        1. [ lemgate](../../plan/0091-weak-model-adherence/gate/index.html)
+
+        2. [ doctrine 2026 10 18](../../plan/0091-weak-model-adherence/gate/doctrine-2026-10-18.html)
+
+        3. [ positive section](../../plan/0091-weak-model-adherence/variants/positive-section.html)
+
+        4. [ ste section](../../plan/0091-weak-model-adherence/variants/ste-section.html)
+
+   124. [ plan/0092 front-door ledger walk: the forge follows its own front door](../../plan/0092-front-door-ledger-walk/index.html)
+
+   125. [ plan/0093 suite-bug-remediation-pattern: seven open bugs, triaged to four classes](../../plan/0093-suite-bug-remediation-pattern/index.html)
+
+   126. [ plan/0094 ci-lanes-red: every red lane in the family surveyed, triaged, closed](../../plan/0094-ci-lanes-red/index.html)
+
+   127. [ plan/0095 receipt-ci-coupling: a lane's outcome enters the receipts](../../plan/0095-receipt-ci-coupling/index.html)
+
+   128. [ plan/0096 ci-receipt-phase: the lane outcome becomes a receipt](../../plan/0096-ci-receipt-phase/index.html)
+
+   129. [ plan/0097 close-issues-replan: the suite's remaining work, recut](../../plan/0097-close-issues-replan/index.html)
+
+   130. [ plan/0098 must-clear-next-turn: the lanes' outcomes enforce at the turn boundary](../../plan/0098-must-clear-next-turn/index.html)
+
+   131. [ plan/0099 host24-placements: the five placements, built and enforced](../../plan/0099-host24-placements/index.html)
+
+   132. [ plan/0100 pronoun-form-and-teaching-layer: the address possessive, ruled and landed](../../plan/0100-pronoun-form-and-teaching-layer/index.html)
+
+   133.
+
+        1. [ prompt](../../plan/0100-pronoun-form-and-teaching-layer/bench/prompt.html)
+
+   134. [ plan/0101: the goal and loop subsystem](../../plan/0101-goal-and-loop-subsystem/index.html)
+
+   135.
+
+        1. [ The dokimi arms run (2026-10-20): the teaching lines measured](../../plan/0101-goal-and-loop-subsystem/bench/dokimi-arms-2026-10-20/index.html)
+
+        2. [ Treatment-arm comparison — goal-loop](../../plan/0101-goal-and-loop-subsystem/bench/dokimi-arms-2026-10-20/arms.html)
+
+        3. [ cross judge](../../plan/0101-goal-and-loop-subsystem/bench/dokimi-arms-2026-10-20/cross-judge.html)
+
+        4. [ teaching profile](../../plan/0101-goal-and-loop-subsystem/bench/dokimi-arms-2026-10-20/teaching-profile.html)
+
+        5. [ teaching profile.terse](../../plan/0101-goal-and-loop-subsystem/bench/dokimi-arms-2026-10-20/teaching-profile.terse.html)
+
+        6. [ The word-effectiveness sweep (2026-10-20)](../../plan/0101-goal-and-loop-subsystem/bench/word-sweep-2026-10-20/index.html)
+
+        7. [ teaching lines.shipped](../../plan/0101-goal-and-loop-subsystem/bench/word-sweep-2026-10-20/teaching-lines.shipped.html)
+
+        8. [ plan/0101 convening record: two sittings of the cast](../../plan/0101-goal-and-loop-subsystem/convening.html)
+
+        9. [ plan/0101 fen battery (mock emissions, first pass)](../../plan/0101-goal-and-loop-subsystem/fen-results.html)
+
+   136. [ The kani lane concludes (host-lint#32)](../../plan/0102-kani-lane-concludes/index.html)
+
+   137.
+
+        1. [ Stage zero: the measurement and the fix class (2026-10-20)](../../plan/0102-kani-lane-concludes/bench/stage0-2026-10-20.html)
+
+   138. [ plan/0103 open-issue sweep: the superset, eleven issues, simplest first](../../plan/0103-open-issue-sweep/index.html)
+
+   139.
+
+        1. [ plan/0102 diagnose: the three stuck harnesses, timed locally (2026-10-28)](../../plan/0103-open-issue-sweep/bench/kani-baseline-2026-10-28.html)
+
+        2. [ plan/0102 diagnose: why the lem harnesses hung, found by bisection (2026-10-28)](../../plan/0103-open-issue-sweep/bench/kani-decomposition-diagnosis.html)
+
+        3. [ host#27 measurement: the name-verb register, taken from the corpus (2026-10-28)](../../plan/0103-open-issue-sweep/bench/verb-register-measurement.html)
+
+   140. [ plan/0104 the wire gate becomes a component: host-voice](../../plan/0104-wire-gate-component/index.html)
+
+   141. [ plan/0105: the red CI lanes heal](../../plan/0105-ci-lane-healing/index.html)
+
+   142. [ plan/0106 the opencode goal plugin: the loop as a host surface](../../plan/0106-opencode-goal-plugin/index.html)
+
+   143.
+
+        1. [ The plan/0106 A/B kit](../../plan/0106-opencode-goal-plugin/bench/index.html)
+
+        2. [ The A/B program, round one: the selection and the confirmation protocol](../../plan/0106-opencode-goal-plugin/bench/round-1-results.html)
+
+        3. [ The design convening: the opencode goal plugin under host governance](../../plan/0106-opencode-goal-plugin/convening-design.html)
+
+   144. [ plan/0107-cold-adopter-validation: host-demo and agentic-host-demo](../../plan/0107-cold-adopter-validation/index.html)
+
+   145. [ plan/0108-cold-adopter-improvements: the cast verdicts, implemented](../../plan/0108-cold-adopter-improvements/index.html)
+
+   146. [ plan/0109: realign /host-goal onto opencode's native /goal](../../plan/0109-host-goal-realignment/index.html)
+
+   147. [ plan/0110: the doctrine reminder rides the context hook](../../plan/0110-doctrine-reminder/index.html)
+
+   148.
+
+        1. [ The A/B program, round two (plan/0110): the reminder belt's ship gate](../../plan/0110-doctrine-reminder/bench/round-2-results.html)
+
+   149. [ plan/0111: the full-sweep component audit and the public-ticket sweep](../../plan/0111-component-audit-remediation/index.html)
+
+   150.
+
+        1. [ plan/0111 findings register](../../plan/0111-component-audit-remediation/findings.html)
+
+   151. [ plan/0112: the suite debt queue](../../plan/0112-suite-debt-queue/index.html)
+
+   152. [ plan/0113: host-deep-research, the A/B that selects it](../../plan/0113-host-deep-research-ab/index.html)
+
+   153.
+
+        1. [ plan/0113 arm snapshots: pins, dates, and licenses](../../plan/0113-host-deep-research-ab/arms/index.html)
+
+        2. [ plan/0113 cast review redo: the corrected harness before the redo](../../plan/0113-host-deep-research-ab/design-review-redo.html)
+
+        3. [ plan/0113 cast review: the design before the first draw](../../plan/0113-host-deep-research-ab/design-review.html)
+
+        4. [ plan/0113 harness pin: OpenCode v2.4.2](../../plan/0113-host-deep-research-ab/harness/index.html)
+
+        5. [ plan/0113 adapter layer: native prompts, adapter-written contracts](../../plan/0113-host-deep-research-ab/harness/adapters/index.html)
+
+        6. [ plan/0113 budget: two-way draws, 10800 seconds, 60 tools](../../plan/0113-host-deep-research-ab/harness/budget/index.html)
+
+        7. [ plan/0113 confirmation: the locked arm against null on fresh-2](../../plan/0113-host-deep-research-ab/harness/confirmation/index.html)
+
+        8. [ Who accompanied Lilian Ngoyi on the illegal journey to Lausanne?](../../plan/0113-host-deep-research-ab/harness/confirmation/draws/null/simpleqa-2000-d2/report.html)
+
+        9. [ Who first built a Gregorian reflecting telescope?](../../plan/0113-host-deep-research-ab/harness/confirmation/draws/null/simpleqa-4000-d1/report.html)
+
+        10. [ report](../../plan/0113-host-deep-research-ab/harness/confirmation/draws/null/simpleqa-4000-d2/report.html)
+
+        11. [ Research Report: Who accompanied Lilian Ngoyi on the illegal journey to Lausanne?](../../plan/0113-host-deep-research-ab/harness/confirmation/draws/weizhena/simpleqa-2000-d1/report.html)
+
+        12. [ report](../../plan/0113-host-deep-research-ab/harness/confirmation/draws/weizhena/simpleqa-2000-d2/report.html)
+
+        13. [ report](../../plan/0113-host-deep-research-ab/harness/confirmation/draws/weizhena/simpleqa-4000-d1/report.html)
+
+        14. [ report](../../plan/0113-host-deep-research-ab/harness/confirmation/draws/weizhena/simpleqa-4000-d2/report.html)
+
+        15. [ plan/0113 run contract: one task in; a report, a ledger and a receipt out](../../plan/0113-host-deep-research-ab/harness/contract/index.html)
+
+        16. [ rn fixture001](../../plan/0113-host-deep-research-ab/harness/contract/fixtures/hffmnnj/notes/rn_fixture001.html)
+
+        17. [ Dry-run report](../../plan/0113-host-deep-research-ab/harness/contract/fixtures/hffmnnj/report.html)
+
+        18. [ Dry-run report](../../plan/0113-host-deep-research-ab/harness/contract/fixtures/kanatami/report.html)
+
+        19. [ Dry-run report](../../plan/0113-host-deep-research-ab/harness/contract/fixtures/null/report.html)
+
+        20. [ claim](../../plan/0113-host-deep-research-ab/harness/contract/fixtures/samber/notes/claim.html)
+
+        21. [ Dry-run report](../../plan/0113-host-deep-research-ab/harness/contract/fixtures/samber/report.html)
+
+        22. [ Dry-run report](../../plan/0113-host-deep-research-ab/harness/contract/fixtures/weizhena/report.html)
+
+        23. [ The null arm's frozen prompt](../../plan/0113-host-deep-research-ab/harness/contract/prompts/null.html)
+
+        24. [ plan/0113 judge: Opus 5\.5, blind, with a validity gate](../../plan/0113-host-deep-research-ab/harness/judge/index.html)
+
+        25. [ The setup](../../plan/0113-host-deep-research-ab/harness/judge/validity/broken.report.html)
+
+        26. [ The harness pin and the route behind it](../../plan/0113-host-deep-research-ab/harness/judge/validity/clean.report.html)
+
+        27. [ plan/0113 model pin: strata's qwen3.8-flash-next](../../plan/0113-host-deep-research-ab/harness/model-pin/index.html)
+
+        28. [ plan/0113 rubric: the mechanical checker and its controls](../../plan/0113-host-deep-research-ab/harness/rubric/index.html)
+
+        29. [ Candidate decision](../../plan/0113-host-deep-research-ab/harness/rubric/fixtures/clean-house/report.html)
+
+        30. [ Answer](../../plan/0113-host-deep-research-ab/harness/rubric/fixtures/wrong-known-answer/report.html)
+
+        31. [ plan/0113 search provider: Exa, selected and measured](../../plan/0113-host-deep-research-ab/harness/search-provider/index.html)
+
+        32. [ plan/0113 selection: the first 30-draw round, harness-defective](../../plan/0113-host-deep-research-ab/harness/selection/index.html)
+
+        33. [ report](../../plan/0113-host-deep-research-ab/harness/selection/draws/hffmnnj/house-host-lint-docs/report.html)
+
+        34. [ report](../../plan/0113-host-deep-research-ab/harness/selection/draws/hffmnnj/house-path-crates/report.html)
+
+        35. [ report](../../plan/0113-host-deep-research-ab/harness/selection/draws/hffmnnj/simpleqa-0000/report.html)
+
+        36. [ report](../../plan/0113-host-deep-research-ab/harness/selection/draws/hffmnnj/simpleqa-1000/report.html)
+
+        37. [ report](../../plan/0113-host-deep-research-ab/harness/selection/draws/kanatami/house-host-lint-docs/report.html)
+
+        38. [ report](../../plan/0113-host-deep-research-ab/harness/selection/draws/kanatami/house-path-crates/report.html)
+
+        39. [ report](../../plan/0113-host-deep-research-ab/harness/selection/draws/kanatami/house-rg-ast-grep/report.html)
+
+        40. [ report](../../plan/0113-host-deep-research-ab/harness/selection/draws/kanatami/simpleqa-0000/report.html)
+
+        41. [ report](../../plan/0113-host-deep-research-ab/harness/selection/draws/kanatami/simpleqa-0002/report.html)
+
+        42. [ report](../../plan/0113-host-deep-research-ab/harness/selection/draws/kanatami/simpleqa-1000/report.html)
+
+        43. [ host-lint \--docs: which release introduced the repo-wide prose lane, and what rules it consults](../../plan/0113-host-deep-research-ab/harness/selection/draws/null/house-host-lint-docs/report.html)
+
+        44. [ report](../../plan/0113-host-deep-research-ab/harness/selection/draws/null/house-path-crates/report.html)
+
+        45. [ report](../../plan/0113-host-deep-research-ab/harness/selection/draws/null/house-rg-ast-grep/report.html)
+
+        46. [ report](../../plan/0113-host-deep-research-ab/harness/selection/draws/null/simpleqa-0000/report.html)
+
+        47. [ report](../../plan/0113-host-deep-research-ab/harness/selection/draws/null/simpleqa-1000/report.html)
+
+        48. [ report](../../plan/0113-host-deep-research-ab/harness/selection/draws/samber/house-host-lint-docs/report.html)
+
+        49. [ host lint changelog](../../plan/0113-host-deep-research-ab/harness/selection/draws/samber/house-host-lint-docs/snapshots/host-lint-changelog.html)
+
+        50. [ host-lint](../../plan/0113-host-deep-research-ab/harness/selection/draws/samber/house-host-lint-docs/snapshots/readme-v0.8.0.html)
+
+        51. [ Phase-synonym agentic tells vs idiomatic git vocabulary](../../plan/0113-host-deep-research-ab/harness/selection/draws/samber/house-host-lint-docs/snapshots/vocabulary-main.html)
+
+        52. [ Phase-synonym agentic tells vs idiomatic git vocabulary](../../plan/0113-host-deep-research-ab/harness/selection/draws/samber/house-host-lint-docs/snapshots/vocabulary-v0.8.0.html)
+
+        53. [ report](../../plan/0113-host-deep-research-ab/harness/selection/draws/samber/house-rg-ast-grep/report.html)
+
+        54. [ report](../../plan/0113-host-deep-research-ab/harness/selection/draws/samber/simpleqa-0000/report.html)
+
+        55. [ report](../../plan/0113-host-deep-research-ab/harness/selection/draws/samber/simpleqa-0002/report.html)
+
+        56. [ report](../../plan/0113-host-deep-research-ab/harness/selection/draws/samber/simpleqa-1000/report.html)
+
+        57. [ report](../../plan/0113-host-deep-research-ab/harness/selection/draws/weizhena/house-path-crates/report.html)
+
+        58. [ report](../../plan/0113-host-deep-research-ab/harness/selection/draws/weizhena/house-rg-ast-grep/report.html)
+
+        59. [ report](../../plan/0113-host-deep-research-ab/harness/selection/draws/weizhena/simpleqa-0000/report.html)
+
+        60. [ report](../../plan/0113-host-deep-research-ab/harness/selection/draws/weizhena/simpleqa-1000/report.html)
+
+        61. [ plan/0113 smoke gate: one draw per arm before any scored draw](../../plan/0113-host-deep-research-ab/harness/smoke/index.html)
+
+        62. [ rn mwz721ukczpz](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-1/native/notes/2026-11/rn_mwz721ukczpz.html)
+
+        63. [ rn mwz721up681b](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-1/native/notes/2026-11/rn_mwz721up681b.html)
+
+        64. [ rn mwz721use3c7](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-1/native/notes/2026-11/rn_mwz721use3c7.html)
+
+        65. [ report](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-1/native/report.html)
+
+        66. [ report](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-1/report.html)
+
+        67. [ rn mwzt4r95u5sf](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-2/native/notes/2026-11/rn_mwzt4r95u5sf.html)
+
+        68. [ rn mwzt4r9g2k7v](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-2/native/notes/2026-11/rn_mwzt4r9g2k7v.html)
+
+        69. [ rn mwzt4r9iubnu](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-2/native/notes/2026-11/rn_mwzt4r9iubnu.html)
+
+        70. [ rn mwzt4r9j4vnz](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-2/native/notes/2026-11/rn_mwzt4r9j4vnz.html)
+
+        71. [ Capital of France and its river](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-2/native/report.html)
+
+        72. [ Capital of France and its river](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-2/report.html)
+
+        73. [ rn mwzwyjyurwy6](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-3/native/notes/2026-11/rn_mwzwyjyurwy6.html)
+
+        74. [ rn mwzwyjyz3xgt](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-3/native/notes/2026-11/rn_mwzwyjyz3xgt.html)
+
+        75. [ rn mwzwyjz1lsql](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-3/native/notes/2026-11/rn_mwzwyjz1lsql.html)
+
+        76. [ rn mwzwyjz38pxf](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-3/native/notes/2026-11/rn_mwzwyjz38pxf.html)
+
+        77. [ rn mwzwywm47qkl](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-3/native/notes/2026-11/rn_mwzwywm47qkl.html)
+
+        78. [ report](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-3/native/report.html)
+
+        79. [ rn mwzx21as2jij](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-4/native/notes/2026-11/rn_mwzx21as2jij.html)
+
+        80. [ rn mwzx21atizxh](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-4/native/notes/2026-11/rn_mwzx21atizxh.html)
+
+        81. [ rn mwzx21atlds3](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-4/native/notes/2026-11/rn_mwzx21atlds3.html)
+
+        82. [ rn mwzx2e95e7mn](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-4/native/notes/2026-11/rn_mwzx2e95e7mn.html)
+
+        83. [ report](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-4/native/report.html)
+
+        84. [ report](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-4/report.html)
+
+        85. [ rn mwzx6nsdgguz](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-5/native/notes/2026-11/rn_mwzx6nsdgguz.html)
+
+        86. [ rn mwzx6nse3xws](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-5/native/notes/2026-11/rn_mwzx6nse3xws.html)
+
+        87. [ rn mwzx6nsedx7q](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-5/native/notes/2026-11/rn_mwzx6nsedx7q.html)
+
+        88. [ rn mwzx6nsidoys](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-5/native/notes/2026-11/rn_mwzx6nsidoys.html)
+
+        89. [ rn mwzx6nskd0gk](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-5/native/notes/2026-11/rn_mwzx6nskd0gk.html)
+
+        90. [ rn mwzx6yst01hi](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-5/native/notes/2026-11/rn_mwzx6yst01hi.html)
+
+        91. [ report](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-5/native/report.html)
+
+        92. [ report](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/attempts/house-capital-smoke-5/report.html)
+
+        93. [ rn mwzxc6av698q](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/house-capital-smoke/native/notes/2026-11/rn_mwzxc6av698q.html)
+
+        94. [ rn mwzxc6b0dncd](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/house-capital-smoke/native/notes/2026-11/rn_mwzxc6b0dncd.html)
+
+        95. [ rn mwzxc6b2t6fg](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/house-capital-smoke/native/notes/2026-11/rn_mwzxc6b2t6fg.html)
+
+        96. [ rn mwzxc6b4duti](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/house-capital-smoke/native/notes/2026-11/rn_mwzxc6b4duti.html)
+
+        97. [ rn mwzxc6b5ly6n](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/house-capital-smoke/native/notes/2026-11/rn_mwzxc6b5ly6n.html)
+
+        98. [ Capital and River of France — Research Report](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/house-capital-smoke/native/notes/2026-11/rn_mwzxch0vsipb.html)
+
+        99. [ Capital and River of France — Research Report](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/house-capital-smoke/native/report.html)
+
+        100. [ Capital and River of France — Research Report](../../plan/0113-host-deep-research-ab/harness/smoke/draws/hffmnnj/house-capital-smoke/report.html)
+
+        101. [ The Capital of France and the River That Runs Through It](../../plan/0113-host-deep-research-ab/harness/smoke/draws/kanatami/attempts/house-capital-smoke-1/native/report.html)
+
+        102. [ The Capital of France and the River That Runs Through It](../../plan/0113-host-deep-research-ab/harness/smoke/draws/kanatami/attempts/house-capital-smoke-1/report.html)
+
+        103. [ The Capital of France and the River That Runs Through It](../../plan/0113-host-deep-research-ab/harness/smoke/draws/kanatami/house-capital-smoke/native/report.html)
+
+        104. [ What is the capital of France, and which river runs through it?](../../plan/0113-host-deep-research-ab/harness/smoke/draws/null/attempts/house-capital-smoke-1/native/report.html)
+
+        105. [ What is the capital of France, and which river runs through it?](../../plan/0113-host-deep-research-ab/harness/smoke/draws/null/attempts/house-capital-smoke-1/report.html)
+
+        106. [ The capital of France and the river that runs through it](../../plan/0113-host-deep-research-ab/harness/smoke/draws/null/house-capital-smoke/native/report.html)
+
+        107. [ The capital of France and the river that runs through it](../../plan/0113-host-deep-research-ab/harness/smoke/draws/null/house-capital-smoke/report.html)
+
+        108. [ capital status](../../plan/0113-host-deep-research-ab/harness/smoke/draws/samber/attempts/house-capital-smoke-1/native/notes/2026-11-27-domain-paris-capital-and-the-seine/capital-status.html)
+
+        109. [ Axis notes — Cross-checks, competing claims, and common misconceptions](../../plan/0113-host-deep-research-ab/harness/smoke/draws/samber/attempts/house-capital-smoke-1/native/notes/2026-11-27-domain-paris-capital-and-the-seine/cross-checks.html)
+
+        110. [ Research notes — axis: the principal river running through the capital of France](../../plan/0113-host-deep-research-ab/harness/smoke/draws/samber/attempts/house-capital-smoke-1/native/notes/2026-11-27-domain-paris-capital-and-the-seine/seine-geography.html)
+
+        111. [ Research Report — Capital of France and the river that runs through it](../../plan/0113-host-deep-research-ab/harness/smoke/draws/samber/attempts/house-capital-smoke-1/native/notes/2026-11-27-domain-paris-capital-and-the-seine.html)
+
+        112. [ Research Report — Capital of France and the river that runs through it](../../plan/0113-host-deep-research-ab/harness/smoke/draws/samber/attempts/house-capital-smoke-1/native/report.html)
+
+        113. [ Research notes — axis: Capital status of Paris](../../plan/0113-host-deep-research-ab/harness/smoke/draws/samber/house-capital-smoke/native/notes/2026-11-28-domain-paris-capital-seine/capital-status.html)
+
+        114. [ Research axis: Historical and geographic context — the relationship between Paris and the Seine](../../plan/0113-host-deep-research-ab/harness/smoke/draws/samber/house-capital-smoke/native/notes/2026-11-28-domain-paris-capital-seine/historical-context.html)
+
+        115. [ seine course](../../plan/0113-host-deep-research-ab/harness/smoke/draws/samber/house-capital-smoke/native/notes/2026-11-28-domain-paris-capital-seine/seine-course.html)
+
+        116. [ Research Report — Capital of France and the River That Runs Through It](../../plan/0113-host-deep-research-ab/harness/smoke/draws/samber/house-capital-smoke/native/notes/2026-11-28-domain-paris-capital-seine.html)
+
+        117. [ Research Report — Capital of France and the River That Runs Through It](../../plan/0113-host-deep-research-ab/harness/smoke/draws/samber/house-capital-smoke/native/report.html)
+
+        118. [ report](../../plan/0113-host-deep-research-ab/harness/smoke/draws/weizhena/attempts/house-capital-smoke-1/native/report.html)
+
+        119. [ report](../../plan/0113-host-deep-research-ab/harness/smoke/draws/weizhena/house-capital-smoke/native/report.html)
+
+        120. [ plan/0113 task sets: the frozen selection set and the sealed held-out sets](../../plan/0113-host-deep-research-ab/harness/tasks/index.html)
+
+10.
+
+11. Software: where
+
+12. [ Software](../../where.html)
+
+13.
+
+14. Call: why
+
+15. [ Reserve agentic-host for this repository; scrub the collision by a one-time history rewrite](../../call/0013-reserve-agentic-host-for-this-repository.html)
+
+16. [ Parallelizing the prose scan escalates run-accumulation to the timing lane](../../call/0015-parallel-scan-escalates-to-the-timing-lane.html)
+
+17. [ Discharge is re-derivation in a pinned toolchain, not a signed attestation; enforcement is project-pluggable](../../call/0018-discharge-is-re-derivation-in-a-pinned-toolchain.html)
+
+18. [ Literal tell-citations live in a host-lint:ignore fenced block, never \--no-verify](../../call/0019-literal-citations-in-host-lint-ignore-blocks.html)
+
+19. [ The host-\* family is software developed here, embedded as Where-room components](../../call/0020-host-family-is-where-room-software.html)
+
+20. [ The host-\* static-musl releases build hermetically against a pinned dependency bundle](../../call/0021-host-family-builds-hermetically-against-a-pinned-bundle.html)
+
+21. [ Emergent-tell discovery is a mechanical gather that the operator triages](../../call/0022-emergent-tell-discovery-is-a-mechanical-gather.html)
+
+22. [ Reconcile is concept-as-URI: project-local facts and three checks](../../call/0023-reconcile-is-concept-as-uri.html)
+
+23. [ In-plan tasks are a receipted graph: anchored nodes, a third ledger, prerequisite edges](../../call/0024-in-plan-tasks-are-a-receipted-graph.html)
+
+24. [ next fails closed on a directory with no numbered entries](../../call/0025-next-fails-closed.html)
+
+25. [ The front-door check: cover the spine's structured facts, generate the stamp](../../call/0026-front-door-check.html)
+
+26. [ Rename the front-door check to entrance, with a deprecate-then-retire migration](../../call/0027-entrance-rename-and-migration.html)
+
+27. [ The entrance check generalizes to a declared \[entrance\] stanza](../../call/0028-entrance-generalized-to-a-stanza.html)
+
+28. [ The prose lane consults the per-project LEXICON](../../call/0029-prose-lane-consults-the-lexicon.html)
+
+29. [ host-reference is a reference compiler: a deterministic normalised layer and a collaborative overlay](../../call/0030-host-reference-is-a-reference-compiler.html)
+
+30. [ Ingested material is untrusted: defensive parsing, a legible boundary, fail-safe refusal](../../call/0031-untrusted-input-threat-model.html)
+
+31. [ The engineering-geometry token target is a deterministic structure-and-metadata summary](../../call/0032-engineering-geometry-token-target.html)
+
+32. [ host-reference is pluggable and pure-Rust: each format stands up by feature, with the best pure-Rust reader](../../call/0033-pluggable-pure-rust-readers.html)
+
+33. [ OCR ships now as the first out-of-process plugin, attested behind an arms-length boundary](../../call/0034-ocr-is-the-first-out-of-process-plugin.html)
+
+34. [ host-lifecycle's discharge check verifies an exercises= link, and verify-build reports only what it checked](../../call/0035-discharge-verifies-an-exercises-link.ht
+[showing lines 1-841 of 1093 (last line cut); full output saved to /tmp/opencode/plan0113/selection/samber-house-host-lint-docs/data/opencode/tool-output/tool_2243a4596001x5gqv42XqDU9u1]

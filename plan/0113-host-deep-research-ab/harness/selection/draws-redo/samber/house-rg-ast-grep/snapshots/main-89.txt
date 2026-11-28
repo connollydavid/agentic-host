@@ -1,0 +1,442 @@
+[Skip to content](#start-of-content)
+
+## Navigation Menu
+
+[](/)
+
+[Sign in](/login?return_to=https%3A%2F%2Fgithub.com%2FBurntSushi%2Fripgrep%2Fissues%2F1398)
+
+-
+
+  Products
+
+  -
+
+    Platform
+
+    - [GitHubRepository hosting, code review, and collaboration](https://github.com/platform)
+
+    - [CopilotAI coding agent for tasks, projects, and automated work](https://github.com/features/copilot)
+
+  -
+
+    Build & Ship
+
+    - [ActionsCI/CD and automation](https://github.com/features/actions)
+
+    - [Code QualityQuality analysis, fixes, and enforcement](https://github.com/features/code-quality)
+
+    - [CodespacesCloud development environments](https://github.com/features/codespaces)
+
+  -
+
+    Secure
+
+    - [Code SecurityVulnerability detection and remediation](https://github.com/security/advanced-security/code-security)
+
+    - [Secret ProtectionSecret scanning and leak prevention](https://github.com/security/advanced-security/secret-protection)
+
+  [All Features](https://github.com/features)
+
+-
+
+  Developers
+
+  -
+
+    Learn
+
+    - [Documentation](https://docs.github.com/en)
+
+    - [Training](https://learn.github.com/skills)
+
+    - [Certifications](https://learn.github.com/credentials)
+
+  -
+
+    Build
+
+    - [Build with Copilot](https://github.com/features/ai)
+
+    - [Customize Copilot](https://docs.github.com/en/copilot/how-tos/copilot-on-github/customize-copilot/customize-copilot-overview)
+
+    - [Integrations](https://github.com/marketplace)
+
+  -
+
+    Explore
+
+    - [Trending repos](https://github.com/trending)
+
+    - [GitHub Sponsors](https://github.com/open-source/sponsors)
+
+    - [Developer articles](https://github.com/resources/articles)
+
+  -
+
+    Changelog
+
+    - [ChangelogYour source for the latest features, improvements, and fixes across GitHub products, all in one place.](https://github.blog/changelog/)
+
+-
+
+  Businesses
+
+  -
+
+    By Stage
+
+    - [Enterprises](https://github.com/enterprise)
+
+    - [Team](https://github.com/team)
+
+    - [Startups](https://github.com/enterprise/startups)
+
+    - [Nonprofits](https://github.com/solutions/industry/nonprofits)
+
+  -
+
+    By Industry
+
+    - [Healthcare](https://github.com/solutions/industry/healthcare)
+
+    - [Financial services](https://github.com/solutions/industry/financial-services)
+
+    - [Manufacturing](https://github.com/solutions/industry/manufacturing)
+
+    - [Government](https://github.com/solutions/industry/government)
+
+    - [See all industries](https://github.com/solutions/industry)
+
+  -
+
+    Evaluate GitHub
+
+    - [Why GitHub](https://github.com/why-github)
+
+    - [Customer Stories](https://github.com/customer-stories)
+
+    - [Business insights](https://github.com/solutions/executive-insights)
+
+    - [Trust Center](https://github.com/trust-center)
+
+  -
+
+    Add-ons
+
+    - [GitHub Advanced SecurityEnterprise-grade code security](https://github.com/security/advanced-security)
+
+    - [Copilot for businessEnterprise-grade AI features](https://github.com/features/copilot/copilot-business)
+
+    - [Premium SupportEnterprise-grade 24/7 support](https://github.com/enterprise/premium-support)
+
+-
+
+  Resources
+
+  -
+
+    Learn & Connect
+
+    - [Documentation](https://docs.github.com/en)
+
+    - [Resource center](https://github.com/resources)
+
+    - [Blog](https://github.blog/)
+
+    - [Events & webinars](https://github.com/resources/events)
+
+    - [Community Forum](https://github.com/orgs/community/discussions)
+
+    - [Customer Stories](https://github.com/customer-stories)
+
+    - [Integrations](https://github.com/marketplace)
+
+  -
+
+    Support
+
+    - [Customer support](https://help.github.com/)
+
+    - [Training](https://learn.github.com/skills)
+
+    - [GitHub Status](https://www.githubstatus.com/)
+
+  -
+
+    Company
+
+    - [About](https://github.com/about)
+
+    - [Partners](https://github.com/partners)
+
+    - [Changelog](https://github.blog/changelog/)
+
+  -
+
+    GitHub Universe
+
+    - [GitHub UniverseThe event for developers, by developers — talks, workshops, and what’s next for GitHub.](https://githubuniverse.com/)
+
+- [Pricing](https://github.com/pricing)
+
+Search
+
+[Sign in](/login?return_to=https%3A%2F%2Fgithub.com%2FBurntSushi%2Fripgrep%2Fissues%2F1398)
+
+[Sign up](/signup?ref_cta=Sign+up&ref_loc=header+logged+out&ref_page=%2F%3Cuser-name%3E%2F%3Crepo-name%3E%2Fvoltron%2Fissues_fragments%2Fissue_layout&source=header-repo&source_repo=BurntSushi%2Fripgrep)
+
+1. [BurntSushi](/BurntSushi)
+
+2. [ripgrep](/BurntSushi/ripgrep)
+
+## Repository navigation
+
+- [Code](/BurntSushi/ripgrep)
+
+- [Issues (77)](/BurntSushi/ripgrep/issues)
+
+- [Pull requests (5)](/BurntSushi/ripgrep/pulls)
+
+- [Discussions](/BurntSushi/ripgrep/discussions)
+
+- [Actions](/BurntSushi/ripgrep/actions)
+
+- [Security and quality](/BurntSushi/ripgrep/security)
+
+- [Insights](/BurntSushi/ripgrep/pulse)
+
+More items
+
+# Matches are omitted: Binary file matches (found "\\u{0}" byte around offset ...) \#1398
+
+[New issue](/login?return_to=https://github.com/BurntSushi/ripgrep/issues/1398)
+
+[New issue](/login?return_to=https://github.com/BurntSushi/ripgrep/issues/1398)
+
+Closed
+
+Closed
+
+[Matches are omitted: Binary file matches (found "\\u{0}" byte around offset ...)](/BurntSushi/ripgrep/issues/1398#top)\#1398
+
+Labels
+
+[invalid](https://github.com/BurntSushi/ripgrep/issues?q=state%3Aopen%20label%3A%22invalid%22)
+
+## Description
+
+[![@jeschkies](https://avatars.githubusercontent.com/u/2418440?u=ae9ba972ebd16d7d4a33bd1549e36862cf620cf1&v=4&size=48)](https://github.com/jeschkies)
+
+[jeschkies](https://github.com/jeschkies)
+
+opened [on Oct 2, 2019](https://github.com/BurntSushi/ripgrep/issues/1398#issue-501429983)
+
+#### What version of ripgrep are you using?
+
+```
+❯ rg --version
+ripgrep 11.0.2
+-SIMD -AVX (compiled)
++SIMD +AVX (runtime)
+```
+
+#### How did you install ripgrep?
+
+```
+brew install ripgrep
+```
+
+#### What operating system are you using ripgrep on?
+
+macOS 10\.14.6
+
+#### Describe your question, feature request, or bug.
+
+`rg` does not scan the complete log file.
+
+#### If this is a bug, what are the steps to reproduce the behavior?
+
+1. Extract [marathon-loop-master-43355.log.tar.gz](https://github.com/BurntSushi/ripgrep/files/3680823/marathon-loop-master-43355.log.tar.gz).
+
+2. Run `rg "SharedMemoryIntegrationTest-MesosAgent" ~/Downloads/marathon-loop-master-43355.log`
+
+#### If this is a bug, what is the actual behavior?
+
+The last line of the output is
+
+```
+Binary file matches (found "\u{0}" byte around offset 2869884)
+```
+
+#### If this is a bug, what is the expected behavior?
+
+The last line with `grep` is
+
+```
+WARN [06:48:21 SharedMemoryIntegrationTest-MesosAgent-32793] E1002 06:48:21.171119  7978 main.cpp:511] EXIT with status 1: Failed to create a containerizer: Could not create DockerContainerizer: Failed to create docker: Timed out getting docker version
+```
+
+It does not show up via `rg`.
+
+## Activity
+
+1.
+
+   [![](https://avatars.githubusercontent.com/u/2418440?s=64&u=ae9ba972ebd16d7d4a33bd1549e36862cf620cf1&v=4)jeschkies](/jeschkies)
+
+   changed the title ~~\[-\]Matches are omitted.\[/-\]~~ \[+\]Matches are omitted: Binary file matches (found "\\u{0}" byte around offset ...)\[/+\] [on Oct 2, 2019](https://github.com/BurntSushi/ripgrep/issues/1398#event-2680228683)
+
+2.
+
+   ### BurntSushi commented on Oct 2, 2019
+
+   [![@BurntSushi](https://avatars.githubusercontent.com/u/456674?u=6b60f689b8054473ea9d8bddc42211e12ffacda2&v=4&size=48)](/BurntSushi)
+
+   [BurntSushi](/BurntSushi)
+
+   [on Oct 2, 2019](https://github.com/BurntSushi/ripgrep/issues/1398#issuecomment-537451980)
+
+   Owner
+
+   Thanks for the issue and the easy reproduction. I really appreciate that.
+
+   However, this is very much working as intended. Have you read the guide yet? In particular, the [section on binary data](https://github.com/BurntSushi/ripgrep/blob/master/GUIDE.md#binary-data)?
+
+   I note that grep behaves exactly the same way:
+
+```
+$ grep "SharedMemoryIntegrationTest-MesosAgent" marathon-loop-master-43355.log
+WARN [06:48:16 SharedMemoryIntegrationTest-MesosAgent-32793] I1002 06:48:16.166388  7978 logging.cpp:206] Logging to STDERR
+WARN [06:48:16 SharedMemoryIntegrationTest-MesosAgent-32793] I1002 06:48:16.166604  7978 main.cpp:350] Build: 2019-09-05 03:25:52 by admin
+WARN [06:48:16 SharedMemoryIntegrationTest-MesosAgent-32793] I1002 06:48:16.166620  7978 main.cpp:351] Version: 1.9.0
+WARN [06:48:16 SharedMemoryIntegrationTest-MesosAgent-32793] I1002 06:48:16.166627  7978 main.cpp:354] Git tag: 1.9.0
+WARN [06:48:16 SharedMemoryIntegrationTest-MesosAgent-32793] I1002 06:48:16.166632  7978 main.cpp:358] Git SHA: 5e79a584e6ec3e9e2f96e8bf418411df9dafac2e
+WARN [06:48:16 SharedMemoryIntegrationTest-MesosAgent-32793] I1002 06:48:16.167569  7978 process.cpp:1247] libprocess is initialized on 172.16.10.150:32793 with 8 worker threads
+WARN [06:48:16 SharedMemoryIntegrationTest-MesosAgent-32793] I1002 06:48:16.167773  7978 resolver.cpp:69] Creating default secret resolver
+Binary file marathon-loop-master-43355.log matches
+```
+
+   Just as with grep, pass the `-a` option to forcefully search all binary data (by always treating it as text):
+
+```
+$ rg "SharedMemoryIntegrationTest-MesosAgent" marathon-loop-master-43355.log -a
+22133:WARN [06:48:16 SharedMemoryIntegrationTest-MesosAgent-32793] I1002 06:48:16.166388  7978 logging.cpp:206] Logging to STDERR
+22134:WARN [06:48:16 SharedMemoryIntegrationTest-MesosAgent-32793] I1002 06:48:16.166604  7978 main.cpp:350] Build: 2019-09-05 03:25:52 by admin
+22135:WARN [06:48:16 SharedMemoryIntegrationTest-MesosAgent-32793] I1002 06:48:16.166620  7978 main.cpp:351] Version: 1.9.0
+22136:WARN [06:48:16 SharedMemoryIntegrationTest-MesosAgent-32793] I1002 06:48:16.166627  7978 main.cpp:354] Git tag: 1.9.0
+22137:WARN [06:48:16 SharedMemoryIntegrationTest-MesosAgent-32793] I1002 06:48:16.166632  7978 main.cpp:358] Git SHA: 5e79a584e6ec3e9e2f96e8bf418411df9dafac2e
+22138:WARN [06:48:16 SharedMemoryIntegrationTest-MesosAgent-32793] I1002 06:48:16.167569  7978 process.cpp:1247] libprocess is initialized on 172.16.10.150:32793 with 8 worker threads
+22139:WARN [06:48:16 SharedMemoryIntegrationTest-MesosAgent-32793] I1002 06:48:16.167773  7978 resolver.cpp:69] Creating default secret resolver
+24775:WARN [06:48:21 SharedMemoryIntegrationTest-MesosAgent-32793] E1002 06:48:21.171119  7978 main.cpp:511] EXIT with status 1: Failed to create a containerizer: Could not create DockerContainerizer: Failed to create docker: Timed out getting docker version
+```
+
+   👍React with 👍5Reacted by miguel, Junbo Zheng, DrBabbage, RedPanda and Pateo-zhengfang
+
+3.
+
+   [![](https://avatars.githubusercontent.com/u/456674?s=64&u=6b60f689b8054473ea9d8bddc42211e12ffacda2&v=4)BurntSushi](/BurntSushi)
+
+   closed this as [completed](/BurntSushi/ripgrep/issues?q=is%3Aissue%20state%3Aclosed%20archived%3Afalse%20reason%3Acompleted)[on Oct 2, 2019](https://github.com/BurntSushi/ripgrep/issues/1398#event-2680249830)
+
+4.
+
+   [![](https://avatars.githubusercontent.com/u/456674?s=64&u=6b60f689b8054473ea9d8bddc42211e12ffacda2&v=4)BurntSushi](/BurntSushi)
+
+   added
+
+   [invalid](/BurntSushi/ripgrep/issues?q=state%3Aopen%20label%3A%22invalid%22)
+
+   [on Oct 2, 2019](https://github.com/BurntSushi/ripgrep/issues/1398#event-2680250060)
+
+5.
+
+   ### BurntSushi commented on Oct 2, 2019
+
+   [![@BurntSushi](https://avatars.githubusercontent.com/u/456674?u=6b60f689b8054473ea9d8bddc42211e12ffacda2&v=4&size=48)](/BurntSushi)
+
+   [BurntSushi](/BurntSushi)
+
+   [on Oct 2, 2019](https://github.com/BurntSushi/ripgrep/issues/1398#issuecomment-537452332)
+
+   Owner
+
+   Note that I used GNU grep in my above example. Since you're on macOS, you're probably using BSD grep, which might have different heuristics (if any) for detecting binary data.
+
+6.
+
+   ### jeschkies commented on Oct 2, 2019
+
+   [![@jeschkies](https://avatars.githubusercontent.com/u/2418440?u=ae9ba972ebd16d7d4a33bd1549e36862cf620cf1&v=4&size=48)](/jeschkies)
+
+   [jeschkies](/jeschkies)
+
+   [on Oct 2, 2019](https://github.com/BurntSushi/ripgrep/issues/1398#issuecomment-537457862)
+
+   Author
+
+   Thanks a ton. `rg -a` works like a charm. BSD grep behaves differently indeed.
+
+   👍React with 👍7Reacted by Shantanu Oak, taxusyew, Hugo van Kemenade, sisrfeng, RedPanda, ded3d and Malthe Jørgensen
+
+[Sign up for free](/signup?return_to=https://github.com/BurntSushi/ripgrep/issues/1398) **to join this conversation on GitHub.** Already have an account? [Sign in to comment](/login?return_to=https://github.com/BurntSushi/ripgrep/issues/1398)
+
+## Metadata
+
+## Metadata
+
+### Assignees
+
+No one assigned
+
+### Labels
+
+[invalid](https://github.com/BurntSushi/ripgrep/issues?q=state%3Aopen%20label%3A%22invalid%22)
+
+### Type
+
+No type
+
+### Projects
+
+No projects
+
+### Milestone
+
+No milestone
+
+### Relationships
+
+None yet
+
+### Development
+
+No branches or pull requests
+
+## Issue actions
+
+- ![](https://github.githubassets.com/assets/github-copilot-app-light-15ad5534265eeacd.svg)Open in GitHub Copilot app
+
+## Footer
+
+[](https://github.com) © 2026 GitHub, Inc.
+
+### Footer navigation
+
+- [Terms](https://docs.github.com/site-policy/github-terms/github-terms-of-service)
+
+- [Privacy](https://docs.github.com/site-policy/privacy-policies/github-privacy-statement)
+
+- [Security](https://github.com/security)
+
+- [Status](https://www.githubstatus.com/)
+
+- [Community](https://github.community/)
+
+- [Docs](https://docs.github.com/)
+
+- [Contact](https://support.github.com?tags=dotcom-footer)
+
+- Manage cookies
+
+- Do not share my personal information

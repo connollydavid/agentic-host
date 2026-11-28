@@ -1,0 +1,285 @@
+DirEntry in ignore - Rust
+
+
+
+
+
+    
+        
+            
+
+                
+                
+                    
+                    Docs.rs
+                
+    
+            
+                
+                ignore-0.4.35
+            
+                
+                
+                    
+                        ignore 0.4.35
+                        
+                    
+                         Permalink
+                        
+                    
+                        
+                             Docs.rs crate page
+                        
+                    
+                            
+                            Unlicense OR MIT
+                        
+                            
+                                 22 November 2026
+                            
+                        
+
+                
+                    
+                        
+                            Links
+
+                            
+                                    
+                                         Repository
+                                    
+                                
+                                
+                                     crates.io
+                                
+                            
+
+                            
+                            
+                                
+                                     Source
+                                
+                            
+                        
+                    
+                        
+                            Owners
+                                    
+                                         BurntSushi
+                                    
+                                
+                    
+                
+
+                
+                    
+                        
+                            Dependencies
+
+                            
+                            
+                                
+                                    
+                                        
+                crossbeam-deque ^0.8.3
+                
+                    normal
+                    
+                
+            
+        
+                globset ^0.4.22
+                
+                    normal
+                    
+                
+            
+        
+                log ^0.4.20
+                
+                    normal
+                    
+                
+            
+        
+                memchr ^2.6.3
+                
+                    normal
+                    
+                
+            
+        
+                regex-automata ^0.4.18
+                
+                    normal
+                    
+                
+            
+        
+                same-file ^1.0.6
+                
+                    normal
+                    
+                
+            
+        
+                walkdir ^2.4.0
+                
+                    normal
+                    
+                
+            
+        
+                bstr ^1.6.2
+                
+                    dev
+                    
+                
+            
+        
+                crossbeam-channel ^0.5.15
+                
+                    dev
+                    
+                
+            
+        
+                winapi-util ^0.1.2
+                
+                    normal
+                    
+                
+            
+        
+                                    
+                                
+                            
+                        
+                    
+
+                    
+                        
+                            Versions
+
+                            
+                                
+                                    
+                                
+                            
+                        
+                    
+                
+                    
+                    
+                    
+                        
+                            
+                                
+                                    
+                                        100%
+                                        of the crate is documented
+                                    
+                                
+                            
+                        
+                    
+        
+                
+                    
+                    Platform
+                
+
+                
+                
+            x86_64-unknown-linux-gnu
+        
+            
+                
+                    
+                    Feature flags
+                
+            
+        
+    
+    
+
+                
+                
+
+                
+                    
+                        docs.rs
+                         About docs.rs Badges Builds Metadata Shorthand URLs Download Rustdoc JSON Build queue Privacy policy
+                        
+                    
+                
+                
+                        Rust
+                        
+                            Rust website
+                            The Book
+
+                            Standard Library API Reference
+
+                            Rust by Example
+
+                            The Cargo Guide
+
+                            Clippy Documentation
+                        
+                    
+                
+                
+                
+                    
+                        
+                    
+
+                    
+                    
+                    
+                
+            
+        
+    
+
+
+
+
+
+
+Skip to main contentDirEntryignore0.4.35DirEntryMethodsdeptherrorfile_namefile_typeinointo_pathis_stdinmetadatapathpath_is_symlinkTrait ImplementationsCloneDebugAuto Trait Implementations!RefUnwindSafe!UnwindSafeForgetFreezeMoveSendSyncUnpinUnsafeUnpinBlanket ImplementationsAnyBorrow<T>BorrowMut<T>CloneToUninitFrom<T>Into<U>PointableToOwnedTryFrom<U>TryInto<U>In crate ignoreignoreStruct DirEntry Copy item pathSource pub struct DirEntry { /* private fields */ }Expand descriptionA directory entry with a possible error attached.
+The error typically refers to a problem parsing ignore files in a
+particular directory.
+Implementations§Source§impl DirEntrySourcepub fn path(&self) -> &PathThe full path that this entry represents.
+Sourcepub fn into_path(self) -> PathBufThe full path that this entry represents.
+Analogous to DirEntry::path, but moves ownership of the path.
+Sourcepub fn path_is_symlink(&self) -> boolWhether this entry corresponds to a symbolic link or not.
+Sourcepub fn is_stdin(&self) -> boolReturns true if and only if this entry corresponds to stdin.
+i.e., The entry has depth 0 and its file name is -.
+Sourcepub fn metadata(&self) -> Result<Metadata, Error>Return the metadata for the file that this entry points to.
+Sourcepub fn file_type(&self) -> Option<FileType>Return the file type for the file that this entry points to.
+This entry doesn’t have a file type if it corresponds to stdin.
+Sourcepub fn file_name(&self) -> &OsStrReturn the file name of this entry.
+If this entry has no file name (e.g., /), then the full path is
+returned.
+Sourcepub fn depth(&self) -> usizeReturns the depth at which this entry was created relative to the root.
+Sourcepub fn ino(&self) -> Option<u64>Returns the underlying inode number if one exists.
+If this entry doesn’t have an inode number, then None is returned.
+Sourcepub fn error(&self) -> Option<&Error>Returns an error, if one exists, associated with processing this entry.
+An example of an error is one that occurred while parsing an ignore
+file. Errors related to traversing a directory tree itself are reported
+as part of yielding the directory entry, and not with this method.
+Trait Implementations§Source§impl Clone for DirEntrySource§fn clone(&self) -> SelfReturns a duplicate of the value. Read more1.0.0 (const: unstable) · Source§fn clone_from(&mut self, source: &Self)Performs copy-assignment from source. Read moreSource§impl Debug for DirEntrySource§fn fmt(&self, f: &mut Formatter<'_>) -> ResultFormats the value using the given formatter. Read moreAuto Trait Implementations§§impl !RefUnwindSafe for DirEntry§impl !UnwindSafe for DirEntry§impl Forget for DirEntry§impl Freeze for DirEntry§impl Move for DirEntry§impl Send for DirEntry§impl Sync for DirEntry§impl Unpin for DirEntry§impl UnsafeUnpin for DirEntryBlanket Implementations§Source§impl<T> Any for Twhere
+    T: 'static + ?Sized,Source§fn type_id(&self) -> TypeIdGets the TypeId of self. Read moreSource§impl<T> Borrow<T> for Twhere
+    T: ?Sized,Source§fn borrow(&self) -> &TImmutably borrows from an owned value. Read moreSource§impl<T> BorrowMut<T> for Twhere
+    T: ?Sized,Source§fn borrow_mut(&mut self) -> &mut TMutably borrows from an owned value. Read moreSource§impl<T> CloneToUninit for Twhere
+    T: Clone,Source§unsafe fn clone_to_uninit(&self, dest: *mut u8)🔬This is a nightly-only experimental API. (clone_to_uninit)Performs copy-assignment from self to dest. Read moreSource§impl<T> From<T> for TSource§fn from(t: T) -> TReturns the argument unchanged.
+Source§impl<T, U> Into<U> for Twhere
+    U: From<T>,Source§fn into(self) -> UCalls U::from(self).
+That is, this conversion is whatever the implementation of
+From<T> for U chooses to do.
+Source§impl<T> Pointable for TSource§const ALIGN: usizeThe alignment of pointer.Source§type Init = TThe type for initializers.Source§unsafe fn init(init: <T as Pointable>::Init) -> usizeInitializes a with the given initializer. Read moreSource§unsafe fn deref<'a>(ptr: usize) -> &'a TDereferences the given pointer. Read moreSource§unsafe fn deref_mut<'a>(ptr: usize) -> &'a mut TMutably dereferences the given pointer. Read moreSource§unsafe fn drop(ptr: usize)Drops the object pointed to by the given pointer. Read moreSource§impl<T> ToOwned for Twhere
+    T: Clone,Source§type Owned = TThe resulting type after obtaining ownership.Source§fn to_owned(&self) -> TCreates owned data from borrowed data, usually by cloning. Read moreSource§fn clone_into(&self, target: &mut T)Uses borrowed data to replace owned data, usually by cloning. Read moreSource§impl<T, U> TryFrom<U> for Twhere
+    U: Into<T>,Source§type Error = !The type returned in the event of a conversion error.Source§fn try_from(value: U) -> Result<T, !>Performs the conversion.Source§impl<T, U> TryInto<U> for Twhere
+    U: TryFrom<T>,Source§type Error = <U as TryFrom<T>>::ErrorThe type returned in the event of a conversion error.Source§fn try_into(self) -> Result<U, <U as TryFrom<T>>::Error>Performs the conversion.

@@ -446,6 +446,9 @@ printed verdict.
   custody copy is the private repo `connollydavid/plan0113-fresh2-key`.
   A missing key or an unlocked selection refuses, and the operator's `goal
   accept` remains the milestone.
+- Result 2026-11-28: the selection returned NO-SHIP, so `confirm.py` refuses
+  at `round-redo.json` before reading the key or decrypting the set. The
+  fresh-2 seal stays intact; the incumbent null proceeds to the ship.
 
 ### Fen acceptance {#fen-acceptance}
 
@@ -474,6 +477,12 @@ one-arm boundary are authorized by
   digest; each arm's native search is recorded; the third-party notice and the
   build include them; the optional `gptr-mcp` is recorded out
 - depends: #confirmation
+- Released 2026-11-28: `host-deep-research` v0.2.0 at pin `734ca90`, artifact
+  `d0bb24f…`, reproducible under the recorded musl toolchain and green in
+  `software --check`. The binary embeds the runner, the contract, the pins and
+  both arms; the default is null for the NO-SHIP, hffmnnj is bundled with
+  embedding off, and the third-party notice carries its MIT license. The
+  release receipt cites [call/0062](../call/0062-a-deep-research-component-carries-one-arm.md).
 
 ### Ship {#ship}
 
@@ -697,6 +706,14 @@ budget, the judge and the lock rule.
   budget result, weizhena and samber excluded with evidence. The 30 interleaved
   draws are running now; the judge and `round-redo.json` follow. The
   confirmation waits for the locked arm and the operator-held fresh-2 key.
+- Result 2026-11-28: the 30 draws are recorded in `draws-redo/` and the round
+  in `round-redo.json`. The decision is **NO-SHIP**: the null pooled 8.67 from
+  three valid draws, hffmnnj 5.5 from two, weizhena 1.17 from one, and
+  kanatami and samber zero. No candidate clears the valid floor, the judged
+  floor and the null, so the incumbent null stands. The null's
+  `simpleqa-1000` was an Exa 429 fallback to search-engine fetches; the driver
+  classes that as an arm result, because provider rate limiting is load, not a
+  provider break, and the draw re-ran once under the same config.
 
 ## Open questions
 

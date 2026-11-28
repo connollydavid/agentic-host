@@ -1,0 +1,13 @@
+{
+  "valid": true,
+  "route": "claude-agent/opus",
+  "model": "claude-opus-5-5",
+  "prompt_sha256": "ae2e75d71727d125b482e091b381dcd3235b94a4957b3de2fca812d1ca6af391",
+  "reply_sha256": "cb2842d4afe906930620f37030f5c92bfb03186e6393ec4bce2a3c6ac955424e",
+  "cost_usd": 0.13046059999999998,
+  "completeness": 3,
+  "creativity": 2,
+  "score": 5,
+  "rationale": "The report answers the question correctly: Radcliffe College, and the Wikipedia quote in the ledger directly supports that it was a women's liberal arts college in Cambridge, Massachusetts, founded in 1879. The question has no must-cover entities, so completeness rests on the answer and how well the ledger supports it. That support has gaps. The details about the Harvard Annex name, the 1894 charter, Seven Sisters membership and Harvard faculty all cite [rn_mx04n8injseo], an ID that does not appear in the ledger, so those claims have no source. The ledger also gives the same ID to two different URLs, and its locator fields repeat the report's own sentence instead of pointing to a place in the source. The 1999 merger date is cited to the Wikipedia ID, but the quoted text does not contain it. On creativity, the most useful addition is pointing out that the question's premise is out of date: Radcliffe merged into Harvard in 1999 and its campus is now the Radcliffe Institute, so no independent women's college operates in Cambridge today. The report also correctly notes that the Institute's homepage is not an independent source. However, the opening sentence says Radcliffe 'is' the college, which conflicts with that correction, and the rest is a short summary of facts with little comparison or synthesis across sources.",
+  "task": "selection/simpleqa-0002"
+}
