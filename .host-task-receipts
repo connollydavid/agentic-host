@@ -1636,3 +1636,26 @@
     evidence = budget: the operator approved enforceable caps at 300000 prompt / 100000 completion / 60 tools / 10800 wall and the 75-84 hour aggregate on 2026-11-27. contract.CAPS carries the values; contract.validate_receipt rejects used > caps; run.py checks the used counts and records a budget void with the used counts; the budget README/budget.json/contract README carry the values and the ruling. The smoke redo runs under the new caps.
     tool = host-lifecycle@0.64.1
     recorded = 2026-11-27
+
+[receipt "plan/0113#selection-redo"]
+    disposition = done
+    verify = the review's blockers are closed before a scored draw: the caps
+    evidence = round-redo.json: 30 draws recorded in draws-redo/; NO-SHIP. Pooled: null 8.67 from 3 valid draws, hffmnnj 5.5 from 2, weizhena 1.17 from 1, kanatami 0, samber 0. No candidate clears the valid floor, the judged floor and the null; the incumbent null stands. The null simpleqa-1000 was an Exa 429 fallback to search-engine fetches, classed as an arm result after one recorded re-run. The judge validity gate passed and every valid draw is judged. Record: plan/0113-host-deep-research-ab/harness/selection/round-redo.json.
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-11-28
+
+[receipt "plan/0113#confirmation"]
+    disposition = done
+    verify = the locked arm is read from `round-redo.json` and used in the
+    evidence = Round-redo.json records NO-SHIP and no locked arm. confirm.py reads the lock before the key and refuses: 'round-redo.json records no locked arm'; it does not decrypt or write the fresh-2 set. The fresh-2 seal stays intact (ciphertext 3186331c...), and the incumbent null proceeds to the ship. The code also requires --key for a lock, randomises the 20-draw blocks, judges the valid draws and gates on every draw valid or a recorded harness-break re-run. Record: plan/0113-host-deep-research-ab/harness/confirmation/README.md, confirm.py.
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-11-28
+
+[receipt "plan/0113#component-scaffold"]
+    disposition = done
+    verify = `software --check` reads the stanza clean, the artifact re-derives
+    inputs = software/host-deep-research/main/src/main.rs
+    digest = 7cec566fcccb9b46bc700d468bbdafec0281b32a
+    evidence = host-deep-research v0.2.0 at pin 734ca90, artifact d0bb24f345459f69356ab629a704f1abbb2d40124252a6a0b290bcba2e924cd3. software --check reads the stanza clean; software --verify-build reproduces the binary in the recorded muslrust toolchain. The binary embeds the runner, contract, pins and both arms; default null for the NO-SHIP; hffmnnj is MIT at d977301 with embedding off; each arm's native search is recorded; gptr-mcp is recorded out. Release receipt cites call/0062. Record: .host-software, THIRD-PARTY.md, host-deep-research README.
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-11-28
