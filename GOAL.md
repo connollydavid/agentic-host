@@ -1,5 +1,5 @@
 # The active goal
 
-plan/0113-host-deep-research-ab: Research reaches the record as findings, not as sources.
+plan/0113-host-deep-research-ab is complete; the operator's semantic acceptance is owed.
 
-Orient with: host-lifecycle goal show .
+Close with: host-lifecycle goal accept .

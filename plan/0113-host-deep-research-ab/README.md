@@ -1,10 +1,11 @@
 # plan/0113: host-deep-research, the A/B that selects it
 
-**Status: cut 2026-11-26, in build (updated 2026-11-27)** (operator
-direction: claim a plan and design the A/B for a deep-research integration). The wrapper is ruled
-`host-deep-research`, a house component that shims whichever arm the test
-selects. This milestone is the design and its build sequence, not a shipped
-component. The arm snapshots are pinned with their licenses recorded
+**Status: complete 2026-11-28; NO-SHIP, the null incumbent ships; the
+operator's acceptance is owed** (operator direction: claim a plan and design
+the A/B for a deep-research integration). The wrapper is ruled
+`host-deep-research`, a released house component that shims whichever arm the
+test selects. The selection returned NO-SHIP, so the null arm ships. The arm
+snapshots are pinned with their licenses recorded
 ([arms/README.md](arms/README.md)): the four roster arms qualify, and the
 optional verification pipeline is excluded for a missing license at its pin.
 The run harness is pinned at OpenCode v2.4.2, with its draw pre-flight and
@@ -23,7 +24,7 @@ as harness-defective: the only contract-valid draw is the null's host-lint
 task, so its lock carries no measurement of the arms
 ([selection/README.md](harness/selection/README.md)). The corrections are the
 new tasks in the build sequence, and the redo selection follows the smoke test
-and the redo cast review.; active goal since 2026-11-27
+and the redo cast review.; complete 2026-11-28, acceptance owed
 
 ## Rulings
 
