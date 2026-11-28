@@ -2436,3 +2436,11 @@
     authorization = call/0062
     tool = host-lifecycle@0.64.1
     recorded = 2026-11-28
+
+[receipt "ci" "software/host-deep-research/main/ci"]
+    disposition = done
+    evidence = https://github.com/connollydavid/host-deep-research/actions/runs/46166540525
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-11-28
+    revision = 734ca90b7c4e61f8feeb3d3fd70155c51a2d6b55
+    conclusion = success

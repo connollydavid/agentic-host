@@ -26,8 +26,7 @@ it with a pass.
 
 `harness/fen/acceptance.py` is the re-run path. It asks Fen for the single
 command, executes it, validates the component's `result.json`, and records the
-Fen baseline beside it. A later pass changes the task receipt from skip to
-done.
+Fen baseline beside it. A later pass can replace the skip receipt with a done receipt.
 
 ## Consequences
 

@@ -1,0 +1,168 @@
+{
+  "question": "What is the capital of France, and which river runs through it?",
+  "task_key": "smoke/house-capital",
+  "retrieved_at": "2026-11-28",
+  "note_on_quotes": "Each quote is copied verbatim from the fetched page text. Where Wikipedia renders a footnote reference as a superscript inside or at the end of a sentence (for example after the article title \"Paris\", or before a final period), the quoted span stops at the marker, so every quoted span appears on the page exactly as written here.",
+  "sources": [
+    {
+      "url": "https://en.wikipedia.org/wiki/Paris",
+      "title": "Paris - Wikipedia",
+      "quote": "Paris is located in northern central France, in a north-bending arc of the river Seine, whose crest includes two islands, the Île Saint-Louis and the larger Île de la Cité, which form the oldest part of Paris.",
+      "locator": "Geography section, first paragraph, first sentence",
+      "supports": [
+        "The Seine runs through Paris",
+        "Paris lies in north-central France"
+      ],
+      "additional_quotes": [
+        {
+          "quote": "Capital and largest city of France",
+          "locator": "Hatnote / short description line immediately above the article title and infobox"
+        },
+        {
+          "quote": "the capital and largest city of France, with an estimated city population of 2.04 million in an area of 105.4 km2 (40.7 sq mi), as of January 2026",
+          "locator": "Lead paragraph, first paragraph, first sentence (span begins after the article-title footnote marker and ends before the date-update footnote marker)"
+        },
+        {
+          "quote": "Located on the Seine in the centre of the Île-de-France region, it is the largest metropolitan area and fourth-most populous city in the European Union (EU).",
+          "locator": "Lead paragraph, first paragraph, second sentence"
+        },
+        {
+          "quote": "The president of France and both houses of the French Parliament sit in Paris.",
+          "locator": "Lead paragraph, third paragraph, first sentence"
+        },
+        {
+          "quote": "Paris is spread widely on both banks of the river.",
+          "locator": "Geography section, first paragraph, third sentence"
+        },
+        {
+          "quote": "Parts of the city along the Seine have been designated a UNESCO World Heritage Site since 1991",
+          "locator": "Lead paragraph, second paragraph, final sentence (span stops before the date footnote marker that precedes the period)"
+        }
+      ],
+      "publisher": "Wikipedia",
+      "revision": "oldid=1387772859",
+      "fetched_at": "2026-11-28"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/France",
+      "title": "France - Wikipedia",
+      "quote": "Its capital, largest city and main cultural and economic centre is Paris, with a metropolitan population of over 13 million.",
+      "locator": "Lead paragraph, first paragraph, final sentence",
+      "supports": [
+        "Paris is the capital of France"
+      ],
+      "additional_quotes": [
+        {
+          "quote": "Capital and largest city",
+          "locator": "Infobox row label (\"Capital and largest city\"), whose value is Paris"
+        },
+        {
+          "quote": "Capital and largest city | Paris",
+          "locator": "Infobox, as rendered in the fetched page markup (table row label, separator, cell value)"
+        },
+        {
+          "quote": "France has an extensive river system consisting of the four major rivers: the Seine, the Loire, the Garonne, the Rhône and their tributaries, whose combined catchment includes over 62% of the metropolitan territory.",
+          "locator": "Geography section › Geology, topography and hydrography"
+        }
+      ],
+      "publisher": "Wikipedia",
+      "revision": "oldid=1388533032",
+      "fetched_at": "2026-11-28"
+    },
+    {
+      "url": "https://www.britannica.com/place/Paris",
+      "title": "Paris | History, Landmarks, Museums, & Facts - Encyclopædia Britannica",
+      "quote": "Paris, city and capital of France, situated in the north-central part of the country. People were living on the site of the present-day city, located along the Seine River some 233 miles (375 km) upstream from the river's mouth on the English Channel (La Manche), by about 7600 bce. The modern city has spread from the island (the Île de la Cité) and far beyond both banks of the Seine.",
+      "locator": "Article lead paragraph, below the article title \"Paris\" and its subtitle \"national capital, France\"",
+      "supports": [
+        "Paris is the capital of France",
+        "The Seine River runs through Paris, on both banks"
+      ],
+      "additional_quotes": [
+        {
+          "quote": "national capital, France",
+          "locator": "Article subtitle beneath the heading \"# Paris\""
+        },
+        {
+          "quote": "Paris is the national capital of France.",
+          "locator": "Top Questions box, answer to \"Paris is the capital of what country?\""
+        },
+        {
+          "quote": "Paris is located in the north-central part of France along the Seine River. It is at the center of the Île-de-France region.",
+          "locator": "Top Questions box, answer to \"Where is Paris located?\""
+        },
+        {
+          "quote": "The Seine flows for about 8 miles (13 km) through the centre of the city and 10 of the 20 arrondissements. It enters the city at the southeast corner, flows northwestward, and turns gradually southwestward, eventually leaving Paris at the southwest corner.",
+          "locator": "Landscape section › City site subsection"
+        }
+      ],
+      "publisher": "Encyclopædia Britannica",
+      "last_updated": "Nov. 27, 2026",
+      "fetched_at": "2026-11-28"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Seine",
+      "title": "Seine - Wikipedia",
+      "quote": "It rises at Source-Seine, 30 kilometres (19 mi) northwest of Dijon in northeastern France in the Langres plateau, flowing through Paris and into the English Channel at Le Havre (and Honfleur on the left bank).",
+      "locator": "Lead paragraph, third sentence of the article introduction",
+      "supports": [
+        "The Seine flows through Paris on its way to the English Channel"
+      ],
+      "additional_quotes": [
+        {
+          "quote": "is a 777-kilometre-long (483 mi) river in northern France",
+          "locator": "Lead paragraph, first sentence (span begins at the verb, after the article title's pronunciation footnote, and stops before the reference marker preceding the period)"
+        },
+        {
+          "quote": "Its drainage basin is in the Paris Basin (a geological relative lowland) covering most of northern France",
+          "locator": "Lead paragraph, second sentence (span stops before the reference marker preceding the period)"
+        },
+        {
+          "quote": "There are 37 bridges in Paris across the Seine (the most famous of which are the Pont Alexandre III and the Pont Neuf) and dozens more outside the city.",
+          "locator": "Lead paragraph, second paragraph"
+        },
+        {
+          "quote": "Major river in northern France",
+          "locator": "Article subtitle beneath the heading \"# Seine\""
+        }
+      ],
+      "publisher": "Wikipedia",
+      "revision": "oldid=1384649318",
+      "fetched_at": "2026-11-28"
+    },
+    {
+      "url": "https://whc.unesco.org/en/list/600/",
+      "title": "Paris, Banks of the Seine - UNESCO World Heritage Centre",
+      "quote": "The city of Paris is built along a bend in the River Seine, between the confluence of the Marne and the Oise Rivers.",
+      "locator": "Outstanding Universal Value › Brief synthesis, first sentence",
+      "supports": [
+        "Paris is built along the Seine"
+      ],
+      "additional_quotes": [
+        {
+          "quote": "the different layers of the history of Paris, the capital city of one of the first great nation states of Europe, are harmoniously superposed",
+          "locator": "Outstanding Universal Value › Brief synthesis, first paragraph, final sentence"
+        },
+        {
+          "quote": "From the Ile St Louis to the Pont Neuf, from the Louvre to the Eiffel Tower, and the Place de la Concorde to the Grand and Petit Palais, the evolution of Paris and its history can be seen from the River Seine.",
+          "locator": "Outstanding Universal Value › Brief synthesis, second paragraph, first sentence"
+        },
+        {
+          "quote": "A large number of major monuments of the French capital are built alongside the river and on the perspectives overlooking it.",
+          "locator": "Outstanding Universal Value › Brief synthesis, second paragraph, second sentence"
+        },
+        {
+          "quote": "Date of Inscription: 1991",
+          "locator": "Facts block beside the site gallery, under the France country entry"
+        },
+        {
+          "quote": "Paris, Banks of the Seine",
+          "locator": "Page heading (H1) and breadcrumb under \"The List › World Heritage List\""
+        }
+      ],
+      "publisher": "UNESCO World Heritage Centre",
+      "property_id": 600,
+      "fetched_at": "2026-11-28"
+    }
+  ]
+}

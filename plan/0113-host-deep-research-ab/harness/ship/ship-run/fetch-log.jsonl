@@ -1,0 +1,5 @@
+{"url": "https://en.wikipedia.org/wiki/Paris", "status": 200, "snapshot": "snapshots/main-1.txt"}
+{"url": "https://www.britannica.com/place/Paris", "status": 200, "snapshot": "snapshots/main-2.txt"}
+{"url": "https://en.wikipedia.org/wiki/Seine", "status": 200, "snapshot": "snapshots/main-3.txt"}
+{"url": "https://en.wikipedia.org/wiki/France", "status": 200, "snapshot": "snapshots/main-4.txt"}
+{"url": "https://whc.unesco.org/en/list/600/", "status": 200, "snapshot": "snapshots/main-5.txt"}

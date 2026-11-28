@@ -498,6 +498,12 @@ approval.
 - verify: one command runs a task end to end on the reference model, and the
   recorded verdict matches the shipped arm
 - depends: #component-scaffold, #fen-acceptance
+- Shipped 2026-11-28: the selection is NO-SHIP, so the component's default null
+  ships. One command (`host-deep-research run --task smoke/task.json --out ...
+  --opencode ... --arm null`) produced a valid report with 5 ledger sources, a
+  live receipt and 658.8 seconds inside the caps; the result is in
+  [ship/ship-run](harness/ship/ship-run/result.json). The component's default
+  matches the shipped null.
 
 ### weco refinement {#weco-refinement}
 
@@ -508,6 +514,11 @@ the held-out set before it ships.
 - verify: the baseline is measured before the loop; the refined variant passes
   confirmation, or the original stays
 - depends: #ship
+- Result 2026-11-28: optional refinement not run. The NO-SHIP selection leaves
+  the original null in place; the baseline is `round-redo.json` (null pooled
+  8.67, mechanical 5.17). No refined variant exists to re-confirm, and the
+  "or the original stays" branch holds. A later refinement needs a new
+  selection and held-out confirmation.
 
 ### Search provider {#search-provider}
 

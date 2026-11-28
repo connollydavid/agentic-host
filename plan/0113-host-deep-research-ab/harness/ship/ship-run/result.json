@@ -1,0 +1,29 @@
+{
+  "product": "host-deep-research",
+  "task": "smoke/house-capital",
+  "arm": "null",
+  "valid": true,
+  "status": "valid",
+  "reason": "",
+  "exit_code": 0,
+  "timed_out": false,
+  "wall_seconds": 658.8,
+  "used": {
+    "prompt_tokens": 109353,
+    "completion_tokens": 18619,
+    "tool_calls": 46,
+    "wall_seconds": 658.8
+  },
+  "search_provider": "exa",
+  "native_search": [],
+  "replies": 40,
+  "contract_ok": true,
+  "detail": {
+    "status": "valid",
+    "report_chars": 10016,
+    "sources": 5,
+    "digests": 6,
+    "replies": 40
+  },
+  "recorded": "2026-11-28T23:12:20Z"
+}

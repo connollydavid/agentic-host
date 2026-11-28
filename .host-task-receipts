@@ -1665,3 +1665,17 @@
     reason = call/0063
     tool = host-lifecycle@0.64.1
     recorded = 2026-11-28
+
+[receipt "plan/0113#ship"]
+    disposition = done
+    verify = one command runs a task end to end on the reference model, and the
+    evidence = Selection NO-SHIP; the component's default null matches. One command ran host-deep-research v0.2.0 (pin 734ca90, artifact d0bb24f) on the smoke task with the reference model: valid, 10016-char report, 5 ledger sources, live receipt, 40 replies, 46 tool calls, 658.8s, inside the 300000/100000/60/10800 caps. The result is in harness/ship/ship-run/result.json; round-redo.json records NO-SHIP; call/0063 records the Fen skip. The component's default is null.
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-11-28
+
+[receipt "plan/0113#weco-refinement"]
+    disposition = done
+    verify = the baseline is measured before the loop; the refined variant passes
+    evidence = Optional refinement not run. The selection is NO-SHIP, so the original null stays. The baseline is round-redo.json: null pooled 8.67, mechanical 5.17, judge 3.5. No refined variant exists to re-confirm; the task's 'or the original stays' branch holds. A later refinement needs a new selection and held-out confirmation.
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-11-28
