@@ -7,13 +7,13 @@
 ## Skill hardening
 
 ### Goals
-- [x] Fix pre-commit hook: dispatch on `$(basename "$0")` because git passes no hook name in `$1`; commit-msg receives the message file path (verified in throwaway repo)
-- [x] Implement the bare-numeral heading rule (a heading that is only a numeral) in src, proptest, Allium spec, and integration tests (CI run 27243442903 green)
-- [x] Verify CI-YAML/Dockerfile scoping exclusions are implemented (`is_ci_file` in src/lib.rs, applied in scan_file)
-- [x] SKILL.md: install via GitHub release download; note skill-discovery location (`.claude/skills/`)
-- [x] Bump CI actions off Node 20 via `FORCE_JAVASCRIPT_ACTIONS_TO_NODE24` (forced default on 2026-06-16)
-- [x] Release architecture matrix: prebuilt binaries for linux/macos/windows, amd64 + arm64 (run 27243561995)
-- [x] Cut v0.1.0 tag; release publishes all six matrix binaries (needed `permissions: contents: write` on the release job)
+- Fix pre-commit hook: dispatch on `$(basename "$0")` because git passes no hook name in `$1`; commit-msg receives the message file path (verified in throwaway repo)
+- Implement the bare-numeral heading rule (a heading that is only a numeral) in src, proptest, Allium spec, and integration tests (CI run 27243442903 green)
+- Verify CI-YAML/Dockerfile scoping exclusions are implemented (`is_ci_file` in src/lib.rs, applied in scan_file)
+- SKILL.md: install via GitHub release download; note skill-discovery location (`.claude/skills/`)
+- Bump CI actions off Node 20 via `FORCE_JAVASCRIPT_ACTIONS_TO_NODE24` (forced default on 2026-06-16)
+- Release architecture matrix: prebuilt binaries for linux/macos/windows, amd64 + arm64 (run 27243561995)
+- Cut v0.1.0 tag; release publishes all six matrix binaries (needed `permissions: contents: write` on the release job)
 - Deferred: crates.io publish, postponed until the skill is complete (note: crates.io hosts source only; prebuilds stay on GitHub Releases)
 
 ### Success criteria

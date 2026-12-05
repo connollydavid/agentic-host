@@ -8,9 +8,9 @@
 ## Bootstrap: initial setup
 
 ### Goals
-- [x] Establish agentic project directory structure
-- [x] Add host-lint as git submodule
-- [x] Define initial project scope and objectives
+- Establish agentic project directory structure
+- Add host-lint as git submodule
+- Define initial project scope and objectives
 
 ### Scope
 - Rust CLI binary (`host-lint`) that detects phase-synonym agentic tells in commit messages, markdown headers, and code comments

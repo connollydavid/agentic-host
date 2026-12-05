@@ -8,9 +8,9 @@
 ## CI pipeline
 
 ### Goals
-- [x] GitHub Actions workflow: static binary build, conformance gates, integration tests
-- [x] lint-skill.sh: mechanical conformance gates G1-G8
-- [x] Integration tests from VOCABULARY.md should/must-not-match cases
+- GitHub Actions workflow: static binary build, conformance gates, integration tests
+- lint-skill.sh: mechanical conformance gates G1-G8
+- Integration tests from VOCABULARY.md should/must-not-match cases
 
 ### Success criteria
 - Workflow passes on push to main
