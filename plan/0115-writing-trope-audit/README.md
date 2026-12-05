@@ -3,7 +3,7 @@
 **Status: cut 2026-12-05, in build** (operator direction: audit the writing
 against the tropes.fyi catalog, and take heed of the 502 naming warnings and the
 231 prose notes). The audit covers the live authored surfaces; the record layer
-stays as written.
+stays as written.; active goal since 2026-12-05
 
 ## Why
 

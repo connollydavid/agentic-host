@@ -2641,3 +2641,9 @@
     tool = host-lifecycle@0.64.1
     recorded = 2026-12-05
     target = plan/0114-exemplar-debt-closure
+
+[receipt "goal" "set"]
+    disposition = done
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+    target = plan/0115-writing-trope-audit
