@@ -43,7 +43,7 @@ identifier is read and left alone, and it needs no `LEXICON` entry.
 | Functional labelled lists | 10 | Kept: persona fields in `cast/` and the constraint labels in `DESIGN-LEM-MEMORY.md` |
 | Stale early documents | 6 | Fixed by the `#live-prose` rewrite |
 | Conditional anaphora in `AGENTS.md` | 2 | Kept: the repeated `if` and `when` open conditional rules |
-| A real range in `TEMPLATE-REWRITE.md` | 1 | Kept: the license change from MIT to Unlicense is a genuine range |
+| A real range in `TEMPLATE-REWRITE.md` | 1 | Kept: the license change (MIT to Unlicense) is a genuine range |
 
 The notes on the functional lists are structural. A persona card's `**Goals:**`
 and `**Frustrations:**` labels are the document's schema, not a rhetorical tic,

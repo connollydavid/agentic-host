@@ -1,7 +1,7 @@
 # plan/0115: the writing trope audit
 
 **Status: cut 2026-12-05, in build** (operator direction: audit the writing
-against the tropes.fyi catalog, taking heed of the 502 naming warnings and the
+against the tropes.fyi catalog, and take heed of the 502 naming warnings and the
 231 prose notes). The audit covers the live authored surfaces; the record layer
 stays as written.
 
