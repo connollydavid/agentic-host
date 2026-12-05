@@ -45209,7 +45209,7 @@ without changing the shipped arm.</p>
 <li>Submodule: <code>host-template/</code>, the scaffold template for <em>new</em> agentic projects; the verification-lane tool submodules <code>tools/{allium,specula}</code> stay external by source.</li>
 <li>Build/test a component inside its worktree: <code>cargo build</code>, <code>cargo test</code>, <code>./test-integration.sh</code>, <code>./lint-skill.sh</code> (for host-lint, inside <code>software/host-lint/main/</code>).</li>
 <li>Fresh-clone setup: run <code>./bootstrap.sh</code> from the repository root, and nothing else. It seeds host-lifecycle from the pin recorded in <code>.host-software</code> (the materializer cannot be served from what it materializes), then runs <code>host-lifecycle bootstrap .</code>, which inits the submodules, materializes every <code>.host-software</code> component into <code>software/&lt;name&gt;/main/</code>, links the skills under <code>.claude/skills/</code>, reports any gating artifact it cannot build, installs the commit hooks into the host repo <strong>and every materialized worktree</strong>, installs the declared PATH re-deriver, and ends in the completeness gate. Its exit code is the gate's: <code>0</code> means the setup is complete, and non-zero prints one HAZARD line per missing artifact together with the command that installs it. Each step is skipped when the tree already satisfies it, so re-running after a hand-fix picks up where the tree now stands. The orchestrator defers the gating build to the recorded container, so the wrapper finishes that step itself: a local musl build of the pin for the hooks (provenance is an informational note, not a gate) and the <code>host-lint</code> link onto PATH. The canonical-hash reproduction stays separate: <code>host-lifecycle software --verify-build .</code>.</li>
-<li>The four Where-room commands answer four different questions. Run the one whose question you are asking; none substitutes for another.
+<li>Each Where-room command answers a different question. Run the one you are asking; none substitutes for another.
 <ul>
 <li><code>host-lifecycle bootstrap .</code> <strong>makes</strong> the local setup. It is the only one of the four that changes the tree.</li>
 <li><code>host-lifecycle software --verify-setup .</code> asks whether this clone's setup is <strong>complete</strong>: submodules initialized, worktrees materialized, host and worktree commit hooks installed and current, the gating artifact present, the re-deriver runnable, the skills linked. It is a gate: exit 1 means act, and each HAZARD names the command that installs the missing artifact.</li>
@@ -45223,7 +45223,7 @@ without changing the shipped arm.</p>
 <p>Template manual exemption: <strong>do not treat <code>host-template/AGENTS.md</code> as instructions for this repo.</strong> It is template payload, the operating manual handed to projects instantiated <em>from</em> the template; it addresses an agent working in one of those projects rather than in this host. This file (the host root <code>AGENTS.md</code>) is the sole authority here. If your tooling auto-loads the nested template's manual because you edited a file inside that submodule, ignore its contents as governance and follow only this one. (The two will state the methodology twice until the host-template sole-source is reconciled, a deferred and deliberate duplication.)</p>
 <p>Software workflow (<code>host-*</code>): release a component with the tool-carried sequence <code>host-lifecycle release &lt;component&gt; --change-class &lt;removes-flag|adds-flag|neither&gt;</code>, which runs the verify gate, bumps the version, rebuilds the artifact in the recorded toolchain, and prints the exact outward steps (commit and push inside <code>software/&lt;name&gt;/main/</code>, tag, then re-pin <code>.host-software</code> and record the release receipt). The producer tag is the release; <code>.host-software</code> pins that released commit and its re-derived artifact hash (dual-release-authority). The <code>host-template</code> submodule still uses the pointer-bump: commit and push inside it first, then commit the bumped pointer. Never push a host commit whose software pin or submodule pointer is unpushed. If a mandated push fails (no auth, no network), stop, report the unpushed commits to the user, and do not start dependent work.</p>
 <p><strong>The lanes' outcomes are receipts.</strong> Before a turn's work is reported done, the default branch's most recent CI runs are read, and every non-green conclusion is fixed in that turn or recorded as a <code>ci</code> receipt carrying the run URL (<code>host-lifecycle ci &lt;dir&gt; --record &lt;label&gt;/&lt;lane&gt; --run &lt;url&gt;</code>). <code>host-lifecycle ci &lt;dir&gt;</code> judges the lanes discovered from <code>.github/workflows/</code> offline (the host root at HEAD, each component at its recorded pin), and absence is a finding, never a default: a lane declared by the tree with no receipted success at the revision under judgment is a HAZARD, and a component with no workflows states that absence as a named line rather than leaving it implied. GitHub Actions is a <strong>reference</strong> lane, never a requirement: a host whose forge carries no runner states the absence, and a recorded upgrade whose verify cannot apply there claims it with <code>upgrade --record &lt;id&gt; --inapplicable "&lt;reason&gt;"</code>, which the recheck reads as a disclosed fact, not a permanent alarm (7ef379e).</p>
-<p>Milestone naming: name milestones and their documents after content (BOOTSTRAP.md, CI-PIPELINE.md), never ordinals (PHASE1.md, M2), because ordinals name positions, and positions shift when plans are re-cut. Do not degenerate to bare numerals either: a lone digit or a decimal is still a position, not a name. Encode sequence with document order and named dependencies. PLAN.md keeps a dictionary mapping retired ordinal names to current names, for reading history only.</p>
+<p>Milestone naming: name milestones and their documents after content (BOOTSTRAP.md, CI-PIPELINE.md), never ordinals (PHASE1.md, M2), because ordinals name positions, and positions shift when plans are re-cut. Do not degenerate to bare numerals either: a lone digit or a decimal is a position too, so write the content name. Encode sequence with document order and named dependencies. PLAN.md keeps a dictionary mapping retired ordinal names to current names, for reading history only.</p>
 <p>GitHub usage: the git hooks lint only commit messages and staged files; issue and PR titles are not gated, and a PR title becomes the squash-merge subject. Before any <code>gh issue|pr create</code> or <code>edit</code>, lint the title: <code>echo "$TITLE" | host-lint --stdin</code> must not <strong>flag</strong> (exit 1, a confirmed tell). A <strong>warn</strong> (exit 3) is advisory, exactly as the commit-msg hook treats it: host-lint's recall-biased Tier-3 rules also fire on genuine version strings and identifiers (e.g. <code>NT 3.1</code>, an AVOption decimal, a hardware designator), so on a warn confirm the flagged token is a real version/identifier and not a bare-numeral tell, then proceed; a legitimate version is no reason to mangle the title. Quote live tell examples only in bodies, never in titles.</p>
 <p>References: a number that names something must resolve to it. Write <code>plan/NNNN</code>, <code>call/NNNN</code> or <code>plan/NNNN#anchor</code> for this project's own records, and use <code>host-lifecycle resolve &lt;ref&gt; --markdown .</code> to turn one into a link rather than typing the path, so the published site renders a link instead of text that looks like one. A bare <code>#N</code> names no repository: in this tree most bare numbers mean a component's issues while the origin remote is the host, so write <code>owner/repo#N</code> inside a link. The <code>verify</code> gate runs <code>host-lifecycle refs --gate .</code> over the <strong>tracked</strong> documents, so a reference naming a record that does not exist, or a document the walk cannot read, re-opens the verify receipt and stops a release at its first step; an uncommitted draft cannot. Issue-link debt never gates: <code>host-lifecycle refs --check .</code> is the deliberate sweep that reports it per file, and it is a reading rather than a work queue. There is no fix flag, because only the author knows which tracker a bare number meant. A citation of another project's register has an accepted form (<a href="plan/0084-foreign-register-citation-form/README.html">plan/0084</a>): write the reference inside a markdown link whose URL names the file it cites under the other repository, and the sweep counts it as accepted and unread without gating it; in prose, or pointing elsewhere, it stays a dead pointer. One live limit stands: the record layer is excluded by construction, with the withheld count disclosed beside every verdict.</p>
 <p>LEXICON declarations: <strong>A declaration is a report, not a settlement.</strong> Declaring a token records that the shared grammar over-fired on this corpus, so the entry is provisional and it is owed upstream. Legitimacy is local by definition, which makes the same declaration reached independently in two projects evidence about the rule rather than about either project: a confirmed over-fire, fixed in the grammar, after which both declarations retire. Narrow a term on a <strong>measured</strong> collision and add one the same way, never on a reading of the word, since a list adopted wholesale is how an over-firing term arrives in the first place. Check a rule against the source it cites before trusting either. <strong>Text that ships to another repository cannot be declared clear.</strong> A spine carried by copy-at-version lands in projects that never receive the declaring file, so a <code>LEXICON</code> entry covering inherited text is unsound where it is written. Reword that text, or the shared rule is the thing that is wrong. This template therefore carries no <code>LEXICON</code> at all: what it publishes has to stand on its own writing.</p>
@@ -45393,7 +45393,13 @@ emits the flat <code>host-&lt;verb&gt;</code> command family for each harness, a
 <p>These guidelines are working correctly when you observe: fewer unnecessary changes appearing in git diffs, fewer rewrites caused by overcomplication, and clarifying questions happening before implementation rather than after mistakes are discovered.</p>
 <div style="break-before: page; page-break-before: always;"></div><p>The operating manual is AGENTS.md. This file is a pointer, kept so tools that look for CLAUDE.md find the manual.</p>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="bootstrapmd"><a class="header" href="#bootstrapmd">BOOTSTRAP.md</a></h1>
-<h2 id="bootstrap-initial-setup"><a class="header" href="#bootstrap-initial-setup">Bootstrap: Initial Setup</a></h2>
+<blockquote>
+<p><strong>Status: historical record (2026-06).</strong> This is the host-lint bootstrap at the
+repository's founding. The statements below describe that first setup; the tool
+is now the <code>software/host-lint/</code> component, a bare store with worktrees, and
+<code>bootstrap.sh</code> performs a fresh clone's setup. The checklist stays as written.</p>
+</blockquote>
+<h2 id="bootstrap-initial-setup"><a class="header" href="#bootstrap-initial-setup">Bootstrap: initial setup</a></h2>
 <h3 id="goals"><a class="header" href="#goals">Goals</a></h3>
 <ul>
 <li><input disabled="" type="checkbox" checked=""/>
@@ -45410,16 +45416,25 @@ Define initial project scope and objectives</li>
 <li>Pre-commit hook wrapper for integration into git workflows</li>
 <li>Vocabulary reference (<code>VOCABULARY.md</code>) as source of truth for flag/allowlist/gray-zone terms</li>
 </ul>
-<h3 id="success-criteria"><a class="header" href="#success-criteria">Success Criteria</a></h3>
+<h3 id="success-criteria"><a class="header" href="#success-criteria">Success criteria</a></h3>
 <ul>
 <li>Host structure is committed and pushed</li>
 <li>Submodule is configured and accessible</li>
 <li>PLAN.md and this document are tracked and auditable</li>
 </ul>
 <h3 id="notes-2"><a class="header" href="#notes-2">Notes</a></h3>
-<p>Bootstrap establishes the scaffolding for agentic development. The software-under-development lives in the <code>host-lint</code> submodule.</p>
+<p>Bootstrap established the scaffolding for agentic development. The software under
+development then lived in the <code>host-lint</code> submodule. The Where room replaced the
+submodule with bare stores and worktrees, so the current setup is the one
+<code>bootstrap.sh</code> and the root <code>AGENTS.md</code> describe.</p>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="ci-pipelinemd"><a class="header" href="#ci-pipelinemd">CI-PIPELINE.md</a></h1>
-<h2 id="ci-pipeline"><a class="header" href="#ci-pipeline">CI Pipeline</a></h2>
+<blockquote>
+<p><strong>Status: historical record (2026-06).</strong> This is the host-lint pipeline at the
+repository's founding. The component now carries its own workflow in
+<code>software/host-lint/</code>; the jobs and gates below are the founding record, not a
+description of the current lanes.</p>
+</blockquote>
+<h2 id="ci-pipeline"><a class="header" href="#ci-pipeline">CI pipeline</a></h2>
 <h3 id="goals-1"><a class="header" href="#goals-1">Goals</a></h3>
 <ul>
 <li><input disabled="" type="checkbox" checked=""/>
@@ -45429,7 +45444,7 @@ lint-skill.sh: mechanical conformance gates G1-G8</li>
 <li><input disabled="" type="checkbox" checked=""/>
 Integration tests from VOCABULARY.md should/must-not-match cases</li>
 </ul>
-<h3 id="success-criteria-1"><a class="header" href="#success-criteria-1">Success Criteria</a></h3>
+<h3 id="success-criteria-1"><a class="header" href="#success-criteria-1">Success criteria</a></h3>
 <ul>
 <li>Workflow passes on push to main</li>
 <li>Static binary produced (musl, linux-amd64)</li>
@@ -45437,7 +45452,8 @@ Integration tests from VOCABULARY.md should/must-not-match cases</li>
 <li>All VOCABULARY.md test cases pass (should match / must not match)</li>
 </ul>
 <h3 id="notes-3"><a class="header" href="#notes-3">Notes</a></h3>
-<p>Build runs in the host-lint submodule. Three jobs: build, conformance, test.</p>
+<p>The first build ran in the host-lint submodule with three jobs: build,
+conformance, and test. The component's own workflow replaced it.</p>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="design-lem-memory-long-term-memory-as-vector-lookup-with-a-short-map-of-its-territory"><a class="header" href="#design-lem-memory-long-term-memory-as-vector-lookup-with-a-short-map-of-its-territory">DESIGN-LEM-MEMORY: long-term memory as vector lookup with a short map of its territory</a></h1>
 <blockquote>
 <p><strong>Status: design (2026-08-21).</strong> Living document: the single source of truth
@@ -45669,7 +45685,12 @@ plan/0079's render. Then the recall component scaffold, the semantic pass
 over MEMORY.md, the episodic pass over call/ and plan/, and the territory
 map that binds the whole together.</p>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="formal-specmd"><a class="header" href="#formal-specmd">FORMAL-SPEC.md</a></h1>
-<h2 id="formal-specification--property-testing"><a class="header" href="#formal-specification--property-testing">Formal Specification &amp; Property Testing</a></h2>
+<blockquote>
+<p><strong>Status: historical record (2026-06).</strong> This is the formal-spec work at the
+repository's founding. The spec now lives with the component under
+<code>software/host-lint/</code>; the checklist below records the founding plan.</p>
+</blockquote>
+<h2 id="formal-specification-and-property-testing"><a class="header" href="#formal-specification-and-property-testing">Formal specification and property testing</a></h2>
 <h3 id="goals-2"><a class="header" href="#goals-2">Goals</a></h3>
 <ul>
 <li><input disabled="" type="checkbox" checked=""/>
@@ -45685,27 +45706,33 @@ Update CI: cargo build, proptest test, GitHub release with binary artifact</li>
 <li><input disabled="" type="checkbox" checked=""/>
 Write README.md for host-lint</li>
 </ul>
-<h3 id="success-criteria-2"><a class="header" href="#success-criteria-2">Success Criteria</a></h3>
+<h3 id="success-criteria-2"><a class="header" href="#success-criteria-2">Success criteria</a></h3>
 <ul>
 <li>Binary is no longer committed; produced only by CI</li>
 <li>Allium spec validates with <code>allium</code> CLI</li>
-<li>Proptest suite passes with 100% coverage of VOCABULARY.md rules</li>
-<li>CI produces a GitHub release with static binary artifact on tag</li>
-<li>README.md documents project, usage, building, and testing</li>
+<li>Proptest suite covers the VOCABULARY.md rules</li>
+<li>CI produces a GitHub release with a static binary artifact on tag</li>
+<li>README.md documents the project, usage, building, and testing</li>
 </ul>
 <h3 id="notes-4"><a class="header" href="#notes-4">Notes</a></h3>
-<p>Cargo conversion is required for proptest. Allium spec defines formal behavior. CI builds and tests the project, then publishes releases.</p>
+<p>The Cargo conversion was required for proptest. The Allium spec defined the
+detection behavior, and CI built, tested, and published the component.</p>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="the-active-goal"><a class="header" href="#the-active-goal">The active goal</a></h1>
 <p>plan/0114-exemplar-debt-closure is complete; the operator's semantic acceptance is owed.</p>
 <p>Close with: host-lifecycle goal accept .</p>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="skill-hardeningmd"><a class="header" href="#skill-hardeningmd">SKILL-HARDENING.md</a></h1>
-<h2 id="skill-hardening"><a class="header" href="#skill-hardening">Skill Hardening</a></h2>
+<blockquote>
+<p><strong>Status: historical record (2026-06).</strong> This is the host-lint skill hardening
+at the repository's founding. The tool now ships from <code>software/host-lint/</code>;
+the checklist below records the founding work.</p>
+</blockquote>
+<h2 id="skill-hardening"><a class="header" href="#skill-hardening">Skill hardening</a></h2>
 <h3 id="goals-3"><a class="header" href="#goals-3">Goals</a></h3>
 <ul>
 <li><input disabled="" type="checkbox" checked=""/>
 Fix pre-commit hook: dispatch on <code>$(basename "$0")</code> because git passes no hook name in <code>$1</code>; commit-msg receives the message file path (verified in throwaway repo)</li>
 <li><input disabled="" type="checkbox" checked=""/>
-Implement bare-numeral header rule (<code>## 3</code>, <code>## 5.5</code>) in src, proptest, Allium spec, integration tests (CI run 27243442903 green)</li>
+Implement the bare-numeral heading rule (a heading that is only a numeral) in src, proptest, Allium spec, and integration tests (CI run 27243442903 green)</li>
 <li><input disabled="" type="checkbox" checked=""/>
 Verify CI-YAML/Dockerfile scoping exclusions are implemented (<code>is_ci_file</code> in src/lib.rs, applied in scan_file)</li>
 <li><input disabled="" type="checkbox" checked=""/>
@@ -45716,17 +45743,19 @@ Bump CI actions off Node 20 via <code>FORCE_JAVASCRIPT_ACTIONS_TO_NODE24</code> 
 Release architecture matrix: prebuilt binaries for linux/macos/windows, amd64 + arm64 (run 27243561995)</li>
 <li><input disabled="" type="checkbox" checked=""/>
 Cut v0.1.0 tag; release publishes all six matrix binaries (needed <code>permissions: contents: write</code> on the release job)</li>
-<li>Deferred: crates.io publish, postponed until the skill is 100% complete (note: crates.io hosts source only; prebuilds stay on GitHub Releases)</li>
+<li>Deferred: crates.io publish, postponed until the skill is complete (note: crates.io hosts source only; prebuilds stay on GitHub Releases)</li>
 </ul>
-<h3 id="success-criteria-3"><a class="header" href="#success-criteria-3">Success Criteria</a></h3>
+<h3 id="success-criteria-3"><a class="header" href="#success-criteria-3">Success criteria</a></h3>
 <ul>
 <li>Hook installed as <code>pre-commit</code> or <code>commit-msg</code> blocks flagged commits and passes clean ones</li>
-<li>All VOCABULARY.md rules (including bare-numeral headers) covered by proptest and integration tests; CI green</li>
+<li>All VOCABULARY.md rules (including the bare-numeral heading rule) covered by proptest and integration tests; CI green</li>
 <li>v0.1.0 release exists with a static linux-amd64 binary attached</li>
 <li>SKILL.md install instructions work without a local Rust toolchain</li>
 </ul>
 <h3 id="notes-5"><a class="header" href="#notes-5">Notes</a></h3>
-<p>Local cargo cannot build the project (2015 pre-nightly); all verification goes through CI. Depends on CI Pipeline being green (it is, since run 27242782567).</p>
+<p>Local cargo could not build the project (2015 pre-nightly); all verification went
+through CI. The work depended on the CI pipeline being green, which it was from
+run 27242782567.</p>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="skill_authoringmd"><a class="header" href="#skill_authoringmd">SKILL_AUTHORING.md</a></h1>
 <p>A conformance standard for writing agent skills that run unmodified across
 Claude Code, Codex CLI, Gemini CLI, GitHub Copilot, Cursor, Cline, Windsurf,
@@ -46140,6 +46169,7 @@ operator  = "NOT" / "NEVER" / "CANNOT" / "ONLY" / "IF" / "THEN" / "ALL"
 <li>Hakim, M.A. "Brevity Constraints Reverse Performance Hierarchies in Language Models." arXiv:2604.00025, 2026. Preprint, single author.</li>
 </ul>
 <div style="break-before: page; page-break-before: always;"></div><ul>
+<li>2026-12-05 — <strong>The writing audit classified the 502 naming warnings and 231 prose notes, and fixed the live prose the token engine cannot see.</strong> The warnings are 276 JSON values, 44 Python numbers, 15 transcripts, 1 CSS value, 76 record versions and measurements, 66 frozen fixture headings, 23 live identifiers (the G1-G14 gates, D1-D3 decisions, six versions in PLAN.md), and one genuine tell-shaped example in SKILL-HARDENING.md, which was reworded. The notes are 202 record-layer, 10 PLAN index entries, 10 functional labelled lists in cast/ and DESIGN-LEM-MEMORY.md, 6 stale early documents, 2 conditional anaphora in the manual, and 1 real license range. The live edits removed the "four commands" counting preamble and the second negative parallelism from AGENTS.md, added historical banners and sentence-case headings to BOOTSTRAP, CI-PIPELINE, FORMAL-SPEC and SKILL-HARDENING, corrected the template README to the bare store with worktrees and specs with the software, and corrected the entrance README's counting heading and skill list. The template README is <code>0903cff</code> and the entrance is <code>c38bc10</code>, both pushed; the component decoration debt (host-lifecycle 106, host-prove 78, host-grammar 2) and the record index drift are queued in plan/0112.</li>
 <li>2026-12-05 — <strong>plan/0114 closed: the anchor migration, the goal-loop repair, the status reconciliation, the release lane and the advisory readings are done.</strong> host-lifecycle v0.65.0 shipped <code>tasks --rename</code>; v0.66.0 freed a parked goal slot, read <code>plan/PLAN.md</code>, and made the door neutral; plan/0107 and plan/0108 were reconciled with 11 task receipts; the five publish receipts are current, and host-reference's published v0.1.6 asset was replaced with the canonical <code>f9a2cf94</code> build after the published <code>2822bb1e</code> bytes failed to reproduce; the advisory counts (502 naming warnings, 424 reference findings, 231 prose notes) are recorded as read in the plan. <code>goal complete</code> landed; the operator's <code>goal accept</code> is owed.</li>
 <li>2026-12-05 — <strong>The anchor rule has its migration path: host-lifecycle v0.65.0 <code>tasks --rename</code>.</strong> The verb rewrites the heading anchor to the title's slug, every <code>depends:</code> edge (local and cross-milestone), and the <code>.host-task-receipts</code> key in one run; a new key that is not the title's slug refuses, so the remedy stays the rule's own. The template example now conforms (host-template <code>78d3ed8</code> and <code>3b1524f</code>) and its host-lifecycle pin is v0.65.0 (<code>410f04a</code>); lc#39, host-lint#33 and host#29 are closed, and the published asset matches the canonical hash <code>250438fc</code>.</li>
 <li>2026-12-05 — <strong>Rapid pushes raced the Site deploy on the gh-pages ref; the workflow now serializes it.</strong> Three Site runs on the cleanup commits failed with <code>cannot lock ref 'refs/heads/gh-pages' ... expected ...</code> while their content built fine, because <code>.github/workflows/mdbook.yml</code> carried no <code>concurrency</code> group and every push deployed at once. The workflow now sets <code>concurrency: {group: site-publish, cancel-in-progress: false}</code>, the Site run on dd3eb08 is green, and the three host lanes (check, mdbook, reproducible-build) are receipted at that revision.</li>
