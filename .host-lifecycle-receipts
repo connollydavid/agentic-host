@@ -2521,3 +2521,38 @@
     tool = host-lifecycle@0.64.1
     recorded = 2026-12-05
     revision = d3b0667fd0e4e72598465e539ecf6f636d1382ba
+
+[receipt "publish" "host-prove"]
+    disposition = done
+    evidence = v0.3.0@9a9bbbd36edc072cfe5518a408211fabf8c78cff63ed3cb89d25129b8ff9f03f
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+    revision = c05782c0f7f170f3b517bffdea66ae524dd0b0fa
+
+[receipt "publish" "host-reference"]
+    disposition = done
+    evidence = v0.1.6@f9a2cf946e5a64c83e167c47cf934f5678adfa13a52183c5e8d4599d14e3ee10
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+    revision = f78703a80a6813586f598312e60bfcb8086061d6
+
+[receipt "publish" "host-reference-ocr"]
+    disposition = done
+    evidence = v0.2.1@05e3c01266911832da582ba8ade1040c33756bc8880c3bee6844bb435cbc5258
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+    revision = 1435a80f6da8dfeacb80ffbc7cdfc1cb00f754c0
+
+[receipt "publish" "host-reference-openscad"]
+    disposition = done
+    evidence = v0.2.1@053d8beefebbe1f934594895bd1c4bbbc700686ca3d571a912b58d0182045ff2
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+    revision = 0fd8e8c54987ae1f75cdef9e174f7bb7b39844ed
+
+[receipt "publish" "host-deep-research"]
+    disposition = done
+    evidence = v0.2.0@d0bb24f345459f69356ab629a704f1abbb2d40124252a6a0b290bcba2e924cd3
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+    revision = 734ca90b7c4e61f8feeb3d3fd70155c51a2d6b55
