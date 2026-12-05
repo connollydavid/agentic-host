@@ -65,7 +65,9 @@ and the same holds for the design document's constraint names.
 
 Kept with a reason: "A declaration is a report, not a settlement" is one
 negative parallelism carrying a doctrine, and "The lanes' outcomes are receipts"
-is an informative claim rather than a quotable line with no content.
+is an informative claim rather than a quotable line with no content. The template
+README keeps its short section leads, which the prose lane counts as
+single-sentence paragraphs; they open sections rather than manufacture emphasis.
 
 ## Debt that needs a release
 
