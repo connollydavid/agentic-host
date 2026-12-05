@@ -1687,3 +1687,11 @@
     evidence = host-lifecycle v0.65.0 (7cdc352) ships tasks --rename; unit tests green; host-template 3b1524f conforms the example and its depends edge; host-lint clean; published asset v0.65.0@250438fc; lc#39, host-lint#33, host#29 closed; software --check green
     tool = host-lifecycle@0.64.1
     recorded = 2026-12-05
+
+[receipt "plan/0114#goal-loop-defects"]
+    disposition = done
+    verify = the goal tests pin both closure markers, the parked-goal slot, the `plan/PLAN.md` row fallback and the neutral door description; the release is pinned and `software --check` is green
+    inputs = software/host-lifecycle/main, software/host/main
+    evidence = host-lifecycle v0.66.0 (d3b0667): set-after-park frees the slot, goal show lists PARKED, unpark swaps on --reason and keeps the set date; plan_index_path reads root else plan/PLAN.md across the row check, the owed row and the coverage clause; the door is neutral; 355 unit + 40 integration tests and clippy green; published asset 735263ff; lc#37/#42/#46/#48/#49/#51 and host#31 closed; host doors regenerated 0bd562f1
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
