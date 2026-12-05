@@ -53,3 +53,20 @@ the exemplar closes them before the next milestone.
 - depends: none
 - verify: the disposition is recorded; `host-lint --all` reports no flag; `host-lifecycle prose .` is clean; the `refs --check` count is named as read
 - inputs: MEMORY.md, call/
+
+## Dispositions
+
+The advisory findings are read, not cleared. They are the naming warnings the
+rule fires on genuine versions and identifiers, the issue-reference items the
+references sweep reports per file, and the prose notes at the density and
+structure tier. None is a flag; the gating tier stays clean.
+
+```host-lint:ignore
+naming warnings 502; issue-reference findings 424; prose notes 231 (2026-12-05)
+```
+
+The warnings are read one by one as the front door asks. A warning on a real
+version string, a semver, or an issue reference is not a defect to clear. The
+reference findings are the deliberate sweep's reading, remediated as documents
+are touched. The prose notes are advisory under plan/0031 E4 and never blocked
+a gate.

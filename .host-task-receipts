@@ -1776,3 +1776,27 @@
     evidence = PLAN.md row complete 2026-11-02; the MEMORY entry; the gate green after this reconciliation
     tool = host-lifecycle@0.64.1
     recorded = 2026-12-05
+
+[receipt "plan/0114#status-and-task-receipts"]
+    disposition = done
+    verify = `plan/0107` and `plan/0108` carry the completion their PLAN rows record; no orphan task receipt; `host-lifecycle validate plan/` and `book --check` are green
+    inputs = plan/0107-cold-adopter-validation/README.md, plan/0108-cold-adopter-improvements/README.md
+    evidence = plan/0107 and plan/0108 carry complete 2026-11-02; the 11 task receipts are backfilled from the milestone bodies; software --check is exit 0 with zero HAZARD; validate plan/ and book --check green; commit d8376ac5
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+
+[receipt "plan/0114#release-lane-debts"]
+    disposition = done
+    verify = `host-lifecycle software --check .` prints no "no publish receipt" note for host-prove, host-reference, host-reference-ocr, host-reference-openscad or host-deep-research; each publish receipt cites a tag and an asset digest
+    inputs = .host-receipts, .host-software
+    evidence = host-prove v0.3.0@9a9bbbd3; host-reference v0.1.6@f9a2cf94 after the canonical asset replaced the published 2822bb1e bytes; host-reference-ocr v0.2.1@05e3c012; host-reference-openscad v0.2.1@053d8bee; host-deep-research v0.2.0@d0bb24f3; software --check exit 0, every published asset reproduces the anchored record
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+
+[receipt "plan/0114#advisory-dispositions"]
+    disposition = done
+    verify = the disposition is recorded; `host-lint --all` reports no flag; `host-lifecycle prose .` is clean; the `refs --check` count is named as read
+    inputs = MEMORY.md, call/
+    evidence = the plan's Dispositions section records 502 naming warnings, 424 issue-reference findings and 231 prose notes as read; host-lint --all has zero flags; host-lifecycle prose is clean; the refs sweep count is named
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
