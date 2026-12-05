@@ -2493,3 +2493,10 @@
     tool = host-lifecycle@0.64.1
     recorded = 2026-12-05
     target = plan/0114-exemplar-debt-closure
+
+[receipt "release" "host-lifecycle"]
+    disposition = done
+    evidence = v0.65.0@250438fc8f332c9c73274adb0c4108f18b0e7e011cb19b291ef9fee4fd2d3044
+    authorization = plan/0114#anchor-migration
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
