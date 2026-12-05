@@ -2487,3 +2487,9 @@
     recorded = 2026-12-05
     revision = dd3eb086eb8a4e5c26b3a2ab7e9a1965145d2554
     conclusion = success
+
+[receipt "goal" "set"]
+    disposition = done
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+    target = plan/0114-exemplar-debt-closure
