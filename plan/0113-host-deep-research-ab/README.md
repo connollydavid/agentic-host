@@ -1,7 +1,7 @@
 # plan/0113: host-deep-research, the A/B that selects it
 
-**Status: complete 2026-11-28; NO-SHIP, the null incumbent ships; the
-operator's acceptance is owed** (operator direction: claim a plan and design
+**Status: complete 2026-11-28; NO-SHIP, the null incumbent ships; accepted
+2026-12-05** (operator direction: claim a plan and design
 the A/B for a deep-research integration). The wrapper is ruled
 `host-deep-research`, a released house component that shims whichever arm the
 test selects. The selection returned NO-SHIP, so the null arm ships. The arm

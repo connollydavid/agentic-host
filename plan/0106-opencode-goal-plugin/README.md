@@ -1,6 +1,6 @@
 # plan/0106 the opencode goal plugin: the loop as a host surface
 
-**Status: cut 2026-10-29, in build; re-cut the same day by three operator rulings** (the
+**Status: complete 2026-10-30** (cut 2026-10-29; re-cut the same day by three operator rulings) (the
 parity target is the ByBrawe pair's surface and loop discipline only, their verifier
 machinery retired as reference; the design must be fully idiomatic to host-*, something
 agents reach for naturally; the plugin is V2-native only, and the legacy plugin retires
