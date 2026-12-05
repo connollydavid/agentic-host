@@ -2571,3 +2571,43 @@
     recorded = 2026-12-05
     conclusion = closed by the composed gates: plan-row, tasks, software --check, ci, tree
     target = plan/0114-exemplar-debt-closure
+
+[receipt "ci" "host/check"]
+    disposition = done
+    evidence = https://github.com/connollydavid/agentic-host/actions/runs/47567712747
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+    revision = d03ac689453a7f2997dc07376ecaacf94773ec65
+    conclusion = success
+
+[receipt "ci" "host/mdbook"]
+    disposition = done
+    evidence = https://github.com/connollydavid/agentic-host/actions/runs/47567712723
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+    revision = d03ac689453a7f2997dc07376ecaacf94773ec65
+    conclusion = success
+
+[receipt "ci" "host/reproducible-build"]
+    disposition = done
+    evidence = https://github.com/connollydavid/agentic-host/actions/runs/47567712812
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+    revision = d03ac689453a7f2997dc07376ecaacf94773ec65
+    conclusion = success
+
+[receipt "ci" "software/host/main/install"]
+    disposition = done
+    evidence = https://github.com/connollydavid/host/actions/runs/47567505953
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+    revision = c38bc10298c143bae4f01fe9d444dc403426826a
+    conclusion = success
+
+[receipt "ci" "software/host/main/prose"]
+    disposition = done
+    evidence = https://github.com/connollydavid/host/actions/runs/47567505936
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+    revision = c38bc10298c143bae4f01fe9d444dc403426826a
+    conclusion = success
