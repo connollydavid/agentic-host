@@ -1679,3 +1679,11 @@
     evidence = Optional refinement not run. The selection is NO-SHIP, so the original null stays. The baseline is round-redo.json: null pooled 8.67, mechanical 5.17, judge 3.5. No refined variant exists to re-confirm; the task's 'or the original stays' branch holds. A later refinement needs a new selection and held-out confirmation.
     tool = host-lifecycle@0.64.1
     recorded = 2026-11-28
+
+[receipt "plan/0114#anchor-migration"]
+    disposition = done
+    verify = host-lifecycle `tasks --rename` re-keys a fixture receipt and its depends edge with no orphan HAZARD; host-lint is clean on the template's task example; the releases are pinned and `host-lifecycle software --check .` is green
+    inputs = software/host-lifecycle/main, software/host-lint/main, host-template
+    evidence = host-lifecycle v0.65.0 (7cdc352) ships tasks --rename; unit tests green; host-template 3b1524f conforms the example and its depends edge; host-lint clean; published asset v0.65.0@250438fc; lc#39, host-lint#33, host#29 closed; software --check green
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
