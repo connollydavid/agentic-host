@@ -2556,3 +2556,11 @@
     tool = host-lifecycle@0.64.1
     recorded = 2026-12-05
     revision = 734ca90b7c4e61f8feeb3d3fd70155c51a2d6b55
+
+[receipt "ci" "software/host-lifecycle/main/ci"]
+    disposition = done
+    evidence = https://github.com/connollydavid/host-lifecycle/actions/runs/47566124718
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+    revision = d3b0667fd0e4e72598465e539ecf6f636d1382ba
+    conclusion = success
