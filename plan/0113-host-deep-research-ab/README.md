@@ -24,7 +24,7 @@ as harness-defective: the only contract-valid draw is the null's host-lint
 task, so its lock carries no measurement of the arms
 ([selection/README.md](harness/selection/README.md)). The corrections are the
 new tasks in the build sequence, and the redo selection follows the smoke test
-and the redo cast review.; accepted 2026-12-05
+and the redo cast review.; complete 2026-12-05
 
 ## Rulings
 
