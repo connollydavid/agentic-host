@@ -16,21 +16,21 @@ The cast convenes **fully**, on the call/0050 and plan/0080 pattern: a written b
 
 ## Build sequence
 
-### The settled conditionals {#gather-data}
+### Gather data {#gather-data}
 
 **Landed 2026-09-06.** All nodes complete: the measurement, the convening, the SKILL.md section, the doctrine addendum, and both closures (the tracker state now: host-lint#27 and host-lifecycle#24 closed with pasted transcripts).
 - verify: the six `house-diction` terms measured over the swept corpora (occurrence counts and classification each, the call/0051 method); #27's repro re-run as a transcript (`host-lifecycle prose host-template` at exit 0, quoted); #24's verification as a transcript (`--version` and the stanza); the trio's corpus reading taken; the SKILL.md gap documented as the delta to close
 - depends: none
 
-### The briefing and the convening {#convening}
+### Convening {#convening}
 - verify: briefing.md written (the issue condensed, the calibration tables, standing constraints, the questions); five ranked ballots with self-objections; Fen's probes run or simulated-labeled; the tally table and settled design recorded in convening.md
 - depends: #gather-data
 
-### The settled changes {#implement}
+### Implement {#implement}
 - verify: whatever the ballots settle. A grammar narrowing or retirement rides the cascade with tests and the release discipline; the SKILL.md section lands in host-lint if Q3 settles so; a settled no-change records the measurement as the rule's evidence base, which is itself the deliverable call/0051 deferred
 - depends: #convening
 
-### The doctrine {#doctrine}
+### Doctrine {#doctrine}
 - verify: VOCABULARY.md's rule entries cite the measurement; call/0051's deferred question is answered on the record; MEMORY.md carries the convening and the measurement
 - depends: #implement
 

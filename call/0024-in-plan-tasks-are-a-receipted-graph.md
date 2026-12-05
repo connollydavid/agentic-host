@@ -35,13 +35,13 @@ Structured fields follow the heading as bullets:
 
 - verify: cargo test gather
 
-### Implement the parser {#implement-parser}
+### Implement parser {#implement-parser}
 
 - depends: #gather-data, plan/0041#fail-closed
 - verify: cargo test parser
 - inputs: src/parser.rs
 
-### Record the decision {#record-decision}
+### Record decision {#record-decision}
 
 - depends: #implement-parser
 - verify: attested call/0024

@@ -47,44 +47,44 @@ Four additions to the warn rule, each narrowing it only:
 
 ## Build sequence
 
-### Gather the Fen data {#gather-data}
+### Gather data {#gather-data}
 - verify: the classification table in gather-data.md is 32 of 32 at two temperatures
 
-### Skip table-cell numerals {#skip-table-cells}
+### Skip table cells {#skip-table-cells}
 - depends: #gather-data
 - verify: cd software/host-lint/main && cargo test table_cell
 - inputs: software/host-lint/main/src/lib.rs
 
-### Add prose-quantity operators {#prose-quantity-operators}
+### Prose quantity operators {#prose-quantity-operators}
 - depends: #gather-data
 - verify: cd software/host-lint/main && cargo test quantity_operators
 - inputs: software/host-lint/main/src/lib.rs
 
-### Recognise slashed compound units {#compound-units}
+### Compound units {#compound-units}
 - depends: #gather-data
 - verify: cd software/host-lint/main && cargo test compound_units
 - inputs: software/host-lint/main/src/lib.rs
 
-### Declare domain units in the LEXICON {#lexicon-domain-units}
+### LEXICON domain units {#lexicon-domain-units}
 - depends: #gather-data
 - verify: cd software/host-lint/main && cargo test declared_units
 - inputs: software/host-lint/main/src/lib.rs, software/host-lint/main/src/main.rs
 
-### Document the shapes in VOCABULARY.md {#update-vocabulary}
+### Update VOCABULARY {#update-vocabulary}
 - depends: #skip-table-cells, #prose-quantity-operators, #compound-units, #lexicon-domain-units
 - verify: cd software/host-lint/main && cargo test vocabulary
 - inputs: software/host-lint/main/VOCABULARY.md
 
-### Update the spec and obligations {#spec-and-obligations}
+### Spec and obligations {#spec-and-obligations}
 - depends: #update-vocabulary
 - verify: cd software/host-lint/main && host-lifecycle obligations host-lint.allium --tests tests
 - inputs: software/host-lint/main/host-lint.allium, software/host-lint/main/host-lint.obligations
 
-### Release and re-pin {#release-and-repin}
+### Release and repin {#release-and-repin}
 - depends: #spec-and-obligations
 - verify: attested operator
 
-### Close host-lint#21 {#close-issue}
+### Close issue {#close-issue}
 - depends: #release-and-repin
 - verify: attested operator
 

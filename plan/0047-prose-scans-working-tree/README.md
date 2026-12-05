@@ -52,14 +52,14 @@ tracked-only walk misses it in every run. The five cast personas confirmed the c
 
 ## Build sequence
 
-### Investigate and decide {#investigate-decide}
+### Investigate decide {#investigate-decide}
 
 Reproduce the skip, confirm it is intentional and that staging closes it, and weigh fix against the
 documented workaround through the cast. Operator chose to widen the walk.
 
 - verify: attested operator
 
-### Scan the authored working tree {#scan-working-tree}
+### Scan working tree {#scan-working-tree}
 
 Widen `run_docs` to `git ls-files` plus `git ls-files --others --exclude-standard`; the per-file
 logic and the gitignore exclusion are unchanged. A unit test pins the three cases.
@@ -67,7 +67,7 @@ logic and the gitignore exclusion are unchanged. A unit test pins the three case
 - depends: #investigate-decide
 - verify: cd software/host-lint/main && cargo test
 
-### Validate with Fen and the cast {#validate}
+### Validate {#validate}
 
 Confirm the fix end to end (untracked caught, generated excluded, CI unchanged) and at the weak-agent
 bar with the real qwen3.5-4b, and consult the cast.
@@ -75,7 +75,7 @@ bar with the real qwen3.5-4b, and consult the cast.
 - depends: #scan-working-tree
 - verify: attested operator
 
-### Release host-lint and cascade host-lifecycle {#release-cascade}
+### Release cascade {#release-cascade}
 
 Re-derive the kani digests before tagging (the `src/lib.rs` edit stales them), release host-lint,
 bump host-lifecycle's host-lint dependency, regenerate the offline bundle as `vendor-v3`, release
@@ -84,7 +84,7 @@ host-lifecycle, and re-pin `.host-software`.
 - depends: #validate
 - verify: attested operator
 
-### Re-pin, close, and verify the suite {#close-and-verify}
+### Close and verify {#close-and-verify}
 
 Bump the CI install pins, record the receipts, close the issue, and confirm the whole suite is green.
 

@@ -28,31 +28,31 @@ Out of scope, recorded so it is not assumed: linkifying commit messages in the g
 
 ## Build sequence
 
-### The settled conditionals {#gather-data}
+### Gather data {#gather-data}
 - verify: every open question above has a row in gather-data.md, the naming probe transcript is recorded, and the wall is measured per file
 - depends: none
 
-### The reference surface {#write-spec}
+### Write spec {#write-spec}
 - verify: the Allium spec models the reference kinds, the resolution outcomes (resolved, unresolved-here, unresolved-anywhere), the emission forms, and the check verdict; `allium check` and `analyse` exit 0 with zero findings
 - depends: #gather-data
 
-### The obligations {#write-obligations}
+### Write obligations {#write-obligations}
 - verify: every `allium plan` obligation carries a disposition, and each names a test that exercises the rule rather than a helper beside it
 - depends: #write-spec
 
-### The resolver {#implement-resolve}
+### Implement resolve {#implement-resolve}
 - verify: `cargo test` green; a reference resolves to its path, its markdown link and its GitHub URL, with the anchor preserved and the origin remote read for the URL
 - depends: #write-obligations
 
-### The dead-reference check {#implement-check}
+### Implement check {#implement-check}
 - verify: `cargo test` green; a bare issue number outside a link is reported, a resolving register reference is not, an unresolvable one is reported as unresolved, and every record-layer path is excluded
 - depends: #implement-resolve
 
-### The test matrix {#write-tests}
+### Write tests {#write-tests}
 - verify: the suite covers each reference kind, each emission form, each resolution outcome, the exclusions and the exit split; mutating the rule under each behavioural obligation fails its named test
 - depends: #implement-check
 
-### Cast consultation {#cast-consult}
+### Cast consult {#cast-consult}
 - verify: each persona's concern is addressed or recorded, in design-review.md
 - depends: #write-tests
 
@@ -60,11 +60,11 @@ Out of scope, recorded so it is not assumed: linkifying commit messages in the g
 - verify: an independent multi-lens read of the built diff records every blocking finding fixed or carried, with a dedicated lens for the record-layer exclusion (a checker that pressures an append-only log is the failure that matters here)
 - depends: #cast-consult
 
-### The weak-agent acceptance {#fen-acceptance}
+### Fen acceptance {#fen-acceptance}
 - verify: the real qwen3.5-4b reads the check's output and names the state-correct next action, and reads a resolved reference as a link rather than as text; rotation-stable, transcript recorded
 - depends: #write-tests
 
-### The spine doctrine {#write-spine-doctrine}
+### Write spine doctrine {#write-spine-doctrine}
 - verify: the template manual states the reference discipline (a number resolves, a bare issue number is not a reference) and the ledger entry names the day-one wall and the record-layer exclusion
 - depends: #adversarial-review
 
@@ -72,6 +72,6 @@ Out of scope, recorded so it is not assumed: linkifying commit messages in the g
 - verify: the release cascades clean, `software --check .` is clean at the new pin, and host-lifecycle#17 closes with its outcome
 - depends: #write-spine-doctrine, #fen-acceptance
 
-### This tree's own references {#remediate-this-tree}
+### Remediate this tree {#remediate-this-tree}
 - verify: the live documents this check reports are remediated or their exclusion is recorded; `MEMORY.md` is untouched, and PLAN.md's parked row records the outcome
 - depends: #release-and-re-pin

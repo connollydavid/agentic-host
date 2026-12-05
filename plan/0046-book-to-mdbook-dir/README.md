@@ -91,7 +91,7 @@ removes the stale generated `docs/` and `book/` trees. An adopter records it wit
 
 ## Build sequence
 
-### Decide the layout with data and the cast {#decide-layout}
+### Decide layout {#decide-layout}
 
 Settle where generated output lives, against the real qwen3.5-4b (rope, true system prompt) and
 the five personas. The acceptance test confirms the weak agent sees `docs/` safe under the new
@@ -99,7 +99,7 @@ layout and endangered under the old one.
 
 - verify: attested operator
 
-### Move the book generator to mdBook/ {#book-generator}
+### Book generator {#book-generator}
 
 Re-point `write_book` and `book_toml` to `mdBook/src` and `mdBook/out`, and follow the rename
 through the user-facing strings and the tests. The build runs from the root unchanged.
@@ -107,7 +107,7 @@ through the user-facing strings and the tests. The build runs from the root unch
 - depends: #decide-layout
 - verify: cd software/host-lifecycle/main && cargo test
 
-### Update the spine and the adopter ledger {#spine-and-ledger}
+### Spine and ledger {#spine-and-ledger}
 
 Update `host-template/STRUCTURE.md` doctrine and `.gitignore`, and add the independent,
 version-gated, fail-safe `UPGRADING` entry with a machine-checkable verify.
@@ -115,7 +115,7 @@ version-gated, fail-safe `UPGRADING` entry with a machine-checkable verify.
 - depends: #book-generator
 - verify: attested operator
 
-### Re-point agentic-host and clean the old trees {#repoint-agentic-host}
+### Repoint agentic-host {#repoint-agentic-host}
 
 Swap agentic-host's `.gitignore` to `/book.toml` and `/mdBook/`, point `mdbook.yml` publishing at
 `mdBook/out`, remove the stale generated `docs/` and `book/`, and regenerate the site locally to
@@ -124,7 +124,7 @@ confirm it builds.
 - depends: #book-generator
 - verify: attested operator
 
-### Release, adopt, and verify the whole suite {#release-and-verify}
+### Release and verify {#release-and-verify}
 
 Release host-lifecycle, re-pin `.host-software`, record the release receipt, bump the CI install
 pins, adopt the new spine revision on agentic-host through the ledger, and confirm the whole suite

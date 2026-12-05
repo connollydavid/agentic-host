@@ -46,7 +46,7 @@ are the product as much as the verdict.
 
 ## Build sequence
 
-### Stand up the host-demo entrance kit {#entrance-kit}
+### Entrance kit {#entrance-kit}
 
 - verify: the local repo at ~/Development/host-demo committed; the README
   restates the entrance concept set (phases, tools, the stamp format) and the
@@ -57,7 +57,7 @@ are the product as much as the verdict.
   submodules, the minimal recipe, bootstrap, the doors, the first milestone, the
   loop), the install shim pinning host-lifecycle v0.62.4.
 
-### The operator's session {#session}
+### Session {#session}
 
 - verify: the acceptance criteria above, judged against the session's artifacts
   (the demo repo itself is the transcript)

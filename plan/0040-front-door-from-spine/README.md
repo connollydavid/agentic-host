@@ -117,14 +117,14 @@ decisions are settled as:
 The build sequence as a task graph (plan/0042). Each entry is an anchored task, the
 chain is linear, and each task carries a receipt in `.host-task-receipts`.
 
-### Settle the open decisions by review {#settle-open-decisions}
+### Settle open decisions {#settle-open-decisions}
 
 Settle the open decisions by adversarial review, recorded in a design-review
 subdoc with a proceed verdict.
 
 - verify: attested operator
 
-### Add the front-door generator {#add-front-door-generator}
+### Add front-door generator {#add-front-door-generator}
 
 Add the `front-door` and `front-door --check` subcommands to host-lifecycle: phase
 coverage against `lifecycle.manifest`, tool coverage against the `.host-software`
@@ -135,7 +135,7 @@ source). The unit tests pass.
 - depends: #settle-open-decisions
 - verify: cd software/host-lifecycle/main && cargo test
 
-### Bring the front door in line {#section-and-regenerate}
+### Section and regenerate {#section-and-regenerate}
 
 Add the omitted `release` phase, confirm every wired tool is named, regenerate the
 `.host` stamp block, and write the seed stamp, so `front-door --check` is clean, the
@@ -144,7 +144,7 @@ README reads unchanged in meaning, and `host-lifecycle prose` is clean.
 - depends: #add-front-door-generator
 - verify: attested operator
 
-### Wire the front-door check {#wire-the-check}
+### Wire the check {#wire-the-check}
 
 Wire `front-door --check` as a step in the agentic-host CI (the reproducible-build
 job), where the spine sources are materialized, so a spine move that stales the front

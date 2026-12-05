@@ -138,7 +138,7 @@ The build sequence as a task graph (plan/0042), each entry an anchored task carr
 receipt. The tool gains the stanza first, then the spine documents it, then agentic-host
 moves to it, so no state is half-migrated.
 
-### Settle the open decisions by review {#settle-open-decisions}
+### Settle open decisions {#settle-open-decisions}
 
 Settle the declaration form, the concept-set model, the reconcile relationship, and the
 spine reconciliation by adversarial review, recorded in `design-review.md` with the operator
@@ -147,7 +147,7 @@ and reaches any document by path under a global-singleton constraint.
 
 - verify: attested operator
 
-### Implement the entrance generalization {#implement-entrance}
+### Implement entrance {#implement-entrance}
 
 Parse the singleton `[entrance]` stanza (one per project, the member, the `document` path
 defaulting to `README.md`, the `restates` concept set with a `true` sentinel and a closed
@@ -162,7 +162,7 @@ name.
 - depends: #settle-open-decisions
 - verify: cd software/host-lifecycle/main && cargo test
 
-### Add the spine doctrine and the ledger entry {#spine-doctrine}
+### Spine doctrine {#spine-doctrine}
 
 Replace the `front-door = true` prose in host-template (`CLAUDE.md` and `UPGRADING.md`) with
 the `[entrance]` stanza, document its `document` and `restates` fields, add the entrance
@@ -174,7 +174,7 @@ per-member marker to the stanza, whose verify post-condition holds `entrance --c
 - depends: #implement-entrance
 - verify: attested operator
 
-### Move agentic-host to the stanza {#migrate-agentic-host}
+### Migrate agentic-host {#migrate-agentic-host}
 
 Migrate agentic-host's `.host-software` from `entrance = true` to the `[entrance]` stanza,
 adopt the host-template revision, and confirm `entrance --check`, `reconcile`, and
@@ -183,7 +183,7 @@ adopt the host-template revision, and confirm `entrance --check`, `reconcile`, a
 - depends: #spine-doctrine
 - verify: attested operator
 
-### Validate at the weak-agent bar {#validate-4b}
+### Validate 4B {#validate-4b}
 
 Validate the stanza ergonomics and an entrance use case (a member that declares a concept
 subset and a non-README document) with a recorded Qwen-3.5-4B run that confirms the
@@ -192,7 +192,7 @@ singleton, the `document` path, and the sentinel-and-vocabulary guards.
 - depends: #migrate-agentic-host
 - verify: attested operator
 
-### Release, re-pin, and record {#release-and-re-pin}
+### Release and re-pin {#release-and-re-pin}
 
 Release host-lifecycle, bump the host-template pointer, re-pin `.host-software`, record the
 receipts and a `call/` decision that supersedes the scope of `call/0026` and carries
@@ -202,7 +202,7 @@ the whole suite is green.
 - depends: #validate-4b
 - verify: attested operator
 
-### Retire the legacy per-member marker {#retire-shim}
+### Retire shim {#retire-shim}
 
 Retire the deprecate-then-retire shim: a surviving per-member `front-door = true` or
 `entrance = true` becomes a loud problem in every consumer, never the entrance. Add the spine

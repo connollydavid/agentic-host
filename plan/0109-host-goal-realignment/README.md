@@ -41,7 +41,7 @@ belts keeping every mechanical stop ours.
 
 ## Build sequence
 
-### Uninstall ByBrawe {#uninstall}
+### Uninstall {#uninstall}
 
 - verify: the singular `plugin` entry gone from ~/.config/opencode/opencode.jsonc,
   the retired bundle deleted, the stale V1 `@opencode-ai/plugin` dependency and
@@ -49,12 +49,12 @@ belts keeping every mechanical stop ours.
 - Landed 2026-11-04: all three edits applied and verified (`opencode models`
   loads clean; zero bybrawe references; an empty plugins dir).
 
-### The pin {#pin}
+### Pin {#pin}
 
 - verify: tools/opencode at v2.2.5; the pin equals the daily binary
 - Landed 2026-11-04: 9bbb8ce (v2.2.5).
 
-### The bridge and the belts {#bridge}
+### Bridge {#bridge}
 
 - verify: node --test green (19 tests: the bridge verbs, the four belts as a
   pure decision, the negative halves, the tools contract);
@@ -65,7 +65,7 @@ belts keeping every mechanical stop ours.
   NoPersistentState, HonestTelemetry); all 31 obligations dispositioned with
   zero findings under strict-discharge.
 
-### The live run {#live}
+### Live {#live}
 
 - verify: a rope/qwen3.5-4b run on the daily binary through
   `/host-goal set`: the receipts land in the right ledger under the pinned
@@ -98,7 +98,7 @@ belts keeping every mechanical stop ours.
 - verify: PLAN.md row, the plan/0106 supersession addendum, MEMORY, the gate
 - depends: #live
 
-### Daily wiring {#daily}
+### Daily {#daily}
 
 - verify: the plugins entry in the operator config pointing at the
   materialized component worktree

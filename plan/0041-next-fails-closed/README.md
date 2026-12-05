@@ -51,7 +51,7 @@ explicit affordance is added then, not pre-emptively.
 The build sequence as a task graph (plan/0042): each entry is an anchored task.
 The chain is linear, and each task carries a receipt in `.host-task-receipts`.
 
-### Gather the failure-form data {#gather-data}
+### Gather data {#gather-data}
 
 Show the 4B the footgun and the candidate failure forms (usage to stderr with a
 non-zero exit, a distinct error message, with and without the did-you-mean hint),
@@ -60,7 +60,7 @@ form.
 
 - verify: attested operator
 
-### Implement the fail-closed next {#implement-fail-closed}
+### Implement fail-closed {#implement-fail-closed}
 
 Implement the fail-closed `next` with the chosen form and the unit test, so `next .`
 exits non-zero while `next plan` still prints the correct next number.

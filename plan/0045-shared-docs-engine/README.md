@@ -74,7 +74,7 @@ reads the corrected behaviour on the next host-lifecycle bump. The meta-repo pro
 
 ## Build sequence
 
-### Diagnose and reproduce {#reproduce}
+### Reproduce {#reproduce}
 
 Build a minimal fixture (a tracked doc whose ai-diction noun is declared in a sibling LEXICON)
 and confirm the divergence: standalone `host-lint --docs` masks the phrase and exits clean,
@@ -83,7 +83,7 @@ to the embedded crate revision whose `scan_prose_text` takes no allowlist.
 
 - verify: attested operator
 
-### Share host-lint's docs engine into the library {#share-engine}
+### Share engine {#share-engine}
 
 Move `Lexicon`, `load_lexicon`, and `run_docs` into the `host_lint` library as public items;
 have the binary call them; make `run_docs` return a `Result`. Regression tests pin the loader
@@ -92,7 +92,7 @@ and the masked walk. host-lint's CLI behavior stays identical, and clippy is cle
 - depends: #reproduce
 - verify: cd software/host-lint/main && cargo test
 
-### host-lifecycle consumes the shared engine {#consume-engine}
+### Consume engine {#consume-engine}
 
 Bump the host-lint dependency to v0.10.2, rewrite `prose_audit` to call the shared loader and
 walk, and add the LEXICON-masking regression test. The rebuilt binary clears the fixture: a
@@ -101,7 +101,7 @@ declared phrase exits clean, an undeclared occurrence still warns.
 - depends: #share-engine
 - verify: cd software/host-lifecycle/main && cargo test
 
-### Regenerate the vendor bundle for the moved dependency {#vendor-v2}
+### Vendor v2 {#vendor-v2}
 
 Produce `vendor-v2` from host-lint's manifest synced with host-lifecycle's, covering host-lint
 v0.10.2's source, publish it, and re-pin host-lifecycle's `deps-bundle`. The offline
@@ -110,7 +110,7 @@ v0.10.2's source, publish it, and re-pin host-lifecycle's `deps-bundle`. The off
 - depends: #consume-engine
 - verify: attested operator
 
-### Re-pin, bump CI, and close {#release-and-close}
+### Release and close {#release-and-close}
 
 Release host-lint v0.10.2 and host-lifecycle v0.30.1, re-pin `.host-software`, bump the five CI
 install revisions, record the release receipts, and close the issue. `software --check` is

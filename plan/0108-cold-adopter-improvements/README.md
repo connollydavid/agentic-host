@@ -66,37 +66,37 @@ tool-carried plus the entrance.
 
 ## Build sequence
 
-### Accept-required {#accept}
+### Accept {#accept}
 
 - verify: the fold, the emission, and the repair path tested; cargo test green
 - inputs: software/host-lifecycle/main/src/goal.rs
 
-### The fabrication guard {#guard}
+### Guard {#guard}
 
 - verify: the phantom-dir refusal tested; cargo test green
 - depends: #accept
 - inputs: software/host-lifecycle/main/src/goal.rs
 
-### The recipe teaching {#teach}
+### Teach {#teach}
 
 - verify: the checklist and HAZARD texts tested; cargo test green
 - depends: #accept
 - inputs: software/host-lifecycle/main/src/main.rs
 
-### Release v0.63.0 {#release}
+### Release {#release}
 
 - verify: the cascade green (verify gate, clippy bar, obligations, container
   build, tag), the asset equal to the anchor, the host re-pinned, receipts
   recorded
 - depends: #guard, #teach
 
-### The entrance shape {#entrance}
+### Entrance {#entrance}
 
 - verify: the From-nothing section carries the two-component shape; both lanes
   green and receipted; the host re-pinned
 - depends: #release
 
-### The Fen-grade cold run {#fen}
+### Fen {#fen}
 
 - verify: qwen3.5-4b walks the one-liner; the artifacts land in plan/0107's
   bench; the findings recorded here

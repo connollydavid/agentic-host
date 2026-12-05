@@ -139,14 +139,14 @@ The build runs as an anchored task graph (plan/0042): each task carries a receip
 `.host-task-receipts`, and a downstream task stays pending until its prerequisites carry receipts.
 The order lives in the `depends` edges rather than the names. The scaffold and the embed are done.
 
-### Scaffold the workspace {#scaffold-workspace}
+### Scaffold workspace {#scaffold-workspace}
 
 Author the Cargo workspace on the pinned toolchain. The `host-reference-core` library carries the
 `Normalizer` trait and the two-layer types, and a thin CLI sits over it.
 
 - verify: cd software/host-reference/main && cargo test
 
-### Embed the component {#embed-component}
+### Embed component {#embed-component}
 
 Create the public repo and push the scaffold. Pin it source-only in `.host-software` and
 materialize the bare store and worktree. Record the embed and release receipts.
@@ -154,7 +154,7 @@ materialize the bare store and worktree. Record the embed and release receipts.
 - depends: #scaffold-workspace
 - verify: attested operator
 
-### The text-cheap kinds {#text-cheap-kinds}
+### Text-cheap kinds {#text-cheap-kinds}
 
 Land the text-cheap normalisers that `call/0030` groups under the text and data and XML
 mechanisms, each with a conformance fixture that re-derives byte for byte.
@@ -162,7 +162,7 @@ mechanisms, each with a conformance fixture that re-derives byte for byte.
 - depends: #embed-component
 - verify: cd software/host-reference/main && cargo test
 
-### The pluggable foundation {#pluggable-foundation}
+### Pluggable foundation {#pluggable-foundation}
 
 Retrofit the text-cheap readers behind Cargo features in the CLI, the text-cheap set on by default
 and the heavier readers reserved for their own opt-in features (call/0033). Add the `cargo-deny` lane
@@ -171,7 +171,7 @@ that denies AGPL and flags GPL. A build with no features compiles to an empty re
 - depends: #text-cheap-kinds
 - verify: cd software/host-reference/main && cargo test && cargo deny check licenses advisories
 
-### The expanded prose and structured readers {#expand-prose-and-structured-readers}
+### Expand prose and structured readers {#expand-prose-and-structured-readers}
 
 Land the documentation markups and the extra config and tabular kinds behind their features, each
 with a conformance fixture. The prose readers are reStructuredText and AsciiDoc and Org-mode and RTF
@@ -182,7 +182,7 @@ in `readers.md`.
 - depends: #pluggable-foundation
 - verify: cd software/host-reference/main && cargo test
 
-### Office and mail and fixed-layout {#office-mail-fixed-layout}
+### Office mail fixed-layout {#office-mail-fixed-layout}
 
 Land the office and mail normalisers over the shared container readers, and add the born-digital
 PDF. Each carries its fixture.
@@ -198,7 +198,7 @@ normalisers and the engineering geometry of `call/0032`. Each carries its fixtur
 - depends: #office-mail-fixed-layout
 - verify: cd software/host-reference/main && cargo test
 
-### The overlay {#overlay}
+### Overlay {#overlay}
 
 Land the Loro overlay and the write-back path over the W3C Web Annotation selectors, with the
 round-trip law proptested per kind.
@@ -206,7 +206,7 @@ round-trip law proptested per kind.
 - depends: #recognition-and-engineering
 - verify: cd software/host-reference/main && cargo test
 
-### The spec and the release {#spec-and-release}
+### Spec and release {#spec-and-release}
 
 Add the `.allium` spec with its lanes and obligations, and wire the CI. Establish the reproducible
 build with its deps-bundle, and release through `host-lifecycle`.
@@ -214,7 +214,7 @@ build with its deps-bundle, and release through `host-lifecycle`.
 - depends: #overlay
 - verify: host-lifecycle software --verify-build .
 
-### Harden untrusted input and remediate the review {#harden-untrusted-input}
+### Harden untrusted input {#harden-untrusted-input}
 
 Fold the `plan/0050` review findings back into this milestone rather than deferring them to a separate
 plan (the operator's call: a review finding is a requirement, not a descope). The must-fix cluster is
@@ -229,7 +229,7 @@ for the other review cluster.
 - depends: #spec-and-release
 - verify: cd software/host-reference/main && cargo test
 
-### Consolidate the reuse findings {#consolidate-reuse}
+### Consolidate reuse {#consolidate-reuse}
 
 Fold in the review's reuse and altitude observations and the view-ignores-selector deviation (the
 residuals deferred from the harden-untrusted-input pass, on the operator's call to fold both in). Move

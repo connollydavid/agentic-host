@@ -46,31 +46,31 @@ Out of scope, recorded so it is not assumed: the full zh translation (deferred b
 
 ## Build sequence
 
-### The settled conditionals {#gather-data}
+### Gather data {#gather-data}
 - verify: the warn and non-ASCII census recorded per declared file, with the exempt populations stated; the surface list naming CLAUDE.md complete with migration shapes; the declaration home settled with the grammar written; the zh partials enumerated line by line against the doctrine that stays; the pointer text Fen-probed on the corrected protocol, transcripts recorded
 - depends: none
 
-### The declaration and the strict tier {#write-spec}
+### Write spec {#write-spec}
 - verify: the Allium spec models the declared corpus, the strict tier (a warning is a flag inside the declaration), and the census disclosure; `allium check` and `analyse` exit clean
 - depends: #gather-data
 
-### The obligations {#write-obligations}
+### Write obligations {#write-obligations}
 - verify: every new obligation carries a disposition naming a test that exercises the rule, and the day-one state is expressed as tests (the declaration reddens on any warn inside it, and the census discloses zh and IPA without flagging them)
 - depends: #write-spec
 
-### The gate {#implement-gate}
+### Implement gate {#implement-gate}
 - verify: `cargo test` green; a declared file's warning flags and an undeclared one advises; the census counts non-ASCII without flagging it; the population comes from the declaration, so deleting a declared file is a missing-file verdict, never a smaller corpus
 - depends: #write-obligations
 
-### The rename {#implement-rename}
+### Implement rename {#implement-rename}
 - verify: template carries AGENTS.md with the pointer file; host-lifecycle accepts both names during the migration window and generates AGENTS.md at the new revision; the entrance and every enumerated surface migrated; `git mv` history intact
 - depends: #implement-gate
 
-### This host migrates {#migrate-this-host}
+### Migrate this host {#migrate-this-host}
 - verify: this repo's manual is AGENTS.md with the pointer file; STRUCTURE.md and the forward documents cite the new name; the declared corpus passes its own strict gate on the real tree
 - depends: #implement-rename
 
-### Cast consultation {#cast-consult}
+### Cast consult {#cast-consult}
 - verify: each persona's concern addressed or recorded in design-review.md, with Mara pricing the gate's keeping-green cost and Bly reading the adopter migration path cold
 - depends: #migrate-this-host
 
@@ -78,11 +78,11 @@ Out of scope, recorded so it is not assumed: the full zh translation (deferred b
 - verify: an independent multi-lens read of the built diffs records every blocking finding fixed or carried, with a dedicated lens for the declaration becoming a second ignore list, one for the census growing into a gate by drift, and one for the doctrine fragmenting between the manual and the future zh translation
 - depends: #cast-consult
 
-### The weak-agent acceptance {#fen-acceptance}
+### Fen acceptance {#fen-acceptance}
 - verify: the real qwen3.5-4b, on the corrected protocol, follows the pointer file to AGENTS.md, applies the pronoun system from the manual without the zh partials, and reads the strict verdict without remediating records; rotation-stable, transcripts recorded; an unreachable channel is labeled and the probes owed, never simulated silently
 - depends: #write-obligations
 
-### The spine doctrine {#write-spine-doctrine}
+### Write spine doctrine {#write-spine-doctrine}
 - verify: the ledger entries land (the rename with adopter migration steps; the declared-corpus invariants and census superseding the lem entry's sync instruction); the template manual states the strict tier where it states the reference discipline
 - depends: #adversarial-review
 

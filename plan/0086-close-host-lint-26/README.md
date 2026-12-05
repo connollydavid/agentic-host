@@ -21,10 +21,10 @@ No code change. The milestone's work is evidence and closure: close the issue wi
 
 ## Build sequence
 
-### The verification {#verify}
+### Verify {#verify}
 - verify: the repro transcript recorded against the pinned binary with its hash; the two regression tests identified in the released source and green in the suite; the issue's state and comment count noted (open, none)
 - depends: none
 
-### The closure {#close}
+### Close {#close}
 - verify: connollydavid/host-lint#26 closed with the transcript quoted in the closing comment; plan/0082's census row and `lexicon-line-masking` node updated to done; MEMORY.md records the verification; all of it after the final push
 - depends: #verify

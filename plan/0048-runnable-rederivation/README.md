@@ -99,7 +99,7 @@ stays local, since it is this host's own record, not methodology.
 
 ## Build sequence
 
-### Diagnose, audit, and decide {#diagnose-audit}
+### Diagnose audit {#diagnose-audit}
 
 Reproduce the false ENOENT, prove the local re-derivation runs once host-prove is on PATH and pointed
 at the crate root, audit the missed install step and the misdiagnosis, and settle the migration shape
@@ -107,7 +107,7 @@ with the cast.
 
 - verify: attested operator
 
-### Validate the gate strictness with Fen {#validate-strictness}
+### Validate strictness {#validate-strictness}
 
 Put the gate check to the real qwen3.5-4b with neutral framing: a PATH probe is insufficient (six of
 eight), a recorded pass on the current code is best (eight of eight). The gate checks runnability that
@@ -116,7 +116,7 @@ executes plus an earned, current digest.
 - depends: #diagnose-audit
 - verify: attested operator
 
-### The runnability gate in host-lifecycle {#runnability-gate}
+### Runnability gate {#runnability-gate}
 
 `software --check` probes that a declared rung's re-deriver executes and HAZARDs when it cannot. Unit
 tests cover a declared rung with a runnable driver, with a missing driver, and with no declared rung.
@@ -124,7 +124,7 @@ tests cover a declared rung with a runnable driver, with a missing driver, and w
 - depends: #validate-strictness
 - verify: cd software/host-lifecycle/main && cargo test
 
-### Spine doctrine, ledger, and release {#spine-and-release}
+### Spine and release {#spine-and-release}
 
 Generalize the host-template doctrine and add the independent, version-gated `UPGRADING` entry. Release
 host-lifecycle, re-pin `.host-software`, advance the host-template pointer so the entry is PENDING, and
@@ -133,7 +133,7 @@ correct the memory. The migration is now built and published; adopting it on thi
 - depends: #runnability-gate
 - verify: attested operator
 
-### agentic-host adopts the entry {#adopt}
+### Adopt {#adopt}
 
 On the operator's trigger, "Read and follow https://github.com/connollydavid/host to keep this
 repository an agentic project," adopt like any project: record the ledger entry, install host-prove in

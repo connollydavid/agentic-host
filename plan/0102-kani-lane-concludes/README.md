@@ -63,23 +63,23 @@ ffmpeg corpus acknowledgment it names stays a follow-on, not this room's work.
 - verify: the three heavy harnesses timed locally under a cap, the timings and the fix-class diagnosis recorded in bench/
 - inputs: software/host-lint/main/src/lib.rs
 
-### Decompose the proofs {#decompose}
+### Decompose {#decompose}
 
 - verify: every harness SUCCESSFUL through host-prove with a stated unwind bound, each in minutes locally; cargo test green; the conformance lane green; the property set unchanged
 - depends: #diagnose
 - inputs: software/host-lint/main/src/lib.rs, software/host-lint/main/.github/workflows/ci.yml, software/host-lint/main/host-lint.obligations
 
-### Release v0.23.1 {#release}
+### Release {#release}
 
 - verify: the tool-carried sequence green at the tag, and the tag run concludes inside the ceiling
 - depends: #decompose
 
-### Re-pin and receipt {#re-pin}
+### Re-pin {#re-pin}
 
 - verify: software --check green with the lint lane discharged at the new pin
 - depends: #release
 
-### Unpark and close plan/0101 {#close-0101}
+### Close 0101 {#close-0101}
 
 - verify: goal complete banks the closure receipt, GOAL.md returns to the no-goal state, and the operator's accept rides the record
 - depends: #re-pin

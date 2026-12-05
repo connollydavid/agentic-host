@@ -46,27 +46,27 @@ A census note, measured on the record: [plan/0082](../0082-suite-zero-open-bugs/
 
 ## Build sequence
 
-### The settled conditionals {#gather-data}
+### Gather data {#gather-data}
 - verify: the four-form table re-run on the pinned binary and recorded in gather-data.md; the corpus counted (prose citations, link forms); the URL bar settled against real URLs with a written rule; the probe kit rereads the corrected protocol
 - depends: none
 
-### The reference surface {#write-spec}
+### Write spec {#write-spec}
 - verify: the Allium spec models the citation outcome (a register reference in a foreign-naming link is a citation, not a dead pointer), the origin comparison, and the disclosure count on the run outcome; `allium check` and `analyse` exit clean
 - depends: #gather-data
 
-### The obligations {#write-obligations}
+### Write obligations {#write-obligations}
 - verify: every new obligation carries a disposition naming a test that exercises the rule rather than a helper beside it
 - depends: #write-spec
 
-### The accepted form {#implement}
+### Implement {#implement}
 - verify: `cargo test` green; a citation in a foreign-naming link is accepted and counted; a dead local record stays dead in label and relative forms; a URL naming another file stays dead; prose citations stay dead
 - depends: #write-obligations
 
-### The test matrix {#write-tests}
+### Write tests {#write-tests}
 - verify: the suite covers the issue's four forms plus local-link, relative-target, wrong-file, and origin-absent; mutating the rule reddens its named tests; clippy clean at the pinned toolchain; the exit-paths integration suite green (host-lifecycle's integration lane, not host-lint's script)
 - depends: #implement
 
-### Cast consultation {#cast-consult}
+### Cast consult {#cast-consult}
 - verify: each persona's concern addressed or recorded in design-review.md; the sigil rejection and the disclosure wording re-examined on the record
 - depends: #write-tests
 
@@ -74,13 +74,13 @@ A census note, measured on the record: [plan/0082](../0082-suite-zero-open-bugs/
 - verify: an independent multi-lens read of the built diff records every blocking finding fixed or carried, with a dedicated lens for the escape-hazard, a dead local record laundered through a foreign-looking URL
 - depends: #cast-consult
 
-### The weak-agent acceptance {#fen-acceptance}
+### Fen acceptance {#fen-acceptance}
 - verify: the real qwen3.5-4b, on the corrected protocol, writes an accepted citation from the doctrine and reads the disclosure without remediating; rotation-stable, transcript recorded; an unreachable channel is labeled and the probes recorded as owed, never simulated silently
 - depends: #write-tests
 
 **Owed (2026-09-05).** The kit is built and preserved ([fen-program.py](fen-program.py), [fen-p1.txt](fen-p1.txt), [fen-p2.txt](fen-p2.txt), the record in [fen-acceptance.md](fen-acceptance.md)); the gateway answers 401 to a session with no channel credentials, so the probes did not run; they are recorded as owed and nothing was simulated. The release does not stand on them: the sweep's own tests, the review rounds and the obligations discharge check the mechanism, and the probes alone measure whether the real weak model writes the form from the doctrine and ignores the count line.
 
-### The spine doctrine {#write-spine-doctrine}
+### Write spine doctrine {#write-spine-doctrine}
 - verify: the template manual's reference paragraph states the cross-project form; the ledger entry succeeding the limitation text records the change and the day-one state
 - depends: #adversarial-review
 

@@ -10,7 +10,7 @@ MEMORY.md has outgrown its founding purpose: the record is past any single read,
 
 ## Build sequence
 
-### The exclusion surface is repaired first {#exclusion-surface}
+### Exclusion surface {#exclusion-surface}
 
 The scoping task walks through host-lint's exclusion mechanism, and two defects planned in plan/0082 sit on that path. Both land as standalone patches before it: the host-lint#26 fix, where a column-one LEXICON phrase blanks to leading spaces and clears the whole line, and the worktree-hook ignore-list defect, where a relative gitdir strands `.host-lintignore` and the LEXICON outside the tree.
 
@@ -66,14 +66,14 @@ Generated from the index, longhand first, knapped through the calx-knap corpus l
 - verify: the knapped map passes its probes on Fen; every region slug resolves against the index
 - depends: #semantic-pass, #vendor-calx-knap
 
-### Scope the prose lane {#scope-prose-lane}
+### Scope prose lane {#scope-prose-lane}
 
 host-lint and the prose lane scope off the register, the map, and the index surfaces; the scoping uses host-lint's own exclusion mechanism, and nothing in the register names or configures the tool.
 
 - verify: the prose lane exits zero over the tracked machine-audience surfaces; no human-audience document loses coverage
 - depends: #exclusion-surface
 
-### Knap the skills {#knap-skills}
+### Knap skills {#knap-skills}
 
 The on-demand loaded skills compress into the register, one document at a time, probes frozen first, acceptance measured. Root CLAUDE.md waits on plan/0079's render, where its compression belongs.
 

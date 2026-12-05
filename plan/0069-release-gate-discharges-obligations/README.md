@@ -89,15 +89,15 @@ Both gaps close in one host-lifecycle release; both live in `run_release`.
 
 ## Build sequence
 
-### Add the component-scoped obligations gate {#add-discharge-gate}
+### Add discharge gate {#add-discharge-gate}
 - verify: cd software/host-lifecycle/main && cargo test manifest_staleness
 - inputs: software/host-lifecycle/main/src/main.rs
 
-### Generalize the carried-pin prompt {#generalize-pin-bump}
+### Generalize pin bump {#generalize-pin-bump}
 - verify: cd software/host-lifecycle/main && cargo test template_pin_bump
 - inputs: software/host-lifecycle/main/src/main.rs
 
-### Release and re-pin {#release-and-repin}
+### Release and repin {#release-and-repin}
 - depends: #add-discharge-gate, #generalize-pin-bump
 - verify: attested operator
 

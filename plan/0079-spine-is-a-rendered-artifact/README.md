@@ -51,12 +51,12 @@ Three further readings, each taken rather than assumed:
 
 - band
 
-### The template is guarded at its own commits {#template-hooks}
+### Template hooks {#template-hooks}
 
 - verify: the template repository carries the same commit hooks every other repository under this methodology carries; a commit staging spine text that flags is refused there rather than reported later; the installer reaches a template held as a submodule rather than only the host and its materialized worktrees
 - depends: none
 
-### The naming lane runs in the template's continuous integration {#template-naming-ci}
+### Template naming CI {#template-naming-ci}
 
 - verify: the template's own workflow runs the naming audit beside the prose audit over its tracked files, and a planted spine tell reddens it; the second line holds when the first is bypassed
 - depends: #template-hooks
@@ -65,7 +65,7 @@ Three further readings, each taken rather than assumed:
 
 - band
 
-### The spine addresses the project that holds it {#spine-addresses-adopter}
+### Spine addresses adopter {#spine-addresses-adopter}
 
 - verify: every sentence in the spine addresses the project holding it, so the text reads correctly once rendered into an adopter; the orientation a template reader needs moves to a file outside the render
 - depends: #template-hooks
@@ -74,37 +74,37 @@ Three further readings, each taken rather than assumed:
 
 - band
 
-### A project's manual is rendered {#spine-render}
+### Spine render {#spine-render}
 
 - verify: `spine --render` writes the root manual and structure map from the template at the stamped revision followed by the project's own fragment; a second run yields identical bytes; a project carrying no fragment renders the spine alone
 - depends: #spine-addresses-adopter
 
-### The render is re-derived, not asserted {#spine-check}
+### Spine check {#spine-check}
 
 - verify: `spine --check` re-renders and compares byte for byte, exits non-zero on any drift, prints the resolved executable path and version so the deriving binary is named rather than inferred, and fails closed when the template is absent or unreadable rather than reporting clean
 - depends: #spine-render
 
-### The stamp names bytes {#stamp-spine-hash}
+### Stamp spine hash {#stamp-spine-hash}
 
 - verify: the stamp carries the rendered file's digest, written by the tool and never by hand, so a cold read establishes what text the project holds; a stamp lacking the field is migrated once rather than refused
 - depends: #spine-render
 
-### The check is protected core {#verify-recheck-clause}
+### Verify recheck clause {#verify-recheck-clause}
 
 - verify: the clause runs in the verify phase's recheck, refuses a skip receipt outright, and carries no waiver key and no advisory tier; a hand-edited manual re-opens the verify receipt and stops a release at its first step, proven on a tree rather than only in a fixture
 - depends: #spine-check, #stamp-spine-hash
 
-### The fragment cannot become a second source {#reconcile-fragment}
+### Reconcile fragment {#reconcile-fragment}
 
 - verify: reconcile reads the fragment and reports a restatement of any concept that has a spine home, so the paraphrase that produced zero shared lines here is caught rather than silently accepted
 - depends: #spine-render
 
-### The loop survives a weak reader {#acceptance}
+### Acceptance {#acceptance}
 
 - verify: the render and check outputs are put in front of a materially weaker model together with the exit code, and one correct next action comes back; where the local model cannot be driven the substitution is recorded and the claim is left unproven rather than asserted
 - depends: #spine-check
 
-### The mechanism ships {#release-host-lifecycle}
+### Release host-lifecycle {#release-host-lifecycle}
 
 - verify: released through the tool-carried sequence authorized by call/0053, the artifact re-derived in its recorded toolchain, the pin and the release receipt recorded, and the component pushed before the host commit that pins it
 - depends: #verify-recheck-clause, #reconcile-fragment, #template-naming-ci, #acceptance
@@ -113,12 +113,12 @@ Three further readings, each taken rather than assumed:
 
 - band
 
-### This repository holds the spine {#migrate-this-repo}
+### Migrate this repo {#migrate-this-repo}
 
 - verify: the root manual is the render; this project's own text lives in its fragment and restates no spine rule; `spine --check` is clean here; the rendered files carry zero findings at the flagging and the warning tier both
 - depends: #release-host-lifecycle
 
-### Adopters are told once, structurally {#ledger-entry}
+### Ledger entry {#ledger-entry}
 
 - verify: one ledger entry whose action is structural rather than prose, whose condition tests the adopter's own tree, and which can actually fail; proven against a binary built before the change
 - depends: #migrate-this-repo

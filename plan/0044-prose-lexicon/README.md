@@ -75,7 +75,7 @@ the next host-lint bump.
 
 ## Build sequence
 
-### Settle the approach with data {#settle-by-data}
+### Settle by data {#settle-by-data}
 
 Settle the lane-consistency reading, the surgical word-boundary semantics, and the abuse
 question with a recorded Qwen-3.5-4B run, in `gather-data.md`, run direct against rope with
@@ -83,7 +83,7 @@ a real system prompt and non-contaminated options.
 
 - verify: attested operator
 
-### Extend the mask to the prose lane {#extend-mask}
+### Extend mask {#extend-mask}
 
 Thread the sanctioned phrases into `scan_prose_text` and `run_docs`, mask the document
 before the per-tell scan and the density score, and report each surviving tell from the
@@ -94,7 +94,7 @@ leaves the scan unchanged, and the density score drops by the masked phrase alon
 - depends: #settle-by-data
 - verify: cd software/host-lint/main && cargo test
 
-### Reconcile the README claim {#readme-claim}
+### README claim {#readme-claim}
 
 Add `--prose` and `--docs` to the masked-modes wording so the "in any mode" claim holds.
 host-lint prose stays clean.
@@ -102,7 +102,7 @@ host-lint prose stays clean.
 - depends: #extend-mask
 - verify: attested operator
 
-### Release, re-pin, and close {#release-and-close}
+### Release and close {#release-and-close}
 
 Release host-lint with the change class that removes findings, re-pin `.host-software`,
 bump the CI install revisions, and close issue #16. The released binary gates green and the

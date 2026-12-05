@@ -193,7 +193,7 @@ to refuse.
 
 ## Build sequence
 
-### Discover the installed surface {#discover}
+### Discover {#discover}
 
 - verify: the installed opencode version recorded here with the hook surfaces it
   carries, and the legacy-v1 bundle's source located or its absence recorded
@@ -204,7 +204,7 @@ to refuse.
   the plugin targets OpenCode 2, and the live tiers await a 2.x binary in a scratch
   install or the operator's upgrade.
 
-### Materialize the OpenCode 2 source {#materialize}
+### Materialize {#materialize}
 
 - verify: the source pinned, the pin recorded, the plugin API package version named
 - inputs: tools/opencode
@@ -214,14 +214,14 @@ to refuse.
   for OpenCode V2 plugins") agree. The pin is the API authority for every harness
   tier, and the tier-2 binary builds from it into the scratch install.
 
-### Convene the cast {#convene}
+### Convene {#convene}
 
 - verify: five seat ballots recorded with the adversarial constraint, binding verdicts
   folded into this README, the addendum recording the re-cut rulings
 - inputs: cast/
 - Landed at the cut: `convening-design.md`, verdicts folded, addendum recorded.
 
-### Stage the A/B kit {#stage-kit}
+### Stage kit {#stage-kit}
 
 - verify: `bench/run-ab.py` and the state fixtures exist; a dry run scores one fixture
   without network
@@ -231,7 +231,7 @@ to refuse.
   the negative 1/6 with the invented verb named. The fixture's real emission is
   captured from the canonical binary; NEXT is the work-key form.
 
-### The dokimi program {#ab-program}
+### AB program {#ab-program}
 
 - verify: the confirmation stage passes its pre-declared criteria, or the incumbent
   stands with the refusals recorded; every round's table in `bench/`
@@ -248,7 +248,7 @@ to refuse.
   protocol. The subject was real qwen3.5-4b end to end (the rope WAN edge, the
   bearer env-only).
 
-### Plugin prototype {#prototype}
+### Prototype {#prototype}
 
 - verify: the plugin (Plugin.define, V2-native, the coordinator's client) loads in a
   real OpenCode 2.x session from the plan room; the /host-goal family drives the verbs
@@ -293,7 +293,7 @@ to refuse.
   (the plugin's own calls carry HOST_LIFECYCLE_BIN). The no-tool-call stop did not
   arise live (a diligent model makes tool calls); its discharge is the tier-1 suite's.
 
-### Tier 1 suite {#tier1}
+### Tier1 {#tier1}
 
 - verify: the bun unit suite is green against typed fakes of the OpenCode 2 hook
   surfaces (built against the materialized pin's types, never from memory), asserting
@@ -314,7 +314,7 @@ to refuse.
   goal-propose refusal shape. The discharge check reads all 24 obligations
   dispositioned with zero findings under --strict-discharge.
 
-### Tier 2 harness {#tier2}
+### Tier2 {#tier2}
 
 - verify: real headless OpenCode 2.x runs (the pinned scratch install) assert the
   host-ledger effects (receipt stanzas, GOAL.md, the sidecar), the loop bounds, and
@@ -368,7 +368,7 @@ to refuse.
   the model may discharge both tasks in the command turn itself, and the
   receipt stanzas, not the admit line, are the success claim.
 
-### Tier 3 Fen acceptance {#fen}
+### Fen {#fen}
 
 - verify: qwen3.5-4b completes a bounded loop in a scratch project, working the
   frontier, recording receipts, and stopping at NEEDS YOU; transcript and rubric table
@@ -388,7 +388,7 @@ to refuse.
   lived between turns while a weak model's single turn can run unboundedly long; the wall-clock deadline (HOST_LOOP_MAX_MINUTES / options.maxMinutes, default 30)
   is the bound that closes it, pinned in tier 1.
 
-### Promotion ruling {#promote}
+### Promote {#promote}
 
 - verify: the component-versus-template-payload ruling recorded (proposed component
   name host-loop, the lemgate-to-host-voice arc), the recipe and release cascade

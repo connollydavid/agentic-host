@@ -44,7 +44,7 @@ gate: on confirmation, the reminder becomes the default and host-loop ships
 
 ## Build sequence
 
-### The reminder belt {#belt}
+### Belt {#belt}
 
 - verify: the context-hook reminder implemented with its guardrails; the
   suite extended (injection when active, suppression when the window carries
@@ -53,7 +53,7 @@ gate: on confirmation, the reminder becomes the default and host-loop ships
   beyond the suite's tests)
 - inputs: software/host-loop/main/index.ts, suite.test.ts, host-loop.allium
 
-### The A/B {#ab}
+### AB {#ab}
 
 - verify: the selection and confirmation rounds run on the real 4B with the
   pre-declared criteria; tables in this plan's bench
@@ -68,7 +68,7 @@ gate: on confirmation, the reminder becomes the default and host-loop ships
   tables, the instrument corrections, and the round-1 correction are in
   [bench/round-2-results.md](bench/round-2-results.md)
 
-### Ship or record {#ship}
+### Ship {#ship}
 
 - verify: the verdict recorded; on confirmation host-loop 0.2.0 publishes
   with the reminder default-on; otherwise the option stays and the refusals

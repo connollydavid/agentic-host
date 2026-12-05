@@ -193,11 +193,11 @@ and the transcript files in the plan's bench.
 
 ## Build sequence
 
-### Land the design record {#design-record}
+### Design record {#design-record}
 
 - verify: this README and its bench records are committed, and the PLAN.md row names the milestone
    This README, the bench records, and the call/0061 modality.
-### Implement the goal module {#goal-module}
+### Goal module {#goal-module}
 
 - verify: cargo test green and clippy clean in the lifecycle worktree, with the verbs failing closed on bad args
 - inputs: software/host-lifecycle/main/src/goal.rs
@@ -205,7 +205,7 @@ and the transcript files in the plan's bench.
    shapes, the subprocess-composed closure gate; dispatch in `main()`;
    tests for sidecar round-trips, emission determinism, refusal no-op, and
    the composed gates on a fixture tree.
-### Land the command family {#command-family}
+### Command family {#command-family}
 
 - verify: the door resolves and injects the emission from the host root
    `.opencode/commands/host-goal.md` in this host, the `.host-goal`
@@ -221,7 +221,7 @@ and the transcript files in the plan's bench.
    the remaining tasks through `goal show` and receipt them. Close the
    milestone with `goal complete`; if the composed gate refuses on a lane
    this milestone does not own, park with the reason and record it.
-### Fen battery on real output {#fen-real-output}
+### Fen real output {#fen-real-output}
 
 - verify: the battery transcripts on real output filed and passing under the house refusal shape
    The battery rerun against real `goal show` and `goal complete` output
@@ -232,17 +232,17 @@ and the transcript files in the plan's bench.
    the judge-model lineage matches the earlier bench. Scope: the real
    output samples plus the unresolved nails (transactional ordering at the
    closure receipt, the owed-item lifecycle, receipt freshness).
-### Goal tools on the MCP server {#mcp-tools}
+### MCP tools {#mcp-tools}
 
 - verify: the verbs answer through the shipped MCP server
    The verbs join the shipped MCP server so any harness mounts them
    natively; the plugin custom-tool family stays cut.
-### The corpus surface {#corpus-surface}
+### Corpus surface {#corpus-surface}
 
 - verify: the goal declaration loads as an always-loaded surface with no plugin in the path
    The goal declaration readable as an always-loaded surface, the plan/0083
    shape, so every session and every harness loads it with no plugin.
-### Spine and ledger {#spine-ledger}
+### Spine ledger {#spine-ledger}
 
 - verify: the manual section present-tense with the UPGRADING entry carrying applies-alone status and the stamp migration, and the teaching lines carrying a dokimi arms scorecard
    The manual section in present tense per call/0060 and call/0061; the
