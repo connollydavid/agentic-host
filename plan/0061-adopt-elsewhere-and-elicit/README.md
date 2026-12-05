@@ -1,5 +1,11 @@
 # plan/0061 adopt-elsewhere-and-elicit: adopt from an arbitrary folder by creating the host elsewhere and eliciting its name
 
+**Status: absorbed by [plan/0065](../0065-onboarding-and-mcp-layer/README.md), shipped as
+host-lifecycle v0.39.0.** The `adopt` verb carries the three routes, the name Q&A
+(`--name`, `HOST_NAME`, or a terminal prompt), the `--purpose` seed, and the `mcp`
+elicitation surface. Plan/0065 records the Fen acceptance of the three-route
+decision.
+
 This milestone extends adoption so an agent can start an agentic project in whatever folder it is
 already working in. Today `adopt` takes a directory and a revision and scaffolds in place, and the arbitrary-folder
 case is only half-served by the `refuse-adopt-in-place` message, which tells the operator to make a
