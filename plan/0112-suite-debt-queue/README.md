@@ -53,6 +53,16 @@ or its tracker ticket.
 12. **host#27** (large): the authored-tokens encoding, carried from
     plan/0103: name minting and comment rulings in the grammar, the judgment
     half through a tight MCP side.
+13. **Component prose decoration** (medium): the shipped docs carry the
+    decoration the prose lane flags. host-lifecycle has 106 (README 38, eight
+    skills 68), host-prove 78 (three guides, two references, two skills, the
+    README), host-grammar 2 (README). Each repo clears them in its next release
+    and the host re-pins; the counts are in
+    [plan/0115's findings](../0115-writing-trope-audit/findings.md).
+14. **Record index drift** (small): the `PLAN.md` rows for plan/0101, plan/0102,
+    plan/0106, plan/0110, plan/0111, and plan/0113 disagree with their READMEs,
+    and `mdBook/src/SUMMARY.md` stops its plan list at plan/0083. Reconcile each
+    row against the README, then extend the sidebar.
 
 ## Constraints
 
