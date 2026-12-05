@@ -2514,3 +2514,10 @@
     authorization = plan/0114#goal-loop-defects
     tool = host-lifecycle@0.64.1
     recorded = 2026-12-05
+
+[receipt "publish" "host-lifecycle"]
+    disposition = done
+    evidence = v0.66.0@735263ff0550ffd605da163e9faa07727df00761d1f9cb5f1975acc1a38d21ac
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+    revision = d3b0667fd0e4e72598465e539ecf6f636d1382ba
