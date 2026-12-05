@@ -1,5 +1,5 @@
 # The active goal
 
-plan/0114-exemplar-debt-closure: The 2026-12-05 front-door pass cleared the live naming flags, then listed five follow-ups: the anchor rule's missing mig ….
+plan/0114-exemplar-debt-closure is complete; the operator's semantic acceptance is owed.
 
-Orient with: host-lifecycle goal show .
+Close with: host-lifecycle goal accept .
