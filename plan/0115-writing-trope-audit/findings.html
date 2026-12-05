@@ -196,14 +196,15 @@ and the entrance README.</p>
 <tr><td>Frozen fixtures</td><td>66</td><td>the numbered headings and scores the A/B harnesses preserve as input</td></tr>
 <tr><td>Live documents</td><td>23</td><td>14 gate IDs in <code>SKILL_AUTHORING.md</code>, 6 versions or measurements in <code>PLAN.md</code>, 3 decision IDs in <code>TEMPLATE-REWRITE.md</code></td></tr>
 <tr><td>Stylesheet</td><td>1</td><td>a numeric CSS value</td></tr>
-<tr><td>Tell-shaped example</td><td>1</td><td>the inline <code>## 5.5</code> in <code>SKILL-HARDENING.md</code></td></tr>
+<tr><td>Tell-shaped example</td><td>1</td><td>the inline bare-numeral heading example in <code>SKILL-HARDENING.md</code></td></tr>
 </tbody></table>
 </div>
 <p>The only warning that names a writing defect is the last row. The rest are a
-version string (<code>Opus 5.5</code>, <code>bash 3.2</code>, <code>opencode 2.2</code>), a measurement
-(<code>0.2</code>, <code>0.6</code>, <code>0.005</code>), an identifier (<code>G1</code>, <code>D1</code>, <code>E3</code>, a commit hash), or a
-frozen record. The front door's rule applies: a warning on a real version or
-identifier is read and left alone, and it needs no <code>LEXICON</code> entry.</p>
+version string (a model, a shell, or a tool release), a measurement (a
+temperature, a probability, or a score), an identifier (a gate ID, a decision
+ID, or a commit hash), or a frozen record. The front door's rule applies: a
+warning on a real version or identifier is read and left alone, and it needs no
+<code>LEXICON</code> entry.</p>
 <h2 id="prose-notes-231"><a class="header" href="#prose-notes-231">Prose notes: 231</a></h2>
 <div class="table-wrapper"><table><thead><tr><th>Surface</th><th>Count</th><th>Disposition</th></tr></thead><tbody>
 <tr><td>Record layer (<code>plan/</code>, <code>call/</code>)</td><td>202</td><td>Excluded by construction; the record is not rewritten</td></tr>
@@ -231,7 +232,9 @@ and the same holds for the design document's constraint names.</p>
 </div>
 <p>Kept with a reason: "A declaration is a report, not a settlement" is one
 negative parallelism carrying a doctrine, and "The lanes' outcomes are receipts"
-is an informative claim rather than a quotable line with no content.</p>
+is an informative claim rather than a quotable line with no content. The template
+README keeps its short section leads, which the prose lane counts as
+single-sentence paragraphs; they open sections rather than manufacture emphasis.</p>
 <h2 id="debt-that-needs-a-release"><a class="header" href="#debt-that-needs-a-release">Debt that needs a release</a></h2>
 <div class="table-wrapper"><table><thead><tr><th>Where</th><th>Debt</th><th>Why it is not in this milestone</th></tr></thead><tbody>
 <tr><td>host-lifecycle</td><td>106 decoration warnings: <code>README.md</code> 38, eight skills 68</td><td>A doc change ships in the component's next release</td></tr>
@@ -246,6 +249,11 @@ this project's prose.</p>
 for <code>0101</code>, <code>0102</code>, <code>0106</code>, <code>0110</code>, <code>0111</code>, and <code>0113</code> disagree with their
 READMEs, and <code>mdBook/src/SUMMARY.md</code> stops its plan list at <code>0083</code>. Both are
 queued in <code>plan/0112</code> rather than folded into this milestone.</p>
+<h2 id="result"><a class="header" href="#result">Result</a></h2>
+<p>After the edits, <code>host-lint --all</code> reports 501 naming warnings and 225 prose
+notes. The removed warning is the tell-shaped example in <code>SKILL-HARDENING.md</code>.
+The six notes on the stale early documents are gone, and the findings document
+adds none of its own.</p>
 
                     </main>
 

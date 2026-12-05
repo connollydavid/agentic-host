@@ -42299,14 +42299,15 @@ and the entrance README.</p>
 <tr><td>Frozen fixtures</td><td>66</td><td>the numbered headings and scores the A/B harnesses preserve as input</td></tr>
 <tr><td>Live documents</td><td>23</td><td>14 gate IDs in <code>SKILL_AUTHORING.md</code>, 6 versions or measurements in <code>PLAN.md</code>, 3 decision IDs in <code>TEMPLATE-REWRITE.md</code></td></tr>
 <tr><td>Stylesheet</td><td>1</td><td>a numeric CSS value</td></tr>
-<tr><td>Tell-shaped example</td><td>1</td><td>the inline <code>## 5.5</code> in <code>SKILL-HARDENING.md</code></td></tr>
+<tr><td>Tell-shaped example</td><td>1</td><td>the inline bare-numeral heading example in <code>SKILL-HARDENING.md</code></td></tr>
 </tbody></table>
 </div>
 <p>The only warning that names a writing defect is the last row. The rest are a
-version string (<code>Opus 5.5</code>, <code>bash 3.2</code>, <code>opencode 2.2</code>), a measurement
-(<code>0.2</code>, <code>0.6</code>, <code>0.005</code>), an identifier (<code>G1</code>, <code>D1</code>, <code>E3</code>, a commit hash), or a
-frozen record. The front door's rule applies: a warning on a real version or
-identifier is read and left alone, and it needs no <code>LEXICON</code> entry.</p>
+version string (a model, a shell, or a tool release), a measurement (a
+temperature, a probability, or a score), an identifier (a gate ID, a decision
+ID, or a commit hash), or a frozen record. The front door's rule applies: a
+warning on a real version or identifier is read and left alone, and it needs no
+<code>LEXICON</code> entry.</p>
 <h2 id="prose-notes-231"><a class="header" href="#prose-notes-231">Prose notes: 231</a></h2>
 <div class="table-wrapper"><table><thead><tr><th>Surface</th><th>Count</th><th>Disposition</th></tr></thead><tbody>
 <tr><td>Record layer (<code>plan/</code>, <code>call/</code>)</td><td>202</td><td>Excluded by construction; the record is not rewritten</td></tr>
@@ -42334,7 +42335,9 @@ and the same holds for the design document's constraint names.</p>
 </div>
 <p>Kept with a reason: "A declaration is a report, not a settlement" is one
 negative parallelism carrying a doctrine, and "The lanes' outcomes are receipts"
-is an informative claim rather than a quotable line with no content.</p>
+is an informative claim rather than a quotable line with no content. The template
+README keeps its short section leads, which the prose lane counts as
+single-sentence paragraphs; they open sections rather than manufacture emphasis.</p>
 <h2 id="debt-that-needs-a-release"><a class="header" href="#debt-that-needs-a-release">Debt that needs a release</a></h2>
 <div class="table-wrapper"><table><thead><tr><th>Where</th><th>Debt</th><th>Why it is not in this milestone</th></tr></thead><tbody>
 <tr><td>host-lifecycle</td><td>106 decoration warnings: <code>README.md</code> 38, eight skills 68</td><td>A doc change ships in the component's next release</td></tr>
@@ -42349,6 +42352,11 @@ this project's prose.</p>
 for <code>0101</code>, <code>0102</code>, <code>0106</code>, <code>0110</code>, <code>0111</code>, and <code>0113</code> disagree with their
 READMEs, and <code>mdBook/src/SUMMARY.md</code> stops its plan list at <code>0083</code>. Both are
 queued in <code>plan/0112</code> rather than folded into this milestone.</p>
+<h2 id="result-4"><a class="header" href="#result-4">Result</a></h2>
+<p>After the edits, <code>host-lint --all</code> reports 501 naming warnings and 225 prose
+notes. The removed warning is the tell-shaped example in <code>SKILL-HARDENING.md</code>.
+The six notes on the stale early documents are gone, and the findings document
+adds none of its own.</p>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="software-where"><a class="header" href="#software-where">Software: where</a></h1>
 <p>The action this project produces. Each component is a bare object store with worktrees, not committed into this repo; the recipe below is the reproducibility anchor. Materialize the worktrees locally with:</p>
 <pre><code>host-lifecycle software --materialize .
@@ -45402,12 +45410,9 @@ is now the <code>software/host-lint/</code> component, a bare store with worktre
 <h2 id="bootstrap-initial-setup"><a class="header" href="#bootstrap-initial-setup">Bootstrap: initial setup</a></h2>
 <h3 id="goals"><a class="header" href="#goals">Goals</a></h3>
 <ul>
-<li><input disabled="" type="checkbox" checked=""/>
-Establish agentic project directory structure</li>
-<li><input disabled="" type="checkbox" checked=""/>
-Add host-lint as git submodule</li>
-<li><input disabled="" type="checkbox" checked=""/>
-Define initial project scope and objectives</li>
+<li>Establish agentic project directory structure</li>
+<li>Add host-lint as git submodule</li>
+<li>Define initial project scope and objectives</li>
 </ul>
 <h3 id="scope-16"><a class="header" href="#scope-16">Scope</a></h3>
 <ul>
@@ -45437,12 +45442,9 @@ description of the current lanes.</p>
 <h2 id="ci-pipeline"><a class="header" href="#ci-pipeline">CI pipeline</a></h2>
 <h3 id="goals-1"><a class="header" href="#goals-1">Goals</a></h3>
 <ul>
-<li><input disabled="" type="checkbox" checked=""/>
-GitHub Actions workflow: static binary build, conformance gates, integration tests</li>
-<li><input disabled="" type="checkbox" checked=""/>
-lint-skill.sh: mechanical conformance gates G1-G8</li>
-<li><input disabled="" type="checkbox" checked=""/>
-Integration tests from VOCABULARY.md should/must-not-match cases</li>
+<li>GitHub Actions workflow: static binary build, conformance gates, integration tests</li>
+<li>lint-skill.sh: mechanical conformance gates G1-G8</li>
+<li>Integration tests from VOCABULARY.md should/must-not-match cases</li>
 </ul>
 <h3 id="success-criteria-1"><a class="header" href="#success-criteria-1">Success criteria</a></h3>
 <ul>
@@ -45693,18 +45695,12 @@ repository's founding. The spec now lives with the component under
 <h2 id="formal-specification-and-property-testing"><a class="header" href="#formal-specification-and-property-testing">Formal specification and property testing</a></h2>
 <h3 id="goals-2"><a class="header" href="#goals-2">Goals</a></h3>
 <ul>
-<li><input disabled="" type="checkbox" checked=""/>
-Remove checked-in binary; add <code>.gitignore</code></li>
-<li><input disabled="" type="checkbox" checked=""/>
-Convert to Cargo project (required for proptest)</li>
-<li><input disabled="" type="checkbox" checked=""/>
-Write Allium spec (<code>.allium</code>) for host-lint detection behavior</li>
-<li><input disabled="" type="checkbox" checked=""/>
-Add proptest property-based tests</li>
-<li><input disabled="" type="checkbox" checked=""/>
-Update CI: cargo build, proptest test, GitHub release with binary artifact</li>
-<li><input disabled="" type="checkbox" checked=""/>
-Write README.md for host-lint</li>
+<li>Remove checked-in binary; add <code>.gitignore</code></li>
+<li>Convert to Cargo project (required for proptest)</li>
+<li>Write Allium spec (<code>.allium</code>) for host-lint detection behavior</li>
+<li>Add proptest property-based tests</li>
+<li>Update CI: cargo build, proptest test, GitHub release with binary artifact</li>
+<li>Write README.md for host-lint</li>
 </ul>
 <h3 id="success-criteria-2"><a class="header" href="#success-criteria-2">Success criteria</a></h3>
 <ul>
@@ -45729,20 +45725,13 @@ the checklist below records the founding work.</p>
 <h2 id="skill-hardening"><a class="header" href="#skill-hardening">Skill hardening</a></h2>
 <h3 id="goals-3"><a class="header" href="#goals-3">Goals</a></h3>
 <ul>
-<li><input disabled="" type="checkbox" checked=""/>
-Fix pre-commit hook: dispatch on <code>$(basename "$0")</code> because git passes no hook name in <code>$1</code>; commit-msg receives the message file path (verified in throwaway repo)</li>
-<li><input disabled="" type="checkbox" checked=""/>
-Implement the bare-numeral heading rule (a heading that is only a numeral) in src, proptest, Allium spec, and integration tests (CI run 27243442903 green)</li>
-<li><input disabled="" type="checkbox" checked=""/>
-Verify CI-YAML/Dockerfile scoping exclusions are implemented (<code>is_ci_file</code> in src/lib.rs, applied in scan_file)</li>
-<li><input disabled="" type="checkbox" checked=""/>
-SKILL.md: install via GitHub release download; note skill-discovery location (<code>.claude/skills/</code>)</li>
-<li><input disabled="" type="checkbox" checked=""/>
-Bump CI actions off Node 20 via <code>FORCE_JAVASCRIPT_ACTIONS_TO_NODE24</code> (forced default on 2026-06-16)</li>
-<li><input disabled="" type="checkbox" checked=""/>
-Release architecture matrix: prebuilt binaries for linux/macos/windows, amd64 + arm64 (run 27243561995)</li>
-<li><input disabled="" type="checkbox" checked=""/>
-Cut v0.1.0 tag; release publishes all six matrix binaries (needed <code>permissions: contents: write</code> on the release job)</li>
+<li>Fix pre-commit hook: dispatch on <code>$(basename "$0")</code> because git passes no hook name in <code>$1</code>; commit-msg receives the message file path (verified in throwaway repo)</li>
+<li>Implement the bare-numeral heading rule (a heading that is only a numeral) in src, proptest, Allium spec, and integration tests (CI run 27243442903 green)</li>
+<li>Verify CI-YAML/Dockerfile scoping exclusions are implemented (<code>is_ci_file</code> in src/lib.rs, applied in scan_file)</li>
+<li>SKILL.md: install via GitHub release download; note skill-discovery location (<code>.claude/skills/</code>)</li>
+<li>Bump CI actions off Node 20 via <code>FORCE_JAVASCRIPT_ACTIONS_TO_NODE24</code> (forced default on 2026-06-16)</li>
+<li>Release architecture matrix: prebuilt binaries for linux/macos/windows, amd64 + arm64 (run 27243561995)</li>
+<li>Cut v0.1.0 tag; release publishes all six matrix binaries (needed <code>permissions: contents: write</code> on the release job)</li>
 <li>Deferred: crates.io publish, postponed until the skill is complete (note: crates.io hosts source only; prebuilds stay on GitHub Releases)</li>
 </ul>
 <h3 id="success-criteria-3"><a class="header" href="#success-criteria-3">Success criteria</a></h3>
