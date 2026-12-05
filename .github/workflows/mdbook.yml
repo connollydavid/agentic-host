@@ -7,6 +7,13 @@ on:
 permissions:
   contents: write
 
+# Serialize deploys: rapid pushes otherwise race on the gh-pages ref and lose
+# the push ("cannot lock ref ... expected ..."), which read as a red Site lane
+# on a commit whose content built fine.
+concurrency:
+  group: site-publish
+  cancel-in-progress: false
+
 jobs:
   build:
     runs-on: ubuntu-latest
