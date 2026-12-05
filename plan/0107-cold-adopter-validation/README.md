@@ -1,6 +1,6 @@
 # plan/0107-cold-adopter-validation: host-demo and agentic-host-demo
 
-**Status: cut 2026-11-02, in build** (operator-directed: "let's do a replan for open
+**Status: complete 2026-11-02** (operator-directed: "let's do a replan for open
 work. suggest an opencode session to validate plan by standing up an instantiated
 copy of host- as host-demo and agentic-host-demo; i will run it manually"). The
 open-work replan is recorded in this README's replan section.

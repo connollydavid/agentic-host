@@ -1695,3 +1695,84 @@
     evidence = host-lifecycle v0.66.0 (d3b0667): set-after-park frees the slot, goal show lists PARKED, unpark swaps on --reason and keeps the set date; plan_index_path reads root else plan/PLAN.md across the row check, the owed row and the coverage clause; the door is neutral; 355 unit + 40 integration tests and clippy green; published asset 735263ff; lc#37/#42/#46/#48/#49/#51 and host#31 closed; host doors regenerated 0bd562f1
     tool = host-lifecycle@0.64.1
     recorded = 2026-12-05
+
+[receipt "plan/0107#entrance-kit"]
+    disposition = done
+    verify = the local repo at ~/Development/host-demo committed; the README
+    inputs = software/host/main/README.md (the entrance model at the pin)
+    evidence = Landed 2026-11-02: the local repo committed at 529c4eb; the README adapted from the pin; the shim pins host-lifecycle v0.62.4
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+
+[receipt "plan/0107#session"]
+    disposition = done
+    verify = the acceptance criteria above, judged against the session's artifacts
+    evidence = Landed 2026-11-02: one prompt drove 144 messages and 152 tool calls; the demo instantiated, bootstrapped, doors green, milestone cut and closed
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+
+[receipt "plan/0107#findings"]
+    disposition = done
+    verify = every friction recorded, each with its remedy (a doc fix here, an
+    evidence = Landed 2026-11-02: three findings with remedies (recipe shape, docker-optional, the cross-repo citation)
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+
+[receipt "plan/0107#verdict"]
+    disposition = done
+    verify = the acceptance criteria judged and recorded here; the host-loop cut
+    evidence = Landed 2026-11-02: all six criteria pass on the read-back artifacts
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+
+[receipt "plan/0108#accept"]
+    disposition = done
+    verify = the fold, the emission, and the repair path tested; cargo test green
+    inputs = software/host-lifecycle/main/src/goal.rs
+    evidence = Shipped in host-lifecycle v0.63.0 (9af1435): the complete receipt, the ; complete suffix and the accept-required fold in goal.rs
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+
+[receipt "plan/0108#guard"]
+    disposition = done
+    verify = the phantom-dir refusal tested; cargo test green
+    inputs = software/host-lifecycle/main/src/goal.rs
+    evidence = Shipped in v0.63.0: the phantom-dir refusal and its test in goal.rs
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+
+[receipt "plan/0108#teach"]
+    disposition = done
+    verify = the checklist and HAZARD texts tested; cargo test green
+    inputs = software/host-lifecycle/main/src/main.rs
+    evidence = Shipped in v0.63.0: the checklist and HAZARD texts in main.rs
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+
+[receipt "plan/0108#release"]
+    disposition = done
+    verify = the cascade green (verify gate, clippy bar, obligations, container
+    evidence = Shipped as v0.63.0 (9af1435, anchor c5219d51): the cascade green, the host re-pinned, the receipts recorded
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+
+[receipt "plan/0108#entrance"]
+    disposition = done
+    verify = the From-nothing section carries the two-component shape; both lanes
+    evidence = Shipped with v0.63.0: the From-nothing two-component shape and both lanes green
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+
+[receipt "plan/0108#fen"]
+    disposition = done
+    verify = qwen3.5-4b walks the one-liner; the artifacts land in plan/0107's
+    evidence = Landed 2026-11-02: the qwen3.5-4b cold run and its three findings in bench/fen-cold/
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+
+[receipt "plan/0108#records"]
+    disposition = done
+    verify = PLAN.md row complete, MEMORY entry, the gate green
+    evidence = PLAN.md row complete 2026-11-02; the MEMORY entry; the gate green after this reconciliation
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05

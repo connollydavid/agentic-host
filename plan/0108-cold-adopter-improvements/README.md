@@ -1,6 +1,6 @@
 # plan/0108-cold-adopter-improvements: the cast verdicts, implemented
 
-**Status: cut 2026-11-02, in build** (operator-directed: "consult cast on findings,
+**Status: complete 2026-11-02** (operator-directed: "consult cast on findings,
 and plan improvements in detail"; the three rulings taken at cut: accept-required,
 the Fen-grade run in the milestone, the recipe teaching tool-carried).
 
