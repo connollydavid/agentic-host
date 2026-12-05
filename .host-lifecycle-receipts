@@ -2611,3 +2611,27 @@
     recorded = 2026-12-05
     revision = c38bc10298c143bae4f01fe9d444dc403426826a
     conclusion = success
+
+[receipt "ci" "host/check"]
+    disposition = done
+    evidence = https://github.com/connollydavid/agentic-host/actions/runs/47568309341
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+    revision = 1fb339d574ed1e5f676e1b07ace08332f43476cf
+    conclusion = success
+
+[receipt "ci" "host/mdbook"]
+    disposition = done
+    evidence = https://github.com/connollydavid/agentic-host/actions/runs/47568309357
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+    revision = 1fb339d574ed1e5f676e1b07ace08332f43476cf
+    conclusion = success
+
+[receipt "ci" "host/reproducible-build"]
+    disposition = done
+    evidence = https://github.com/connollydavid/agentic-host/actions/runs/47568309360
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+    revision = 1fb339d574ed1e5f676e1b07ace08332f43476cf
+    conclusion = success
