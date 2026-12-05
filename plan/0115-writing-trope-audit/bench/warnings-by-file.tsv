@@ -1,0 +1,73 @@
+count	surface	file
+3	bench transcript	plan/0106-opencode-goal-plugin/bench/samples/needs-you-A-2.txt
+1	bench transcript	plan/0106-opencode-goal-plugin/bench/samples/needs-you-R1-1.txt
+3	bench transcript	plan/0106-opencode-goal-plugin/bench/samples/parked-R0-1.txt
+5	bench transcript	plan/0106-opencode-goal-plugin/bench/samples/parked-R0-2.txt
+3	bench transcript	plan/0106-opencode-goal-plugin/bench/samples/parked-R0-3.txt
+1	frozen fixture	plan/0090-pronoun-inversion-doctrine/README.md
+1	frozen fixture	plan/0090-pronoun-inversion-doctrine/harness/README.md
+7	frozen fixture	plan/0090-pronoun-inversion-doctrine/harness/doctrine_current.md
+7	frozen fixture	plan/0090-pronoun-inversion-doctrine/harness/variants/seed1.md
+7	frozen fixture	plan/0090-pronoun-inversion-doctrine/harness/variants/seed2.md
+7	frozen fixture	plan/0090-pronoun-inversion-doctrine/harness/variants/seed3.md
+2	frozen fixture	plan/0106-opencode-goal-plugin/README.md
+1	frozen fixture	plan/0106-opencode-goal-plugin/bench/README.md
+4	frozen fixture	plan/0106-opencode-goal-plugin/bench/round-1-results.md
+2	frozen fixture	plan/0110-doctrine-reminder/README.md
+7	frozen fixture	plan/0110-doctrine-reminder/bench/round-2-results.md
+12	frozen fixture	plan/0113-host-deep-research-ab/README.md
+3	frozen fixture	plan/0113-host-deep-research-ab/harness/confirmation/README.md
+1	frozen fixture	plan/0113-host-deep-research-ab/harness/judge/README.md
+4	frozen fixture	plan/0113-host-deep-research-ab/harness/selection/README.md
+9	harness code	plan/0080-commit-message-faults/fen-program-think.py
+10	harness code	plan/0080-commit-message-faults/fen-program.py
+4	harness code	plan/0084-foreign-register-citation-form/fen-program.py
+4	harness code	plan/0088-prose-guidance-ab/fen-program.py
+8	harness code	plan/0090-pronoun-inversion-doctrine/harness/build_variants.py
+1	harness code	plan/0090-pronoun-inversion-doctrine/harness/run_variant.py
+1	harness code	plan/0091-weak-model-adherence/gate/measure_residual.py
+1	harness code	plan/0106-opencode-goal-plugin/bench/rubric.py
+1	harness code	plan/0106-opencode-goal-plugin/bench/run-ab.py
+2	harness code	plan/0113-host-deep-research-ab/harness/confirmation/confirm.py
+1	harness code	plan/0113-host-deep-research-ab/harness/judge/judge.py
+2	harness code	plan/0113-host-deep-research-ab/harness/selection/round.py
+2	harness data	plan/0113-host-deep-research-ab/harness/judge/validity.json
+2	harness data	plan/0113-host-deep-research-ab/harness/search-provider/evidence/websearch-event.json
+1	harness data	plan/0113-host-deep-research-ab/harness/search-provider/probe.json
+67	harness data	plan/0113-host-deep-research-ab/harness/selection/round-redo.json
+38	harness data	plan/0113-host-deep-research-ab/harness/selection/round.json
+164	harness data	plan/0113-host-deep-research-ab/harness/smoke/smoke.json
+2	harness data	plan/0113-host-deep-research-ab/harness/tasks/selection.json
+6	live identifier	PLAN.md
+14	live identifier	SKILL_AUTHORING.md
+3	live identifier	TEMPLATE-REWRITE.md
+1	record	call/0056-a-tool-dependency-is-a-floor-checked-in-the-lane.md
+1	record	plan/0024-sound-discharge/README.md
+1	record	plan/0029-where-room-component-model/README.md
+5	record	plan/0030-prose-hygiene-lane/README.md
+2	record	plan/0031-fixable-prose-output/README.md
+2	record	plan/0044-prose-lexicon/gather-data.md
+1	record	plan/0049-external-reference-corpus/gather-data.md
+4	record	plan/0049-external-reference-corpus/readers.md
+1	record	plan/0050-host-reference-review/README.md
+1	record	plan/0058-host-reference-family-ci/README.md
+2	record	plan/0069-release-gate-discharges-obligations/README.md
+5	record	plan/0071-host-install-mode/gather-data.md
+6	record	plan/0073-host-lifecycle-dream/fen-acceptance.md
+9	record	plan/0073-host-lifecycle-dream/gather-data.md
+7	record	plan/0074-host-lifecycle-materialize-receipt-and-envhash/gather-data.md
+2	record	plan/0076-dream-store-model/gather-data.md
+2	record	plan/0084-foreign-register-citation-form/gather-data.md
+1	record	plan/0085-active-default-surfaces/gather-data.md
+1	record	plan/0089-lem-lane-and-mcp/README.md
+10	record	plan/0091-weak-model-adherence/README.md
+2	record	plan/0092-front-door-ledger-walk/README.md
+3	record	plan/0093-suite-bug-remediation-pattern/README.md
+1	record	plan/0100-pronoun-form-and-teaching-layer/README.md
+2	record	plan/0101-goal-and-loop-subsystem/README.md
+1	record	plan/0103-open-issue-sweep/bench/kani-decomposition-diagnosis.md
+1	record	plan/0104-wire-gate-component/README.md
+1	record	plan/0105-ci-lane-healing/README.md
+1	record	plan/0109-host-goal-realignment/README.md
+1	stylesheet value	custom.css
+1	tell-shaped example	SKILL-HARDENING.md

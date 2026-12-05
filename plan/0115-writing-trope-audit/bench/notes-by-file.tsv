@@ -1,0 +1,138 @@
+count	surface	file
+2	conditional anaphora	AGENTS.md
+1	functional labelled list	DESIGN-LEM-MEMORY.md
+2	functional labelled list	cast/applying-personas.md
+2	functional labelled list	cast/bly.md
+2	functional labelled list	cast/fen.md
+1	functional labelled list	cast/mara.md
+1	functional labelled list	cast/orin.md
+1	functional labelled list	cast/wren.md
+10	plan index record	PLAN.md
+1	real range	TEMPLATE-REWRITE.md
+1	record	call/0002-verification-lanes-by-property-type.md
+1	record	call/0003-compose-tools-as-referenced-submodules.md
+1	record	call/0005-migration-protocol.md
+2	record	call/0007-adoption-is-a-clean-break-upgrade-is-a-delta.md
+1	record	call/0008-enforced-remap-dictionary.md
+1	record	call/0010-software-is-a-bare-store-with-worktrees.md
+1	record	call/0012-host-is-the-single-file-front-door.md
+1	record	call/0016-discharge-requires-a-signed-pass-attestation.md
+2	record	call/0017-every-phase-emits-a-receipt.md
+1	record	call/0018-discharge-is-re-derivation-in-a-pinned-toolchain.md
+1	record	call/0021-host-family-builds-hermetically-against-a-pinned-bundle.md
+1	record	call/0023-reconcile-is-concept-as-uri.md
+1	record	call/0030-host-reference-is-a-reference-compiler.md
+1	record	call/0032-engineering-geometry-token-target.md
+1	record	call/0034-ocr-is-the-first-out-of-process-plugin.md
+1	record	call/0035-discharge-verifies-an-exercises-link.md
+1	record	call/0037-host-lint-blocks-only-work-unit-words.md
+2	record	call/0039-bare-store-is-dot-bare-with-a-git-file.md
+1	record	call/0045-dream-detectors-declare-stores-and-tier.md
+1	record	call/0047-the-reproducibility-waiver-is-named-for-its-record.md
+1	record	call/0048-the-gate-runs-the-sweep-over-the-record.md
+3	record	call/0053-the-spine-copy-is-re-derived-not-asserted.md
+2	record	call/0056-a-tool-dependency-is-a-floor-checked-in-the-lane.md
+2	record	call/0061-goals-are-milestones-and-completion-composes-the-gates.md
+1	record	plan/0001-migration-protocol/README.md
+1	record	plan/0002-enforced-remap-dictionary/README.md
+2	record	plan/0004-anti-ouroboros/README.md
+1	record	plan/0005-reproducible-build-anchor/README.md
+2	record	plan/0006-host-lint-reproducible-build/README.md
+1	record	plan/0007-agentic-tell-grammar/README.md
+1	record	plan/0008-parallel-prose-scan/README.md
+1	record	plan/0011-multi-platform-builds/README.md
+1	record	plan/0013-verdict-lifecycle/README.md
+1	record	plan/0014-mandate-and-wire-the-lanes/README.md
+1	record	plan/0015-discharge-obligations/README.md
+2	record	plan/0018-wire-lifecycle-as-skill/README.md
+2	record	plan/0020-subject-decoration-flags/README.md
+1	record	plan/0021-worktrees-under-host-tree/README.md
+1	record	plan/0022-honest-partial-upgrades/README.md
+1	record	plan/0023-verification-ladder-tiers/README.md
+3	record	plan/0024-sound-discharge/README.md
+3	record	plan/0025-lifecycle-receipts-and-strict-release/README.md
+3	record	plan/0026-open-bug-closure/README.md
+2	record	plan/0027-host-lint-ignore-blocks/README.md
+1	record	plan/0028-host-family-as-where-components/README.md
+2	record	plan/0029-where-room-component-model/README.md
+3	record	plan/0030-prose-hygiene-lane/README.md
+4	record	plan/0031-fixable-prose-output/README.md
+2	record	plan/0032-static-builds/README.md
+1	record	plan/0035-gather-emergent-tells/README.md
+2	record	plan/0036-reconcile-internal-contradictions/README.md
+1	record	plan/0037-tool-driven-receipts-rehoming/README.md
+1	record	plan/0038-prose-gate-meta-repos/README.md
+1	record	plan/0041-next-fails-closed/README.md
+1	record	plan/0042-receipted-task-graph/README.md
+3	record	plan/0043-entrance-check/README.md
+2	record	plan/0043-entrance-check/code-review.md
+1	record	plan/0043-entrance-check/gather-data.md
+1	record	plan/0049-external-reference-corpus/README.md
+2	record	plan/0049-external-reference-corpus/REVIEW.md
+1	record	plan/0049-external-reference-corpus/gather-data.md
+3	record	plan/0049-external-reference-corpus/readers.md
+3	record	plan/0050-host-reference-review/README.md
+4	record	plan/0051-host-lifecycle-review/README.md
+2	record	plan/0052-no-hollow-green/README.md
+5	record	plan/0053-host-grammar-review/README.md
+2	record	plan/0054-host-prove-review/README.md
+1	record	plan/0055-host-lint-review/README.md
+3	record	plan/0056-recipe-and-materialisation-hardening/implementation.md
+1	record	plan/0057-deps-bundle-graduation/README.md
+1	record	plan/0058-host-reference-family-ci/README.md
+1	record	plan/0059-remap-and-allowlist-hardening/README.md
+2	record	plan/0064-prose-audits-the-repo/README.md
+1	record	plan/0065-onboarding-and-mcp-layer/README.md
+2	record	plan/0065-onboarding-and-mcp-layer/code-review.md
+5	record	plan/0071-host-install-mode/README.md
+3	record	plan/0072-ffmpeg-commit-rule-pack/README.md
+1	record	plan/0073-host-lifecycle-dream/README.md
+3	record	plan/0073-host-lifecycle-dream/gather-data.md
+2	record	plan/0074-host-lifecycle-materialize-receipt-and-envhash/README.md
+1	record	plan/0074-host-lifecycle-materialize-receipt-and-envhash/gather-data.md
+1	record	plan/0077-reference-resolver/adversarial-review.md
+1	record	plan/0078-sweep-in-the-verify-gate/fen-acceptance.md
+1	record	plan/0081-openwrt-style-pack/README.md
+2	record	plan/0082-suite-zero-open-bugs/README.md
+1	record	plan/0084-foreign-register-citation-form/gather-data.md
+1	record	plan/0085-active-default-surfaces/README.md
+1	record	plan/0085-active-default-surfaces/gather-data.md
+1	record	plan/0087-word-choice-lacuna/gather-data.md
+2	record	plan/0088-prose-guidance-ab/README.md
+1	record	plan/0088-prose-guidance-ab/prompts.md
+1	record	plan/0089-lem-lane-and-mcp/README.md
+4	record	plan/0090-pronoun-inversion-doctrine/harness/doctrine_current.md
+4	record	plan/0090-pronoun-inversion-doctrine/harness/variants/seed1.md
+4	record	plan/0090-pronoun-inversion-doctrine/harness/variants/seed2.md
+4	record	plan/0090-pronoun-inversion-doctrine/harness/variants/seed3.md
+2	record	plan/0091-weak-model-adherence/README.md
+2	record	plan/0091-weak-model-adherence/variants/ste-section.md
+1	record	plan/0092-front-door-ledger-walk/README.md
+1	record	plan/0094-ci-lanes-red/README.md
+1	record	plan/0095-receipt-ci-coupling/README.md
+2	record	plan/0096-ci-receipt-phase/README.md
+1	record	plan/0097-close-issues-replan/README.md
+1	record	plan/0099-host24-placements/README.md
+3	record	plan/0101-goal-and-loop-subsystem/README.md
+1	record	plan/0102-kani-lane-concludes/README.md
+1	record	plan/0102-kani-lane-concludes/bench/stage0-2026-10-20.md
+3	record	plan/0103-open-issue-sweep/README.md
+1	record	plan/0103-open-issue-sweep/bench/kani-baseline-2026-10-28.md
+1	record	plan/0103-open-issue-sweep/bench/kani-decomposition-diagnosis.md
+1	record	plan/0106-opencode-goal-plugin/README.md
+1	record	plan/0106-opencode-goal-plugin/bench/round-1-results.md
+1	record	plan/0106-opencode-goal-plugin/convening-design.md
+1	record	plan/0110-doctrine-reminder/bench/round-2-results.md
+1	record	plan/0111-component-audit-remediation/README.md
+1	record	plan/0111-component-audit-remediation/findings.md
+3	record	plan/0112-suite-debt-queue/README.md
+1	record	plan/0113-host-deep-research-ab/arms/README.md
+1	record	plan/0113-host-deep-research-ab/harness/README.md
+1	record	plan/0113-host-deep-research-ab/harness/contract/README.md
+1	record	plan/0113-host-deep-research-ab/harness/model-pin/README.md
+1	record	plan/0113-host-deep-research-ab/harness/rubric/README.md
+1	record	plan/0113-host-deep-research-ab/harness/ship/README.md
+1	stale early document	BOOTSTRAP.md
+1	stale early document	CI-PIPELINE.md
+2	stale early document	FORMAL-SPEC.md
+2	stale early document	SKILL-HARDENING.md
