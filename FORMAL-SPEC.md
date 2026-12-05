@@ -1,6 +1,10 @@
 # FORMAL-SPEC.md
 
-## Formal Specification & Property Testing
+> **Status: historical record (2026-06).** This is the formal-spec work at the
+> repository's founding. The spec now lives with the component under
+> `software/host-lint/`; the checklist below records the founding plan.
+
+## Formal specification and property testing
 
 ### Goals
 - [x] Remove checked-in binary; add `.gitignore`
@@ -10,12 +14,13 @@
 - [x] Update CI: cargo build, proptest test, GitHub release with binary artifact
 - [x] Write README.md for host-lint
 
-### Success Criteria
+### Success criteria
 - Binary is no longer committed; produced only by CI
 - Allium spec validates with `allium` CLI
-- Proptest suite passes with 100% coverage of VOCABULARY.md rules
-- CI produces a GitHub release with static binary artifact on tag
-- README.md documents project, usage, building, and testing
+- Proptest suite covers the VOCABULARY.md rules
+- CI produces a GitHub release with a static binary artifact on tag
+- README.md documents the project, usage, building, and testing
 
 ### Notes
-Cargo conversion is required for proptest. Allium spec defines formal behavior. CI builds and tests the project, then publishes releases.
+The Cargo conversion was required for proptest. The Allium spec defined the
+detection behavior, and CI built, tested, and published the component.
