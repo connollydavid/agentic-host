@@ -3,7 +3,7 @@
 **Status: cut 2026-12-05, in build** (operator direction: address the five
 follow-ups the front-door cleanup surfaced, as the project exemplar). This
 milestone executes the subset of [plan/0112](../0112-suite-debt-queue/README.md)
-that the cleanup made urgent, and closes the local drift it found.; complete 2026-12-05, acceptance owed
+that the cleanup made urgent, and closes the local drift it found.; accepted 2026-12-05
 
 ## Why
 
