@@ -26,13 +26,14 @@ and the entrance README.
 | Frozen fixtures | 66 | the numbered headings and scores the A/B harnesses preserve as input |
 | Live documents | 23 | 14 gate IDs in `SKILL_AUTHORING.md`, 6 versions or measurements in `PLAN.md`, 3 decision IDs in `TEMPLATE-REWRITE.md` |
 | Stylesheet | 1 | a numeric CSS value |
-| Tell-shaped example | 1 | the inline `## 5.5` in `SKILL-HARDENING.md` |
+| Tell-shaped example | 1 | the inline bare-numeral heading example in `SKILL-HARDENING.md` |
 
 The only warning that names a writing defect is the last row. The rest are a
-version string (`Opus 5.5`, `bash 3.2`, `opencode 2.2`), a measurement
-(`0.2`, `0.6`, `0.005`), an identifier (`G1`, `D1`, `E3`, a commit hash), or a
-frozen record. The front door's rule applies: a warning on a real version or
-identifier is read and left alone, and it needs no `LEXICON` entry.
+version string (a model, a shell, or a tool release), a measurement (a
+temperature, a probability, or a score), an identifier (a gate ID, a decision
+ID, or a commit hash), or a frozen record. The front door's rule applies: a
+warning on a real version or identifier is read and left alone, and it needs no
+`LEXICON` entry.
 
 ## Prose notes: 231
 
@@ -82,3 +83,10 @@ The same sweep found record drift outside the writing scope: the `PLAN.md` rows
 for `0101`, `0102`, `0106`, `0110`, `0111`, and `0113` disagree with their
 READMEs, and `mdBook/src/SUMMARY.md` stops its plan list at `0083`. Both are
 queued in `plan/0112` rather than folded into this milestone.
+
+## Result
+
+After the edits, `host-lint --all` reports 501 naming warnings and 225 prose
+notes. The removed warning is the tell-shaped example in `SKILL-HARDENING.md`.
+The six notes on the stale early documents are gone, and the findings document
+adds none of its own.
