@@ -1800,3 +1800,27 @@
     evidence = the plan's Dispositions section records 502 naming warnings, 424 issue-reference findings and 231 prose notes as read; host-lint --all has zero flags; host-lifecycle prose is clean; the refs sweep count is named
     tool = host-lifecycle@0.64.1
     recorded = 2026-12-05
+
+[receipt "plan/0115#findings"]
+    disposition = done
+    verify = `plan/0115-writing-trope-audit/findings.md` classifies all 502 warnings and all 231 notes with counts that sum to the reported totals; it names every live-surface trope, its disposition, and the debt that needs a release
+    inputs = plan/0115-writing-trope-audit/findings.md
+    evidence = classified all 502 naming warnings (276 JSON, 44 Python, 15 transcripts, 1 CSS, 76 record, 66 fixture, 23 live identifiers, 1 tell-shaped example) and all 231 prose notes (202 record, 10 index, 10 functional lists, 6 stale early docs, 2 conditional anaphora, 1 real range); the per-file TSVs are in bench/; the live-surface and debt tables are recorded
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+
+[receipt "plan/0115#live-prose"]
+    disposition = done
+    verify = the counting preamble and the second negative parallelism leave `AGENTS.md`; the four early documents carry a historical banner and sentence-case headings; the template README and the entrance README describe bare stores with worktrees and the current skill set; `host-lifecycle entrance --check .` is green; `host-lifecycle prose .` is clean; the template pointer and the entrance pin are pushed
+    inputs = AGENTS.md, BOOTSTRAP.md, CI-PIPELINE.md, FORMAL-SPEC.md, SKILL-HARDENING.md, host-template/README.md, software/host/main/README.md
+    evidence = AGENTS.md lost the counting preamble and the second negative parallelism (c3b59418); the four early documents carry historical banners and sentence-case headings; the template README is 0903cff and the entrance c38bc10, both pushed; entrance --check and prose are green
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
+
+[receipt "plan/0115#record"]
+    disposition = done
+    verify = `PLAN.md` carries the row; `MEMORY.md` records the audit; `plan/0112` carries the release-bound rows this audit found; `host-lifecycle validate plan/` and `host-lifecycle book --check .` are green; `host-lifecycle software --check .` is exit 0
+    inputs = PLAN.md, MEMORY.md, plan/0112-suite-debt-queue/README.md
+    evidence = PLAN row added (6486466b); plan/0112 rows 13-14 queued (dee37f98); MEMORY records the audit (9591111f); validate plan/ ok, book --check ok, software --check exit 0 with 0 HAZARD
+    tool = host-lifecycle@0.64.1
+    recorded = 2026-12-05
