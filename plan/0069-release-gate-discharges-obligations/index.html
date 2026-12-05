@@ -258,17 +258,17 @@ install it. host-prove is not needed (the gate runs no <code>--rederive</code>).
 release, no staging. Operator confirm.</li>
 </ol>
 <h2 id="build-sequence"><a class="header" href="#build-sequence">Build sequence</a></h2>
-<h3 id="add-discharge-gate"><a class="header" href="#add-discharge-gate">Add the component-scoped obligations gate</a></h3>
+<h3 id="add-discharge-gate"><a class="header" href="#add-discharge-gate">Add discharge gate</a></h3>
 <ul>
 <li>verify: cd software/host-lifecycle/main &amp;&amp; cargo test manifest_staleness</li>
 <li>inputs: software/host-lifecycle/main/src/main.rs</li>
 </ul>
-<h3 id="generalize-pin-bump"><a class="header" href="#generalize-pin-bump">Generalize the carried-pin prompt</a></h3>
+<h3 id="generalize-pin-bump"><a class="header" href="#generalize-pin-bump">Generalize pin bump</a></h3>
 <ul>
 <li>verify: cd software/host-lifecycle/main &amp;&amp; cargo test template_pin_bump</li>
 <li>inputs: software/host-lifecycle/main/src/main.rs</li>
 </ul>
-<h3 id="release-and-repin"><a class="header" href="#release-and-repin">Release and re-pin</a></h3>
+<h3 id="release-and-repin"><a class="header" href="#release-and-repin">Release and repin</a></h3>
 <ul>
 <li>depends: #add-discharge-gate, #generalize-pin-bump</li>
 <li>verify: attested operator</li>

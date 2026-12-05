@@ -232,14 +232,14 @@ in the per-project LEXICON, hold for the prose lane. The doctrine is met, not ch
 host-template carries no new UPGRADING entry; an adopter reads the corrected behaviour on
 the next host-lint bump.</p>
 <h2 id="build-sequence"><a class="header" href="#build-sequence">Build sequence</a></h2>
-<h3 id="settle-by-data"><a class="header" href="#settle-by-data">Settle the approach with data</a></h3>
+<h3 id="settle-by-data"><a class="header" href="#settle-by-data">Settle by data</a></h3>
 <p>Settle the lane-consistency reading, the surgical word-boundary semantics, and the abuse
 question with a recorded Qwen-3.5-4B run, in <code>gather-data.md</code>, run direct against rope with
 a real system prompt and non-contaminated options.</p>
 <ul>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="extend-mask"><a class="header" href="#extend-mask">Extend the mask to the prose lane</a></h3>
+<h3 id="extend-mask"><a class="header" href="#extend-mask">Extend mask</a></h3>
 <p>Thread the sanctioned phrases into <code>scan_prose_text</code> and <code>run_docs</code>, mask the document
 before the per-tell scan and the density score, and report each surviving tell from the
 original text. Regression tests pin the behaviour: a declared phrase clears the trope
@@ -249,14 +249,14 @@ leaves the scan unchanged, and the density score drops by the masked phrase alon
 <li>depends: #settle-by-data</li>
 <li>verify: cd software/host-lint/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="readme-claim"><a class="header" href="#readme-claim">Reconcile the README claim</a></h3>
+<h3 id="readme-claim"><a class="header" href="#readme-claim">README claim</a></h3>
 <p>Add <code>--prose</code> and <code>--docs</code> to the masked-modes wording so the "in any mode" claim holds.
 host-lint prose stays clean.</p>
 <ul>
 <li>depends: #extend-mask</li>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="release-and-close"><a class="header" href="#release-and-close">Release, re-pin, and close</a></h3>
+<h3 id="release-and-close"><a class="header" href="#release-and-close">Release and close</a></h3>
 <p>Release host-lint with the change class that removes findings, re-pin <code>.host-software</code>,
 bump the CI install revisions, and close issue #16. The released binary gates green and the
 whole suite is green.</p>

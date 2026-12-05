@@ -221,12 +221,12 @@ outside that set.</li>
 <ul>
 <li>band</li>
 </ul>
-<h3 id="template-hooks"><a class="header" href="#template-hooks">The template is guarded at its own commits</a></h3>
+<h3 id="template-hooks"><a class="header" href="#template-hooks">Template hooks</a></h3>
 <ul>
 <li>verify: the template repository carries the same commit hooks every other repository under this methodology carries; a commit staging spine text that flags is refused there rather than reported later; the installer reaches a template held as a submodule rather than only the host and its materialized worktrees</li>
 <li>depends: none</li>
 </ul>
-<h3 id="template-naming-ci"><a class="header" href="#template-naming-ci">The naming lane runs in the template's continuous integration</a></h3>
+<h3 id="template-naming-ci"><a class="header" href="#template-naming-ci">Template naming CI</a></h3>
 <ul>
 <li>verify: the template's own workflow runs the naming audit beside the prose audit over its tracked files, and a planted spine tell reddens it; the second line holds when the first is bypassed</li>
 <li>depends: #template-hooks</li>
@@ -235,7 +235,7 @@ outside that set.</li>
 <ul>
 <li>band</li>
 </ul>
-<h3 id="spine-addresses-adopter"><a class="header" href="#spine-addresses-adopter">The spine addresses the project that holds it</a></h3>
+<h3 id="spine-addresses-adopter"><a class="header" href="#spine-addresses-adopter">Spine addresses adopter</a></h3>
 <ul>
 <li>verify: every sentence in the spine addresses the project holding it, so the text reads correctly once rendered into an adopter; the orientation a template reader needs moves to a file outside the render</li>
 <li>depends: #template-hooks</li>
@@ -244,37 +244,37 @@ outside that set.</li>
 <ul>
 <li>band</li>
 </ul>
-<h3 id="spine-render"><a class="header" href="#spine-render">A project's manual is rendered</a></h3>
+<h3 id="spine-render"><a class="header" href="#spine-render">Spine render</a></h3>
 <ul>
 <li>verify: <code>spine --render</code> writes the root manual and structure map from the template at the stamped revision followed by the project's own fragment; a second run yields identical bytes; a project carrying no fragment renders the spine alone</li>
 <li>depends: #spine-addresses-adopter</li>
 </ul>
-<h3 id="spine-check"><a class="header" href="#spine-check">The render is re-derived, not asserted</a></h3>
+<h3 id="spine-check"><a class="header" href="#spine-check">Spine check</a></h3>
 <ul>
 <li>verify: <code>spine --check</code> re-renders and compares byte for byte, exits non-zero on any drift, prints the resolved executable path and version so the deriving binary is named rather than inferred, and fails closed when the template is absent or unreadable rather than reporting clean</li>
 <li>depends: #spine-render</li>
 </ul>
-<h3 id="stamp-spine-hash"><a class="header" href="#stamp-spine-hash">The stamp names bytes</a></h3>
+<h3 id="stamp-spine-hash"><a class="header" href="#stamp-spine-hash">Stamp spine hash</a></h3>
 <ul>
 <li>verify: the stamp carries the rendered file's digest, written by the tool and never by hand, so a cold read establishes what text the project holds; a stamp lacking the field is migrated once rather than refused</li>
 <li>depends: #spine-render</li>
 </ul>
-<h3 id="verify-recheck-clause"><a class="header" href="#verify-recheck-clause">The check is protected core</a></h3>
+<h3 id="verify-recheck-clause"><a class="header" href="#verify-recheck-clause">Verify recheck clause</a></h3>
 <ul>
 <li>verify: the clause runs in the verify phase's recheck, refuses a skip receipt outright, and carries no waiver key and no advisory tier; a hand-edited manual re-opens the verify receipt and stops a release at its first step, proven on a tree rather than only in a fixture</li>
 <li>depends: #spine-check, #stamp-spine-hash</li>
 </ul>
-<h3 id="reconcile-fragment"><a class="header" href="#reconcile-fragment">The fragment cannot become a second source</a></h3>
+<h3 id="reconcile-fragment"><a class="header" href="#reconcile-fragment">Reconcile fragment</a></h3>
 <ul>
 <li>verify: reconcile reads the fragment and reports a restatement of any concept that has a spine home, so the paraphrase that produced zero shared lines here is caught rather than silently accepted</li>
 <li>depends: #spine-render</li>
 </ul>
-<h3 id="acceptance"><a class="header" href="#acceptance">The loop survives a weak reader</a></h3>
+<h3 id="acceptance"><a class="header" href="#acceptance">Acceptance</a></h3>
 <ul>
 <li>verify: the render and check outputs are put in front of a materially weaker model together with the exit code, and one correct next action comes back; where the local model cannot be driven the substitution is recorded and the claim is left unproven rather than asserted</li>
 <li>depends: #spine-check</li>
 </ul>
-<h3 id="release-host-lifecycle"><a class="header" href="#release-host-lifecycle">The mechanism ships</a></h3>
+<h3 id="release-host-lifecycle"><a class="header" href="#release-host-lifecycle">Release host-lifecycle</a></h3>
 <ul>
 <li>verify: released through the tool-carried sequence authorized by call/0053, the artifact re-derived in its recorded toolchain, the pin and the release receipt recorded, and the component pushed before the host commit that pins it</li>
 <li>depends: #verify-recheck-clause, #reconcile-fragment, #template-naming-ci, #acceptance</li>
@@ -283,12 +283,12 @@ outside that set.</li>
 <ul>
 <li>band</li>
 </ul>
-<h3 id="migrate-this-repo"><a class="header" href="#migrate-this-repo">This repository holds the spine</a></h3>
+<h3 id="migrate-this-repo"><a class="header" href="#migrate-this-repo">Migrate this repo</a></h3>
 <ul>
 <li>verify: the root manual is the render; this project's own text lives in its fragment and restates no spine rule; <code>spine --check</code> is clean here; the rendered files carry zero findings at the flagging and the warning tier both</li>
 <li>depends: #release-host-lifecycle</li>
 </ul>
-<h3 id="ledger-entry"><a class="header" href="#ledger-entry">Adopters are told once, structurally</a></h3>
+<h3 id="ledger-entry"><a class="header" href="#ledger-entry">Ledger entry</a></h3>
 <ul>
 <li>verify: one ledger entry whose action is structural rather than prose, whose condition tests the adopter's own tree, and which can actually fail; proven against a binary built before the change</li>
 <li>depends: #migrate-this-repo</li>

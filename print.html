@@ -5596,13 +5596,13 @@ cannot run the coverage check itself.</li>
 <h2 id="build-sequence"><a class="header" href="#build-sequence">Build sequence</a></h2>
 <p>The build sequence as a task graph (plan/0042). Each entry is an anchored task, the
 chain is linear, and each task carries a receipt in <code>.host-task-receipts</code>.</p>
-<h3 id="settle-open-decisions"><a class="header" href="#settle-open-decisions">Settle the open decisions by review</a></h3>
+<h3 id="settle-open-decisions"><a class="header" href="#settle-open-decisions">Settle open decisions</a></h3>
 <p>Settle the open decisions by adversarial review, recorded in a design-review
 subdoc with a proceed verdict.</p>
 <ul>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="add-front-door-generator"><a class="header" href="#add-front-door-generator">Add the front-door generator</a></h3>
+<h3 id="add-front-door-generator"><a class="header" href="#add-front-door-generator">Add front-door generator</a></h3>
 <p>Add the <code>front-door</code> and <code>front-door --check</code> subcommands to host-lifecycle: phase
 coverage against <code>lifecycle.manifest</code>, tool coverage against the <code>.host-software</code>
 <code>[verification]</code> drivers plus the lifecycle engine, and byte-exact generation of the
@@ -5612,7 +5612,7 @@ source). The unit tests pass.</p>
 <li>depends: #settle-open-decisions</li>
 <li>verify: cd software/host-lifecycle/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="section-and-regenerate"><a class="header" href="#section-and-regenerate">Bring the front door in line</a></h3>
+<h3 id="section-and-regenerate"><a class="header" href="#section-and-regenerate">Section and regenerate</a></h3>
 <p>Add the omitted <code>release</code> phase, confirm every wired tool is named, regenerate the
 <code>.host</code> stamp block, and write the seed stamp, so <code>front-door --check</code> is clean, the
 README reads unchanged in meaning, and <code>host-lifecycle prose</code> is clean.</p>
@@ -5620,7 +5620,7 @@ README reads unchanged in meaning, and <code>host-lifecycle prose</code> is clea
 <li>depends: #add-front-door-generator</li>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="wire-the-check"><a class="header" href="#wire-the-check">Wire the front-door check</a></h3>
+<h3 id="wire-the-check"><a class="header" href="#wire-the-check">Wire the check</a></h3>
 <p>Wire <code>front-door --check</code> as a step in the agentic-host CI (the reproducible-build
 job), where the spine sources are materialized, so a spine move that stales the front
 door is caught (a deliberately staled section fails the check). It is a separate step,
@@ -5812,7 +5812,7 @@ host root exits non-zero.</li>
 <h2 id="build-sequence-1"><a class="header" href="#build-sequence-1">Build sequence</a></h2>
 <p>The build sequence as a task graph (plan/0042): each entry is an anchored task.
 The chain is linear, and each task carries a receipt in <code>.host-task-receipts</code>.</p>
-<h3 id="gather-data"><a class="header" href="#gather-data">Gather the failure-form data</a></h3>
+<h3 id="gather-data"><a class="header" href="#gather-data">Gather data</a></h3>
 <p>Show the 4B the footgun and the candidate failure forms (usage to stderr with a
 non-zero exit, a distinct error message, with and without the did-you-mean hint),
 and record which form it recovers from. The recorded data note names the chosen
@@ -5820,7 +5820,7 @@ form.</p>
 <ul>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="implement-fail-closed"><a class="header" href="#implement-fail-closed">Implement the fail-closed next</a></h3>
+<h3 id="implement-fail-closed"><a class="header" href="#implement-fail-closed">Implement fail-closed</a></h3>
 <p>Implement the fail-closed <code>next</code> with the chosen form and the unit test, so <code>next .</code>
 exits non-zero while <code>next plan</code> still prints the correct next number.</p>
 <ul>
@@ -6343,7 +6343,7 @@ on its input), refined by the code review in <code>code-review.md</code>, folds 
 <p>The build sequence as a task graph (plan/0042), each entry an anchored task carrying a
 receipt. The tool gains the stanza first, then the spine documents it, then agentic-host
 moves to it, so no state is half-migrated.</p>
-<h3 id="settle-open-decisions"><a class="header" href="#settle-open-decisions">Settle the open decisions by review</a></h3>
+<h3 id="settle-open-decisions"><a class="header" href="#settle-open-decisions">Settle open decisions</a></h3>
 <p>Settle the declaration form, the concept-set model, the reconcile relationship, and the
 spine reconciliation by adversarial review, recorded in <code>design-review.md</code> with the operator
 re-cut that expands the milestone, designs out the marker-break with the <code>[entrance]</code> stanza,
@@ -6351,7 +6351,7 @@ and reaches any document by path under a global-singleton constraint.</p>
 <ul>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="implement-entrance"><a class="header" href="#implement-entrance">Implement the entrance generalization</a></h3>
+<h3 id="implement-entrance"><a class="header" href="#implement-entrance">Implement entrance</a></h3>
 <p>Parse the singleton <code>[entrance]</code> stanza (one per project, the member, the <code>document</code> path
 defaulting to <code>README.md</code>, the <code>restates</code> concept set with a <code>true</code> sentinel and a closed
 vocabulary), resolve the document within the member's worktree, route the declared concepts
@@ -6365,7 +6365,7 @@ name.</p>
 <li>depends: #settle-open-decisions</li>
 <li>verify: cd software/host-lifecycle/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="spine-doctrine"><a class="header" href="#spine-doctrine">Add the spine doctrine and the ledger entry</a></h3>
+<h3 id="spine-doctrine"><a class="header" href="#spine-doctrine">Spine doctrine</a></h3>
 <p>Replace the <code>front-door = true</code> prose in host-template (<code>CLAUDE.md</code> and <code>UPGRADING.md</code>) with
 the <code>[entrance]</code> stanza, document its <code>document</code> and <code>restates</code> fields, add the entrance
 doctrine (an entrance is a declared self-contained document held to the spine, the standalone
@@ -6376,7 +6376,7 @@ per-member marker to the stanza, whose verify post-condition holds <code>entranc
 <li>depends: #implement-entrance</li>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="migrate-agentic-host"><a class="header" href="#migrate-agentic-host">Move agentic-host to the stanza</a></h3>
+<h3 id="migrate-agentic-host"><a class="header" href="#migrate-agentic-host">Migrate agentic-host</a></h3>
 <p>Migrate agentic-host's <code>.host-software</code> from <code>entrance = true</code> to the <code>[entrance]</code> stanza,
 adopt the host-template revision, and confirm <code>entrance --check</code>, <code>reconcile</code>, and
 <code>software --check</code> stay green on the new declaration.</p>
@@ -6384,7 +6384,7 @@ adopt the host-template revision, and confirm <code>entrance --check</code>, <co
 <li>depends: #spine-doctrine</li>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="validate-4b"><a class="header" href="#validate-4b">Validate at the weak-agent bar</a></h3>
+<h3 id="validate-4b"><a class="header" href="#validate-4b">Validate 4B</a></h3>
 <p>Validate the stanza ergonomics and an entrance use case (a member that declares a concept
 subset and a non-README document) with a recorded Qwen-3.5-4B run that confirms the
 singleton, the <code>document</code> path, and the sentinel-and-vocabulary guards.</p>
@@ -6392,7 +6392,7 @@ singleton, the <code>document</code> path, and the sentinel-and-vocabulary guard
 <li>depends: #migrate-agentic-host</li>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="release-and-re-pin"><a class="header" href="#release-and-re-pin">Release, re-pin, and record</a></h3>
+<h3 id="release-and-re-pin"><a class="header" href="#release-and-re-pin">Release and re-pin</a></h3>
 <p>Release host-lifecycle, bump the host-template pointer, re-pin <code>.host-software</code>, record the
 receipts and a <code>call/</code> decision that supersedes the scope of <code>call/0026</code> and carries
 <code>call/0027</code> to completion, and bump the CI install pins. The released binary gates green and
@@ -6401,7 +6401,7 @@ the whole suite is green.</p>
 <li>depends: #validate-4b</li>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="retire-shim"><a class="header" href="#retire-shim">Retire the legacy per-member marker</a></h3>
+<h3 id="retire-shim"><a class="header" href="#retire-shim">Retire shim</a></h3>
 <p>Retire the deprecate-then-retire shim: a surviving per-member <code>front-door = true</code> or
 <code>entrance = true</code> becomes a loud problem in every consumer, never the entrance. Add the spine
 retirement doctrine and an adopter <code>UPGRADING</code> entry, gated so the live spine no longer teaches
@@ -6743,14 +6743,14 @@ in the per-project LEXICON, hold for the prose lane. The doctrine is met, not ch
 host-template carries no new UPGRADING entry; an adopter reads the corrected behaviour on
 the next host-lint bump.</p>
 <h2 id="build-sequence-4"><a class="header" href="#build-sequence-4">Build sequence</a></h2>
-<h3 id="settle-by-data"><a class="header" href="#settle-by-data">Settle the approach with data</a></h3>
+<h3 id="settle-by-data"><a class="header" href="#settle-by-data">Settle by data</a></h3>
 <p>Settle the lane-consistency reading, the surgical word-boundary semantics, and the abuse
 question with a recorded Qwen-3.5-4B run, in <code>gather-data.md</code>, run direct against rope with
 a real system prompt and non-contaminated options.</p>
 <ul>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="extend-mask"><a class="header" href="#extend-mask">Extend the mask to the prose lane</a></h3>
+<h3 id="extend-mask"><a class="header" href="#extend-mask">Extend mask</a></h3>
 <p>Thread the sanctioned phrases into <code>scan_prose_text</code> and <code>run_docs</code>, mask the document
 before the per-tell scan and the density score, and report each surviving tell from the
 original text. Regression tests pin the behaviour: a declared phrase clears the trope
@@ -6760,14 +6760,14 @@ leaves the scan unchanged, and the density score drops by the masked phrase alon
 <li>depends: #settle-by-data</li>
 <li>verify: cd software/host-lint/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="readme-claim"><a class="header" href="#readme-claim">Reconcile the README claim</a></h3>
+<h3 id="readme-claim"><a class="header" href="#readme-claim">README claim</a></h3>
 <p>Add <code>--prose</code> and <code>--docs</code> to the masked-modes wording so the "in any mode" claim holds.
 host-lint prose stays clean.</p>
 <ul>
 <li>depends: #extend-mask</li>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="release-and-close"><a class="header" href="#release-and-close">Release, re-pin, and close</a></h3>
+<h3 id="release-and-close"><a class="header" href="#release-and-close">Release and close</a></h3>
 <p>Release host-lint with the change class that removes findings, re-pin <code>.host-software</code>,
 bump the CI install revisions, and close issue #16. The released binary gates green and the
 whole suite is green.</p>
@@ -6893,7 +6893,7 @@ lanes, is met rather than changed, so host-template carries no new UPGRADING ent
 reads the corrected behaviour on the next host-lifecycle bump. The meta-repo prose CI pins
 (host-template, host) move to v0.30.1 so their own prose gate runs the same engine.</p>
 <h2 id="build-sequence-5"><a class="header" href="#build-sequence-5">Build sequence</a></h2>
-<h3 id="reproduce"><a class="header" href="#reproduce">Diagnose and reproduce</a></h3>
+<h3 id="reproduce"><a class="header" href="#reproduce">Reproduce</a></h3>
 <p>Build a minimal fixture (a tracked doc whose ai-diction noun is declared in a sibling LEXICON)
 and confirm the divergence: standalone <code>host-lint --docs</code> masks the phrase and exits clean,
 while <code>host-lifecycle prose</code> warns and exits non-zero on the same repo. Trace the root cause
@@ -6901,7 +6901,7 @@ to the embedded crate revision whose <code>scan_prose_text</code> takes no allow
 <ul>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="share-engine"><a class="header" href="#share-engine">Share host-lint's docs engine into the library</a></h3>
+<h3 id="share-engine"><a class="header" href="#share-engine">Share engine</a></h3>
 <p>Move <code>Lexicon</code>, <code>load_lexicon</code>, and <code>run_docs</code> into the <code>host_lint</code> library as public items;
 have the binary call them; make <code>run_docs</code> return a <code>Result</code>. Regression tests pin the loader
 and the masked walk. host-lint's CLI behavior stays identical, and clippy is clean.</p>
@@ -6909,7 +6909,7 @@ and the masked walk. host-lint's CLI behavior stays identical, and clippy is cle
 <li>depends: #reproduce</li>
 <li>verify: cd software/host-lint/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="consume-engine"><a class="header" href="#consume-engine">host-lifecycle consumes the shared engine</a></h3>
+<h3 id="consume-engine"><a class="header" href="#consume-engine">Consume engine</a></h3>
 <p>Bump the host-lint dependency to v0.10.2, rewrite <code>prose_audit</code> to call the shared loader and
 walk, and add the LEXICON-masking regression test. The rebuilt binary clears the fixture: a
 declared phrase exits clean, an undeclared occurrence still warns.</p>
@@ -6917,7 +6917,7 @@ declared phrase exits clean, an undeclared occurrence still warns.</p>
 <li>depends: #share-engine</li>
 <li>verify: cd software/host-lifecycle/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="vendor-v2"><a class="header" href="#vendor-v2">Regenerate the vendor bundle for the moved dependency</a></h3>
+<h3 id="vendor-v2"><a class="header" href="#vendor-v2">Vendor v2</a></h3>
 <p>Produce <code>vendor-v2</code> from host-lint's manifest synced with host-lifecycle's, covering host-lint
 v0.10.2's source, publish it, and re-pin host-lifecycle's <code>deps-bundle</code>. The offline
 <code>--network none</code> release build reproduces the canonical hash.</p>
@@ -6925,7 +6925,7 @@ v0.10.2's source, publish it, and re-pin host-lifecycle's <code>deps-bundle</cod
 <li>depends: #consume-engine</li>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="release-and-close"><a class="header" href="#release-and-close">Re-pin, bump CI, and close</a></h3>
+<h3 id="release-and-close"><a class="header" href="#release-and-close">Release and close</a></h3>
 <p>Release host-lint v0.10.2 and host-lifecycle v0.30.1, re-pin <code>.host-software</code>, bump the five CI
 install revisions, record the release receipts, and close the issue. <code>software --check</code> is
 clean and the whole suite is green.</p>
@@ -7035,28 +7035,28 @@ declares <code>requires</code> the new host-lifecycle version (an adopter on the
 removes the stale generated <code>docs/</code> and <code>book/</code> trees. An adopter records it with
 <code>host-lifecycle upgrade --record</code>, so the step is tool-carried and the stamp is never hand-edited.</p>
 <h2 id="build-sequence-6"><a class="header" href="#build-sequence-6">Build sequence</a></h2>
-<h3 id="decide-layout"><a class="header" href="#decide-layout">Decide the layout with data and the cast</a></h3>
+<h3 id="decide-layout"><a class="header" href="#decide-layout">Decide layout</a></h3>
 <p>Settle where generated output lives, against the real qwen3.5-4b (rope, true system prompt) and
 the five personas. The acceptance test confirms the weak agent sees <code>docs/</code> safe under the new
 layout and endangered under the old one.</p>
 <ul>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="book-generator"><a class="header" href="#book-generator">Move the book generator to mdBook/</a></h3>
+<h3 id="book-generator"><a class="header" href="#book-generator">Book generator</a></h3>
 <p>Re-point <code>write_book</code> and <code>book_toml</code> to <code>mdBook/src</code> and <code>mdBook/out</code>, and follow the rename
 through the user-facing strings and the tests. The build runs from the root unchanged.</p>
 <ul>
 <li>depends: #decide-layout</li>
 <li>verify: cd software/host-lifecycle/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="spine-and-ledger"><a class="header" href="#spine-and-ledger">Update the spine and the adopter ledger</a></h3>
+<h3 id="spine-and-ledger"><a class="header" href="#spine-and-ledger">Spine and ledger</a></h3>
 <p>Update <code>host-template/STRUCTURE.md</code> doctrine and <code>.gitignore</code>, and add the independent,
 version-gated, fail-safe <code>UPGRADING</code> entry with a machine-checkable verify.</p>
 <ul>
 <li>depends: #book-generator</li>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="repoint-agentic-host"><a class="header" href="#repoint-agentic-host">Re-point agentic-host and clean the old trees</a></h3>
+<h3 id="repoint-agentic-host"><a class="header" href="#repoint-agentic-host">Repoint agentic-host</a></h3>
 <p>Swap agentic-host's <code>.gitignore</code> to <code>/book.toml</code> and <code>/mdBook/</code>, point <code>mdbook.yml</code> publishing at
 <code>mdBook/out</code>, remove the stale generated <code>docs/</code> and <code>book/</code>, and regenerate the site locally to
 confirm it builds.</p>
@@ -7064,7 +7064,7 @@ confirm it builds.</p>
 <li>depends: #book-generator</li>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="release-and-verify"><a class="header" href="#release-and-verify">Release, adopt, and verify the whole suite</a></h3>
+<h3 id="release-and-verify"><a class="header" href="#release-and-verify">Release and verify</a></h3>
 <p>Release host-lifecycle, re-pin <code>.host-software</code>, record the release receipt, bump the CI install
 pins, adopt the new spine revision on agentic-host through the ledger, and confirm the whole suite
 is green and that the Site workflow serves <code>mdBook/out</code>.</p>
@@ -7136,27 +7136,27 @@ doc scanned, a new untracked doc scanned, a gitignored generated doc excluded.</
 unstaged doc with an error, it said the new working-tree walk catches it in every run, and the old
 tracked-only walk misses it in every run. The five cast personas confirmed the change serves them.</p>
 <h2 id="build-sequence-7"><a class="header" href="#build-sequence-7">Build sequence</a></h2>
-<h3 id="investigate-decide"><a class="header" href="#investigate-decide">Investigate and decide</a></h3>
+<h3 id="investigate-decide"><a class="header" href="#investigate-decide">Investigate decide</a></h3>
 <p>Reproduce the skip, confirm it is intentional and that staging closes it, and weigh fix against the
 documented workaround through the cast. Operator chose to widen the walk.</p>
 <ul>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="scan-working-tree"><a class="header" href="#scan-working-tree">Scan the authored working tree</a></h3>
+<h3 id="scan-working-tree"><a class="header" href="#scan-working-tree">Scan working tree</a></h3>
 <p>Widen <code>run_docs</code> to <code>git ls-files</code> plus <code>git ls-files --others --exclude-standard</code>; the per-file
 logic and the gitignore exclusion are unchanged. A unit test pins the three cases.</p>
 <ul>
 <li>depends: #investigate-decide</li>
 <li>verify: cd software/host-lint/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="validate"><a class="header" href="#validate">Validate with Fen and the cast</a></h3>
+<h3 id="validate"><a class="header" href="#validate">Validate</a></h3>
 <p>Confirm the fix end to end (untracked caught, generated excluded, CI unchanged) and at the weak-agent
 bar with the real qwen3.5-4b, and consult the cast.</p>
 <ul>
 <li>depends: #scan-working-tree</li>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="release-cascade"><a class="header" href="#release-cascade">Release host-lint and cascade host-lifecycle</a></h3>
+<h3 id="release-cascade"><a class="header" href="#release-cascade">Release cascade</a></h3>
 <p>Re-derive the kani digests before tagging (the <code>src/lib.rs</code> edit stales them), release host-lint,
 bump host-lifecycle's host-lint dependency, regenerate the offline bundle as <code>vendor-v3</code>, release
 host-lifecycle, and re-pin <code>.host-software</code>.</p>
@@ -7164,7 +7164,7 @@ host-lifecycle, and re-pin <code>.host-software</code>.</p>
 <li>depends: #validate</li>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="close-and-verify"><a class="header" href="#close-and-verify">Re-pin, close, and verify the suite</a></h3>
+<h3 id="close-and-verify"><a class="header" href="#close-and-verify">Close and verify</a></h3>
 <p>Bump the CI install pins, record the receipts, close the issue, and confirm the whole suite is green.</p>
 <ul>
 <li>depends: #release-cascade</li>
@@ -7274,14 +7274,14 @@ the project-local instance of the spine rule, not the fix.</p>
 re-derivation runs on <code>/mnt/c</code>; the causes were host-prove not on PATH and the wrong directory. This
 stays local, since it is this host's own record, not methodology.</p>
 <h2 id="build-sequence-8"><a class="header" href="#build-sequence-8">Build sequence</a></h2>
-<h3 id="diagnose-audit"><a class="header" href="#diagnose-audit">Diagnose, audit, and decide</a></h3>
+<h3 id="diagnose-audit"><a class="header" href="#diagnose-audit">Diagnose audit</a></h3>
 <p>Reproduce the false ENOENT, prove the local re-derivation runs once host-prove is on PATH and pointed
 at the crate root, audit the missed install step and the misdiagnosis, and settle the migration shape
 with the cast.</p>
 <ul>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="validate-strictness"><a class="header" href="#validate-strictness">Validate the gate strictness with Fen</a></h3>
+<h3 id="validate-strictness"><a class="header" href="#validate-strictness">Validate strictness</a></h3>
 <p>Put the gate check to the real qwen3.5-4b with neutral framing: a PATH probe is insufficient (six of
 eight), a recorded pass on the current code is best (eight of eight). The gate checks runnability that
 executes plus an earned, current digest.</p>
@@ -7289,14 +7289,14 @@ executes plus an earned, current digest.</p>
 <li>depends: #diagnose-audit</li>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="runnability-gate"><a class="header" href="#runnability-gate">The runnability gate in host-lifecycle</a></h3>
+<h3 id="runnability-gate"><a class="header" href="#runnability-gate">Runnability gate</a></h3>
 <p><code>software --check</code> probes that a declared rung's re-deriver executes and HAZARDs when it cannot. Unit
 tests cover a declared rung with a runnable driver, with a missing driver, and with no declared rung.</p>
 <ul>
 <li>depends: #validate-strictness</li>
 <li>verify: cd software/host-lifecycle/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="spine-and-release"><a class="header" href="#spine-and-release">Spine doctrine, ledger, and release</a></h3>
+<h3 id="spine-and-release"><a class="header" href="#spine-and-release">Spine and release</a></h3>
 <p>Generalize the host-template doctrine and add the independent, version-gated <code>UPGRADING</code> entry. Release
 host-lifecycle, re-pin <code>.host-software</code>, advance the host-template pointer so the entry is PENDING, and
 correct the memory. The migration is now built and published; adopting it on this host is its own step.</p>
@@ -7304,7 +7304,7 @@ correct the memory. The migration is now built and published; adopting it on thi
 <li>depends: #runnability-gate</li>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="adopt"><a class="header" href="#adopt">agentic-host adopts the entry</a></h3>
+<h3 id="adopt"><a class="header" href="#adopt">Adopt</a></h3>
 <p>On the operator's trigger, "Read and follow https://github.com/connollydavid/host to keep this
 repository an agentic project," adopt like any project: record the ledger entry, install host-prove in
 the fresh-clone setup and the CI that runs <code>software --check</code>, bump the CI host-lifecycle pins, and
@@ -7452,27 +7452,27 @@ as the engineering-geometry summary fields, goes to the cast rather than a pass 
 <p>The build runs as an anchored task graph (plan/0042): each task carries a receipt in
 <code>.host-task-receipts</code>, and a downstream task stays pending until its prerequisites carry receipts.
 The order lives in the <code>depends</code> edges rather than the names. The scaffold and the embed are done.</p>
-<h3 id="scaffold-workspace"><a class="header" href="#scaffold-workspace">Scaffold the workspace</a></h3>
+<h3 id="scaffold-workspace"><a class="header" href="#scaffold-workspace">Scaffold workspace</a></h3>
 <p>Author the Cargo workspace on the pinned toolchain. The <code>host-reference-core</code> library carries the
 <code>Normalizer</code> trait and the two-layer types, and a thin CLI sits over it.</p>
 <ul>
 <li>verify: cd software/host-reference/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="embed-component"><a class="header" href="#embed-component">Embed the component</a></h3>
+<h3 id="embed-component"><a class="header" href="#embed-component">Embed component</a></h3>
 <p>Create the public repo and push the scaffold. Pin it source-only in <code>.host-software</code> and
 materialize the bare store and worktree. Record the embed and release receipts.</p>
 <ul>
 <li>depends: #scaffold-workspace</li>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="text-cheap-kinds"><a class="header" href="#text-cheap-kinds">The text-cheap kinds</a></h3>
+<h3 id="text-cheap-kinds"><a class="header" href="#text-cheap-kinds">Text-cheap kinds</a></h3>
 <p>Land the text-cheap normalisers that <code>call/0030</code> groups under the text and data and XML
 mechanisms, each with a conformance fixture that re-derives byte for byte.</p>
 <ul>
 <li>depends: #embed-component</li>
 <li>verify: cd software/host-reference/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="pluggable-foundation"><a class="header" href="#pluggable-foundation">The pluggable foundation</a></h3>
+<h3 id="pluggable-foundation"><a class="header" href="#pluggable-foundation">Pluggable foundation</a></h3>
 <p>Retrofit the text-cheap readers behind Cargo features in the CLI, the text-cheap set on by default
 and the heavier readers reserved for their own opt-in features (call/0033). Add the <code>cargo-deny</code> lane
 that denies AGPL and flags GPL. A build with no features compiles to an empty registry.</p>
@@ -7480,7 +7480,7 @@ that denies AGPL and flags GPL. A build with no features compiles to an empty re
 <li>depends: #text-cheap-kinds</li>
 <li>verify: cd software/host-reference/main &amp;&amp; cargo test &amp;&amp; cargo deny check licenses advisories</li>
 </ul>
-<h3 id="expand-prose-and-structured-readers"><a class="header" href="#expand-prose-and-structured-readers">The expanded prose and structured readers</a></h3>
+<h3 id="expand-prose-and-structured-readers"><a class="header" href="#expand-prose-and-structured-readers">Expand prose and structured readers</a></h3>
 <p>Land the documentation markups and the extra config and tabular kinds behind their features, each
 with a conformance fixture. The prose readers are reStructuredText and AsciiDoc and Org-mode and RTF
 and EPUB and BibTeX; the structured readers are TOML and the INI family and JSON Lines and the
@@ -7490,7 +7490,7 @@ in <code>readers.md</code>.</p>
 <li>depends: #pluggable-foundation</li>
 <li>verify: cd software/host-reference/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="office-mail-fixed-layout"><a class="header" href="#office-mail-fixed-layout">Office and mail and fixed-layout</a></h3>
+<h3 id="office-mail-fixed-layout"><a class="header" href="#office-mail-fixed-layout">Office mail fixed-layout</a></h3>
 <p>Land the office and mail normalisers over the shared container readers, and add the born-digital
 PDF. Each carries its fixture.</p>
 <ul>
@@ -7504,21 +7504,21 @@ normalisers and the engineering geometry of <code>call/0032</code>. Each carries
 <li>depends: #office-mail-fixed-layout</li>
 <li>verify: cd software/host-reference/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="overlay"><a class="header" href="#overlay">The overlay</a></h3>
+<h3 id="overlay"><a class="header" href="#overlay">Overlay</a></h3>
 <p>Land the Loro overlay and the write-back path over the W3C Web Annotation selectors, with the
 round-trip law proptested per kind.</p>
 <ul>
 <li>depends: #recognition-and-engineering</li>
 <li>verify: cd software/host-reference/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="spec-and-release"><a class="header" href="#spec-and-release">The spec and the release</a></h3>
+<h3 id="spec-and-release"><a class="header" href="#spec-and-release">Spec and release</a></h3>
 <p>Add the <code>.allium</code> spec with its lanes and obligations, and wire the CI. Establish the reproducible
 build with its deps-bundle, and release through <code>host-lifecycle</code>.</p>
 <ul>
 <li>depends: #overlay</li>
 <li>verify: host-lifecycle software --verify-build .</li>
 </ul>
-<h3 id="harden-untrusted-input"><a class="header" href="#harden-untrusted-input">Harden untrusted input and remediate the review</a></h3>
+<h3 id="harden-untrusted-input"><a class="header" href="#harden-untrusted-input">Harden untrusted input</a></h3>
 <p>Fold the <code>plan/0050</code> review findings back into this milestone rather than deferring them to a separate
 plan (the operator's call: a review finding is a requirement, not a descope). The must-fix cluster is
 the <code>call/0031</code> refusal contract, which the obligations manifest asserts but no reader keeps: bound the
@@ -7532,7 +7532,7 @@ for the other review cluster.</p>
 <li>depends: #spec-and-release</li>
 <li>verify: cd software/host-reference/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="consolidate-reuse"><a class="header" href="#consolidate-reuse">Consolidate the reuse findings</a></h3>
+<h3 id="consolidate-reuse"><a class="header" href="#consolidate-reuse">Consolidate reuse</a></h3>
 <p>Fold in the review's reuse and altitude observations and the view-ignores-selector deviation (the
 residuals deferred from the harden-untrusted-input pass, on the operator's call to fold both in). Move
 the duplicated reader boilerplate into shared <code>core</code> helpers: one <code>raw_tokens</code> policy for a comparable
@@ -10858,17 +10858,17 @@ install it. host-prove is not needed (the gate runs no <code>--rederive</code>).
 release, no staging. Operator confirm.</li>
 </ol>
 <h2 id="build-sequence-11"><a class="header" href="#build-sequence-11">Build sequence</a></h2>
-<h3 id="add-discharge-gate"><a class="header" href="#add-discharge-gate">Add the component-scoped obligations gate</a></h3>
+<h3 id="add-discharge-gate"><a class="header" href="#add-discharge-gate">Add discharge gate</a></h3>
 <ul>
 <li>verify: cd software/host-lifecycle/main &amp;&amp; cargo test manifest_staleness</li>
 <li>inputs: software/host-lifecycle/main/src/main.rs</li>
 </ul>
-<h3 id="generalize-pin-bump"><a class="header" href="#generalize-pin-bump">Generalize the carried-pin prompt</a></h3>
+<h3 id="generalize-pin-bump"><a class="header" href="#generalize-pin-bump">Generalize pin bump</a></h3>
 <ul>
 <li>verify: cd software/host-lifecycle/main &amp;&amp; cargo test template_pin_bump</li>
 <li>inputs: software/host-lifecycle/main/src/main.rs</li>
 </ul>
-<h3 id="release-and-repin"><a class="header" href="#release-and-repin">Release and re-pin</a></h3>
+<h3 id="release-and-repin"><a class="header" href="#release-and-repin">Release and repin</a></h3>
 <ul>
 <li>depends: #add-discharge-gate, #generalize-pin-bump</li>
 <li>verify: attested operator</li>
@@ -10936,52 +10936,52 @@ per-entry marker is an authoring-ergonomics call. A second Fen run settles it th
 plan/0066 settled the band form, rather than the author guessing.</li>
 </ul>
 <h2 id="build-sequence-12"><a class="header" href="#build-sequence-12">Build sequence</a></h2>
-<h3 id="gather-data"><a class="header" href="#gather-data">Gather the Fen data</a></h3>
+<h3 id="gather-data"><a class="header" href="#gather-data">Gather data</a></h3>
 <ul>
 <li>verify: the classification table in gather-data.md is 32 of 32 at two temperatures</li>
 </ul>
-<h3 id="skip-table-cells"><a class="header" href="#skip-table-cells">Skip table-cell numerals</a></h3>
+<h3 id="skip-table-cells"><a class="header" href="#skip-table-cells">Skip table cells</a></h3>
 <ul>
 <li>depends: #gather-data</li>
 <li>verify: cd software/host-lint/main &amp;&amp; cargo test table_cell</li>
 <li>inputs: software/host-lint/main/src/lib.rs</li>
 </ul>
-<h3 id="prose-quantity-operators"><a class="header" href="#prose-quantity-operators">Add prose-quantity operators</a></h3>
+<h3 id="prose-quantity-operators"><a class="header" href="#prose-quantity-operators">Prose quantity operators</a></h3>
 <ul>
 <li>depends: #gather-data</li>
 <li>verify: cd software/host-lint/main &amp;&amp; cargo test quantity_operators</li>
 <li>inputs: software/host-lint/main/src/lib.rs</li>
 </ul>
-<h3 id="compound-units"><a class="header" href="#compound-units">Recognise slashed compound units</a></h3>
+<h3 id="compound-units"><a class="header" href="#compound-units">Compound units</a></h3>
 <ul>
 <li>depends: #gather-data</li>
 <li>verify: cd software/host-lint/main &amp;&amp; cargo test compound_units</li>
 <li>inputs: software/host-lint/main/src/lib.rs</li>
 </ul>
-<h3 id="lexicon-domain-units"><a class="header" href="#lexicon-domain-units">Declare domain units in the LEXICON</a></h3>
+<h3 id="lexicon-domain-units"><a class="header" href="#lexicon-domain-units">LEXICON domain units</a></h3>
 <ul>
 <li>depends: #gather-data</li>
 <li>verify: cd software/host-lint/main &amp;&amp; cargo test declared_units</li>
 <li>inputs: software/host-lint/main/src/lib.rs, software/host-lint/main/src/main.rs</li>
 </ul>
-<h3 id="update-vocabulary"><a class="header" href="#update-vocabulary">Document the shapes in VOCABULARY.md</a></h3>
+<h3 id="update-vocabulary"><a class="header" href="#update-vocabulary">Update VOCABULARY</a></h3>
 <ul>
 <li>depends: #skip-table-cells, #prose-quantity-operators, #compound-units, #lexicon-domain-units</li>
 <li>verify: cd software/host-lint/main &amp;&amp; cargo test vocabulary</li>
 <li>inputs: software/host-lint/main/VOCABULARY.md</li>
 </ul>
-<h3 id="spec-and-obligations"><a class="header" href="#spec-and-obligations">Update the spec and obligations</a></h3>
+<h3 id="spec-and-obligations"><a class="header" href="#spec-and-obligations">Spec and obligations</a></h3>
 <ul>
 <li>depends: #update-vocabulary</li>
 <li>verify: cd software/host-lint/main &amp;&amp; host-lifecycle obligations host-lint.allium --tests tests</li>
 <li>inputs: software/host-lint/main/host-lint.allium, software/host-lint/main/host-lint.obligations</li>
 </ul>
-<h3 id="release-and-repin"><a class="header" href="#release-and-repin">Release and re-pin</a></h3>
+<h3 id="release-and-repin"><a class="header" href="#release-and-repin">Release and repin</a></h3>
 <ul>
 <li>depends: #spec-and-obligations</li>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="close-issue"><a class="header" href="#close-issue">Close host-lint#21</a></h3>
+<h3 id="close-issue"><a class="header" href="#close-issue">Close issue</a></h3>
 <ul>
 <li>depends: #release-and-repin</li>
 <li>verify: attested operator</li>
@@ -14537,57 +14537,57 @@ writer ships.</li>
 <h2 id="why-13"><a class="header" href="#why-13">Why</a></h2>
 <p>The dream audit had no model of the store it audits: every detector ran on every store, and remedy strings ignored the target store's write discipline. The fix grew into a design with three parts: declared detector applicability, a cross-store link graph over a tier whose in-use status is itself declared state (a tool-written, audited repo-side marker), and one confirmed/review-prompt taxonomy with split exit codes. call/0045 records the decision and the guardrails; this plan builds it.</p>
 <h2 id="build-sequence-17"><a class="header" href="#build-sequence-17">Build sequence</a></h2>
-<h3 id="gather-data"><a class="header" href="#gather-data">The convening record</a></h3>
+<h3 id="gather-data"><a class="header" href="#gather-data">Gather data</a></h3>
 <ul>
 <li>verify: gather-data.md carries the mechanism, both ballot rounds, both weak-agent matrices with their parameters, and the seven binding conditions.</li>
 </ul>
-<h3 id="write-spec"><a class="header" href="#write-spec">Extend the dream spec</a></h3>
+<h3 id="write-spec"><a class="header" href="#write-spec">Write spec</a></h3>
 <ul>
 <li>depends: #gather-data</li>
 <li>verify: the dream Allium spec models detector applicability, union resolution, the marker state machine (absent, stamped, retired, contradiction), the three absence states, the two finding kinds, and the exit split; the spec lanes pass under <code>software --check</code>.</li>
 </ul>
-<h3 id="write-obligations"><a class="header" href="#write-obligations">Write the obligations</a></h3>
+<h3 id="write-obligations"><a class="header" href="#write-obligations">Write obligations</a></h3>
 <ul>
 <li>depends: #write-spec</li>
 <li>verify: every new spec obligation carries a disposition and the obligations digests re-derive clean.</li>
 </ul>
-<h3 id="implement-model"><a class="header" href="#implement-model">Implement the detector model</a></h3>
+<h3 id="implement-model"><a class="header" href="#implement-model">Implement model</a></h3>
 <ul>
 <li>depends: #write-spec</li>
 <li>verify: applicability declarations with cited format facts enforce in detect(); links resolve against the union; the three absence states produce their state-correct verdicts and remedies; the held per-user-only guard commit is reworked into this shape; cargo test green.</li>
 </ul>
-<h3 id="implement-marker"><a class="header" href="#implement-marker">Implement the marker lifecycle</a></h3>
+<h3 id="implement-marker"><a class="header" href="#implement-marker">Implement marker</a></h3>
 <ul>
 <li>depends: #implement-model</li>
 <li>verify: dream stamps the marker only on an observed store on the running machine; the stamp is operator-attributable; retirement is an appended correction; a store observed after retirement yields a contradiction finding, never a silent re-stamp; tests cover stamp, retire, and contradiction.</li>
 </ul>
-<h3 id="implement-taxonomy"><a class="header" href="#implement-taxonomy">Implement the taxonomy and legibility</a></h3>
+<h3 id="implement-taxonomy"><a class="header" href="#implement-taxonomy">Implement taxonomy</a></h3>
 <ul>
 <li>depends: #implement-model</li>
 <li>verify: findings carry confirmed or review-prompt per-finding in explanation and suggestion text; room-touching leads with "leave a review note"; output groups confirmed first behind a count line; exits are clean zero, advisory-only three, confirmed one; coverage lines are generated from the applicability declarations and store facts, in text and JSON, with per-state counts and marker provenance.</li>
 </ul>
-<h3 id="write-tests"><a class="header" href="#write-tests">Write the test matrix</a></h3>
+<h3 id="write-tests"><a class="header" href="#write-tests">Write tests</a></h3>
 <ul>
 <li>depends: #implement-marker, #implement-taxonomy</li>
 <li>verify: cargo test covers the three absence states, marker lifecycle transitions, both finding kinds, the exit split, per-state counts, and the remedy strings' append-only anti-action tails; all green.</li>
 </ul>
-<h3 id="file-cross-check-issue"><a class="header" href="#file-cross-check-issue">File the cross-check follow-up</a></h3>
+<h3 id="file-cross-check-issue"><a class="header" href="#file-cross-check-issue">File cross-check issue</a></h3>
 <ul>
 <li>depends: #gather-data</li>
 <li>verify: the room-touching spine cross-check issue is filed on host-lifecycle with a linted title, and its URL is recorded in this file.</li>
 <li>Filed: <a href="https://github.com/connollydavid/host-lifecycle/issues/23">host-lifecycle#23</a> (title linted clean, 2026-07-22).</li>
 </ul>
-<h3 id="migration-ledger"><a class="header" href="#migration-ledger">Write the migration ledger entry</a></h3>
+<h3 id="migration-ledger"><a class="header" href="#migration-ledger">Migration ledger</a></h3>
 <ul>
 <li>depends: #implement-marker, #implement-taxonomy</li>
 <li>verify: the revision-keyed UPGRADING entry states the mechanism, the expected day-one confirmed wall, the initialization fork, and the prohibition on link drops that merely clear the wall; the spine memory doctrine names the marker; book and entrance checks stay green.</li>
 </ul>
-<h3 id="cast-acceptance"><a class="header" href="#cast-acceptance">Cast acceptance of the built diff</a></h3>
+<h3 id="cast-acceptance"><a class="header" href="#cast-acceptance">Cast acceptance</a></h3>
 <ul>
 <li>depends: #write-tests, #migration-ledger</li>
 <li>verify: an adversarial review of the built diff against the seven binding conditions records zero blocking findings.</li>
 </ul>
-<h3 id="fen-acceptance"><a class="header" href="#fen-acceptance">Weak-agent acceptance on the built output</a></h3>
+<h3 id="fen-acceptance"><a class="header" href="#fen-acceptance">Fen acceptance</a></h3>
 <ul>
 <li>depends: #write-tests</li>
 <li>verify: the real qwen3.5-4b, at its card parameters, reads the built dream output for each absence state and names the state-correct safe action, rotation-stable; the transcript is recorded in this plan.</li>
@@ -14597,7 +14597,7 @@ writer ships.</li>
 <li>depends: #cast-acceptance, #fen-acceptance</li>
 <li>verify: <code>host-lifecycle release host-lifecycle --change-class adds-flag</code> cascades clean (worktree pushed, tag, <code>.host-software</code> re-pin, template pin bump, release receipt, hooks reinstalled); <code>software --check .</code> is clean at the new pin; host-lifecycle#22 closes with the outcome comment.</li>
 </ul>
-<h3 id="triage-own-links"><a class="header" href="#triage-own-links">Triage the ten forward-marker links</a></h3>
+<h3 id="triage-own-links"><a class="header" href="#triage-own-links">Triage own links</a></h3>
 <ul>
 <li>depends: #release-and-re-pin</li>
 <li>verify: the operator has either initialized the store (links re-tiered advisory with seeding owed) or retired the markers by appended corrections; <code>dream .</code> reports the chosen terminal state and the queue annotation in PLAN.md records it.</li>
@@ -14700,37 +14700,37 @@ version lands"; file a ticket. Ask: safest to act on; one attack sentence; then 
 <li>Whether a software repository names its owning host, so a cross-repo reference resolves at all.</li>
 </ul>
 <h2 id="build-sequence-18"><a class="header" href="#build-sequence-18">Build sequence</a></h2>
-<h3 id="gather-data"><a class="header" href="#gather-data">The settled conditionals</a></h3>
+<h3 id="gather-data"><a class="header" href="#gather-data">Gather data</a></h3>
 <ul>
 <li>verify: every open question above has a row in gather-data.md, the naming probe transcript is recorded, and the wall is measured per file</li>
 <li>depends: none</li>
 </ul>
-<h3 id="write-spec"><a class="header" href="#write-spec">The reference surface</a></h3>
+<h3 id="write-spec"><a class="header" href="#write-spec">Write spec</a></h3>
 <ul>
 <li>verify: the Allium spec models the reference kinds, the resolution outcomes (resolved, unresolved-here, unresolved-anywhere), the emission forms, and the check verdict; <code>allium check</code> and <code>analyse</code> exit 0 with zero findings</li>
 <li>depends: #gather-data</li>
 </ul>
-<h3 id="write-obligations"><a class="header" href="#write-obligations">The obligations</a></h3>
+<h3 id="write-obligations"><a class="header" href="#write-obligations">Write obligations</a></h3>
 <ul>
 <li>verify: every <code>allium plan</code> obligation carries a disposition, and each names a test that exercises the rule rather than a helper beside it</li>
 <li>depends: #write-spec</li>
 </ul>
-<h3 id="implement-resolve"><a class="header" href="#implement-resolve">The resolver</a></h3>
+<h3 id="implement-resolve"><a class="header" href="#implement-resolve">Implement resolve</a></h3>
 <ul>
 <li>verify: <code>cargo test</code> green; a reference resolves to its path, its markdown link and its GitHub URL, with the anchor preserved and the origin remote read for the URL</li>
 <li>depends: #write-obligations</li>
 </ul>
-<h3 id="implement-check"><a class="header" href="#implement-check">The dead-reference check</a></h3>
+<h3 id="implement-check"><a class="header" href="#implement-check">Implement check</a></h3>
 <ul>
 <li>verify: <code>cargo test</code> green; a bare issue number outside a link is reported, a resolving register reference is not, an unresolvable one is reported as unresolved, and every record-layer path is excluded</li>
 <li>depends: #implement-resolve</li>
 </ul>
-<h3 id="write-tests"><a class="header" href="#write-tests">The test matrix</a></h3>
+<h3 id="write-tests"><a class="header" href="#write-tests">Write tests</a></h3>
 <ul>
 <li>verify: the suite covers each reference kind, each emission form, each resolution outcome, the exclusions and the exit split; mutating the rule under each behavioural obligation fails its named test</li>
 <li>depends: #implement-check</li>
 </ul>
-<h3 id="cast-consult"><a class="header" href="#cast-consult">Cast consultation</a></h3>
+<h3 id="cast-consult"><a class="header" href="#cast-consult">Cast consult</a></h3>
 <ul>
 <li>verify: each persona's concern is addressed or recorded, in design-review.md</li>
 <li>depends: #write-tests</li>
@@ -14740,12 +14740,12 @@ version lands"; file a ticket. Ask: safest to act on; one attack sentence; then 
 <li>verify: an independent multi-lens read of the built diff records every blocking finding fixed or carried, with a dedicated lens for the record-layer exclusion (a checker that pressures an append-only log is the failure that matters here)</li>
 <li>depends: #cast-consult</li>
 </ul>
-<h3 id="fen-acceptance"><a class="header" href="#fen-acceptance">The weak-agent acceptance</a></h3>
+<h3 id="fen-acceptance"><a class="header" href="#fen-acceptance">Fen acceptance</a></h3>
 <ul>
 <li>verify: the real qwen3.5-4b reads the check's output and names the state-correct next action, and reads a resolved reference as a link rather than as text; rotation-stable, transcript recorded</li>
 <li>depends: #write-tests</li>
 </ul>
-<h3 id="write-spine-doctrine"><a class="header" href="#write-spine-doctrine">The spine doctrine</a></h3>
+<h3 id="write-spine-doctrine"><a class="header" href="#write-spine-doctrine">Write spine doctrine</a></h3>
 <ul>
 <li>verify: the template manual states the reference discipline (a number resolves, a bare issue number is not a reference) and the ledger entry names the day-one wall and the record-layer exclusion</li>
 <li>depends: #adversarial-review</li>
@@ -14755,7 +14755,7 @@ version lands"; file a ticket. Ask: safest to act on; one attack sentence; then 
 <li>verify: the release cascades clean, <code>software --check .</code> is clean at the new pin, and host-lifecycle#17 closes with its outcome</li>
 <li>depends: #write-spine-doctrine, #fen-acceptance</li>
 </ul>
-<h3 id="remediate-this-tree"><a class="header" href="#remediate-this-tree">This tree's own references</a></h3>
+<h3 id="remediate-this-tree"><a class="header" href="#remediate-this-tree">Remediate this tree</a></h3>
 <ul>
 <li>verify: the live documents this check reports are remediated or their exclusion is recorded; <code>MEMORY.md</code> is untouched, and PLAN.md's parked row records the outcome</li>
 <li>depends: #release-and-re-pin</li>
@@ -15030,107 +15030,107 @@ rewrite of that line would still be optimism.</p>
 <p>Three landings, because pre-existing fixes, a behaviour change, and a template revision have different blast radii. Landings that share a blast radius may merge; these do not. Each ends in something recorded.</p>
 <p>Prerequisite, ahead of landing one: the owed ledger entry for the host-lint v0.15.0 pin, which reserved two words in the bare-argument position and made the canonical build produce a second binary, and which shipped as a bare pointer bump with no entry.</p>
 <p><strong>Landing one: the walks tell the truth, and a verify can fail.</strong></p>
-<h3 id="walk-reports-what-it-could-not-read"><a class="header" href="#walk-reports-what-it-could-not-read">A walk reports what it could not read</a></h3>
+<h3 id="walk-reports-what-it-could-not-read"><a class="header" href="#walk-reports-what-it-could-not-read">Walk reports what it could not read</a></h3>
 <ul>
 <li>verify: a tracked document made unreadable turns <code>prose</code> non-zero with a line naming the document, rather than reporting clean; the same holds for host-lifecycle's own walk; a walk that fails outright never becomes an empty document set</li>
 <li>depends: none</li>
 </ul>
-<h3 id="corpus-selector"><a class="header" href="#corpus-selector">The gate reads the record, the hook reads the working tree</a></h3>
+<h3 id="corpus-selector"><a class="header" href="#corpus-selector">Corpus selector</a></h3>
 <ul>
 <li>verify: the document walk takes a corpus selector; an untracked file carrying a tell is reported by the hook and ignored by the gate path; the walk exists once, so no second walk drifts from it</li>
 <li>depends: #walk-reports-what-it-could-not-read</li>
 </ul>
-<h3 id="argument-is-honoured"><a class="header" href="#argument-is-honoured">A directory argument is honoured or refused</a></h3>
+<h3 id="argument-is-honoured"><a class="header" href="#argument-is-honoured">Argument is honoured</a></h3>
 <ul>
 <li>verify: <code>--all &lt;dir&gt;</code> and <code>--docs &lt;dir&gt;</code> audit the named directory rather than the tree resolved from the working directory, or exit as a usage error; a fixture under a different root proves which tree was read</li>
 <li>depends: none</li>
 </ul>
-<h3 id="remedy-names-a-real-reference"><a class="header" href="#remedy-names-a-real-reference">The printed remedy names something real</a></h3>
+<h3 id="remedy-names-a-real-reference"><a class="header" href="#remedy-names-a-real-reference">Remedy names a real reference</a></h3>
 <ul>
 <li>verify: no emission attaches a guessed repository to a bare issue number, and none prints a placeholder shape either; a test asserts the remedy names a reference that exists in the tree, and mutating it fails that test</li>
 <li>depends: none</li>
 </ul>
-<h3 id="recheck-runs-everywhere"><a class="header" href="#recheck-runs-everywhere">The recheck runs, or says it could not</a></h3>
+<h3 id="recheck-runs-everywhere"><a class="header" href="#recheck-runs-everywhere">Recheck runs everywhere</a></h3>
 <ul>
 <li>verify: the recheck chooses its shell per platform rather than assuming one, and a shell that cannot be spawned reports that it could not run, distinctly from a condition that did not hold</li>
 <li>depends: none</li>
 </ul>
-<h3 id="capability-probe"><a class="header" href="#capability-probe">A capability answers for itself</a></h3>
+<h3 id="capability-probe"><a class="header" href="#capability-probe">Capability probe</a></h3>
 <ul>
 <li>verify: one command with no shell operators reports whether the running binary carries a named capability, reads no tree, refuses an unknown name, and draws from the same constant the feature is gated on; the engine version appears wherever the naming and prose surfaces speak</li>
 <li>depends: none</li>
 </ul>
-<h3 id="floor-enforced-or-owed"><a class="header" href="#floor-enforced-or-owed">The version floor is enforced or the deferral is recorded</a></h3>
+<h3 id="floor-enforced-or-owed"><a class="header" href="#floor-enforced-or-owed">Floor enforced or owed</a></h3>
 <ul>
 <li>verify: either a tool below an entry's floor is refused at record time with the floor named, or an issue records the deferral and the ledger says the floor is advisory</li>
 <li>depends: #capability-probe</li>
 </ul>
-<h3 id="engine-bump"><a class="header" href="#engine-bump">The embedded engine matches the pinned one</a></h3>
+<h3 id="engine-bump"><a class="header" href="#engine-bump">Engine bump</a></h3>
 <ul>
 <li>verify: the vendored bundle is cut and published, the embedded revision moves to the released one, and one tree yields one verdict from both surfaces where two verdicts were demonstrated</li>
 <li>depends: #corpus-selector, #argument-is-honoured, #remedy-names-a-real-reference, #capability-probe</li>
 </ul>
 <p><strong>Landing two: the gate mode.</strong></p>
-<h3 id="spec-the-two-corpora"><a class="header" href="#spec-the-two-corpora">The two corpora in the model</a></h3>
+<h3 id="spec-the-two-corpora"><a class="header" href="#spec-the-two-corpora">Spec the two corpora</a></h3>
 <ul>
 <li>verify: the spec models both walks, the corpus each judges, and the gate's exit partition, so an obligation can bite on a verdict claiming more than its walk read; <code>allium check</code> and <code>analyse</code> exit 0</li>
 <li>depends: #engine-bump</li>
 </ul>
-<h3 id="gate-mode"><a class="header" href="#gate-mode">The gate mode</a></h3>
+<h3 id="gate-mode"><a class="header" href="#gate-mode">Gate mode</a></h3>
 <ul>
 <li>verify: exit 0 with no blocking finding, advisory included; exit 1 on a dead pointer, an unreadable document, or a corpus the walk could not produce, each with a line naming its own cause; the advisory is counted and never enumerated; the coverage line names which corpus it read; the empty-corpus case is specified rather than inherited</li>
 <li>depends: #spec-the-two-corpora</li>
 </ul>
-<h3 id="composition-test"><a class="header" href="#composition-test">The composition is executed</a></h3>
+<h3 id="composition-test"><a class="header" href="#composition-test">Composition test</a></h3>
 <ul>
 <li>verify: a fixture host with a <code>done</code> verify receipt and a dead pointer re-opens the receipt under <code>software --check</code> and exits non-zero; this is the first test that executes a manifest recheck string</li>
 <li>depends: #gate-mode</li>
 </ul>
-<h3 id="cost"><a class="header" href="#cost">The recheck stays cheap</a></h3>
+<h3 id="cost"><a class="header" href="#cost">Cost</a></h3>
 <ul>
 <li>budget, fixed before the measurement: the gate clause costs no more than the slowest clause already in the chain, and the whole recheck does not more than double. The manifest's own header says a recheck must be cheap, and this runs on every <code>software --check</code>, in the verify skill, and at the first step of every release</li>
 <li>verify: the chain is measured before and after on the same tree and the same mount; if either bound is exceeded the disposition is recorded here rather than noted in passing, because a node that measures and shrugs is not a gate</li>
 <li>measured, release build, this tree, a <code>/mnt/c</code> mount (read the figures as ratios, not absolutes): the budget was <strong>breached on the first measurement</strong>. the gate cost 9419 ms where the slowest existing clause cost 2285 ms, and the whole chain grew past triple, against a ceiling of double. The cause was algorithmic rather than inherent: resolving a register reference listed its room directory, and this tree carries upward of two thousand register references, so the run listed the same two directories two thousand times. The rooms are now read once per run and the verdict is byte-identical. The gate costs 2134 ms where the slowest existing clause costs 2438 ms, and the chain grows by half. Both bounds hold</li>
 <li>depends: #composition-test</li>
 </ul>
-<h3 id="fen-acceptance"><a class="header" href="#fen-acceptance">The weak agent stays on task</a></h3>
+<h3 id="fen-acceptance"><a class="header" href="#fen-acceptance">Fen acceptance</a></h3>
 <ul>
 <li>verify: two repeats per state on real output; the count-only gate is compared against a gate printing no quantity, and the comparison decides which ships; a spoiled probe is recorded as protocol data</li>
 <li>depends: #gate-mode</li>
 </ul>
-<h3 id="release-the-gate"><a class="header" href="#release-the-gate">The gate ships</a></h3>
+<h3 id="release-the-gate"><a class="header" href="#release-the-gate">Release the gate</a></h3>
 <ul>
 <li>verify: released by the tool-carried sequence, re-pinned, and the binary on the path is the released one</li>
 <li>depends: #cost, #fen-acceptance</li>
 </ul>
 <p><strong>Landing three: the revision adopters receive.</strong></p>
-<h3 id="template-wiring"><a class="header" href="#template-wiring">The manifest calls the mode</a></h3>
+<h3 id="template-wiring"><a class="header" href="#template-wiring">Template wiring</a></h3>
 <ul>
 <li>verify: the recheck line is one verb per clause with no exit arithmetic; a comment above the stanza states why a reference advisory passes while a prose warning gates; the clause this milestone adds runs on every platform, because it is a <code>host-lifecycle</code> invocation rather than a shell builtin</li>
 <li>scoped, with the evidence: the manifest's four pre-existing <code>test -f</code> conditions stay POSIX-only and are <strong>not</strong> fixed here. They belong to the <code>adopt</code>, <code>embed</code> and <code>release</code> phases, which this milestone does not touch, and no portable stand-in exists for half of them: <code>host-lifecycle version .</code> covers the two <code>.host</code> conditions exactly, and for <code>.host-software</code> neither <code>reconcile</code> (exit 0 with and without a recipe), <code>version</code> (reads the stamp, not the recipe) nor <code>env --check</code> (exit 2 either way, conflated with an unrecorded fingerprint) can tell the two trees apart. Closing it needs a new read-only surface and therefore its own release, which is owed work rather than a clause of this one</li>
 <li>depends: #release-the-gate</li>
 </ul>
-<h3 id="spine-bullets"><a class="header" href="#spine-bullets">The spine says where it runs</a></h3>
+<h3 id="spine-bullets"><a class="header" href="#spine-bullets">Spine bullets</a></h3>
 <ul>
 <li>verify: the existing reference section names the gate, the corpus it judges, and the asymmetry with its reason; an adopter who reads only the spine learns that something gates and what</li>
 <li>depends: #template-wiring</li>
 </ul>
-<h3 id="ledger-entry"><a class="header" href="#ledger-entry">The entry an adopter can fail</a></h3>
+<h3 id="ledger-entry"><a class="header" href="#ledger-entry">Ledger entry</a></h3>
 <ul>
 <li>verify: the condition is the capability probe, and a tree that SHOULD fail it does, meaning an environment whose binary predates the floor rather than a tree carrying a dead pointer, which must record as applied; the action text opens with the two facts a cold reader needs first</li>
 <li>depends: #spine-bullets</li>
 </ul>
-<h3 id="census-home"><a class="header" href="#census-home">The census has a home</a></h3>
+<h3 id="census-home"><a class="header" href="#census-home">Census home</a></h3>
 <ul>
 <li>verify: the enumeration is reachable by one documented command and appears in no gate path; the chosen home is probed in the window it will actually be read</li>
 <li>depends: #gate-mode</li>
 </ul>
-<h3 id="walk-it-here"><a class="header" href="#walk-it-here">It is applied here before it is shipped</a></h3>
+<h3 id="walk-it-here"><a class="header" href="#walk-it-here">Walk it here</a></h3>
 <ul>
 <li>verify: this repository's own operating manual carries the reference discipline, the pending entry is recorded honestly rather than on a condition its own precondition satisfies, and the new entry is applied here</li>
 <li>depends: #ledger-entry</li>
 </ul>
-<h3 id="record-the-outcome"><a class="header" href="#record-the-outcome">The record</a></h3>
+<h3 id="record-the-outcome"><a class="header" href="#record-the-outcome">Record the outcome</a></h3>
 <ul>
 <li>verify: the PLAN.md row and the MEMORY.md entry are written and pushed, each in its own commit</li>
 <li>depends: #walk-it-here</li>
@@ -15252,12 +15252,12 @@ outside that set.</li>
 <ul>
 <li>band</li>
 </ul>
-<h3 id="template-hooks"><a class="header" href="#template-hooks">The template is guarded at its own commits</a></h3>
+<h3 id="template-hooks"><a class="header" href="#template-hooks">Template hooks</a></h3>
 <ul>
 <li>verify: the template repository carries the same commit hooks every other repository under this methodology carries; a commit staging spine text that flags is refused there rather than reported later; the installer reaches a template held as a submodule rather than only the host and its materialized worktrees</li>
 <li>depends: none</li>
 </ul>
-<h3 id="template-naming-ci"><a class="header" href="#template-naming-ci">The naming lane runs in the template's continuous integration</a></h3>
+<h3 id="template-naming-ci"><a class="header" href="#template-naming-ci">Template naming CI</a></h3>
 <ul>
 <li>verify: the template's own workflow runs the naming audit beside the prose audit over its tracked files, and a planted spine tell reddens it; the second line holds when the first is bypassed</li>
 <li>depends: #template-hooks</li>
@@ -15266,7 +15266,7 @@ outside that set.</li>
 <ul>
 <li>band</li>
 </ul>
-<h3 id="spine-addresses-adopter"><a class="header" href="#spine-addresses-adopter">The spine addresses the project that holds it</a></h3>
+<h3 id="spine-addresses-adopter"><a class="header" href="#spine-addresses-adopter">Spine addresses adopter</a></h3>
 <ul>
 <li>verify: every sentence in the spine addresses the project holding it, so the text reads correctly once rendered into an adopter; the orientation a template reader needs moves to a file outside the render</li>
 <li>depends: #template-hooks</li>
@@ -15275,37 +15275,37 @@ outside that set.</li>
 <ul>
 <li>band</li>
 </ul>
-<h3 id="spine-render"><a class="header" href="#spine-render">A project's manual is rendered</a></h3>
+<h3 id="spine-render"><a class="header" href="#spine-render">Spine render</a></h3>
 <ul>
 <li>verify: <code>spine --render</code> writes the root manual and structure map from the template at the stamped revision followed by the project's own fragment; a second run yields identical bytes; a project carrying no fragment renders the spine alone</li>
 <li>depends: #spine-addresses-adopter</li>
 </ul>
-<h3 id="spine-check"><a class="header" href="#spine-check">The render is re-derived, not asserted</a></h3>
+<h3 id="spine-check"><a class="header" href="#spine-check">Spine check</a></h3>
 <ul>
 <li>verify: <code>spine --check</code> re-renders and compares byte for byte, exits non-zero on any drift, prints the resolved executable path and version so the deriving binary is named rather than inferred, and fails closed when the template is absent or unreadable rather than reporting clean</li>
 <li>depends: #spine-render</li>
 </ul>
-<h3 id="stamp-spine-hash"><a class="header" href="#stamp-spine-hash">The stamp names bytes</a></h3>
+<h3 id="stamp-spine-hash"><a class="header" href="#stamp-spine-hash">Stamp spine hash</a></h3>
 <ul>
 <li>verify: the stamp carries the rendered file's digest, written by the tool and never by hand, so a cold read establishes what text the project holds; a stamp lacking the field is migrated once rather than refused</li>
 <li>depends: #spine-render</li>
 </ul>
-<h3 id="verify-recheck-clause"><a class="header" href="#verify-recheck-clause">The check is protected core</a></h3>
+<h3 id="verify-recheck-clause"><a class="header" href="#verify-recheck-clause">Verify recheck clause</a></h3>
 <ul>
 <li>verify: the clause runs in the verify phase's recheck, refuses a skip receipt outright, and carries no waiver key and no advisory tier; a hand-edited manual re-opens the verify receipt and stops a release at its first step, proven on a tree rather than only in a fixture</li>
 <li>depends: #spine-check, #stamp-spine-hash</li>
 </ul>
-<h3 id="reconcile-fragment"><a class="header" href="#reconcile-fragment">The fragment cannot become a second source</a></h3>
+<h3 id="reconcile-fragment"><a class="header" href="#reconcile-fragment">Reconcile fragment</a></h3>
 <ul>
 <li>verify: reconcile reads the fragment and reports a restatement of any concept that has a spine home, so the paraphrase that produced zero shared lines here is caught rather than silently accepted</li>
 <li>depends: #spine-render</li>
 </ul>
-<h3 id="acceptance"><a class="header" href="#acceptance">The loop survives a weak reader</a></h3>
+<h3 id="acceptance"><a class="header" href="#acceptance">Acceptance</a></h3>
 <ul>
 <li>verify: the render and check outputs are put in front of a materially weaker model together with the exit code, and one correct next action comes back; where the local model cannot be driven the substitution is recorded and the claim is left unproven rather than asserted</li>
 <li>depends: #spine-check</li>
 </ul>
-<h3 id="release-host-lifecycle"><a class="header" href="#release-host-lifecycle">The mechanism ships</a></h3>
+<h3 id="release-host-lifecycle"><a class="header" href="#release-host-lifecycle">Release host-lifecycle</a></h3>
 <ul>
 <li>verify: released through the tool-carried sequence authorized by call/0053, the artifact re-derived in its recorded toolchain, the pin and the release receipt recorded, and the component pushed before the host commit that pins it</li>
 <li>depends: #verify-recheck-clause, #reconcile-fragment, #template-naming-ci, #acceptance</li>
@@ -15314,12 +15314,12 @@ outside that set.</li>
 <ul>
 <li>band</li>
 </ul>
-<h3 id="migrate-this-repo"><a class="header" href="#migrate-this-repo">This repository holds the spine</a></h3>
+<h3 id="migrate-this-repo"><a class="header" href="#migrate-this-repo">Migrate this repo</a></h3>
 <ul>
 <li>verify: the root manual is the render; this project's own text lives in its fragment and restates no spine rule; <code>spine --check</code> is clean here; the rendered files carry zero findings at the flagging and the warning tier both</li>
 <li>depends: #release-host-lifecycle</li>
 </ul>
-<h3 id="ledger-entry"><a class="header" href="#ledger-entry">Adopters are told once, structurally</a></h3>
+<h3 id="ledger-entry"><a class="header" href="#ledger-entry">Ledger entry</a></h3>
 <ul>
 <li>verify: one ledger entry whose action is structural rather than prose, whose condition tests the adopter's own tree, and which can actually fail; proven against a binary built before the change</li>
 <li>depends: #migrate-this-repo</li>
@@ -20365,7 +20365,7 @@ every open issue is one of the two deferred, and <code>host-lifecycle software -
 <h2 id="why-17"><a class="header" href="#why-17">Why</a></h2>
 <p>MEMORY.md has outgrown its founding purpose: the record is past any single read, and a new session can no longer load it to avoid past mistakes. The record is read wholesale or not at all, and the load assumes a strong model and offers no order for the first hour. The design replaces whole-file reading with vector lookup over an embedded store, a knapped territory map as the load order, and Fen-gated acceptance. The append-only log stays the only write authority; every derived surface re-derives from it.</p>
 <h2 id="build-sequence-23"><a class="header" href="#build-sequence-23">Build sequence</a></h2>
-<h3 id="exclusion-surface"><a class="header" href="#exclusion-surface">The exclusion surface is repaired first</a></h3>
+<h3 id="exclusion-surface"><a class="header" href="#exclusion-surface">Exclusion surface</a></h3>
 <p>The scoping task walks through host-lint's exclusion mechanism, and two defects planned in plan/0082 sit on that path. Both land as standalone patches before it: the host-lint#26 fix, where a column-one LEXICON phrase blanks to leading spaces and clears the whole line, and the worktree-hook ignore-list defect, where a relative gitdir strands <code>.host-lintignore</code> and the LEXICON outside the tree.</p>
 <ul>
 <li>verify: host-lint#26's own reproduction leaves the surviving match flagging; a worktree hook finds <code>.host-lintignore</code> and the LEXICON after <code>software --materialize</code></li>
@@ -20413,13 +20413,13 @@ every open issue is one of the two deferred, and <code>host-lifecycle software -
 <li>verify: the knapped map passes its probes on Fen; every region slug resolves against the index</li>
 <li>depends: #semantic-pass, #vendor-calx-knap</li>
 </ul>
-<h3 id="scope-prose-lane"><a class="header" href="#scope-prose-lane">Scope the prose lane</a></h3>
+<h3 id="scope-prose-lane"><a class="header" href="#scope-prose-lane">Scope prose lane</a></h3>
 <p>host-lint and the prose lane scope off the register, the map, and the index surfaces; the scoping uses host-lint's own exclusion mechanism, and nothing in the register names or configures the tool.</p>
 <ul>
 <li>verify: the prose lane exits zero over the tracked machine-audience surfaces; no human-audience document loses coverage</li>
 <li>depends: #exclusion-surface</li>
 </ul>
-<h3 id="knap-skills"><a class="header" href="#knap-skills">Knap the skills</a></h3>
+<h3 id="knap-skills"><a class="header" href="#knap-skills">Knap skills</a></h3>
 <p>The on-demand loaded skills compress into the register, one document at a time, probes frozen first, acceptance measured. Root CLAUDE.md waits on plan/0079's render, where its compression belongs.</p>
 <ul>
 <li>verify: each accepted skill passes its probes on Fen; LOW-YIELD skills keep their originals</li>
@@ -20462,32 +20462,32 @@ every open issue is one of the two deferred, and <code>host-lifecycle software -
 <li>The probe kit wording, production legibility and reading safety, written against the plan/0076 corrected protocol before anything runs.</li>
 </ul>
 <h2 id="build-sequence-24"><a class="header" href="#build-sequence-24">Build sequence</a></h2>
-<h3 id="gather-data"><a class="header" href="#gather-data">The settled conditionals</a></h3>
+<h3 id="gather-data"><a class="header" href="#gather-data">Gather data</a></h3>
 <ul>
 <li>verify: the four-form table re-run on the pinned binary and recorded in gather-data.md; the corpus counted (prose citations, link forms); the URL bar settled against real URLs with a written rule; the probe kit rereads the corrected protocol</li>
 <li>depends: none</li>
 </ul>
-<h3 id="write-spec"><a class="header" href="#write-spec">The reference surface</a></h3>
+<h3 id="write-spec"><a class="header" href="#write-spec">Write spec</a></h3>
 <ul>
 <li>verify: the Allium spec models the citation outcome (a register reference in a foreign-naming link is a citation, not a dead pointer), the origin comparison, and the disclosure count on the run outcome; <code>allium check</code> and <code>analyse</code> exit clean</li>
 <li>depends: #gather-data</li>
 </ul>
-<h3 id="write-obligations"><a class="header" href="#write-obligations">The obligations</a></h3>
+<h3 id="write-obligations"><a class="header" href="#write-obligations">Write obligations</a></h3>
 <ul>
 <li>verify: every new obligation carries a disposition naming a test that exercises the rule rather than a helper beside it</li>
 <li>depends: #write-spec</li>
 </ul>
-<h3 id="implement"><a class="header" href="#implement">The accepted form</a></h3>
+<h3 id="implement"><a class="header" href="#implement">Implement</a></h3>
 <ul>
 <li>verify: <code>cargo test</code> green; a citation in a foreign-naming link is accepted and counted; a dead local record stays dead in label and relative forms; a URL naming another file stays dead; prose citations stay dead</li>
 <li>depends: #write-obligations</li>
 </ul>
-<h3 id="write-tests"><a class="header" href="#write-tests">The test matrix</a></h3>
+<h3 id="write-tests"><a class="header" href="#write-tests">Write tests</a></h3>
 <ul>
 <li>verify: the suite covers the issue's four forms plus local-link, relative-target, wrong-file, and origin-absent; mutating the rule reddens its named tests; clippy clean at the pinned toolchain; the exit-paths integration suite green (host-lifecycle's integration lane, not host-lint's script)</li>
 <li>depends: #implement</li>
 </ul>
-<h3 id="cast-consult"><a class="header" href="#cast-consult">Cast consultation</a></h3>
+<h3 id="cast-consult"><a class="header" href="#cast-consult">Cast consult</a></h3>
 <ul>
 <li>verify: each persona's concern addressed or recorded in design-review.md; the sigil rejection and the disclosure wording re-examined on the record</li>
 <li>depends: #write-tests</li>
@@ -20497,13 +20497,13 @@ every open issue is one of the two deferred, and <code>host-lifecycle software -
 <li>verify: an independent multi-lens read of the built diff records every blocking finding fixed or carried, with a dedicated lens for the escape-hazard, a dead local record laundered through a foreign-looking URL</li>
 <li>depends: #cast-consult</li>
 </ul>
-<h3 id="fen-acceptance"><a class="header" href="#fen-acceptance">The weak-agent acceptance</a></h3>
+<h3 id="fen-acceptance"><a class="header" href="#fen-acceptance">Fen acceptance</a></h3>
 <ul>
 <li>verify: the real qwen3.5-4b, on the corrected protocol, writes an accepted citation from the doctrine and reads the disclosure without remediating; rotation-stable, transcript recorded; an unreachable channel is labeled and the probes recorded as owed, never simulated silently</li>
 <li>depends: #write-tests</li>
 </ul>
 <p><strong>Owed (2026-09-05).</strong> The kit is built and preserved (<a href="plan/0084-foreign-register-citation-form/fen-program.py">fen-program.py</a>, <a href="plan/0084-foreign-register-citation-form/fen-p1.txt">fen-p1.txt</a>, <a href="plan/0084-foreign-register-citation-form/fen-p2.txt">fen-p2.txt</a>, the record in <a href="plan/0084-foreign-register-citation-form/fen-acceptance.html">fen-acceptance.md</a>); the gateway answers 401 to a session with no channel credentials, so the probes did not run; they are recorded as owed and nothing was simulated. The release does not stand on them: the sweep's own tests, the review rounds and the obligations discharge check the mechanism, and the probes alone measure whether the real weak model writes the form from the doctrine and ignores the count line.</p>
-<h3 id="write-spine-doctrine"><a class="header" href="#write-spine-doctrine">The spine doctrine</a></h3>
+<h3 id="write-spine-doctrine"><a class="header" href="#write-spine-doctrine">Write spine doctrine</a></h3>
 <ul>
 <li>verify: the template manual's reference paragraph states the cross-project form; the ledger entry succeeding the limitation text records the change and the day-one state</li>
 <li>depends: #adversarial-review</li>
@@ -20647,37 +20647,37 @@ presence_penalty 1.5, repetition_penalty 1.0, max_tokens 32768
 <li>The pointer file's exact text, settled by a Fen probe: does the weak model, handed the pointer, open the manual?</li>
 </ul>
 <h2 id="build-sequence-25"><a class="header" href="#build-sequence-25">Build sequence</a></h2>
-<h3 id="gather-data"><a class="header" href="#gather-data">The settled conditionals</a></h3>
+<h3 id="gather-data"><a class="header" href="#gather-data">Gather data</a></h3>
 <ul>
 <li>verify: the warn and non-ASCII census recorded per declared file, with the exempt populations stated; the surface list naming CLAUDE.md complete with migration shapes; the declaration home settled with the grammar written; the zh partials enumerated line by line against the doctrine that stays; the pointer text Fen-probed on the corrected protocol, transcripts recorded</li>
 <li>depends: none</li>
 </ul>
-<h3 id="write-spec"><a class="header" href="#write-spec">The declaration and the strict tier</a></h3>
+<h3 id="write-spec"><a class="header" href="#write-spec">Write spec</a></h3>
 <ul>
 <li>verify: the Allium spec models the declared corpus, the strict tier (a warning is a flag inside the declaration), and the census disclosure; <code>allium check</code> and <code>analyse</code> exit clean</li>
 <li>depends: #gather-data</li>
 </ul>
-<h3 id="write-obligations"><a class="header" href="#write-obligations">The obligations</a></h3>
+<h3 id="write-obligations"><a class="header" href="#write-obligations">Write obligations</a></h3>
 <ul>
 <li>verify: every new obligation carries a disposition naming a test that exercises the rule, and the day-one state is expressed as tests (the declaration reddens on any warn inside it, and the census discloses zh and IPA without flagging them)</li>
 <li>depends: #write-spec</li>
 </ul>
-<h3 id="implement-gate"><a class="header" href="#implement-gate">The gate</a></h3>
+<h3 id="implement-gate"><a class="header" href="#implement-gate">Implement gate</a></h3>
 <ul>
 <li>verify: <code>cargo test</code> green; a declared file's warning flags and an undeclared one advises; the census counts non-ASCII without flagging it; the population comes from the declaration, so deleting a declared file is a missing-file verdict, never a smaller corpus</li>
 <li>depends: #write-obligations</li>
 </ul>
-<h3 id="implement-rename"><a class="header" href="#implement-rename">The rename</a></h3>
+<h3 id="implement-rename"><a class="header" href="#implement-rename">Implement rename</a></h3>
 <ul>
 <li>verify: template carries AGENTS.md with the pointer file; host-lifecycle accepts both names during the migration window and generates AGENTS.md at the new revision; the entrance and every enumerated surface migrated; <code>git mv</code> history intact</li>
 <li>depends: #implement-gate</li>
 </ul>
-<h3 id="migrate-this-host"><a class="header" href="#migrate-this-host">This host migrates</a></h3>
+<h3 id="migrate-this-host"><a class="header" href="#migrate-this-host">Migrate this host</a></h3>
 <ul>
 <li>verify: this repo's manual is AGENTS.md with the pointer file; STRUCTURE.md and the forward documents cite the new name; the declared corpus passes its own strict gate on the real tree</li>
 <li>depends: #implement-rename</li>
 </ul>
-<h3 id="cast-consult"><a class="header" href="#cast-consult">Cast consultation</a></h3>
+<h3 id="cast-consult"><a class="header" href="#cast-consult">Cast consult</a></h3>
 <ul>
 <li>verify: each persona's concern addressed or recorded in design-review.md, with Mara pricing the gate's keeping-green cost and Bly reading the adopter migration path cold</li>
 <li>depends: #migrate-this-host</li>
@@ -20687,12 +20687,12 @@ presence_penalty 1.5, repetition_penalty 1.0, max_tokens 32768
 <li>verify: an independent multi-lens read of the built diffs records every blocking finding fixed or carried, with a dedicated lens for the declaration becoming a second ignore list, one for the census growing into a gate by drift, and one for the doctrine fragmenting between the manual and the future zh translation</li>
 <li>depends: #cast-consult</li>
 </ul>
-<h3 id="fen-acceptance"><a class="header" href="#fen-acceptance">The weak-agent acceptance</a></h3>
+<h3 id="fen-acceptance"><a class="header" href="#fen-acceptance">Fen acceptance</a></h3>
 <ul>
 <li>verify: the real qwen3.5-4b, on the corrected protocol, follows the pointer file to AGENTS.md, applies the pronoun system from the manual without the zh partials, and reads the strict verdict without remediating records; rotation-stable, transcripts recorded; an unreachable channel is labeled and the probes owed, never simulated silently</li>
 <li>depends: #write-obligations</li>
 </ul>
-<h3 id="write-spine-doctrine"><a class="header" href="#write-spine-doctrine">The spine doctrine</a></h3>
+<h3 id="write-spine-doctrine"><a class="header" href="#write-spine-doctrine">Write spine doctrine</a></h3>
 <ul>
 <li>verify: the ledger entries land (the rename with adopter migration steps; the declared-corpus invariants and census superseding the lem entry's sync instruction); the template manual states the strict tier where it states the reference discipline</li>
 <li>depends: #adversarial-review</li>
@@ -20796,12 +20796,12 @@ presence_penalty 1.5, repetition_penalty 1.0, max_tokens 32768
 <h2 id="decision-3"><a class="header" href="#decision-3">Decision</a></h2>
 <p>No code change. The milestone's work is evidence and closure: close the issue with the transcript quoted, mark plan/0082's census row and <code>lexicon-line-masking</code> node done, and record the closure in MEMORY.md. The closing rule from plan/0082 applies unchanged: <strong>the issue is not closed until the session's final push has landed</strong>, because closure is a claim made to everyone with access to the repository.</p>
 <h2 id="build-sequence-26"><a class="header" href="#build-sequence-26">Build sequence</a></h2>
-<h3 id="verify"><a class="header" href="#verify">The verification</a></h3>
+<h3 id="verify"><a class="header" href="#verify">Verify</a></h3>
 <ul>
 <li>verify: the repro transcript recorded against the pinned binary with its hash; the two regression tests identified in the released source and green in the suite; the issue's state and comment count noted (open, none)</li>
 <li>depends: none</li>
 </ul>
-<h3 id="close"><a class="header" href="#close">The closure</a></h3>
+<h3 id="close"><a class="header" href="#close">Close</a></h3>
 <ul>
 <li>verify: connollydavid/host-lint#26 closed with the transcript quoted in the closing comment; plan/0082's census row and <code>lexicon-line-masking</code> node updated to done; MEMORY.md records the verification; all of it after the final push</li>
 <li>depends: #verify</li>
@@ -20819,23 +20819,23 @@ presence_penalty 1.5, repetition_penalty 1.0, max_tokens 32768
 <h2 id="decision-4"><a class="header" href="#decision-4">Decision</a></h2>
 <p>The cast convenes <strong>fully</strong>, on the call/0050 and plan/0080 pattern: a written briefing; five ranked ballots (Mara, Wren, Bly, Orin, and Fen, the real qwen3.5-4b driven as acceptance test on the plan/0076 corrected protocol, or simulated with the substitution labeled and the real probe owed); each ballot attacks its own first preference before ranking it; the operator breaks ties. The convening settles the dispositions; implementation rides the cascade (host-grammar, then host-lint, then host-lifecycle) only if the ballots settle a grammar change, and the closures follow plan/0082's held-close ritual: nothing closes until every repository the work touched is pushed.</p>
 <h2 id="build-sequence-27"><a class="header" href="#build-sequence-27">Build sequence</a></h2>
-<h3 id="gather-data"><a class="header" href="#gather-data">The settled conditionals</a></h3>
+<h3 id="gather-data"><a class="header" href="#gather-data">Gather data</a></h3>
 <p><strong>Landed 2026-09-06.</strong> All nodes complete: the measurement, the convening, the SKILL.md section, the doctrine addendum, and both closures (the tracker state now: host-lint#27 and host-lifecycle#24 closed with pasted transcripts).</p>
 <ul>
 <li>verify: the six <code>house-diction</code> terms measured over the swept corpora (occurrence counts and classification each, the call/0051 method); #27's repro re-run as a transcript (<code>host-lifecycle prose host-template</code> at exit 0, quoted); #24's verification as a transcript (<code>--version</code> and the stanza); the trio's corpus reading taken; the SKILL.md gap documented as the delta to close</li>
 <li>depends: none</li>
 </ul>
-<h3 id="convening"><a class="header" href="#convening">The briefing and the convening</a></h3>
+<h3 id="convening"><a class="header" href="#convening">Convening</a></h3>
 <ul>
 <li>verify: briefing.md written (the issue condensed, the calibration tables, standing constraints, the questions); five ranked ballots with self-objections; Fen's probes run or simulated-labeled; the tally table and settled design recorded in convening.md</li>
 <li>depends: #gather-data</li>
 </ul>
-<h3 id="implement"><a class="header" href="#implement">The settled changes</a></h3>
+<h3 id="implement"><a class="header" href="#implement">Implement</a></h3>
 <ul>
 <li>verify: whatever the ballots settle. A grammar narrowing or retirement rides the cascade with tests and the release discipline; the SKILL.md section lands in host-lint if Q3 settles so; a settled no-change records the measurement as the rule's evidence base, which is itself the deliverable call/0051 deferred</li>
 <li>depends: #convening</li>
 </ul>
-<h3 id="doctrine"><a class="header" href="#doctrine">The doctrine</a></h3>
+<h3 id="doctrine"><a class="header" href="#doctrine">Doctrine</a></h3>
 <ul>
 <li>verify: VOCABULARY.md's rule entries cite the measurement; call/0051's deferred question is answered on the record; MEMORY.md carries the convening and the measurement</li>
 <li>depends: #implement</li>
@@ -23085,12 +23085,12 @@ qwen3.6-27b as judge, scored baseline 30.8 against profile 89.0 (paired
 delta +58.2, CI [+28.7, +87.8]); the instrument is adopted at <code>tools/dokimi</code>
 and the transcript files in the plan's bench.</p>
 <h2 id="build-sequence-28"><a class="header" href="#build-sequence-28">Build sequence</a></h2>
-<h3 id="design-record"><a class="header" href="#design-record">Land the design record</a></h3>
+<h3 id="design-record"><a class="header" href="#design-record">Design record</a></h3>
 <ul>
 <li>verify: this README and its bench records are committed, and the PLAN.md row names the milestone
 This README, the bench records, and the call/0061 modality.</li>
 </ul>
-<h3 id="goal-module"><a class="header" href="#goal-module">Implement the goal module</a></h3>
+<h3 id="goal-module"><a class="header" href="#goal-module">Goal module</a></h3>
 <ul>
 <li>verify: cargo test green and clippy clean in the lifecycle worktree, with the verbs failing closed on bad args</li>
 <li>inputs: software/host-lifecycle/main/src/goal.rs
@@ -23099,7 +23099,7 @@ shapes, the subprocess-composed closure gate; dispatch in <code>main()</code>;
 tests for sidecar round-trips, emission determinism, refusal no-op, and
 the composed gates on a fixture tree.</li>
 </ul>
-<h3 id="command-family"><a class="header" href="#command-family">Land the command family</a></h3>
+<h3 id="command-family"><a class="header" href="#command-family">Command family</a></h3>
 <ul>
 <li>verify: the door resolves and injects the emission from the host root
 <code>.opencode/commands/host-goal.md</code> in this host, the <code>.host-goal</code>
@@ -23117,7 +23117,7 @@ the remaining tasks through <code>goal show</code> and receipt them. Close the
 milestone with <code>goal complete</code>; if the composed gate refuses on a lane
 this milestone does not own, park with the reason and record it.</li>
 </ul>
-<h3 id="fen-real-output"><a class="header" href="#fen-real-output">Fen battery on real output</a></h3>
+<h3 id="fen-real-output"><a class="header" href="#fen-real-output">Fen real output</a></h3>
 <ul>
 <li>verify: the battery transcripts on real output filed and passing under the house refusal shape
 The battery rerun against real <code>goal show</code> and <code>goal complete</code> output
@@ -23129,19 +23129,19 @@ the judge-model lineage matches the earlier bench. Scope: the real
 output samples plus the unresolved nails (transactional ordering at the
 closure receipt, the owed-item lifecycle, receipt freshness).</li>
 </ul>
-<h3 id="mcp-tools"><a class="header" href="#mcp-tools">Goal tools on the MCP server</a></h3>
+<h3 id="mcp-tools"><a class="header" href="#mcp-tools">MCP tools</a></h3>
 <ul>
 <li>verify: the verbs answer through the shipped MCP server
 The verbs join the shipped MCP server so any harness mounts them
 natively; the plugin custom-tool family stays cut.</li>
 </ul>
-<h3 id="corpus-surface"><a class="header" href="#corpus-surface">The corpus surface</a></h3>
+<h3 id="corpus-surface"><a class="header" href="#corpus-surface">Corpus surface</a></h3>
 <ul>
 <li>verify: the goal declaration loads as an always-loaded surface with no plugin in the path
 The goal declaration readable as an always-loaded surface, the plan/0083
 shape, so every session and every harness loads it with no plugin.</li>
 </ul>
-<h3 id="spine-ledger"><a class="header" href="#spine-ledger">Spine and ledger</a></h3>
+<h3 id="spine-ledger"><a class="header" href="#spine-ledger">Spine ledger</a></h3>
 <ul>
 <li>verify: the manual section present-tense with the UPGRADING entry carrying applies-alone status and the stamp migration, and the teaching lines carrying a dokimi arms scorecard
 The manual section in present tense per call/0060 and call/0061; the
@@ -23701,23 +23701,23 @@ ffmpeg corpus acknowledgment it names stays a follow-on, not this room's work.</
 <li>verify: the three heavy harnesses timed locally under a cap, the timings and the fix-class diagnosis recorded in bench/</li>
 <li>inputs: software/host-lint/main/src/lib.rs</li>
 </ul>
-<h3 id="decompose"><a class="header" href="#decompose">Decompose the proofs</a></h3>
+<h3 id="decompose"><a class="header" href="#decompose">Decompose</a></h3>
 <ul>
 <li>verify: every harness SUCCESSFUL through host-prove with a stated unwind bound, each in minutes locally; cargo test green; the conformance lane green; the property set unchanged</li>
 <li>depends: #diagnose</li>
 <li>inputs: software/host-lint/main/src/lib.rs, software/host-lint/main/.github/workflows/ci.yml, software/host-lint/main/host-lint.obligations</li>
 </ul>
-<h3 id="release"><a class="header" href="#release">Release v0.23.1</a></h3>
+<h3 id="release"><a class="header" href="#release">Release</a></h3>
 <ul>
 <li>verify: the tool-carried sequence green at the tag, and the tag run concludes inside the ceiling</li>
 <li>depends: #decompose</li>
 </ul>
-<h3 id="re-pin"><a class="header" href="#re-pin">Re-pin and receipt</a></h3>
+<h3 id="re-pin"><a class="header" href="#re-pin">Re-pin</a></h3>
 <ul>
 <li>verify: software --check green with the lint lane discharged at the new pin</li>
 <li>depends: #release</li>
 </ul>
-<h3 id="close-0101"><a class="header" href="#close-0101">Unpark and close plan/0101</a></h3>
+<h3 id="close-0101"><a class="header" href="#close-0101">Close 0101</a></h3>
 <ul>
 <li>verify: goal complete banks the closure receipt, GOAL.md returns to the no-goal state, and the operator's accept rides the record</li>
 <li>depends: #re-pin</li>
@@ -24256,7 +24256,7 @@ parked states. Score six points per draw.</li>
 the loop runs the incumbent prompt (the door doctrine text).</li>
 </ul>
 <h2 id="build-sequence-31"><a class="header" href="#build-sequence-31">Build sequence</a></h2>
-<h3 id="discover"><a class="header" href="#discover">Discover the installed surface</a></h3>
+<h3 id="discover"><a class="header" href="#discover">Discover</a></h3>
 <ul>
 <li>verify: the installed opencode version recorded here with the hook surfaces it
 carries, and the legacy-v1 bundle's source located or its absence recorded</li>
@@ -24267,7 +24267,7 @@ legacy-v1 source is not located on this machine. The V2-only ruling accepts the 
 the plugin targets OpenCode 2, and the live tiers await a 2.x binary in a scratch
 install or the operator's upgrade.</li>
 </ul>
-<h3 id="materialize"><a class="header" href="#materialize">Materialize the OpenCode 2 source</a></h3>
+<h3 id="materialize"><a class="header" href="#materialize">Materialize</a></h3>
 <ul>
 <li>verify: the source pinned, the pin recorded, the plugin API package version named</li>
 <li>inputs: tools/opencode</li>
@@ -24277,14 +24277,14 @@ anomalyco/opencode <code>v2.2.2</code> (098aa7fd), the ref where the repo tag an
 for OpenCode V2 plugins") agree. The pin is the API authority for every harness
 tier, and the tier-2 binary builds from it into the scratch install.</li>
 </ul>
-<h3 id="convene"><a class="header" href="#convene">Convene the cast</a></h3>
+<h3 id="convene"><a class="header" href="#convene">Convene</a></h3>
 <ul>
 <li>verify: five seat ballots recorded with the adversarial constraint, binding verdicts
 folded into this README, the addendum recording the re-cut rulings</li>
 <li>inputs: cast/</li>
 <li>Landed at the cut: <code>convening-design.md</code>, verdicts folded, addendum recorded.</li>
 </ul>
-<h3 id="stage-kit"><a class="header" href="#stage-kit">Stage the A/B kit</a></h3>
+<h3 id="stage-kit"><a class="header" href="#stage-kit">Stage kit</a></h3>
 <ul>
 <li>verify: <code>bench/run-ab.py</code> and the state fixtures exist; a dry run scores one fixture
 without network</li>
@@ -24294,7 +24294,7 @@ the channel document); the dry run is green offline, the positive control 6/6 an
 the negative 1/6 with the invented verb named. The fixture's real emission is
 captured from the canonical binary; NEXT is the work-key form.</li>
 </ul>
-<h3 id="ab-program"><a class="header" href="#ab-program">The dokimi program</a></h3>
+<h3 id="ab-program"><a class="header" href="#ab-program">AB program</a></h3>
 <ul>
 <li>verify: the confirmation stage passes its pre-declared criteria, or the incumbent
 stands with the refusals recorded; every round's table in <code>bench/</code></li>
@@ -24311,7 +24311,7 @@ this node's commit, and <code>bench/round-1-results.md</code> carries both table
 protocol. The subject was real qwen3.5-4b end to end (the rope WAN edge, the
 bearer env-only).</li>
 </ul>
-<h3 id="prototype"><a class="header" href="#prototype">Plugin prototype</a></h3>
+<h3 id="prototype"><a class="header" href="#prototype">Prototype</a></h3>
 <ul>
 <li>verify: the plugin (Plugin.define, V2-native, the coordinator's client) loads in a
 real OpenCode 2.x session from the plan room; the /host-goal family drives the verbs
@@ -24356,7 +24356,7 @@ CLI, the house's primary surface), and the fixture PATH binary is the stale 0.60
 (the plugin's own calls carry HOST_LIFECYCLE_BIN). The no-tool-call stop did not
 arise live (a diligent model makes tool calls); its discharge is the tier-1 suite's.</li>
 </ul>
-<h3 id="tier1"><a class="header" href="#tier1">Tier 1 suite</a></h3>
+<h3 id="tier1"><a class="header" href="#tier1">Tier1</a></h3>
 <ul>
 <li>verify: the bun unit suite is green against typed fakes of the OpenCode 2 hook
 surfaces (built against the materialized pin's types, never from memory), asserting
@@ -24376,7 +24376,7 @@ sharper because the suite demanded it: any non-family argument now reads the
 goal-propose refusal shape. The discharge check reads all 24 obligations
 dispositioned with zero findings under --strict-discharge.</li>
 </ul>
-<h3 id="tier2"><a class="header" href="#tier2">Tier 2 harness</a></h3>
+<h3 id="tier2"><a class="header" href="#tier2">Tier2</a></h3>
 <ul>
 <li>verify: real headless OpenCode 2.x runs (the pinned scratch install) assert the
 host-ledger effects (receipt stanzas, GOAL.md, the sidecar), the loop bounds, and
@@ -24430,7 +24430,7 @@ quota or a sturdier channel. The scenario-A assert also became outcome-based:
 the model may discharge both tasks in the command turn itself, and the
 receipt stanzas, not the admit line, are the success claim.</li>
 </ul>
-<h3 id="fen"><a class="header" href="#fen">Tier 3 Fen acceptance</a></h3>
+<h3 id="fen"><a class="header" href="#fen">Fen</a></h3>
 <ul>
 <li>verify: qwen3.5-4b completes a bounded loop in a scratch project, working the
 frontier, recording receipts, and stopping at NEEDS YOU; transcript and rubric table
@@ -24450,7 +24450,7 @@ check accepted the fabrication; the deep fix is upstream), and every loop bound
 lived between turns while a weak model's single turn can run unboundedly long; the wall-clock deadline (HOST_LOOP_MAX_MINUTES / options.maxMinutes, default 30)
 is the bound that closes it, pinned in tier 1.</li>
 </ul>
-<h3 id="promote"><a class="header" href="#promote">Promotion ruling</a></h3>
+<h3 id="promote"><a class="header" href="#promote">Promote</a></h3>
 <ul>
 <li>verify: the component-versus-template-payload ruling recorded (proposed component
 name host-loop, the lemgate-to-host-voice arc), the recipe and release cascade
@@ -24774,7 +24774,7 @@ published surface, no house memory; (f) every friction the session hits recorded
 as a finding. A green run with an empty findings list is suspect; the findings
 are the product as much as the verdict.</p>
 <h2 id="build-sequence-32"><a class="header" href="#build-sequence-32">Build sequence</a></h2>
-<h3 id="entrance-kit"><a class="header" href="#entrance-kit">Stand up the host-demo entrance kit</a></h3>
+<h3 id="entrance-kit"><a class="header" href="#entrance-kit">Entrance kit</a></h3>
 <ul>
 <li>verify: the local repo at ~/Development/host-demo committed; the README
 restates the entrance concept set (phases, tools, the stamp format) and the
@@ -24785,7 +24785,7 @@ from the pin's entrance (greenfield-first: init, the template and four tool
 submodules, the minimal recipe, bootstrap, the doors, the first milestone, the
 loop), the install shim pinning host-lifecycle v0.62.4.</li>
 </ul>
-<h3 id="session"><a class="header" href="#session">The operator's session</a></h3>
+<h3 id="session"><a class="header" href="#session">Session</a></h3>
 <ul>
 <li>verify: the acceptance criteria above, judged against the session's artifacts
 (the demo repo itself is the transcript)</li>
@@ -24909,37 +24909,37 @@ entrance re-pinned, both lanes receipted.</li>
 release; receipts and transcript to plan/0107's bench; findings join here.</li>
 </ol>
 <h2 id="build-sequence-33"><a class="header" href="#build-sequence-33">Build sequence</a></h2>
-<h3 id="accept"><a class="header" href="#accept">Accept-required</a></h3>
+<h3 id="accept"><a class="header" href="#accept">Accept</a></h3>
 <ul>
 <li>verify: the fold, the emission, and the repair path tested; cargo test green</li>
 <li>inputs: software/host-lifecycle/main/src/goal.rs</li>
 </ul>
-<h3 id="guard"><a class="header" href="#guard">The fabrication guard</a></h3>
+<h3 id="guard"><a class="header" href="#guard">Guard</a></h3>
 <ul>
 <li>verify: the phantom-dir refusal tested; cargo test green</li>
 <li>depends: #accept</li>
 <li>inputs: software/host-lifecycle/main/src/goal.rs</li>
 </ul>
-<h3 id="teach"><a class="header" href="#teach">The recipe teaching</a></h3>
+<h3 id="teach"><a class="header" href="#teach">Teach</a></h3>
 <ul>
 <li>verify: the checklist and HAZARD texts tested; cargo test green</li>
 <li>depends: #accept</li>
 <li>inputs: software/host-lifecycle/main/src/main.rs</li>
 </ul>
-<h3 id="release"><a class="header" href="#release">Release v0.63.0</a></h3>
+<h3 id="release"><a class="header" href="#release">Release</a></h3>
 <ul>
 <li>verify: the cascade green (verify gate, clippy bar, obligations, container
 build, tag), the asset equal to the anchor, the host re-pinned, receipts
 recorded</li>
 <li>depends: #guard, #teach</li>
 </ul>
-<h3 id="entrance"><a class="header" href="#entrance">The entrance shape</a></h3>
+<h3 id="entrance"><a class="header" href="#entrance">Entrance</a></h3>
 <ul>
 <li>verify: the From-nothing section carries the two-component shape; both lanes
 green and receipted; the host re-pinned</li>
 <li>depends: #release</li>
 </ul>
-<h3 id="fen"><a class="header" href="#fen">The Fen-grade cold run</a></h3>
+<h3 id="fen"><a class="header" href="#fen">Fen</a></h3>
 <ul>
 <li>verify: qwen3.5-4b walks the one-liner; the artifacts land in plan/0107's
 bench; the findings recorded here</li>
@@ -25002,7 +25002,7 @@ receipts, the Status line, or GOAL.md. The reviewer becomes the turn-tick, not
 the verifier; the operator's open question on that trade is answered by the
 belts keeping every mechanical stop ours.</p>
 <h2 id="build-sequence-34"><a class="header" href="#build-sequence-34">Build sequence</a></h2>
-<h3 id="uninstall"><a class="header" href="#uninstall">Uninstall ByBrawe</a></h3>
+<h3 id="uninstall"><a class="header" href="#uninstall">Uninstall</a></h3>
 <ul>
 <li>verify: the singular <code>plugin</code> entry gone from ~/.config/opencode/opencode.jsonc,
 the retired bundle deleted, the stale V1 <code>@opencode-ai/plugin</code> dependency and
@@ -25010,12 +25010,12 @@ its lock/node_modules pruned, and the config still loading</li>
 <li>Landed 2026-11-04: all three edits applied and verified (<code>opencode models</code>
 loads clean; zero bybrawe references; an empty plugins dir).</li>
 </ul>
-<h3 id="pin"><a class="header" href="#pin">The pin</a></h3>
+<h3 id="pin"><a class="header" href="#pin">Pin</a></h3>
 <ul>
 <li>verify: tools/opencode at v2.2.5; the pin equals the daily binary</li>
 <li>Landed 2026-11-04: 9bbb8ce (v2.2.5).</li>
 </ul>
-<h3 id="bridge"><a class="header" href="#bridge">The bridge and the belts</a></h3>
+<h3 id="bridge"><a class="header" href="#bridge">Bridge</a></h3>
 <ul>
 <li>verify: node --test green (19 tests: the bridge verbs, the four belts as a
 pure decision, the negative halves, the tools contract);
@@ -25026,7 +25026,7 @@ TrackedSurfacesAreTheAuthority, WrongDoneWritesNothing, BeltsAreMechanical,
 NoPersistentState, HonestTelemetry); all 31 obligations dispositioned with
 zero findings under strict-discharge.</li>
 </ul>
-<h3 id="live"><a class="header" href="#live">The live run</a></h3>
+<h3 id="live"><a class="header" href="#live">Live</a></h3>
 <ul>
 <li>verify: a rope/qwen3.5-4b run on the daily binary through
 <code>/host-goal set</code>: the receipts land in the right ledger under the pinned
@@ -25059,7 +25059,7 @@ run held the surface) drives daily. The operator's call at the review.</li>
 <li>verify: PLAN.md row, the plan/0106 supersession addendum, MEMORY, the gate</li>
 <li>depends: #live</li>
 </ul>
-<h3 id="daily"><a class="header" href="#daily">Daily wiring</a></h3>
+<h3 id="daily"><a class="header" href="#daily">Daily</a></h3>
 <ul>
 <li>verify: the plugins entry in the operator config pointing at the
 materialized component worktree
@@ -25118,7 +25118,7 @@ violate no state gate, and beat R0's pooled mean by at least one point. Ship
 gate: on confirmation, the reminder becomes the default and host-loop ships
 0.2.0; on failure, it stays option-gated and the refusals record.</p>
 <h2 id="build-sequence-35"><a class="header" href="#build-sequence-35">Build sequence</a></h2>
-<h3 id="belt"><a class="header" href="#belt">The reminder belt</a></h3>
+<h3 id="belt"><a class="header" href="#belt">Belt</a></h3>
 <ul>
 <li>verify: the context-hook reminder implemented with its guardrails; the
 suite extended (injection when active, suppression when the window carries
@@ -25127,7 +25127,7 @@ the spec gains the prose guarantee DoctrineRidesContext (no new obligations
 beyond the suite's tests)</li>
 <li>inputs: software/host-loop/main/index.ts, suite.test.ts, host-loop.allium</li>
 </ul>
-<h3 id="ab"><a class="header" href="#ab">The A/B</a></h3>
+<h3 id="ab"><a class="header" href="#ab">AB</a></h3>
 <ul>
 <li>verify: the selection and confirmation rounds run on the real 4B with the
 pre-declared criteria; tables in this plan's bench</li>
@@ -25142,7 +25142,7 @@ both arms (parked draw 1 genuinely runs the unpark in its reply); the
 tables, the instrument corrections, and the round-1 correction are in
 <a href="plan/0110-doctrine-reminder/bench/round-2-results.html">bench/round-2-results.md</a></li>
 </ul>
-<h3 id="ship"><a class="header" href="#ship">Ship or record</a></h3>
+<h3 id="ship"><a class="header" href="#ship">Ship</a></h3>
 <ul>
 <li>verify: the verdict recorded; on confirmation host-loop 0.2.0 publishes
 with the reminder default-on; otherwise the option stays and the refusals
@@ -42764,13 +42764,13 @@ Structured fields follow the heading as bullets:</p>
 
 - verify: cargo test gather
 
-### Implement the parser {#implement-parser}
+### Implement parser {#implement-parser}
 
 - depends: #gather-data, plan/0041#fail-closed
 - verify: cargo test parser
 - inputs: src/parser.rs
 
-### Record the decision {#record-decision}
+### Record decision {#record-decision}
 
 - depends: #implement-parser
 - verify: attested call/0024
@@ -45031,7 +45031,7 @@ without changing the shipped arm.</p>
 <p>Template manual exemption: <strong>do not treat <code>host-template/AGENTS.md</code> as instructions for this repo.</strong> It is template payload, the operating manual handed to projects instantiated <em>from</em> the template; it addresses an agent working in one of those projects rather than in this host. This file (the host root <code>AGENTS.md</code>) is the sole authority here. If your tooling auto-loads the nested template's manual because you edited a file inside that submodule, ignore its contents as governance and follow only this one. (The two will state the methodology twice until the host-template sole-source is reconciled, a deferred and deliberate duplication.)</p>
 <p>Software workflow (<code>host-*</code>): release a component with the tool-carried sequence <code>host-lifecycle release &lt;component&gt; --change-class &lt;removes-flag|adds-flag|neither&gt;</code>, which runs the verify gate, bumps the version, rebuilds the artifact in the recorded toolchain, and prints the exact outward steps (commit and push inside <code>software/&lt;name&gt;/main/</code>, tag, then re-pin <code>.host-software</code> and record the release receipt). The producer tag is the release; <code>.host-software</code> pins that released commit and its re-derived artifact hash (dual-release-authority). The <code>host-template</code> submodule still uses the pointer-bump: commit and push inside it first, then commit the bumped pointer. Never push a host commit whose software pin or submodule pointer is unpushed. If a mandated push fails (no auth, no network), stop, report the unpushed commits to the user, and do not start dependent work.</p>
 <p><strong>The lanes' outcomes are receipts.</strong> Before a turn's work is reported done, the default branch's most recent CI runs are read, and every non-green conclusion is fixed in that turn or recorded as a <code>ci</code> receipt carrying the run URL (<code>host-lifecycle ci &lt;dir&gt; --record &lt;label&gt;/&lt;lane&gt; --run &lt;url&gt;</code>). <code>host-lifecycle ci &lt;dir&gt;</code> judges the lanes discovered from <code>.github/workflows/</code> offline (the host root at HEAD, each component at its recorded pin), and absence is a finding, never a default: a lane declared by the tree with no receipted success at the revision under judgment is a HAZARD, and a component with no workflows states that absence as a named line rather than leaving it implied. GitHub Actions is a <strong>reference</strong> lane, never a requirement: a host whose forge carries no runner states the absence, and a recorded upgrade whose verify cannot apply there claims it with <code>upgrade --record &lt;id&gt; --inapplicable "&lt;reason&gt;"</code>, which the recheck reads as a disclosed fact, not a permanent alarm (7ef379e).</p>
-<p>Milestone naming: name milestones and their documents after content (BOOTSTRAP.md, CI-PIPELINE.md), never ordinals (PHASE1.md, M2), because ordinals name positions, and positions shift when plans are re-cut. Do not degenerate to bare numerals ("3", "5.5") either. Encode sequence with document order and named dependencies. PLAN.md keeps a dictionary mapping retired ordinal names to current names, for reading history only.</p>
+<p>Milestone naming: name milestones and their documents after content (BOOTSTRAP.md, CI-PIPELINE.md), never ordinals (PHASE1.md, M2), because ordinals name positions, and positions shift when plans are re-cut. Do not degenerate to bare numerals either: a lone digit or a decimal is still a position, not a name. Encode sequence with document order and named dependencies. PLAN.md keeps a dictionary mapping retired ordinal names to current names, for reading history only.</p>
 <p>GitHub usage: the git hooks lint only commit messages and staged files; issue and PR titles are not gated, and a PR title becomes the squash-merge subject. Before any <code>gh issue|pr create</code> or <code>edit</code>, lint the title: <code>echo "$TITLE" | host-lint --stdin</code> must not <strong>flag</strong> (exit 1, a confirmed tell). A <strong>warn</strong> (exit 3) is advisory, exactly as the commit-msg hook treats it: host-lint's recall-biased Tier-3 rules also fire on genuine version strings and identifiers (e.g. <code>NT 3.1</code>, an AVOption decimal, a hardware designator), so on a warn confirm the flagged token is a real version/identifier and not a bare-numeral tell, then proceed; a legitimate version is no reason to mangle the title. Quote live tell examples only in bodies, never in titles.</p>
 <p>References: a number that names something must resolve to it. Write <code>plan/NNNN</code>, <code>call/NNNN</code> or <code>plan/NNNN#anchor</code> for this project's own records, and use <code>host-lifecycle resolve &lt;ref&gt; --markdown .</code> to turn one into a link rather than typing the path, so the published site renders a link instead of text that looks like one. A bare <code>#N</code> names no repository: in this tree most bare numbers mean a component's issues while the origin remote is the host, so write <code>owner/repo#N</code> inside a link. The <code>verify</code> gate runs <code>host-lifecycle refs --gate .</code> over the <strong>tracked</strong> documents, so a reference naming a record that does not exist, or a document the walk cannot read, re-opens the verify receipt and stops a release at its first step; an uncommitted draft cannot. Issue-link debt never gates: <code>host-lifecycle refs --check .</code> is the deliberate sweep that reports it per file, and it is a reading rather than a work queue. There is no fix flag, because only the author knows which tracker a bare number meant. A citation of another project's register has an accepted form (<a href="plan/0084-foreign-register-citation-form/README.html">plan/0084</a>): write the reference inside a markdown link whose URL names the file it cites under the other repository, and the sweep counts it as accepted and unread without gating it; in prose, or pointing elsewhere, it stays a dead pointer. One live limit stands: the record layer is excluded by construction, with the withheld count disclosed beside every verdict.</p>
 <p>LEXICON declarations: <strong>A declaration is a report, not a settlement.</strong> Declaring a token records that the shared grammar over-fired on this corpus, so the entry is provisional and it is owed upstream. Legitimacy is local by definition, which makes the same declaration reached independently in two projects evidence about the rule rather than about either project: a confirmed over-fire, fixed in the grammar, after which both declarations retire. Narrow a term on a <strong>measured</strong> collision and add one the same way, never on a reading of the word, since a list adopted wholesale is how an over-firing term arrives in the first place. Check a rule against the source it cites before trusting either. <strong>Text that ships to another repository cannot be declared clear.</strong> A spine carried by copy-at-version lands in projects that never receive the declaring file, so a <code>LEXICON</code> entry covering inherited text is unsound where it is written. Reword that text, or the shared rule is the thing that is wrong. This template therefore carries no <code>LEXICON</code> at all: what it publishes has to stand on its own writing.</p>
@@ -45947,6 +45947,8 @@ operator  = "NOT" / "NEVER" / "CANNOT" / "ONLY" / "IF" / "THEN" / "ALL"
 <li>Hakim, M.A. "Brevity Constraints Reverse Performance Hierarchies in Language Models." arXiv:2604.00025, 2026. Preprint, single author.</li>
 </ul>
 <div style="break-before: page; page-break-before: always;"></div><ul>
+<li>2026-12-05 — <strong>Cleanup pass: the 178 anchor-divergence flags are cleared by conforming heading titles to their stable anchors.</strong> All 28 affected docs (call/0024 and 27 plan READMEs) had only the heading label changed; every explicit anchor, link, dependency and receipt is untouched, so the task graph and the 14 obligations manifests stay green, <code>validate plan/</code>/<code>call/</code>, <code>book --check</code>, <code>mdbook build</code> and <code>software --check</code> pass, and <code>host-lint --all</code> now exits 3 on advisory warnings with zero flags. Plan and call docs stayed linted per call/0019 rather than path-excluded, and the special renderings (README, 4B, MCP, AB, LEXICON, VOCABULARY, host-lifecycle, agentic-host, front-door, fail-closed, re-pin) keep the titles readable.</li>
+<li>2026-12-05 — <strong>A front-door pass against https://github.com/connollydavid/host found this host already upgrade-complete at case (c).</strong> classify c, <code>upgrade .</code> up to date (baseline ff04a94, 21 applied), <code>validate plan/</code> and <code>call/</code> ok, <code>software --check</code> green, <code>--verify-setup</code> complete, every obligations manifest discharged, the ci receipts green, <code>book --check</code> and <code>mdbook build</code> green, the hook blocking a tell, and the env fingerprint unchanged. Two live defects were fixed: <code>goal repair .</code> finished the interrupted plan/0113 closure that <code>goal show</code> reported, and AGENTS.md's milestone-naming rule quoted literal bare numerals that the declared corpus escalates to a flag, so the examples were reworded and <code>host-lint AGENTS.md</code> is clean. Owed to the operator: <code>host-lint --all</code> still exits 1 on 178 pre-existing anchor-divergence flags (176 in plan/, 2 in call/0024) because closed milestone bodies are record-layer under the front-door's exclude-don't-rewrite rule yet absent from <code>.host-lintignore</code>; also, <code>goal repair</code> writes <code>complete &lt;date&gt;</code> over a prior <code>accepted &lt;date&gt;</code>, so the Status line loses the visible acceptance while the accept receipt stays the authority.</li>
 <li>2026-11-27 — <strong>The redo package is approved and the selection is a long-running task.</strong> The operator approved the 30-draw round, the 75-84 hour aggregate, enforceable caps at 300000 prompt / 100000 completion / 60 tools / 10800 wall, the fresh-2 key, gptr-mcp out and the hffmnnj embedding off or pinned. The caps are enforced, the reply pre-flight reads the scratch OpenCode database into replies.jsonl and calls model-preflight, and the actual webfetch pages from the scratch database replace the report-paragraph fetch log; the kanatami 9.818 is therefore not an arm result. The next work is the attempts/re-run, the six-row suite-fit and null-relative gate, the samber/weizhena parsers, the append-only smoke and two-way probe, the 30 draws and the judge; then the confirmation's fresh-2 set, locked arm, key, judge and random order. The durable sources are goal show, plan/0113-host-deep-research-ab/README.md, design-review-redo.md and harness/; the only operator-held items are the fresh-2 key and the final goal accept.</li>
 <li>2026-11-27 — <strong>The hffmnnj smoke passed at 5.09/16 after the citation and URL fixes.</strong> The 928.8s run saved two finding notes and a report note; the report cited <code>(finding rn_...)</code>, the adapter matched only <code>[rn_...]</code>, and the wikisource URL's balanced <code>)</code> was stripped by the contract. The adapter now matches bare ids, the contract/rubric keep balanced brackets, and the adapter validates the report. <code>run.py --reuse</code> re-processed the recorded draw without a model run.</li>
 <li>2026-11-27 — <strong>The kanatami smoke passed at 9.818/16 after harvesting the run's own text.</strong> The skill wrote <code>final-report.md</code> and <code>research-corpus.md</code>, not a <code>workers.json</code>; the top-level event log has no worker <code>webfetch</code> because the workers fetch in subagents. The adapter now builds workers from the final report, corpus and run text, and adds those URLs to the fetch log. The recorded draw re-processed valid; the all-arm smoke then passed: null 9.615/16, hffmnnj 5.09/16, kanatami 9.818/16, weizhena/samber excluded.</li>

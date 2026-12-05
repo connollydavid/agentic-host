@@ -280,13 +280,13 @@ cannot run the coverage check itself.</li>
 <h2 id="build-sequence"><a class="header" href="#build-sequence">Build sequence</a></h2>
 <p>The build sequence as a task graph (plan/0042). Each entry is an anchored task, the
 chain is linear, and each task carries a receipt in <code>.host-task-receipts</code>.</p>
-<h3 id="settle-open-decisions"><a class="header" href="#settle-open-decisions">Settle the open decisions by review</a></h3>
+<h3 id="settle-open-decisions"><a class="header" href="#settle-open-decisions">Settle open decisions</a></h3>
 <p>Settle the open decisions by adversarial review, recorded in a design-review
 subdoc with a proceed verdict.</p>
 <ul>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="add-front-door-generator"><a class="header" href="#add-front-door-generator">Add the front-door generator</a></h3>
+<h3 id="add-front-door-generator"><a class="header" href="#add-front-door-generator">Add front-door generator</a></h3>
 <p>Add the <code>front-door</code> and <code>front-door --check</code> subcommands to host-lifecycle: phase
 coverage against <code>lifecycle.manifest</code>, tool coverage against the <code>.host-software</code>
 <code>[verification]</code> drivers plus the lifecycle engine, and byte-exact generation of the
@@ -296,7 +296,7 @@ source). The unit tests pass.</p>
 <li>depends: #settle-open-decisions</li>
 <li>verify: cd software/host-lifecycle/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="section-and-regenerate"><a class="header" href="#section-and-regenerate">Bring the front door in line</a></h3>
+<h3 id="section-and-regenerate"><a class="header" href="#section-and-regenerate">Section and regenerate</a></h3>
 <p>Add the omitted <code>release</code> phase, confirm every wired tool is named, regenerate the
 <code>.host</code> stamp block, and write the seed stamp, so <code>front-door --check</code> is clean, the
 README reads unchanged in meaning, and <code>host-lifecycle prose</code> is clean.</p>
@@ -304,7 +304,7 @@ README reads unchanged in meaning, and <code>host-lifecycle prose</code> is clea
 <li>depends: #add-front-door-generator</li>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="wire-the-check"><a class="header" href="#wire-the-check">Wire the front-door check</a></h3>
+<h3 id="wire-the-check"><a class="header" href="#wire-the-check">Wire the check</a></h3>
 <p>Wire <code>front-door --check</code> as a step in the agentic-host CI (the reproducible-build
 job), where the spine sources are materialized, so a spine move that stales the front
 door is caught (a deliberately staled section fails the check). It is a separate step,

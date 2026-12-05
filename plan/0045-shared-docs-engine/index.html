@@ -233,7 +233,7 @@ lanes, is met rather than changed, so host-template carries no new UPGRADING ent
 reads the corrected behaviour on the next host-lifecycle bump. The meta-repo prose CI pins
 (host-template, host) move to v0.30.1 so their own prose gate runs the same engine.</p>
 <h2 id="build-sequence"><a class="header" href="#build-sequence">Build sequence</a></h2>
-<h3 id="reproduce"><a class="header" href="#reproduce">Diagnose and reproduce</a></h3>
+<h3 id="reproduce"><a class="header" href="#reproduce">Reproduce</a></h3>
 <p>Build a minimal fixture (a tracked doc whose ai-diction noun is declared in a sibling LEXICON)
 and confirm the divergence: standalone <code>host-lint --docs</code> masks the phrase and exits clean,
 while <code>host-lifecycle prose</code> warns and exits non-zero on the same repo. Trace the root cause
@@ -241,7 +241,7 @@ to the embedded crate revision whose <code>scan_prose_text</code> takes no allow
 <ul>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="share-engine"><a class="header" href="#share-engine">Share host-lint's docs engine into the library</a></h3>
+<h3 id="share-engine"><a class="header" href="#share-engine">Share engine</a></h3>
 <p>Move <code>Lexicon</code>, <code>load_lexicon</code>, and <code>run_docs</code> into the <code>host_lint</code> library as public items;
 have the binary call them; make <code>run_docs</code> return a <code>Result</code>. Regression tests pin the loader
 and the masked walk. host-lint's CLI behavior stays identical, and clippy is clean.</p>
@@ -249,7 +249,7 @@ and the masked walk. host-lint's CLI behavior stays identical, and clippy is cle
 <li>depends: #reproduce</li>
 <li>verify: cd software/host-lint/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="consume-engine"><a class="header" href="#consume-engine">host-lifecycle consumes the shared engine</a></h3>
+<h3 id="consume-engine"><a class="header" href="#consume-engine">Consume engine</a></h3>
 <p>Bump the host-lint dependency to v0.10.2, rewrite <code>prose_audit</code> to call the shared loader and
 walk, and add the LEXICON-masking regression test. The rebuilt binary clears the fixture: a
 declared phrase exits clean, an undeclared occurrence still warns.</p>
@@ -257,7 +257,7 @@ declared phrase exits clean, an undeclared occurrence still warns.</p>
 <li>depends: #share-engine</li>
 <li>verify: cd software/host-lifecycle/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="vendor-v2"><a class="header" href="#vendor-v2">Regenerate the vendor bundle for the moved dependency</a></h3>
+<h3 id="vendor-v2"><a class="header" href="#vendor-v2">Vendor v2</a></h3>
 <p>Produce <code>vendor-v2</code> from host-lint's manifest synced with host-lifecycle's, covering host-lint
 v0.10.2's source, publish it, and re-pin host-lifecycle's <code>deps-bundle</code>. The offline
 <code>--network none</code> release build reproduces the canonical hash.</p>
@@ -265,7 +265,7 @@ v0.10.2's source, publish it, and re-pin host-lifecycle's <code>deps-bundle</cod
 <li>depends: #consume-engine</li>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="release-and-close"><a class="header" href="#release-and-close">Re-pin, bump CI, and close</a></h3>
+<h3 id="release-and-close"><a class="header" href="#release-and-close">Release and close</a></h3>
 <p>Release host-lint v0.10.2 and host-lifecycle v0.30.1, re-pin <code>.host-software</code>, bump the five CI
 install revisions, record the release receipts, and close the issue. <code>software --check</code> is
 clean and the whole suite is green.</p>

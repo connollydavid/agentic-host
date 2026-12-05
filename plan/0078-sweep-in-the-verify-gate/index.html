@@ -191,107 +191,107 @@
 <p>Three landings, because pre-existing fixes, a behaviour change, and a template revision have different blast radii. Landings that share a blast radius may merge; these do not. Each ends in something recorded.</p>
 <p>Prerequisite, ahead of landing one: the owed ledger entry for the host-lint v0.15.0 pin, which reserved two words in the bare-argument position and made the canonical build produce a second binary, and which shipped as a bare pointer bump with no entry.</p>
 <p><strong>Landing one: the walks tell the truth, and a verify can fail.</strong></p>
-<h3 id="walk-reports-what-it-could-not-read"><a class="header" href="#walk-reports-what-it-could-not-read">A walk reports what it could not read</a></h3>
+<h3 id="walk-reports-what-it-could-not-read"><a class="header" href="#walk-reports-what-it-could-not-read">Walk reports what it could not read</a></h3>
 <ul>
 <li>verify: a tracked document made unreadable turns <code>prose</code> non-zero with a line naming the document, rather than reporting clean; the same holds for host-lifecycle's own walk; a walk that fails outright never becomes an empty document set</li>
 <li>depends: none</li>
 </ul>
-<h3 id="corpus-selector"><a class="header" href="#corpus-selector">The gate reads the record, the hook reads the working tree</a></h3>
+<h3 id="corpus-selector"><a class="header" href="#corpus-selector">Corpus selector</a></h3>
 <ul>
 <li>verify: the document walk takes a corpus selector; an untracked file carrying a tell is reported by the hook and ignored by the gate path; the walk exists once, so no second walk drifts from it</li>
 <li>depends: #walk-reports-what-it-could-not-read</li>
 </ul>
-<h3 id="argument-is-honoured"><a class="header" href="#argument-is-honoured">A directory argument is honoured or refused</a></h3>
+<h3 id="argument-is-honoured"><a class="header" href="#argument-is-honoured">Argument is honoured</a></h3>
 <ul>
 <li>verify: <code>--all &lt;dir&gt;</code> and <code>--docs &lt;dir&gt;</code> audit the named directory rather than the tree resolved from the working directory, or exit as a usage error; a fixture under a different root proves which tree was read</li>
 <li>depends: none</li>
 </ul>
-<h3 id="remedy-names-a-real-reference"><a class="header" href="#remedy-names-a-real-reference">The printed remedy names something real</a></h3>
+<h3 id="remedy-names-a-real-reference"><a class="header" href="#remedy-names-a-real-reference">Remedy names a real reference</a></h3>
 <ul>
 <li>verify: no emission attaches a guessed repository to a bare issue number, and none prints a placeholder shape either; a test asserts the remedy names a reference that exists in the tree, and mutating it fails that test</li>
 <li>depends: none</li>
 </ul>
-<h3 id="recheck-runs-everywhere"><a class="header" href="#recheck-runs-everywhere">The recheck runs, or says it could not</a></h3>
+<h3 id="recheck-runs-everywhere"><a class="header" href="#recheck-runs-everywhere">Recheck runs everywhere</a></h3>
 <ul>
 <li>verify: the recheck chooses its shell per platform rather than assuming one, and a shell that cannot be spawned reports that it could not run, distinctly from a condition that did not hold</li>
 <li>depends: none</li>
 </ul>
-<h3 id="capability-probe"><a class="header" href="#capability-probe">A capability answers for itself</a></h3>
+<h3 id="capability-probe"><a class="header" href="#capability-probe">Capability probe</a></h3>
 <ul>
 <li>verify: one command with no shell operators reports whether the running binary carries a named capability, reads no tree, refuses an unknown name, and draws from the same constant the feature is gated on; the engine version appears wherever the naming and prose surfaces speak</li>
 <li>depends: none</li>
 </ul>
-<h3 id="floor-enforced-or-owed"><a class="header" href="#floor-enforced-or-owed">The version floor is enforced or the deferral is recorded</a></h3>
+<h3 id="floor-enforced-or-owed"><a class="header" href="#floor-enforced-or-owed">Floor enforced or owed</a></h3>
 <ul>
 <li>verify: either a tool below an entry's floor is refused at record time with the floor named, or an issue records the deferral and the ledger says the floor is advisory</li>
 <li>depends: #capability-probe</li>
 </ul>
-<h3 id="engine-bump"><a class="header" href="#engine-bump">The embedded engine matches the pinned one</a></h3>
+<h3 id="engine-bump"><a class="header" href="#engine-bump">Engine bump</a></h3>
 <ul>
 <li>verify: the vendored bundle is cut and published, the embedded revision moves to the released one, and one tree yields one verdict from both surfaces where two verdicts were demonstrated</li>
 <li>depends: #corpus-selector, #argument-is-honoured, #remedy-names-a-real-reference, #capability-probe</li>
 </ul>
 <p><strong>Landing two: the gate mode.</strong></p>
-<h3 id="spec-the-two-corpora"><a class="header" href="#spec-the-two-corpora">The two corpora in the model</a></h3>
+<h3 id="spec-the-two-corpora"><a class="header" href="#spec-the-two-corpora">Spec the two corpora</a></h3>
 <ul>
 <li>verify: the spec models both walks, the corpus each judges, and the gate's exit partition, so an obligation can bite on a verdict claiming more than its walk read; <code>allium check</code> and <code>analyse</code> exit 0</li>
 <li>depends: #engine-bump</li>
 </ul>
-<h3 id="gate-mode"><a class="header" href="#gate-mode">The gate mode</a></h3>
+<h3 id="gate-mode"><a class="header" href="#gate-mode">Gate mode</a></h3>
 <ul>
 <li>verify: exit 0 with no blocking finding, advisory included; exit 1 on a dead pointer, an unreadable document, or a corpus the walk could not produce, each with a line naming its own cause; the advisory is counted and never enumerated; the coverage line names which corpus it read; the empty-corpus case is specified rather than inherited</li>
 <li>depends: #spec-the-two-corpora</li>
 </ul>
-<h3 id="composition-test"><a class="header" href="#composition-test">The composition is executed</a></h3>
+<h3 id="composition-test"><a class="header" href="#composition-test">Composition test</a></h3>
 <ul>
 <li>verify: a fixture host with a <code>done</code> verify receipt and a dead pointer re-opens the receipt under <code>software --check</code> and exits non-zero; this is the first test that executes a manifest recheck string</li>
 <li>depends: #gate-mode</li>
 </ul>
-<h3 id="cost"><a class="header" href="#cost">The recheck stays cheap</a></h3>
+<h3 id="cost"><a class="header" href="#cost">Cost</a></h3>
 <ul>
 <li>budget, fixed before the measurement: the gate clause costs no more than the slowest clause already in the chain, and the whole recheck does not more than double. The manifest's own header says a recheck must be cheap, and this runs on every <code>software --check</code>, in the verify skill, and at the first step of every release</li>
 <li>verify: the chain is measured before and after on the same tree and the same mount; if either bound is exceeded the disposition is recorded here rather than noted in passing, because a node that measures and shrugs is not a gate</li>
 <li>measured, release build, this tree, a <code>/mnt/c</code> mount (read the figures as ratios, not absolutes): the budget was <strong>breached on the first measurement</strong>. the gate cost 9419 ms where the slowest existing clause cost 2285 ms, and the whole chain grew past triple, against a ceiling of double. The cause was algorithmic rather than inherent: resolving a register reference listed its room directory, and this tree carries upward of two thousand register references, so the run listed the same two directories two thousand times. The rooms are now read once per run and the verdict is byte-identical. The gate costs 2134 ms where the slowest existing clause costs 2438 ms, and the chain grows by half. Both bounds hold</li>
 <li>depends: #composition-test</li>
 </ul>
-<h3 id="fen-acceptance"><a class="header" href="#fen-acceptance">The weak agent stays on task</a></h3>
+<h3 id="fen-acceptance"><a class="header" href="#fen-acceptance">Fen acceptance</a></h3>
 <ul>
 <li>verify: two repeats per state on real output; the count-only gate is compared against a gate printing no quantity, and the comparison decides which ships; a spoiled probe is recorded as protocol data</li>
 <li>depends: #gate-mode</li>
 </ul>
-<h3 id="release-the-gate"><a class="header" href="#release-the-gate">The gate ships</a></h3>
+<h3 id="release-the-gate"><a class="header" href="#release-the-gate">Release the gate</a></h3>
 <ul>
 <li>verify: released by the tool-carried sequence, re-pinned, and the binary on the path is the released one</li>
 <li>depends: #cost, #fen-acceptance</li>
 </ul>
 <p><strong>Landing three: the revision adopters receive.</strong></p>
-<h3 id="template-wiring"><a class="header" href="#template-wiring">The manifest calls the mode</a></h3>
+<h3 id="template-wiring"><a class="header" href="#template-wiring">Template wiring</a></h3>
 <ul>
 <li>verify: the recheck line is one verb per clause with no exit arithmetic; a comment above the stanza states why a reference advisory passes while a prose warning gates; the clause this milestone adds runs on every platform, because it is a <code>host-lifecycle</code> invocation rather than a shell builtin</li>
 <li>scoped, with the evidence: the manifest's four pre-existing <code>test -f</code> conditions stay POSIX-only and are <strong>not</strong> fixed here. They belong to the <code>adopt</code>, <code>embed</code> and <code>release</code> phases, which this milestone does not touch, and no portable stand-in exists for half of them: <code>host-lifecycle version .</code> covers the two <code>.host</code> conditions exactly, and for <code>.host-software</code> neither <code>reconcile</code> (exit 0 with and without a recipe), <code>version</code> (reads the stamp, not the recipe) nor <code>env --check</code> (exit 2 either way, conflated with an unrecorded fingerprint) can tell the two trees apart. Closing it needs a new read-only surface and therefore its own release, which is owed work rather than a clause of this one</li>
 <li>depends: #release-the-gate</li>
 </ul>
-<h3 id="spine-bullets"><a class="header" href="#spine-bullets">The spine says where it runs</a></h3>
+<h3 id="spine-bullets"><a class="header" href="#spine-bullets">Spine bullets</a></h3>
 <ul>
 <li>verify: the existing reference section names the gate, the corpus it judges, and the asymmetry with its reason; an adopter who reads only the spine learns that something gates and what</li>
 <li>depends: #template-wiring</li>
 </ul>
-<h3 id="ledger-entry"><a class="header" href="#ledger-entry">The entry an adopter can fail</a></h3>
+<h3 id="ledger-entry"><a class="header" href="#ledger-entry">Ledger entry</a></h3>
 <ul>
 <li>verify: the condition is the capability probe, and a tree that SHOULD fail it does, meaning an environment whose binary predates the floor rather than a tree carrying a dead pointer, which must record as applied; the action text opens with the two facts a cold reader needs first</li>
 <li>depends: #spine-bullets</li>
 </ul>
-<h3 id="census-home"><a class="header" href="#census-home">The census has a home</a></h3>
+<h3 id="census-home"><a class="header" href="#census-home">Census home</a></h3>
 <ul>
 <li>verify: the enumeration is reachable by one documented command and appears in no gate path; the chosen home is probed in the window it will actually be read</li>
 <li>depends: #gate-mode</li>
 </ul>
-<h3 id="walk-it-here"><a class="header" href="#walk-it-here">It is applied here before it is shipped</a></h3>
+<h3 id="walk-it-here"><a class="header" href="#walk-it-here">Walk it here</a></h3>
 <ul>
 <li>verify: this repository's own operating manual carries the reference discipline, the pending entry is recorded honestly rather than on a condition its own precondition satisfies, and the new entry is applied here</li>
 <li>depends: #ledger-entry</li>
 </ul>
-<h3 id="record-the-outcome"><a class="header" href="#record-the-outcome">The record</a></h3>
+<h3 id="record-the-outcome"><a class="header" href="#record-the-outcome">Record the outcome</a></h3>
 <ul>
 <li>verify: the PLAN.md row and the MEMORY.md entry are written and pushed, each in its own commit</li>
 <li>depends: #walk-it-here</li>

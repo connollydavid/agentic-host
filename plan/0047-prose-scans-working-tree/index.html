@@ -215,27 +215,27 @@ doc scanned, a new untracked doc scanned, a gitignored generated doc excluded.</
 unstaged doc with an error, it said the new working-tree walk catches it in every run, and the old
 tracked-only walk misses it in every run. The five cast personas confirmed the change serves them.</p>
 <h2 id="build-sequence"><a class="header" href="#build-sequence">Build sequence</a></h2>
-<h3 id="investigate-decide"><a class="header" href="#investigate-decide">Investigate and decide</a></h3>
+<h3 id="investigate-decide"><a class="header" href="#investigate-decide">Investigate decide</a></h3>
 <p>Reproduce the skip, confirm it is intentional and that staging closes it, and weigh fix against the
 documented workaround through the cast. Operator chose to widen the walk.</p>
 <ul>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="scan-working-tree"><a class="header" href="#scan-working-tree">Scan the authored working tree</a></h3>
+<h3 id="scan-working-tree"><a class="header" href="#scan-working-tree">Scan working tree</a></h3>
 <p>Widen <code>run_docs</code> to <code>git ls-files</code> plus <code>git ls-files --others --exclude-standard</code>; the per-file
 logic and the gitignore exclusion are unchanged. A unit test pins the three cases.</p>
 <ul>
 <li>depends: #investigate-decide</li>
 <li>verify: cd software/host-lint/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="validate"><a class="header" href="#validate">Validate with Fen and the cast</a></h3>
+<h3 id="validate"><a class="header" href="#validate">Validate</a></h3>
 <p>Confirm the fix end to end (untracked caught, generated excluded, CI unchanged) and at the weak-agent
 bar with the real qwen3.5-4b, and consult the cast.</p>
 <ul>
 <li>depends: #scan-working-tree</li>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="release-cascade"><a class="header" href="#release-cascade">Release host-lint and cascade host-lifecycle</a></h3>
+<h3 id="release-cascade"><a class="header" href="#release-cascade">Release cascade</a></h3>
 <p>Re-derive the kani digests before tagging (the <code>src/lib.rs</code> edit stales them), release host-lint,
 bump host-lifecycle's host-lint dependency, regenerate the offline bundle as <code>vendor-v3</code>, release
 host-lifecycle, and re-pin <code>.host-software</code>.</p>
@@ -243,7 +243,7 @@ host-lifecycle, and re-pin <code>.host-software</code>.</p>
 <li>depends: #validate</li>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="close-and-verify"><a class="header" href="#close-and-verify">Re-pin, close, and verify the suite</a></h3>
+<h3 id="close-and-verify"><a class="header" href="#close-and-verify">Close and verify</a></h3>
 <p>Bump the CI install pins, record the receipts, close the issue, and confirm the whole suite is green.</p>
 <ul>
 <li>depends: #release-cascade</li>

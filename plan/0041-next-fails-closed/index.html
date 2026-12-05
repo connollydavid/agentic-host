@@ -215,7 +215,7 @@ host root exits non-zero.</li>
 <h2 id="build-sequence"><a class="header" href="#build-sequence">Build sequence</a></h2>
 <p>The build sequence as a task graph (plan/0042): each entry is an anchored task.
 The chain is linear, and each task carries a receipt in <code>.host-task-receipts</code>.</p>
-<h3 id="gather-data"><a class="header" href="#gather-data">Gather the failure-form data</a></h3>
+<h3 id="gather-data"><a class="header" href="#gather-data">Gather data</a></h3>
 <p>Show the 4B the footgun and the candidate failure forms (usage to stderr with a
 non-zero exit, a distinct error message, with and without the did-you-mean hint),
 and record which form it recovers from. The recorded data note names the chosen
@@ -223,7 +223,7 @@ form.</p>
 <ul>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="implement-fail-closed"><a class="header" href="#implement-fail-closed">Implement the fail-closed next</a></h3>
+<h3 id="implement-fail-closed"><a class="header" href="#implement-fail-closed">Implement fail-closed</a></h3>
 <p>Implement the fail-closed <code>next</code> with the chosen form and the unit test, so <code>next .</code>
 exits non-zero while <code>next plan</code> still prints the correct next number.</p>
 <ul>

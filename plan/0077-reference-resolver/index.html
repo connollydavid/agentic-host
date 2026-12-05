@@ -196,37 +196,37 @@
 <li>Whether a software repository names its owning host, so a cross-repo reference resolves at all.</li>
 </ul>
 <h2 id="build-sequence"><a class="header" href="#build-sequence">Build sequence</a></h2>
-<h3 id="gather-data"><a class="header" href="#gather-data">The settled conditionals</a></h3>
+<h3 id="gather-data"><a class="header" href="#gather-data">Gather data</a></h3>
 <ul>
 <li>verify: every open question above has a row in gather-data.md, the naming probe transcript is recorded, and the wall is measured per file</li>
 <li>depends: none</li>
 </ul>
-<h3 id="write-spec"><a class="header" href="#write-spec">The reference surface</a></h3>
+<h3 id="write-spec"><a class="header" href="#write-spec">Write spec</a></h3>
 <ul>
 <li>verify: the Allium spec models the reference kinds, the resolution outcomes (resolved, unresolved-here, unresolved-anywhere), the emission forms, and the check verdict; <code>allium check</code> and <code>analyse</code> exit 0 with zero findings</li>
 <li>depends: #gather-data</li>
 </ul>
-<h3 id="write-obligations"><a class="header" href="#write-obligations">The obligations</a></h3>
+<h3 id="write-obligations"><a class="header" href="#write-obligations">Write obligations</a></h3>
 <ul>
 <li>verify: every <code>allium plan</code> obligation carries a disposition, and each names a test that exercises the rule rather than a helper beside it</li>
 <li>depends: #write-spec</li>
 </ul>
-<h3 id="implement-resolve"><a class="header" href="#implement-resolve">The resolver</a></h3>
+<h3 id="implement-resolve"><a class="header" href="#implement-resolve">Implement resolve</a></h3>
 <ul>
 <li>verify: <code>cargo test</code> green; a reference resolves to its path, its markdown link and its GitHub URL, with the anchor preserved and the origin remote read for the URL</li>
 <li>depends: #write-obligations</li>
 </ul>
-<h3 id="implement-check"><a class="header" href="#implement-check">The dead-reference check</a></h3>
+<h3 id="implement-check"><a class="header" href="#implement-check">Implement check</a></h3>
 <ul>
 <li>verify: <code>cargo test</code> green; a bare issue number outside a link is reported, a resolving register reference is not, an unresolvable one is reported as unresolved, and every record-layer path is excluded</li>
 <li>depends: #implement-resolve</li>
 </ul>
-<h3 id="write-tests"><a class="header" href="#write-tests">The test matrix</a></h3>
+<h3 id="write-tests"><a class="header" href="#write-tests">Write tests</a></h3>
 <ul>
 <li>verify: the suite covers each reference kind, each emission form, each resolution outcome, the exclusions and the exit split; mutating the rule under each behavioural obligation fails its named test</li>
 <li>depends: #implement-check</li>
 </ul>
-<h3 id="cast-consult"><a class="header" href="#cast-consult">Cast consultation</a></h3>
+<h3 id="cast-consult"><a class="header" href="#cast-consult">Cast consult</a></h3>
 <ul>
 <li>verify: each persona's concern is addressed or recorded, in design-review.md</li>
 <li>depends: #write-tests</li>
@@ -236,12 +236,12 @@
 <li>verify: an independent multi-lens read of the built diff records every blocking finding fixed or carried, with a dedicated lens for the record-layer exclusion (a checker that pressures an append-only log is the failure that matters here)</li>
 <li>depends: #cast-consult</li>
 </ul>
-<h3 id="fen-acceptance"><a class="header" href="#fen-acceptance">The weak-agent acceptance</a></h3>
+<h3 id="fen-acceptance"><a class="header" href="#fen-acceptance">Fen acceptance</a></h3>
 <ul>
 <li>verify: the real qwen3.5-4b reads the check's output and names the state-correct next action, and reads a resolved reference as a link rather than as text; rotation-stable, transcript recorded</li>
 <li>depends: #write-tests</li>
 </ul>
-<h3 id="write-spine-doctrine"><a class="header" href="#write-spine-doctrine">The spine doctrine</a></h3>
+<h3 id="write-spine-doctrine"><a class="header" href="#write-spine-doctrine">Write spine doctrine</a></h3>
 <ul>
 <li>verify: the template manual states the reference discipline (a number resolves, a bare issue number is not a reference) and the ledger entry names the day-one wall and the record-layer exclusion</li>
 <li>depends: #adversarial-review</li>
@@ -251,7 +251,7 @@
 <li>verify: the release cascades clean, <code>software --check .</code> is clean at the new pin, and host-lifecycle#17 closes with its outcome</li>
 <li>depends: #write-spine-doctrine, #fen-acceptance</li>
 </ul>
-<h3 id="remediate-this-tree"><a class="header" href="#remediate-this-tree">This tree's own references</a></h3>
+<h3 id="remediate-this-tree"><a class="header" href="#remediate-this-tree">Remediate this tree</a></h3>
 <ul>
 <li>verify: the live documents this check reports are remediated or their exclusion is recorded; <code>MEMORY.md</code> is untouched, and PLAN.md's parked row records the outcome</li>
 <li>depends: #release-and-re-pin</li>

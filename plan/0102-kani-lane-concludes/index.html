@@ -227,23 +227,23 @@ ffmpeg corpus acknowledgment it names stays a follow-on, not this room's work.</
 <li>verify: the three heavy harnesses timed locally under a cap, the timings and the fix-class diagnosis recorded in bench/</li>
 <li>inputs: software/host-lint/main/src/lib.rs</li>
 </ul>
-<h3 id="decompose"><a class="header" href="#decompose">Decompose the proofs</a></h3>
+<h3 id="decompose"><a class="header" href="#decompose">Decompose</a></h3>
 <ul>
 <li>verify: every harness SUCCESSFUL through host-prove with a stated unwind bound, each in minutes locally; cargo test green; the conformance lane green; the property set unchanged</li>
 <li>depends: #diagnose</li>
 <li>inputs: software/host-lint/main/src/lib.rs, software/host-lint/main/.github/workflows/ci.yml, software/host-lint/main/host-lint.obligations</li>
 </ul>
-<h3 id="release"><a class="header" href="#release">Release v0.23.1</a></h3>
+<h3 id="release"><a class="header" href="#release">Release</a></h3>
 <ul>
 <li>verify: the tool-carried sequence green at the tag, and the tag run concludes inside the ceiling</li>
 <li>depends: #decompose</li>
 </ul>
-<h3 id="re-pin"><a class="header" href="#re-pin">Re-pin and receipt</a></h3>
+<h3 id="re-pin"><a class="header" href="#re-pin">Re-pin</a></h3>
 <ul>
 <li>verify: software --check green with the lint lane discharged at the new pin</li>
 <li>depends: #release</li>
 </ul>
-<h3 id="close-0101"><a class="header" href="#close-0101">Unpark and close plan/0101</a></h3>
+<h3 id="close-0101"><a class="header" href="#close-0101">Close 0101</a></h3>
 <ul>
 <li>verify: goal complete banks the closure receipt, GOAL.md returns to the no-goal state, and the operator's accept rides the record</li>
 <li>depends: #re-pin</li>

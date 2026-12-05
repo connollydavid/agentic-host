@@ -354,12 +354,12 @@ qwen3.6-27b as judge, scored baseline 30.8 against profile 89.0 (paired
 delta +58.2, CI [+28.7, +87.8]); the instrument is adopted at <code>tools/dokimi</code>
 and the transcript files in the plan's bench.</p>
 <h2 id="build-sequence"><a class="header" href="#build-sequence">Build sequence</a></h2>
-<h3 id="design-record"><a class="header" href="#design-record">Land the design record</a></h3>
+<h3 id="design-record"><a class="header" href="#design-record">Design record</a></h3>
 <ul>
 <li>verify: this README and its bench records are committed, and the PLAN.md row names the milestone
 This README, the bench records, and the call/0061 modality.</li>
 </ul>
-<h3 id="goal-module"><a class="header" href="#goal-module">Implement the goal module</a></h3>
+<h3 id="goal-module"><a class="header" href="#goal-module">Goal module</a></h3>
 <ul>
 <li>verify: cargo test green and clippy clean in the lifecycle worktree, with the verbs failing closed on bad args</li>
 <li>inputs: software/host-lifecycle/main/src/goal.rs
@@ -368,7 +368,7 @@ shapes, the subprocess-composed closure gate; dispatch in <code>main()</code>;
 tests for sidecar round-trips, emission determinism, refusal no-op, and
 the composed gates on a fixture tree.</li>
 </ul>
-<h3 id="command-family"><a class="header" href="#command-family">Land the command family</a></h3>
+<h3 id="command-family"><a class="header" href="#command-family">Command family</a></h3>
 <ul>
 <li>verify: the door resolves and injects the emission from the host root
 <code>.opencode/commands/host-goal.md</code> in this host, the <code>.host-goal</code>
@@ -386,7 +386,7 @@ the remaining tasks through <code>goal show</code> and receipt them. Close the
 milestone with <code>goal complete</code>; if the composed gate refuses on a lane
 this milestone does not own, park with the reason and record it.</li>
 </ul>
-<h3 id="fen-real-output"><a class="header" href="#fen-real-output">Fen battery on real output</a></h3>
+<h3 id="fen-real-output"><a class="header" href="#fen-real-output">Fen real output</a></h3>
 <ul>
 <li>verify: the battery transcripts on real output filed and passing under the house refusal shape
 The battery rerun against real <code>goal show</code> and <code>goal complete</code> output
@@ -398,19 +398,19 @@ the judge-model lineage matches the earlier bench. Scope: the real
 output samples plus the unresolved nails (transactional ordering at the
 closure receipt, the owed-item lifecycle, receipt freshness).</li>
 </ul>
-<h3 id="mcp-tools"><a class="header" href="#mcp-tools">Goal tools on the MCP server</a></h3>
+<h3 id="mcp-tools"><a class="header" href="#mcp-tools">MCP tools</a></h3>
 <ul>
 <li>verify: the verbs answer through the shipped MCP server
 The verbs join the shipped MCP server so any harness mounts them
 natively; the plugin custom-tool family stays cut.</li>
 </ul>
-<h3 id="corpus-surface"><a class="header" href="#corpus-surface">The corpus surface</a></h3>
+<h3 id="corpus-surface"><a class="header" href="#corpus-surface">Corpus surface</a></h3>
 <ul>
 <li>verify: the goal declaration loads as an always-loaded surface with no plugin in the path
 The goal declaration readable as an always-loaded surface, the plan/0083
 shape, so every session and every harness loads it with no plugin.</li>
 </ul>
-<h3 id="spine-ledger"><a class="header" href="#spine-ledger">Spine and ledger</a></h3>
+<h3 id="spine-ledger"><a class="header" href="#spine-ledger">Spine ledger</a></h3>
 <ul>
 <li>verify: the manual section present-tense with the UPGRADING entry carrying applies-alone status and the stamp migration, and the teaching lines carrying a dokimi arms scorecard
 The manual section in present tense per call/0060 and call/0061; the

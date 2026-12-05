@@ -210,7 +210,7 @@ receipts, the Status line, or GOAL.md. The reviewer becomes the turn-tick, not
 the verifier; the operator's open question on that trade is answered by the
 belts keeping every mechanical stop ours.</p>
 <h2 id="build-sequence"><a class="header" href="#build-sequence">Build sequence</a></h2>
-<h3 id="uninstall"><a class="header" href="#uninstall">Uninstall ByBrawe</a></h3>
+<h3 id="uninstall"><a class="header" href="#uninstall">Uninstall</a></h3>
 <ul>
 <li>verify: the singular <code>plugin</code> entry gone from ~/.config/opencode/opencode.jsonc,
 the retired bundle deleted, the stale V1 <code>@opencode-ai/plugin</code> dependency and
@@ -218,12 +218,12 @@ its lock/node_modules pruned, and the config still loading</li>
 <li>Landed 2026-11-04: all three edits applied and verified (<code>opencode models</code>
 loads clean; zero bybrawe references; an empty plugins dir).</li>
 </ul>
-<h3 id="pin"><a class="header" href="#pin">The pin</a></h3>
+<h3 id="pin"><a class="header" href="#pin">Pin</a></h3>
 <ul>
 <li>verify: tools/opencode at v2.2.5; the pin equals the daily binary</li>
 <li>Landed 2026-11-04: 9bbb8ce (v2.2.5).</li>
 </ul>
-<h3 id="bridge"><a class="header" href="#bridge">The bridge and the belts</a></h3>
+<h3 id="bridge"><a class="header" href="#bridge">Bridge</a></h3>
 <ul>
 <li>verify: node --test green (19 tests: the bridge verbs, the four belts as a
 pure decision, the negative halves, the tools contract);
@@ -234,7 +234,7 @@ TrackedSurfacesAreTheAuthority, WrongDoneWritesNothing, BeltsAreMechanical,
 NoPersistentState, HonestTelemetry); all 31 obligations dispositioned with
 zero findings under strict-discharge.</li>
 </ul>
-<h3 id="live"><a class="header" href="#live">The live run</a></h3>
+<h3 id="live"><a class="header" href="#live">Live</a></h3>
 <ul>
 <li>verify: a rope/qwen3.5-4b run on the daily binary through
 <code>/host-goal set</code>: the receipts land in the right ledger under the pinned
@@ -267,7 +267,7 @@ run held the surface) drives daily. The operator's call at the review.</li>
 <li>verify: PLAN.md row, the plan/0106 supersession addendum, MEMORY, the gate</li>
 <li>depends: #live</li>
 </ul>
-<h3 id="daily"><a class="header" href="#daily">Daily wiring</a></h3>
+<h3 id="daily"><a class="header" href="#daily">Daily</a></h3>
 <ul>
 <li>verify: the plugins entry in the operator config pointing at the
 materialized component worktree

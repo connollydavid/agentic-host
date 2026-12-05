@@ -236,37 +236,37 @@ entrance re-pinned, both lanes receipted.</li>
 release; receipts and transcript to plan/0107's bench; findings join here.</li>
 </ol>
 <h2 id="build-sequence"><a class="header" href="#build-sequence">Build sequence</a></h2>
-<h3 id="accept"><a class="header" href="#accept">Accept-required</a></h3>
+<h3 id="accept"><a class="header" href="#accept">Accept</a></h3>
 <ul>
 <li>verify: the fold, the emission, and the repair path tested; cargo test green</li>
 <li>inputs: software/host-lifecycle/main/src/goal.rs</li>
 </ul>
-<h3 id="guard"><a class="header" href="#guard">The fabrication guard</a></h3>
+<h3 id="guard"><a class="header" href="#guard">Guard</a></h3>
 <ul>
 <li>verify: the phantom-dir refusal tested; cargo test green</li>
 <li>depends: #accept</li>
 <li>inputs: software/host-lifecycle/main/src/goal.rs</li>
 </ul>
-<h3 id="teach"><a class="header" href="#teach">The recipe teaching</a></h3>
+<h3 id="teach"><a class="header" href="#teach">Teach</a></h3>
 <ul>
 <li>verify: the checklist and HAZARD texts tested; cargo test green</li>
 <li>depends: #accept</li>
 <li>inputs: software/host-lifecycle/main/src/main.rs</li>
 </ul>
-<h3 id="release"><a class="header" href="#release">Release v0.63.0</a></h3>
+<h3 id="release"><a class="header" href="#release">Release</a></h3>
 <ul>
 <li>verify: the cascade green (verify gate, clippy bar, obligations, container
 build, tag), the asset equal to the anchor, the host re-pinned, receipts
 recorded</li>
 <li>depends: #guard, #teach</li>
 </ul>
-<h3 id="entrance"><a class="header" href="#entrance">The entrance shape</a></h3>
+<h3 id="entrance"><a class="header" href="#entrance">Entrance</a></h3>
 <ul>
 <li>verify: the From-nothing section carries the two-component shape; both lanes
 green and receipted; the host re-pinned</li>
 <li>depends: #release</li>
 </ul>
-<h3 id="fen"><a class="header" href="#fen">The Fen-grade cold run</a></h3>
+<h3 id="fen"><a class="header" href="#fen">Fen</a></h3>
 <ul>
 <li>verify: qwen3.5-4b walks the one-liner; the artifacts land in plan/0107's
 bench; the findings recorded here</li>

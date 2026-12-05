@@ -295,27 +295,27 @@ as the engineering-geometry summary fields, goes to the cast rather than a pass 
 <p>The build runs as an anchored task graph (plan/0042): each task carries a receipt in
 <code>.host-task-receipts</code>, and a downstream task stays pending until its prerequisites carry receipts.
 The order lives in the <code>depends</code> edges rather than the names. The scaffold and the embed are done.</p>
-<h3 id="scaffold-workspace"><a class="header" href="#scaffold-workspace">Scaffold the workspace</a></h3>
+<h3 id="scaffold-workspace"><a class="header" href="#scaffold-workspace">Scaffold workspace</a></h3>
 <p>Author the Cargo workspace on the pinned toolchain. The <code>host-reference-core</code> library carries the
 <code>Normalizer</code> trait and the two-layer types, and a thin CLI sits over it.</p>
 <ul>
 <li>verify: cd software/host-reference/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="embed-component"><a class="header" href="#embed-component">Embed the component</a></h3>
+<h3 id="embed-component"><a class="header" href="#embed-component">Embed component</a></h3>
 <p>Create the public repo and push the scaffold. Pin it source-only in <code>.host-software</code> and
 materialize the bare store and worktree. Record the embed and release receipts.</p>
 <ul>
 <li>depends: #scaffold-workspace</li>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="text-cheap-kinds"><a class="header" href="#text-cheap-kinds">The text-cheap kinds</a></h3>
+<h3 id="text-cheap-kinds"><a class="header" href="#text-cheap-kinds">Text-cheap kinds</a></h3>
 <p>Land the text-cheap normalisers that <code>call/0030</code> groups under the text and data and XML
 mechanisms, each with a conformance fixture that re-derives byte for byte.</p>
 <ul>
 <li>depends: #embed-component</li>
 <li>verify: cd software/host-reference/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="pluggable-foundation"><a class="header" href="#pluggable-foundation">The pluggable foundation</a></h3>
+<h3 id="pluggable-foundation"><a class="header" href="#pluggable-foundation">Pluggable foundation</a></h3>
 <p>Retrofit the text-cheap readers behind Cargo features in the CLI, the text-cheap set on by default
 and the heavier readers reserved for their own opt-in features (call/0033). Add the <code>cargo-deny</code> lane
 that denies AGPL and flags GPL. A build with no features compiles to an empty registry.</p>
@@ -323,7 +323,7 @@ that denies AGPL and flags GPL. A build with no features compiles to an empty re
 <li>depends: #text-cheap-kinds</li>
 <li>verify: cd software/host-reference/main &amp;&amp; cargo test &amp;&amp; cargo deny check licenses advisories</li>
 </ul>
-<h3 id="expand-prose-and-structured-readers"><a class="header" href="#expand-prose-and-structured-readers">The expanded prose and structured readers</a></h3>
+<h3 id="expand-prose-and-structured-readers"><a class="header" href="#expand-prose-and-structured-readers">Expand prose and structured readers</a></h3>
 <p>Land the documentation markups and the extra config and tabular kinds behind their features, each
 with a conformance fixture. The prose readers are reStructuredText and AsciiDoc and Org-mode and RTF
 and EPUB and BibTeX; the structured readers are TOML and the INI family and JSON Lines and the
@@ -333,7 +333,7 @@ in <code>readers.md</code>.</p>
 <li>depends: #pluggable-foundation</li>
 <li>verify: cd software/host-reference/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="office-mail-fixed-layout"><a class="header" href="#office-mail-fixed-layout">Office and mail and fixed-layout</a></h3>
+<h3 id="office-mail-fixed-layout"><a class="header" href="#office-mail-fixed-layout">Office mail fixed-layout</a></h3>
 <p>Land the office and mail normalisers over the shared container readers, and add the born-digital
 PDF. Each carries its fixture.</p>
 <ul>
@@ -347,21 +347,21 @@ normalisers and the engineering geometry of <code>call/0032</code>. Each carries
 <li>depends: #office-mail-fixed-layout</li>
 <li>verify: cd software/host-reference/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="overlay"><a class="header" href="#overlay">The overlay</a></h3>
+<h3 id="overlay"><a class="header" href="#overlay">Overlay</a></h3>
 <p>Land the Loro overlay and the write-back path over the W3C Web Annotation selectors, with the
 round-trip law proptested per kind.</p>
 <ul>
 <li>depends: #recognition-and-engineering</li>
 <li>verify: cd software/host-reference/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="spec-and-release"><a class="header" href="#spec-and-release">The spec and the release</a></h3>
+<h3 id="spec-and-release"><a class="header" href="#spec-and-release">Spec and release</a></h3>
 <p>Add the <code>.allium</code> spec with its lanes and obligations, and wire the CI. Establish the reproducible
 build with its deps-bundle, and release through <code>host-lifecycle</code>.</p>
 <ul>
 <li>depends: #overlay</li>
 <li>verify: host-lifecycle software --verify-build .</li>
 </ul>
-<h3 id="harden-untrusted-input"><a class="header" href="#harden-untrusted-input">Harden untrusted input and remediate the review</a></h3>
+<h3 id="harden-untrusted-input"><a class="header" href="#harden-untrusted-input">Harden untrusted input</a></h3>
 <p>Fold the <code>plan/0050</code> review findings back into this milestone rather than deferring them to a separate
 plan (the operator's call: a review finding is a requirement, not a descope). The must-fix cluster is
 the <code>call/0031</code> refusal contract, which the obligations manifest asserts but no reader keeps: bound the
@@ -375,7 +375,7 @@ for the other review cluster.</p>
 <li>depends: #spec-and-release</li>
 <li>verify: cd software/host-reference/main &amp;&amp; cargo test</li>
 </ul>
-<h3 id="consolidate-reuse"><a class="header" href="#consolidate-reuse">Consolidate the reuse findings</a></h3>
+<h3 id="consolidate-reuse"><a class="header" href="#consolidate-reuse">Consolidate reuse</a></h3>
 <p>Fold in the review's reuse and altitude observations and the view-ignores-selector deviation (the
 residuals deferred from the harden-untrusted-input pass, on the operator's call to fold both in). Move
 the duplicated reader boilerplate into shared <code>core</code> helpers: one <code>raw_tokens</code> policy for a comparable

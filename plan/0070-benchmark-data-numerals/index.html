@@ -216,52 +216,52 @@ per-entry marker is an authoring-ergonomics call. A second Fen run settles it th
 plan/0066 settled the band form, rather than the author guessing.</li>
 </ul>
 <h2 id="build-sequence"><a class="header" href="#build-sequence">Build sequence</a></h2>
-<h3 id="gather-data"><a class="header" href="#gather-data">Gather the Fen data</a></h3>
+<h3 id="gather-data"><a class="header" href="#gather-data">Gather data</a></h3>
 <ul>
 <li>verify: the classification table in gather-data.md is 32 of 32 at two temperatures</li>
 </ul>
-<h3 id="skip-table-cells"><a class="header" href="#skip-table-cells">Skip table-cell numerals</a></h3>
+<h3 id="skip-table-cells"><a class="header" href="#skip-table-cells">Skip table cells</a></h3>
 <ul>
 <li>depends: #gather-data</li>
 <li>verify: cd software/host-lint/main &amp;&amp; cargo test table_cell</li>
 <li>inputs: software/host-lint/main/src/lib.rs</li>
 </ul>
-<h3 id="prose-quantity-operators"><a class="header" href="#prose-quantity-operators">Add prose-quantity operators</a></h3>
+<h3 id="prose-quantity-operators"><a class="header" href="#prose-quantity-operators">Prose quantity operators</a></h3>
 <ul>
 <li>depends: #gather-data</li>
 <li>verify: cd software/host-lint/main &amp;&amp; cargo test quantity_operators</li>
 <li>inputs: software/host-lint/main/src/lib.rs</li>
 </ul>
-<h3 id="compound-units"><a class="header" href="#compound-units">Recognise slashed compound units</a></h3>
+<h3 id="compound-units"><a class="header" href="#compound-units">Compound units</a></h3>
 <ul>
 <li>depends: #gather-data</li>
 <li>verify: cd software/host-lint/main &amp;&amp; cargo test compound_units</li>
 <li>inputs: software/host-lint/main/src/lib.rs</li>
 </ul>
-<h3 id="lexicon-domain-units"><a class="header" href="#lexicon-domain-units">Declare domain units in the LEXICON</a></h3>
+<h3 id="lexicon-domain-units"><a class="header" href="#lexicon-domain-units">LEXICON domain units</a></h3>
 <ul>
 <li>depends: #gather-data</li>
 <li>verify: cd software/host-lint/main &amp;&amp; cargo test declared_units</li>
 <li>inputs: software/host-lint/main/src/lib.rs, software/host-lint/main/src/main.rs</li>
 </ul>
-<h3 id="update-vocabulary"><a class="header" href="#update-vocabulary">Document the shapes in VOCABULARY.md</a></h3>
+<h3 id="update-vocabulary"><a class="header" href="#update-vocabulary">Update VOCABULARY</a></h3>
 <ul>
 <li>depends: #skip-table-cells, #prose-quantity-operators, #compound-units, #lexicon-domain-units</li>
 <li>verify: cd software/host-lint/main &amp;&amp; cargo test vocabulary</li>
 <li>inputs: software/host-lint/main/VOCABULARY.md</li>
 </ul>
-<h3 id="spec-and-obligations"><a class="header" href="#spec-and-obligations">Update the spec and obligations</a></h3>
+<h3 id="spec-and-obligations"><a class="header" href="#spec-and-obligations">Spec and obligations</a></h3>
 <ul>
 <li>depends: #update-vocabulary</li>
 <li>verify: cd software/host-lint/main &amp;&amp; host-lifecycle obligations host-lint.allium --tests tests</li>
 <li>inputs: software/host-lint/main/host-lint.allium, software/host-lint/main/host-lint.obligations</li>
 </ul>
-<h3 id="release-and-repin"><a class="header" href="#release-and-repin">Release and re-pin</a></h3>
+<h3 id="release-and-repin"><a class="header" href="#release-and-repin">Release and repin</a></h3>
 <ul>
 <li>depends: #spec-and-obligations</li>
 <li>verify: attested operator</li>
 </ul>
-<h3 id="close-issue"><a class="header" href="#close-issue">Close host-lint#21</a></h3>
+<h3 id="close-issue"><a class="header" href="#close-issue">Close issue</a></h3>
 <ul>
 <li>depends: #release-and-repin</li>
 <li>verify: attested operator</li>
