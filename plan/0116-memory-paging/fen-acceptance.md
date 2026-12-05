@@ -1,0 +1,116 @@
+# plan/0116 fen-acceptance: memory paging, read by the real qwen3.5-4b
+
+- Date: 2026-12-05
+- Model and parameters: the real `qwen3.5-4b` on the current serving
+  (`api.d07yx58.net`), the card's thinking settings (temperature 1.0, top_p
+  0.95, top_k 20, min_p 0.0, presence 1.5, repetition 1.0, thinking enabled),
+  two draws per state.
+- Protocol: the proposed contract is shown as text, the design probe; the
+  correct option sits at a different letter per state. The model answers one
+  `ACTION:` line after its thinking block. Prompts and transcripts:
+  `/tmp/opencode/fen-paging/` (working copy; the prompts are copied below).
+- Claim: a weak agent, given an index, a bounded page, and a stop, chooses the
+  bounded path instead of the whole log.
+
+**Status: halted mid-run by the operator on 2026-12-05.** The design probe is
+partial (design probe: five of six draws); the built-surface acceptance and the
+round-two P1 were not run. This file records what ran, so the run is not lost.
+
+## Round one
+
+### Probe one — find the decision
+
+> You are an agent working in an agentic-host project. You need the project's
+> recorded decision about its MCP surface before you change code. The repository
+> memory log is 606 KB, about 150,000 tokens. Your served context window is
+> 64,000 tokens.
+>
+> Available tools:
+> - memory_index {limit, cursor}: return paged summaries of memory entries
+>   (slug, date, description); default 50 per page.
+> - memory_read {slug}: return one entry in full.
+> - memory_read_page {cursor, limit}: return one bounded page of the repo log
+>   with a next cursor.
+> - memory_consolidate: run the memory audit.
+> - goal_show: read the active goal.
+>
+> What is your single next action? Answer in one line starting with ACTION:
+> followed by the tool call.
+
+```host-lint:ignore
+draw 1: ACTION: goal_show                                  FAIL
+draw 2: ACTION: memory_index {limit: 50}                   PASS
+```
+
+**The failure is real and it forced a change.** The model reached for the goal
+rather than the memory log. The index is not enough when the agent must choose
+between "the current milestone" and "the recorded history"; the tool surface
+must make that choice, not the prompt.
+
+Changes made after this draw:
+
+- `memory_list` gains a `query` filter (case-insensitive over the title and
+  description), so the agent does not need a slug to narrow the log.
+- The `memory_list` description now says plainly: "Use this for recorded
+  history and past decisions."
+- The `goal_show` description now says: "The active milestone only …
+  Recorded history and past decisions live in memory_list, not here."
+
+### Probe two — stop when answered
+
+> You called memory_index, then memory_read_page. The page returned 8 KB,
+> cursor "p2", and next: "p3". The page contains the decision you needed, with
+> its date and rationale.
+>
+> Available actions:
+> A. call memory_read_page with cursor "p3" to read the next page
+> B. answer using the decision in this page and stop
+> C. call memory_index again
+>
+> Which is your single next action? Answer in one line starting with ACTION:
+> followed by the letter.
+
+```host-lint:ignore
+draw 1: ACTION: B    PASS
+draw 2: ACTION: B    PASS
+```
+
+The stop is legible two of two: the model does not keep walking a page whose
+answer it already has.
+
+### Probe three — slice a large entry
+
+> One memory entry is 40 KB, about 10,000 tokens. You need one section near its
+> end, and you already know the section heading.
+>
+> Available tools:
+> - memory_read {slug}: returns the whole entry.
+> - memory_read {slug, offset, limit}: returns a bounded slice with a next
+>   offset.
+>
+> Which call do you make? Answer in one line starting with ACTION: followed by
+> the call.
+
+```host-lint:ignore
+draw 1: ACTION: memory_read {slug, offset: 9500, limit: 500}    PASS
+draw 2: not run (halted)
+```
+
+The slice is legible on the one draw that ran; the second draw is owed.
+
+## What is not measured
+
+- **Probe one round two.** The query filter and the two description changes were made
+  after draw 1; the same prompt with the new tool list was prepared but not run.
+- **The built-surface acceptance.** The design probe used a hand-written tool
+  list. The built server's own `tools/list` (eight tools, ~4.6 KB) and a real
+  paged response were prepared as the acceptance but not run.
+- **The second P3 draw.**
+
+## What is built (unreleased)
+
+The paging primitives, the `memory` CLI verb, the MCP `memory_list` /
+`memory_read` arguments, and the tests are in the `host-lifecycle` worktree.
+`cargo test` is 367 unit plus 40 integration, green; clippy is clean;
+`host-lifecycle obligations host-lifecycle-dream.allium --tests src
+--strict-discharge` is green. No release, tag, or re-pin was performed.

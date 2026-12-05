@@ -1,11 +1,18 @@
 # plan/0116: memory paging
 
-**Status: cut 2026-12-05, in build** (operator direction: run the Fen
-acceptance now, and build memory paging appropriately). The 64k serving
+**Status: cut 2026-12-05, in build; halted 2026-12-05** (operator direction: run
+the Fen acceptance now, and build memory paging appropriately). The 64k serving
 envelope makes the repo `MEMORY.md` unreadable whole: 606 KB is roughly 150k
 tokens. This milestone gives the memory tools a window-bounded recall path:
 an index, a bounded page, a stable cursor, and a stop when the answer is in
 hand.
+
+**Halted mid-run.** The paging code is built in the `host-lifecycle` worktree
+and the tests are green, but the release is not cut. The design probe is
+partial: probe two passed two of two, probe three passed its only draw, probe one failed one of two
+and forced the `query` filter and the description changes; probe one round two and
+the built-surface acceptance are owed. [fen-acceptance.md](fen-acceptance.md)
+records every prompt and answer.
 
 ## Why
 
