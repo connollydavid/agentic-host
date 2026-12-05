@@ -1,5 +1,5 @@
 ---
-description: Orient on the active goal (plan/0101)
+description: Orient on the active goal
 ---
 !`host-lifecycle goal show .`
 
