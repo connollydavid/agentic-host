@@ -1,0 +1,11 @@
+You are an agent working in an agentic-host project. Your served context window is 64,000 tokens.
+
+You called memory_list {"query": "plan/0033"} and it returned:
+
+- 2026-06-22 — plan/0033 COMPLETE: host#15 closed (self-consistent book) (19128 bytes) id=43de82363b9c928c
+
+You need one section near the end of that entry, and you already know its heading. The server describes memory_read as:
+
+{"description": "Read one memory entry by its id from memory_list, bounded: at most limit bytes (default 8192, max 32768) from offset (default 0). A longer entry is cut and the reply names the next offset; stop once you have the answer. A per-user entry takes source per-user and its slug. Without an id, cursor (a `next` value) walks the repo log one page at a time.", "inputSchema": {"properties": {"cursor": {"description": "the `next` value from a previous repo memory_read", "type": "string"}, "id": {"description": "the repo entry id from memory_list", "type": "string"}, "limit": {"description": "bytes to return (default 8192, max 32768)", "type": "integer"}, "offset": {"description": "byte offset to start from (default 0)", "type": "integer"}, "slug": {"description": "the per-user entry slug", "type": "string"}, "source": {"description": "which memory tier (default repo)", "enum": ["repo", "per-user"], "type": "string"}}, "type": "object"}, "name": "memory_read"}
+
+Which call do you make? Answer in one line starting with ACTION: followed by the call.

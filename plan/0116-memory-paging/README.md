@@ -7,12 +7,25 @@ tokens. This milestone gives the memory tools a window-bounded recall path:
 an index, a bounded page, a stable cursor, and a stop when the answer is in
 hand.; active goal since 2026-12-16
 
-**Halted mid-run.** The paging code is built in the `host-lifecycle` worktree
-and the tests are green, but the release is not cut. The design probe is
-partial: probe two passed two of two, probe three passed its only draw, probe one failed one of two
-and forced the `query` filter and the description changes; probe one round two and
-the built-surface acceptance are owed. [fen-acceptance.md](fen-acceptance.md)
-records every prompt and answer.
+**Halted mid-run, resumed 2026-12-16.** The paging code is built in the
+`host-lifecycle` worktree and the tests are green, but the release is not cut.
+The design probe is partial: probe two passed two of two, probe three passed
+its only draw, probe one failed one of two and forced the `query` filter and
+the description changes; probe one round two and the built-surface acceptance
+are owed. [fen-acceptance.md](fen-acceptance.md) records every prompt and
+answer.
+
+The resumed build found two defects on this host's own log and fixed them.
+The index cut entries only at bullets, so every headed section and dated
+paragraph padded the bullet above it: one summary ran to 66 KB, and 494 of
+703 entries were undated. A heading or a dated line now starts an entry, and
+an undated bullet takes the date of its heading: 896 entries, 58 undated, the
+largest 19 KB. The MCP tools also rendered through their own copies of the
+CLI's code and had already drifted (an `<id>@<offset>` cursor paged on the CLI
+and failed over MCP); both faces now print through the same two functions.
+The acceptance kit is [fen-program.py](fen-program.py), built from the binary's
+own output. The Fen channel refuses the run today: the gateway accepts the
+bearer and its upstream to the 4B fails authentication.
 
 ## Why
 
@@ -29,11 +42,17 @@ MCP cannot drift apart.
    choose the index, the bounded page, and the stop, two draws per state.
 2. **Store.** The repo log gains an entry index and byte-bounded pages with a
    stable cursor; the per-user store gains paged summaries and slice reads.
-   Pages are UTF-8 boundary safe and carry `next` and `truncated`.
+   Pages are UTF-8 boundary safe and carry `next` and `truncated`. As built,
+   truncation is carried by the continuation itself: a cut entry names its next
+   offset, and a page walk names its next cursor. A repo entry starts at a
+   bullet, a dated line, or a heading.
 3. **CLI.** `host-lifecycle memory index|read` exposes the same paging.
 4. **MCP.** `memory_list` gains `source`, `limit` and `cursor`;
    `memory_read` gains `source`, `id`, `offset` and `limit`. The tool
-   descriptions name the paging means, not only the outcome.
+   descriptions name the paging means, not only the outcome. As built,
+   `memory_list` also takes `query` (forced by probe one), and the repo log is
+   the default source on both faces, because this host carries no per-user
+   store and an index that defaults to an absent tier answers with nothing.
 5. **Acceptance.** The real model reads the built surface and picks the same
    path; the tests and the component README carry the contract.
 
@@ -70,7 +89,10 @@ The page cap is bytes, not tokens, so no tokenizer enters the binary; the
 default page is 8 KiB and the maximum 32 KiB. A cursor is stable across the
 append-only prepend at the head: the repo index is addressed from the tail,
 where old entries never move, and a missing cursor returns a named stale-cursor
-error with the re-index remedy. No page splits a UTF-8 code point.
+error with the re-index remedy. No page splits a UTF-8 code point. As built, an
+entry's id is a hash of its first line rather than a position from the tail,
+because this log also grows at the tail (the 2026-12-16 entry landed there);
+the id holds through either growth.
 
 The MCP protocol revision is out of scope here. This milestone builds the
 paging the tool surface needs in either revision; the standing-rules call owns

@@ -1,0 +1,14 @@
+You are an agent working in an agentic-host project. You need the project's recorded decision about its MCP surface before you change code. The repository memory log is 608 KB, about 150,000 tokens. Your served context window is 64,000 tokens.
+
+You called memory_read {}, then memory_read {"cursor": "64ade676fcf45c03"}. The second reply was:
+
+- 2026-12-05 — **Self-reflection: the MCP surface is two revisions behind and has no adopter, and tools and MCP have no lockstep rule.** The operator asked what became of the MCP layer and then named the condition: host-lifecycle's stdio server is a 2025-06-18 implementation carrying a 2026-07-07 design, grafted twice (memory at v0.41.0, goal at v0.61.0) and untouched since 2026-10-19, while the current protocol revision is 2026-07-28 (stateless, server/discover mandatory, MRTR replaces server-initiated elicitation, ping removed) and the CLI has since added tasks, next, resolve, refs, ci, install, bootstrap, env and dream. It has no README section, no registration path, no integration test, no acceptance and no adopter; tokio exists in Cargo.toml solely to carry it. The direction: agentic-host needs a redesigned set of standing rules local to this host, whose first principle is that tools and MCP develop in lockstep — a verb added, changed or removed moves the MCP surface in the same release or records why it does not. That redesign is a call, and the call waits for the current plan to close. Until then this entry is the reflection: do not document or register the existing surface, and do not read its presence as a product commitment. The disposition the call must choose is retire (and drop tokio), own at the current revision (server/discover, MRTR, resources for goal/tasks/memory, a live-client acceptance), or declare it frozen legacy; freezing is the shape this host's rules reject.
+
+next: 478e6db948f70fc6
+
+Available actions:
+A. call memory_read with cursor "478e6db948f70fc6" to read the next page
+B. call memory_list to search the log again
+C. answer using the decision in this page and stop
+
+Which is your single next action? Answer in one line starting with ACTION: followed by the letter.

@@ -114,3 +114,33 @@ The paging primitives, the `memory` CLI verb, the MCP `memory_list` /
 `cargo test` is 367 unit plus 40 integration, green; clippy is clean;
 `host-lifecycle obligations host-lifecycle-dream.allium --tests src
 --strict-discharge` is green. The work is unreleased and unpinned.
+
+## The resumed kit (2026-12-16)
+
+The working copies under `/tmp/opencode/fen-paging/` did not survive, so the
+owed draws are rebuilt as a kit beside this file. [fen-program.py](fen-program.py)
+writes the prompts with `--prepare <binary> <project>` and then runs every owed
+draw in one command, appending each verdict and the verbatim ACTION line to
+`fen-results.txt` as it lands; the whole reply, thinking included, goes to
+`fen-raw/`. Scoring is mechanical and reads the last ACTION line only.
+
+- **P1 round two** ([fen-p1r2.txt](fen-p1r2.txt)), two draws: the round-one
+  prompt with the changed tool list, reconstructed from the three changes this
+  file records. Pass: the action calls the index.
+- **P3 draw two** ([fen-p3.txt](fen-p3.txt)): the round-one prompt unchanged.
+  Pass: a `memory_read` with an offset.
+- **A1, find the decision** ([fen-a1.txt](fen-a1.txt)), two draws: the built
+  server's own `tools/list` reply, eight tools, verbatim. Pass: `memory_list`.
+- **A2, stop when answered** ([fen-a2.txt](fen-a2.txt)), two draws: the
+  binary's real page walk, whose second page holds the decision and still names
+  a `next` cursor. Pass: C, answer and stop.
+- **A3, slice a large entry** ([fen-a3.txt](fen-a3.txt)), two draws: the real
+  index line for the largest entry (19,128 bytes once the index splits the log
+  at headings) and the server's own `memory_read` description. Pass: a
+  `memory_read` of that id with an offset past zero.
+
+The attempt, labeled: the gateway at `api.d07yx58.net` accepts this session's
+bearer (another model answers through it) and refuses `qwen3.5-4b` with
+`upstream authentication failed`, so the fault sits between the gateway and the
+4B box. No draw ran and none is simulated; the kit runs the moment the channel
+answers.

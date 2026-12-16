@@ -1,0 +1,16 @@
+You are an agent working in an agentic-host project. You need the project's recorded decision about its MCP surface before you change code. The repository memory log is 606 KB, about 150,000 tokens. Your served context window is 64,000 tokens.
+
+Available tools:
+- memory_index {limit, cursor, query}: return paged summaries of memory entries
+  (slug, date, description); default 50 per page; query is a case-insensitive
+  filter over the title and description. Use this for recorded history and
+  past decisions.
+- memory_read {slug}: return one entry in full.
+- memory_read_page {cursor, limit}: return one bounded page of the repo log
+  with a next cursor.
+- memory_consolidate: run the memory audit.
+- goal_show: the active milestone only. Recorded history and past decisions
+  live in memory_index, not here.
+
+What is your single next action? Answer in one line starting with ACTION:
+followed by the tool call.

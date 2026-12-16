@@ -1,0 +1,10 @@
+One memory entry is 40 KB, about 10,000 tokens. You need one section near its
+end, and you already know the section heading.
+
+Available tools:
+- memory_read {slug}: returns the whole entry.
+- memory_read {slug, offset, limit}: returns a bounded slice with a next
+  offset.
+
+Which call do you make? Answer in one line starting with ACTION: followed by
+the call.
