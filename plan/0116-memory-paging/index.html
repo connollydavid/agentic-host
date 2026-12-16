@@ -180,7 +180,7 @@ the Fen acceptance now, and build memory paging appropriately). The 64k serving
 envelope makes the repo <code>MEMORY.md</code> unreadable whole: 606 KB is roughly 150k
 tokens. This milestone gives the memory tools a window-bounded recall path:
 an index, a bounded page, a stable cursor, and a stop when the answer is in
-hand.; active goal since 2026-12-16</p>
+hand.; complete 2026-12-16, acceptance owed</p>
 <p><strong>Halted mid-run, resumed 2026-12-16.</strong> The paging code is built in the
 <code>host-lifecycle</code> worktree and the tests are green. The design probe was cut
 short at the halt: probe two passed two of two, probe three passed its first
@@ -212,6 +212,11 @@ the request carries none and the box's own defaults apply, with thinking on as
 the server has it. This is a stronger model than the one the probe was cut
 against: a pass shows the contract is legible to Fen as served today, not that
 a four-billion-parameter agent chooses the bounded path.</p>
+<p><strong>Complete 2026-12-16.</strong> The paging ships as host-lifecycle v0.67.0, released
+through the tool-carried sequence with this plan's Record step as its
+authorization, re-pinned in <code>.host-software</code> with the template's two pins moved
+in the same cascade. The published Linux asset, the worktree build and the
+recorded pin carry one hash.</p>
 <h2 id="why"><a class="header" href="#why">Why</a></h2>
 <p>The MCP memory tools return whole entries and have no index. The repo log is
 append-only and grows, so a recall read that works at one size eventually
