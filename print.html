@@ -42455,7 +42455,7 @@ bounded path instead of the whole log.</li>
 partial (design probe: five of six draws); the built-surface acceptance and the
 round-two P1 were not run. This file records what ran, so the run is not lost.</p>
 <h2 id="round-one-1"><a class="header" href="#round-one-1">Round one</a></h2>
-<h3 id="probe-one--find-the-decision"><a class="header" href="#probe-one--find-the-decision">Probe one — find the decision</a></h3>
+<h3 id="probe-one-find-the-decision"><a class="header" href="#probe-one-find-the-decision">Probe one: find the decision</a></h3>
 <blockquote>
 <p>You are an agent working in an agentic-host project. You need the project's
 recorded decision about its MCP surface before you change code. The repository
@@ -42490,7 +42490,7 @@ history and past decisions."</li>
 <li>The <code>goal_show</code> description now says: "The active milestone only …
 Recorded history and past decisions live in memory_list, not here."</li>
 </ul>
-<h3 id="probe-two--stop-when-answered"><a class="header" href="#probe-two--stop-when-answered">Probe two — stop when answered</a></h3>
+<h3 id="probe-two-stop-when-answered"><a class="header" href="#probe-two-stop-when-answered">Probe two: stop when answered</a></h3>
 <blockquote>
 <p>You called memory_index, then memory_read_page. The page returned 8 KB,
 cursor "p2", and next: "p3". The page contains the decision you needed, with
@@ -42507,7 +42507,7 @@ draw 2: ACTION: B    PASS
 </code></pre>
 <p>The stop is legible two of two: the model does not keep walking a page whose
 answer it already has.</p>
-<h3 id="probe-three--slice-a-large-entry"><a class="header" href="#probe-three--slice-a-large-entry">Probe three — slice a large entry</a></h3>
+<h3 id="probe-three-slice-a-large-entry"><a class="header" href="#probe-three-slice-a-large-entry">Probe three: slice a large entry</a></h3>
 <blockquote>
 <p>One memory entry is 40 KB, about 10,000 tokens. You need one section near its
 end, and you already know the section heading.</p>
@@ -42537,7 +42537,7 @@ paged response were prepared as the acceptance but not run.</li>
 <p>The paging primitives, the <code>memory</code> CLI verb, the MCP <code>memory_list</code> /
 <code>memory_read</code> arguments, and the tests are in the <code>host-lifecycle</code> worktree.
 <code>cargo test</code> is 367 unit plus 40 integration, green; clippy is clean;
-<code>host-lifecycle obligations host-lifecycle-dream.allium --tests src --strict-discharge</code> is green. No release, tag, or re-pin was performed.</p>
+<code>host-lifecycle obligations host-lifecycle-dream.allium --tests src --strict-discharge</code> is green. The work is unreleased and unpinned.</p>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="software-where"><a class="header" href="#software-where">Software: where</a></h1>
 <p>The action this project produces. Each component is a bare object store with worktrees, not committed into this repo; the recipe below is the reproducibility anchor. Materialize the worktrees locally with:</p>
 <pre><code>host-lifecycle software --materialize .
