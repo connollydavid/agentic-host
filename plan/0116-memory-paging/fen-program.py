@@ -20,7 +20,11 @@ qwen4-35b-a3b-compact on 2026-12-16 (operator direction), no card set is
 recorded for this model, and the box's own defaults apply. Thinking is on as
 the server has it and arrives in reasoning_content; the answer is the content.
 Round one (2026-12-05, qwen3.5-4b) ran on that card's thinking-general set, as
-fen-acceptance.md records. FEN_ENDPOINT is the full /chat/completions URL.
+fen-acceptance.md records. The prompts prepared by `--prepare` carry round one's
+64,000-token window premise because that is the text run in both rounds; the
+qwen4-35b-a3b-compact serving reports a 1M-token input window, so the pressure
+that premise describes did not hold for it (fen-acceptance.md round two notes
+the gap). FEN_ENDPOINT is the full /chat/completions URL.
 Scoring reads the last ACTION: line only.
 """
 import json, os, re, subprocess, sys, urllib.request

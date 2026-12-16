@@ -97,8 +97,130 @@ adversarial constraint the prior convenings used).
 
 ## Ballots
 
-Filled from the four seats' replies.
+Each seat sat in its own session with its persona and this brief, and returned
+a ballot carrying the ranking, the reason, and the strongest argument against
+its own top choice.
+
+**Mara, the human operator.** Q1: ACCEPT. The purpose is a window-bounded recall
+path, one implementation across CLI and MCP, and the real serving model's
+acceptance; the shipped v0.67.0, the green receipts, the three fixed defects
+(index splitting, MCP/CLI drift, the `memory index` directory), and nine of nine
+round-two draws on the built surface meet it. The record does not hide the
+weaker claim: the swap to `qwen4-35b-a3b-compact` means this no longer shows a
+four-billion agent choosing the bounded path. Owed, and not blocking my vote:
+annotate the round-two prompts' stale "64,000-token window" premise (the served
+model reports one million input tokens) so a cold reader is not misled, and
+re-run the probe on a weaker model when one returns. I will not hold a correct,
+shipped paging path hostage to an endpoint we do not have. Q2: B > C > A. B
+keeps the role — the weakest model the serving offers, the bar the methodology
+must clear — stable and dates the realizations, so a future swap edits one line
+and a cold reader sees which model an older record ran on. That is the context I
+need to keep between sessions. C preserves the 4B archetype honestly but splits
+present tense; A deletes the archetype and with it the reason the persona was
+cut. Strongest argument against B: naming the role "the weakest model offered"
+while only a strong model is served turns the measuring instrument into an
+aspiration, and an empty role invites substituting a thought experiment —
+precisely what Fen forbids. C keeps the concrete 4B bar on the page.
+
+**Wren, the agentic executor.** Q1: ACCEPT. The three things the purpose names
+are on the record: a bounded recall path, one implementation behind CLI and MCP,
+and acceptance on the real Fen model as it is served today. Nine of nine draws
+passed, every state two of two, and the failure in round one forced a real fix
+(`query` filter, honest descriptions) rather than a prompt edit. What I check
+hardest is whether the record lets a cold reader know what was actually shown,
+and it does: the model moved, no sampling card is recorded, and the pass on a
+stronger model is stated as a smaller claim. My follow-up is owed, not blocking:
+re-run the same kit on the weakest model the serving offers when one returns (or
+the 4B is restored) and record the card set then, because a 35B model with a
+1M-token window does not exercise the truncation pressure this milestone exists
+to relieve. Q2: B > A > C. B, role first with dated realizations. I am the seat
+that loses yesterday; a file that pins the role to whichever box serves now
+makes older records unreadable. B tells a cold reader what Fen is for and which
+model a dated run used, and makes the next swap a date-line edit. A is second:
+honest and surgical, but it erases the 4B from the persona. C is last: it leaves
+4B-only sentences (Q8_0, 4B lossiness) standing while the current model
+contradicts them. Strongest argument against B: role-first can slide into
+"whatever is served is Fen"; the current 35B with 1M context no longer matches
+the fumbling 4B role text, so an abstract role risks the flattery fen.md warns
+against. B must keep the 4B as the concrete prior realization and mark the
+current model as above the bar, not as the archetype.
+
+**Bly, the adopter and cold reader.** Q1: ACCEPT. The record a memoryless reader
+inherits is honest about what it proves and what it does not: gates green,
+v0.67.0 released with one hash across pin, build, and asset, paging defects
+fixed on the real log, and the model swap stated plainly, with the raised bar
+named as a smaller claim rather than buried. My test is whether an omission
+over-reports; here the file says explicitly that a pass on this model is not
+evidence a 4B picks the bounded path. Follow-ups owed, none blocking: (1) the
+stale "What is built (unreleased)" section in fen-acceptance.md contradicts the
+released status later in the same file and should be marked superseded; (2) the
+weak-model demonstration stays owed until a weaker serving returns; (3)
+cast/fen.md's endpoint (Q2), so a cold read of the persona does not name a
+retired model. Q2: B > C > A. B first: a memoryless reader of an older record
+needs to know which model it ran on and which behavior was never observed; dated
+realizations let the role stay "the weakest model the serving offers" while
+making every past claim traceable, and a future swap edits one date line rather
+than the persona. C second: it keeps the 4B archetype intact and only appends
+the current model. A loses the prior realization by deletion; a cold reader can
+no longer tell which sentences came from observed 4B behavior. Strongest
+argument against B: separating role from realization risks writing behavioral
+text ("fumbles tool calls, lossy at action") that no currently served model
+exhibits, so the persona describes a hypothetical weak agent while the 35B
+acceptance quietly clears a different bar; A or C stays anchored to a model
+someone actually drove.
+
+**Orin, the methodology maintainer.** Q1: ACCEPT. The milestone delivers what
+its purpose names: a window-bounded recall path with index, bounded page, stable
+cursor and stop; one implementation behind CLI and MCP (the drift and `--dir`
+traps fixed are exactly the failures a cold adopter would hit); and the real
+served model's pass on the built surface, with every prompt and answer recorded.
+The record is honest about the weaker claim: round two ran on a stronger model,
+with no recorded sampling card, so it proves legibility for Fen as served today,
+not that a 4B chooses the bounded path. Follow-ups owed: record the
+role/realization distinction in cast/fen.md, and re-run acceptance against a
+weak model when one returns, with its sampling settings recorded. Neither blocks
+acceptance; no weaker model is served, and the record states the limit rather
+than papering over it. Q2: B > C > A. A methodology file is read out of context
+months later; the role must not be pinned to one retired box, and a cold reader
+must be able to tell which model an older record ran on. B does both: the
+persona is the role (weakest model the serving offers, the bar the methodology
+must clear), and realizations are dated facts, so a future swap edits one line.
+C preserves history better than A, but still defines the archetype by a model
+that is gone; A deletes the history outright. Strongest argument against B:
+detaching role from the concrete 4B lets the behavioral traits ("drops or
+garbles tool calls") float free of the only model measured to show them; a 35B
+endpoint may not fumble at all, so the top lines overclaim unless B attributes
+those traits to the 4B realization and states the current bar is higher. B also
+reads as if "weakest offered" is stable when the operator can swap upward.
+
+Fen's seat is not a vote (operator ruling 2026-10-20): the subject's ballot is
+the measured acceptance in [fen-acceptance.md](fen-acceptance.md), round one and
+round two, nine of nine on the built surface.
 
 ## Verdicts
 
-Filled after the tally.
+**Question 1 — the semantic acceptance: ACCEPT, 4-0** (Mara, Wren, Bly, Orin).
+Under the rule fixed in this brief, the consensus is the operator's
+authorization for `goal accept`, and L ran it.
+
+Follow-ups named by the seats, none blocking the acceptance:
+
+1. `fen-acceptance.md` marks the halt's "What is built (unreleased)" section
+   superseded by the release (Bly), and notes that the round-two prompts carry
+   round one's 64,000-token window premise while the round-two model reports a
+   1M-token input window (Mara). Both are done in the same commit as this
+   record.
+2. The weak-model demonstration stays owed until a weaker serving returns:
+   re-run the same kit on the weakest model the serving offers, with its card
+   set recorded (all four seats).
+
+**Question 2 — `cast/fen.md`: Option B, 4-0 first choice** (Mara, Wren, Bly,
+Orin). `cast/fen.md` now defines Fen as the role and dates the realizations:
+`qwen4-35b-a3b-compact` from 2026-12-16, naming the real endpoint, with the
+model marked as above the cut-against bar; and `qwen3.5-4b` (Q8_0) as the prior
+realization, with the low-fidelity modality attributed to the 4B as what was
+measured on it. The seats' conditions on B are carried in the text: the failure
+traits stay attributed to the 4B (Bly, Orin, Wren); the current model is named
+as above the bar rather than the archetype (Wren); and the role keeps the
+concrete 4B bar on the page and reads from measured behavior rather than an
+empty aspiration (Mara).

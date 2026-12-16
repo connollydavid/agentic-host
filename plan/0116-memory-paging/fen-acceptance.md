@@ -110,7 +110,10 @@ as the halt left it.
   paged response were prepared as the acceptance but not run.
 - **The second P3 draw.**
 
-## What is built (unreleased)
+## What is built (unreleased at the halt)
+
+Superseded on 2026-12-16: the work was released as host-lifecycle v0.67.0 and
+re-pinned; the paragraph below is kept as the halt's record.
 
 The paging primitives, the `memory` CLI verb, the MCP `memory_list` /
 `memory_read` arguments, and the tests are in the `host-lifecycle` worktree.
@@ -168,6 +171,13 @@ Nine draws through the kit above: the five states, two draws each except P3,
 whose first draw is in round one. The server's defaults, thinking on, the
 model and protocol named under *Fen's model moved*. Every state passed two of
 two. The whole replies, thinking included, are in `fen-raw/`.
+
+**Premise note.** The prompts carry round one's premise — a 64,000-token served
+window against a log of about 150,000 tokens — because that is the text run in
+both rounds. The round-two model reports a 1M-token input window
+(`/v1/model/info`), so the window pressure the prompt describes did not hold
+for it. The prompts are kept as run; the gap is noted here rather than edited
+away.
 
 ```host-lint:ignore
 p1r2 draw 1: PASS: ACTION: memory_index(query="MCP", limit=50) — query the memory log for MCP-related entries to find the recorded decision rather than paging through the whole 606 KB log.

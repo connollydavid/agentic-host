@@ -47,6 +47,12 @@ authorization, re-pinned in `.host-software` with the template's two pins moved
 in the same cascade. The published Linux asset, the worktree build and the
 recorded pin carry one hash.
 
+The cast convened on the semantic acceptance and on the Fen realization on
+2026-12-16: [cast-convening.md](cast-convening.md) records the four voting
+seats' ballots and the tally. Both questions came back 4-0 — accept, and Option
+B for `cast/fen.md` — with the weak-model demonstration named owed until a
+weaker serving returns.
+
 ## Why
 
 The MCP memory tools return whole entries and have no index. The repo log is
