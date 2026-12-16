@@ -41,6 +41,12 @@ the server has it. This is a stronger model than the one the probe was cut
 against: a pass shows the contract is legible to Fen as served today, not that
 a four-billion-parameter agent chooses the bounded path.
 
+**Complete 2026-12-16.** The paging ships as host-lifecycle v0.67.0, released
+through the tool-carried sequence with this plan's Record step as its
+authorization, re-pinned in `.host-software` with the template's two pins moved
+in the same cascade. The published Linux asset, the worktree build and the
+recorded pin carry one hash.
+
 ## Why
 
 The MCP memory tools return whole entries and have no index. The repo log is
