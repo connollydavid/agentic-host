@@ -1,3 +1,5 @@
 # The active goal
 
-No goal is set. Cut a milestone, then propose it.
+plan/0116-memory-paging: The MCP memory tools return whole entries and have no index.
+
+Orient with: host-lifecycle goal show .
