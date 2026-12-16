@@ -49,9 +49,8 @@ recorded pin carry one hash.
 
 The cast convened on the semantic acceptance and on the Fen realization on
 2026-12-16: [cast-convening.md](cast-convening.md) records the four voting
-seats' ballots and the tally. Both questions came back 4-0 — accept, and Option
-B for `cast/fen.md` — with the weak-model demonstration named owed until a
-weaker serving returns.
+seats' ballots and the tally. Both questions came back 4-0: accept, and Option B for `cast/fen.md`. The
+weak-model demonstration is named owed until a weaker serving returns.
 
 ## Why
 

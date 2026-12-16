@@ -172,8 +172,8 @@ whose first draw is in round one. The server's defaults, thinking on, the
 model and protocol named under *Fen's model moved*. Every state passed two of
 two. The whole replies, thinking included, are in `fen-raw/`.
 
-**Premise note.** The prompts carry round one's premise — a 64,000-token served
-window against a log of about 150,000 tokens — because that is the text run in
+**Premise note.** The prompts carry round one's premise (a 64,000-token served
+window against a log of about 150,000 tokens), because that is the text run in
 both rounds. The round-two model reports a 1M-token input window
 (`/v1/model/info`), so the window pressure the prompt describes did not hold
 for it. The prompts are kept as run; the gap is noted here rather than edited

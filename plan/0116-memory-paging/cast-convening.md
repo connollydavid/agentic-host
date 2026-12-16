@@ -1,7 +1,7 @@
 # Cast convening: plan/0116 acceptance and the Fen realization (2026-12-16)
 
 The operator directed: consult the cast; accept consensus, and any tie goes to
-the operator. This sitting puts two questions to the four voting seats — Mara,
+the operator. This sitting puts two questions to the four voting seats: Mara,
 Wren, Bly, Orin. Fen is the subject, never a judge (operator ruling 2026-10-20);
 Fen's seat is the measured acceptance recorded in
 [fen-acceptance.md](fen-acceptance.md).
@@ -38,7 +38,7 @@ Consensus on question 1 is the operator's authorization for `goal accept`.
   4. `~/.local/bin/host-lifecycle` was replaced with the released v0.67.0 asset.
   5. `cast/fen.md` still named `qwen3.5-4b`; the operator directed it updated.
 
-## Question 1 — the semantic acceptance of plan/0116
+## Question 1: the semantic acceptance of plan/0116
 
 Vote ACCEPT or REJECT on the record as it stands: does the milestone deliver
 what its purpose says (a window-bounded recall path for the memory log, one
@@ -48,15 +48,16 @@ evidence in [README.md](README.md) and
 owed; a follow-up a seat would make a condition of acceptance makes its vote
 REJECT with the condition named.
 
-## Question 2 — cast/fen.md for the real endpoint
+## Question 2: cast/fen.md for the real endpoint
 
 The operator directed an update of `cast/fen.md` for the endpoint as it stands.
 What is true now (operator-supplied, 2026-12-16, and the gateway's own replies):
 
 - The rope box serves `qwen4-35b-a3b-compact` in place of `qwen3.5-4b`: a Qwen4
-  35B A3B model, text only, 1M-token context (the gateway reports max input
-  1,048,576 and max output 1,048,568, upstream `http://192.168.21.57:8080/v1`),
-  thinking supported (`reasoning_effort: "none"` turns it off).
+  35B A3B model, text only, with a 1M-token context. The gateway reports max
+  input 1,048,576 and max output 1,048,568, upstream
+  `http://192.168.21.57:8080/v1`. Thinking is supported, and
+  `reasoning_effort: "none"` turns it off.
 - The gateway is `https://api.d07yx58.net`: OpenAI-style
   `POST /v1/chat/completions`; Anthropic-style `POST /v1/messages` with
   `anthropic-version: 2023-06-01`. Auth: `Authorization: Bearer <token>`, the
@@ -80,9 +81,9 @@ Read [cast/fen.md](../../cast/fen.md) as it stands. Three ways to update it:
   sentences true only of the 4B (Q8_0, 4B lossiness, 3060 Ti, pal MCP aliases)
   and keep the role text; add a dated sentence that the swap raised the bar, so
   a pass on this model is a smaller claim until a weaker model returns.
-- **Option B, role first, realizations by date.** Make the persona the role —
-  the weakest model the serving offers, the bar the methodology must clear —
-  and list realizations as dated facts (current: `qwen4-35b-a3b-compact` with
+- **Option B, role first, realizations by date.** Make the persona the role (the weakest
+  model the serving offers, the bar the methodology must clear) and list
+  realizations as dated facts (current: `qwen4-35b-a3b-compact` with
   the endpoint facts; prior: `qwen3.5-4b` through 2026-12-16, the one the
   persona was cut against). A future swap edits a date line; a cold reader sees
   which model an older record ran on.
@@ -112,14 +113,14 @@ annotate the round-two prompts' stale "64,000-token window" premise (the served
 model reports one million input tokens) so a cold reader is not misled, and
 re-run the probe on a weaker model when one returns. I will not hold a correct,
 shipped paging path hostage to an endpoint we do not have. Q2: B > C > A. B
-keeps the role — the weakest model the serving offers, the bar the methodology
-must clear — stable and dates the realizations, so a future swap edits one line
+keeps the role (the weakest model the serving offers, the bar the methodology
+must clear) stable and dates the realizations, so a future swap edits one line
 and a cold reader sees which model an older record ran on. That is the context I
 need to keep between sessions. C preserves the 4B archetype honestly but splits
 present tense; A deletes the archetype and with it the reason the persona was
 cut. Strongest argument against B: naming the role "the weakest model offered"
 while only a strong model is served turns the measuring instrument into an
-aspiration, and an empty role invites substituting a thought experiment —
+aspiration, and an empty role invites substituting a thought experiment,
 precisely what Fen forbids. C keeps the concrete 4B bar on the page.
 
 **Wren, the agentic executor.** Q1: ACCEPT. The three things the purpose names
@@ -199,7 +200,7 @@ round two, nine of nine on the built surface.
 
 ## Verdicts
 
-**Question 1 — the semantic acceptance: ACCEPT, 4-0** (Mara, Wren, Bly, Orin).
+**Question 1, the semantic acceptance: ACCEPT, 4-0** (Mara, Wren, Bly, Orin).
 Under the rule fixed in this brief, the consensus is the operator's
 authorization for `goal accept`, and L ran it.
 
@@ -214,7 +215,7 @@ Follow-ups named by the seats, none blocking the acceptance:
    re-run the same kit on the weakest model the serving offers, with its card
    set recorded (all four seats).
 
-**Question 2 — `cast/fen.md`: Option B, 4-0 first choice** (Mara, Wren, Bly,
+**Question 2, `cast/fen.md`: Option B, 4-0 first choice** (Mara, Wren, Bly,
 Orin). `cast/fen.md` now defines Fen as the role and dates the realizations:
 `qwen4-35b-a3b-compact` from 2026-12-16, naming the real endpoint, with the
 model marked as above the cut-against bar; and `qwen3.5-4b` (Q8_0) as the prior
