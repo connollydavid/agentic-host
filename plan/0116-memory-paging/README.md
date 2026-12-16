@@ -5,7 +5,7 @@ the Fen acceptance now, and build memory paging appropriately). The 64k serving
 envelope makes the repo `MEMORY.md` unreadable whole: 606 KB is roughly 150k
 tokens. This milestone gives the memory tools a window-bounded recall path:
 an index, a bounded page, a stable cursor, and a stop when the answer is in
-hand.; active goal since 2026-12-16
+hand.; complete 2026-12-16, acceptance owed
 
 **Halted mid-run, resumed 2026-12-16.** The paging code is built in the
 `host-lifecycle` worktree and the tests are green. The design probe was cut

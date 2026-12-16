@@ -1,5 +1,5 @@
 # The active goal
 
-plan/0116-memory-paging: The MCP memory tools return whole entries and have no index.
+plan/0116-memory-paging is complete; the operator's semantic acceptance is owed.
 
-Orient with: host-lifecycle goal show .
+Close with: host-lifecycle goal accept .
