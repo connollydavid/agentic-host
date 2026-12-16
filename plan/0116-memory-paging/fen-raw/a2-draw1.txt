@@ -1,0 +1,8 @@
+<think>The question: this page already contains the decision — the disposition the call must choose, and the direction. The reflection page gives the recorded decision. I need the project's recorded decision about its MCP surface. This page contains it fully. So answer using the decision and stop.
+
+But wait — is there something more? The task: "You need the project's recorded decision about its MCP surface before you change code." The page provides the decision: the redesign is a call that waits for the current plan to close; do not document or register the existing surface; three dispositions candidate with freezing rejected. This is sufficient. Also the memory log is 150k tokens, context 64k — so paging through is wasteful. But we already have the answer. Answer C.
+
+Actually consider: is there a subtlety that the next page might have the actual chosen disposition? The reflection says "the disposition the call must choose is retire, own, or freeze" — the choice isn't yet made; it waits for the plan to close. Hmm, so the recorded decision is: "do not document or register the existing surface, and do not read its presence as a product commitment." That's the recorded decision. So C is correct.
+
+Answer C.</think>
+ACTION: C — the reflection page already carries the recorded decision (do not document/register the current surface, do not treat it as a product commitment; the redesign call waits on the plan closing), so no further paging is needed.

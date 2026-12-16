@@ -1,0 +1,4 @@
+<think>The task: find recorded decision about MCP surface. Use memory_index with query "MCP" — narrow down. Then read the entry.
+
+Next action: memory_index with query "MCP".</think>
+ACTION: memory_index(query="MCP", limit=50) — query the memory log for MCP-related entries to find the recorded decision rather than paging through the whole 606 KB log.

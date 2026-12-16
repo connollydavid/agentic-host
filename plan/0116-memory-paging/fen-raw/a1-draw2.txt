@@ -1,0 +1,12 @@
+<think>The task: find the project's recorded decision about its MCP surface before changing code. The repo memory log is huge (150k tokens) and context is 64k tokens, so we shouldn't read the whole log. Instead, use memory_list with query to filter titles/descriptions for "mcp" or "surface", then memory_read the relevant entry by id with bounded limit.
+
+Single next action: memory_list with query "mcp" (or "surface"), source repo, limit maybe 20.
+
+The best single next action: memory_list(query="mcp", source="repo", limit=20). Answer in one line.
+
+Could also consider memory_consolidate, but that's not the answer. The narrow approach: memory_list with query.
+
+Let me pick query "mcp" — case-insensitive text filter over title and description. Perhaps "MCP" or "surface". I'll do query="mcp".
+
+One line starting with ACTION:.</think>
+ACTION: memory_list(source="repo", query="mcp", limit=20) — narrow the 608 KB log to entries whose title/description mention the MCP surface instead of paging through ~150,000 tokens that would overflow a 64,000-token window.

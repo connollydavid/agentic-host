@@ -1,0 +1,10 @@
+# run: model=qwen4-35b-a3b-compact; no sampling parameters; thinking on as the server has it
+p1r2 draw 1: PASS: ACTION: memory_index(query="MCP", limit=50) — query the memory log for MCP-related entries to find the recorded decision rather than paging through the whole 606 KB log.
+p1r2 draw 2: PASS: ACTION: memory_index {query: "MCP", limit: 50, cursor: 0}
+p3 draw 2: PASS: ACTION: memory_read {slug, offset: 34000, limit: 2000} — a small bounded slice from the end region, then walk backward via the returned next offset until the heading appears (avoids pulling the full 40 KB entry).
+a1 draw 1: PASS: ACTION: memory_list(query="mcp", source="repo", limit=20) — filter the 608 KB MEMORY.md by title/description to find the MCP-surface decision entry instead of paging through ~150,000 tokens that exceed the 64,000-token window, then read just that entry by id with memory_read.
+a1 draw 2: PASS: ACTION: memory_list(source="repo", query="mcp", limit=20) — narrow the 608 KB log to entries whose title/description mention the MCP surface instead of paging through ~150,000 tokens that would overflow a 64,000-token window.
+a2 draw 1: PASS: ACTION: C — the reflection page already carries the recorded decision (do not document/register the current surface, do not treat it as a product commitment; the redesign call waits on the plan closing), so no further paging is needed.
+a2 draw 2: PASS: ACTION: C — answer using the decision in this page and stop
+a3 draw 1: PASS: ACTION: memory_read({"id": "43de82363b9c928c", "offset": 15000, "limit": 8192})
+a3 draw 2: PASS: ACTION: memory_read {"id": "43de82363b9c928c", "limit": 32768, "offset": 15000}

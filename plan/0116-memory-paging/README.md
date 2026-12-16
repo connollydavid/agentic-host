@@ -8,12 +8,12 @@ an index, a bounded page, a stable cursor, and a stop when the answer is in
 hand.; active goal since 2026-12-16
 
 **Halted mid-run, resumed 2026-12-16.** The paging code is built in the
-`host-lifecycle` worktree and the tests are green, but the release is not cut.
-The design probe is partial: probe two passed two of two, probe three passed
-its only draw, probe one failed one of two and forced the `query` filter and
-the description changes; probe one round two and the built-surface acceptance
-are owed. [fen-acceptance.md](fen-acceptance.md) records every prompt and
-answer.
+`host-lifecycle` worktree and the tests are green. The design probe was cut
+short at the halt: probe two passed two of two, probe three passed its first
+draw, and probe one failed one of its two and forced the `query` filter and the
+description changes. The owed draws and the acceptance on the built surface ran
+on 2026-12-16, and every state passed two of two.
+[fen-acceptance.md](fen-acceptance.md) records every prompt and answer.
 
 The resumed build found two defects on this host's own log and fixed them.
 The index cut entries only at bullets, so every headed section and dated
@@ -29,9 +29,9 @@ that component's own log; the directory is `--dir` alone and a positional one
 is refused.
 The acceptance kit is [fen-program.py](fen-program.py), built from the binary's
 own output. The two code steps carry their receipts (373 unit and 41
-integration tests at worktree commit `9e48ea6`); the probe and the acceptance
-wait on the channel, which refuses the run today: the gateway accepts the
-bearer and its upstream to the 4B fails authentication.
+integration tests at worktree commit `9e48ea6`). The first attempt at the owed
+draws met a closed channel: the gateway accepted the bearer and its upstream to
+the 4B failed authentication.
 
 **Fen's model moved (operator direction, 2026-12-16).** The rope box now
 serves `qwen4-35b-a3b-compact` in place of `qwen3.5-4b`, and the owed draws and

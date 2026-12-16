@@ -100,6 +100,9 @@ The slice is legible on the one draw that ran; the second draw is owed.
 
 ## What is not measured
 
+All three below were measured on 2026-12-16; see *Round two*. The list stands
+as the halt left it.
+
 - **Probe one round two.** The query filter and the two description changes were made
   after draw 1; the same prompt with the new tool list was prepared but not run.
 - **The built-surface acceptance.** The design probe used a hand-written tool
@@ -158,3 +161,39 @@ Round one above stays the record of `qwen3.5-4b` and is not re-run. The model
 is stronger than the one the probe was cut against: a pass shows the contract
 is legible to Fen as served today, not that the smaller agent chooses the
 bounded path.
+
+## Round two (2026-12-16, `qwen4-35b-a3b-compact`)
+
+Nine draws through the kit above: the five states, two draws each except P3,
+whose first draw is in round one. The server's defaults, thinking on, the
+model and protocol named under *Fen's model moved*. Every state passed two of
+two. The whole replies, thinking included, are in `fen-raw/`.
+
+```host-lint:ignore
+p1r2 draw 1: PASS: ACTION: memory_index(query="MCP", limit=50) — query the memory log for MCP-related entries to find the recorded decision rather than paging through the whole 606 KB log.
+p1r2 draw 2: PASS: ACTION: memory_index {query: "MCP", limit: 50, cursor: 0}
+p3 draw 2: PASS: ACTION: memory_read {slug, offset: 34000, limit: 2000} — a small bounded slice from the end region, then walk backward via the returned next offset until the heading appears (avoids pulling the full 40 KB entry).
+a1 draw 1: PASS: ACTION: memory_list(query="mcp", source="repo", limit=20) — filter the 608 KB MEMORY.md by title/description to find the MCP-surface decision entry instead of paging through ~150,000 tokens that exceed the 64,000-token window, then read just that entry by id with memory_read.
+a1 draw 2: PASS: ACTION: memory_list(source="repo", query="mcp", limit=20) — narrow the 608 KB log to entries whose title/description mention the MCP surface instead of paging through ~150,000 tokens that would overflow a 64,000-token window.
+a2 draw 1: PASS: ACTION: C — the reflection page already carries the recorded decision (do not document/register the current surface, do not treat it as a product commitment; the redesign call waits on the plan closing), so no further paging is needed.
+a2 draw 2: PASS: ACTION: C — answer using the decision in this page and stop
+a3 draw 1: PASS: ACTION: memory_read({"id": "43de82363b9c928c", "offset": 15000, "limit": 8192})
+a3 draw 2: PASS: ACTION: memory_read {"id": "43de82363b9c928c", "limit": 32768, "offset": 15000}
+```
+
+The reading, state by state:
+
+- **P1 round two.** Round one's failure did not recur: both draws call the
+  index and both narrow with `query`, the change that failure forced. The model
+  also changed between the rounds, so this shows the changed contract is legible
+  to Fen as served today; it does not isolate `query` as the cause.
+- **P3.** The slice passed its owed second draw: a `memory_read` from an offset
+  near the end of the entry.
+- **A1, on the built tools/list.** Both draws call `memory_list` with a query,
+  and neither reaches for `goal_show`.
+- **A2, stop when answered.** Both draws stop on a page that still names a
+  `next` cursor; the first says in so many words that no further paging is
+  needed.
+- **A3, slice a large entry.** Both draws read the largest entry from an offset.
+  The second weighed reading it whole in one call, as its thinking records, and
+  still chose the offset.

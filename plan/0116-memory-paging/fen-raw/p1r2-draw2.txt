@@ -1,0 +1,8 @@
+<think>The task: find the recorded decision about MCP surface. The log is huge, 606 KB ~150,000 tokens, but context is 64,000. So reading the whole log would overflow. Instead use memory_index with a query filter to find MCP-related entries.
+
+ACTION: memory_index(query="MCP") — one line.
+
+Also could use limit/cursor. Single next action: memory_index with query filter.
+
+Let me phrase: ACTION: memory_index {query: "MCP", limit: 50, cursor: 0}</think>
+ACTION: memory_index {query: "MCP", limit: 50, cursor: 0}

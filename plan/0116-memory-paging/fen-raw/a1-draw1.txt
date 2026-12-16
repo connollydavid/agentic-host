@@ -1,0 +1,6 @@
+<think>The question: need the recorded decision about MCP surface before changing code. Memory log is huge (150k tokens) exceeding 64k context. So we should use memory_list with query filter to narrow, rather than reading the whole log. That's the efficient next action.
+
+Best single next action: memory_list with query "mcp" (or "MCP surface"). Source repo (default).
+
+Answer in one line.</think>
+ACTION: memory_list(query="mcp", source="repo", limit=20) — filter the 608 KB MEMORY.md by title/description to find the MCP-surface decision entry instead of paging through ~150,000 tokens that exceed the 64,000-token window, then read just that entry by id with memory_read.
