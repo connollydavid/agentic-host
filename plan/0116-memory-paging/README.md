@@ -22,9 +22,15 @@ paragraph padded the bullet above it: one summary ran to 66 KB, and 494 of
 an undated bullet takes the date of its heading: 896 entries, 58 undated, the
 largest 19 KB. The MCP tools also rendered through their own copies of the
 CLI's code and had already drifted (an `<id>@<offset>` cursor paged on the CLI
-and failed over MCP); both faces now print through the same two functions.
+and failed over MCP); both faces now print through the same two functions. A
+third trap closed with them: `memory index <dir>` dropped the directory and
+read the working directory, so inside a component worktree it answered with
+that component's own log; the directory is `--dir` alone and a positional one
+is refused.
 The acceptance kit is [fen-program.py](fen-program.py), built from the binary's
-own output. The Fen channel refuses the run today: the gateway accepts the
+own output. The two code steps carry their receipts (373 unit and 41
+integration tests at worktree commit `9e48ea6`); the probe and the acceptance
+wait on the channel, which refuses the run today: the gateway accepts the
 bearer and its upstream to the 4B fails authentication.
 
 ## Why

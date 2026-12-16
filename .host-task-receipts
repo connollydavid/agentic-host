@@ -1824,3 +1824,19 @@
     evidence = PLAN row added (6486466b); plan/0112 rows 13-14 queued (dee37f98); MEMORY records the audit (9591111f); validate plan/ ok, book --check ok, software --check exit 0 with 0 HAZARD
     tool = host-lifecycle@0.64.1
     recorded = 2026-12-05
+
+[receipt "plan/0116#paging-primitives"]
+    disposition = done
+    verify = unit tests cover an exact-cap page, a UTF-8 boundary, the `next` cursor at the end, an empty store, a stale cursor, and a summary list that reads no entry body; `cargo test` in `software/host-lifecycle/main` is green
+    inputs = software/host-lifecycle/main/src/memory.rs
+    evidence = cargo test in software/host-lifecycle/main at 9e48ea6: 373 unit and 41 integration pass, clippy -D warnings clean; the suite holds an exact-cap page (an_exact_cap_page_is_whole_and_names_no_continuation), a UTF-8 boundary (slice_text_respects_utf8_boundaries_and_returns_next), the end cursor, an empty store (an_empty_store_pages_to_nothing), a stale cursor (repo_log_stale_cursor_is_named), a cursor across a prepend and a tail append, and a summary list that reads no body (a non-text body does not stop it)
+    tool = host-lifecycle@0.66.0
+    recorded = 2026-12-16
+
+[receipt "plan/0116#tool-and-mcp-surface"]
+    disposition = done
+    verify = `host-lifecycle memory index --limit 2` on this tree returns two summaries and a `next` cursor; the MCP `memory_list` and `memory_read` call the same functions; `cargo test` is green and the tool count is unchanged
+    inputs = software/host-lifecycle/main/src/memory.rs, software/host-lifecycle/main/src/mcp.rs, software/host-lifecycle/main/src/main.rs
+    evidence = at 9e48ea6: host-lifecycle memory index --limit 2 on this tree returns two summaries and next: 64ade676fcf45c03; src/mcp.rs prints memory_list and memory_read through memory::memory_index and memory::memory_read with no second renderer (memory_reads_default_to_the_repo_log_and_print_what_the_cli_prints); tools/list carries eight tools; cargo test 373 unit and 41 integration pass
+    tool = host-lifecycle@0.66.0
+    recorded = 2026-12-16

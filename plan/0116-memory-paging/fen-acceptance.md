@@ -143,4 +143,5 @@ The attempt, labeled: the gateway at `api.d07yx58.net` accepts this session's
 bearer (another model answers through it) and refuses `qwen3.5-4b` with
 `upstream authentication failed`, so the fault sits between the gateway and the
 4B box. No draw ran and none is simulated; the kit runs the moment the channel
-answers.
+answers. The kit was re-prepared against the binary at worktree commit
+`9e48ea6` after the last code change; the prompts did not move.
