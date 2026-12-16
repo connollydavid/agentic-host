@@ -1856,3 +1856,11 @@
     evidence = at worktree commit 9e48ea6: the binary's own tools/list (eight tools), its real page walk and its real index replies are embedded verbatim in fen-a1.txt, fen-a2.txt and fen-a3.txt; on qwen4-35b-a3b-compact (2026-12-16) A1 two of two (memory_list with a query), A2 two of two (stop on a page that still names a next cursor), A3 two of two (memory_read from an offset); nine of nine on the run, recorded in fen-acceptance.md round two
     tool = host-lifecycle@0.66.0
     recorded = 2026-12-16
+
+[receipt "plan/0116#record"]
+    disposition = done
+    verify = the component README documents the paging contract; `PLAN.md` carries the row; `MEMORY.md` records the result; `host-lifecycle validate plan/`, `host-lifecycle book --check .` and `host-lifecycle software --check .` are green
+    inputs = PLAN.md, MEMORY.md, software/host-lifecycle/main/README.md
+    evidence = host-lifecycle v0.67.0 released through the tool-carried sequence (release commit 3282033, tag pushed, the canonical artifact reproduced by software --verify-build and matched by the published linux-amd64 asset), re-pinned in .host-software with the template's two pins in ccfaf86 (host commit 20caf70ae carrying the release and publish receipts); the component README documents the paging contract; the PLAN.md row reads complete (ddd90380c); MEMORY.md records the result (14ce10c5f); at ddd90380c validate plan/, book --check and software --check each exit 0 with no hazard or drift; the component lane at its pin receipted (92a5ee68a)
+    tool = host-lifecycle@0.67.0
+    recorded = 2026-12-16
