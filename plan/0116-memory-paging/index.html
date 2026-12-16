@@ -182,12 +182,12 @@ tokens. This milestone gives the memory tools a window-bounded recall path:
 an index, a bounded page, a stable cursor, and a stop when the answer is in
 hand.; active goal since 2026-12-16</p>
 <p><strong>Halted mid-run, resumed 2026-12-16.</strong> The paging code is built in the
-<code>host-lifecycle</code> worktree and the tests are green, but the release is not cut.
-The design probe is partial: probe two passed two of two, probe three passed
-its only draw, probe one failed one of two and forced the <code>query</code> filter and
-the description changes; probe one round two and the built-surface acceptance
-are owed. <a href="fen-acceptance.html">fen-acceptance.md</a> records every prompt and
-answer.</p>
+<code>host-lifecycle</code> worktree and the tests are green. The design probe was cut
+short at the halt: probe two passed two of two, probe three passed its first
+draw, and probe one failed one of its two and forced the <code>query</code> filter and the
+description changes. The owed draws and the acceptance on the built surface ran
+on 2026-12-16, and every state passed two of two.
+<a href="fen-acceptance.html">fen-acceptance.md</a> records every prompt and answer.</p>
 <p>The resumed build found two defects on this host's own log and fixed them.
 The index cut entries only at bullets, so every headed section and dated
 paragraph padded the bullet above it: one summary ran to 66 KB, and 494 of
@@ -202,9 +202,9 @@ that component's own log; the directory is <code>--dir</code> alone and a positi
 is refused.
 The acceptance kit is <a href="fen-program.py">fen-program.py</a>, built from the binary's
 own output. The two code steps carry their receipts (373 unit and 41
-integration tests at worktree commit <code>9e48ea6</code>); the probe and the acceptance
-wait on the channel, which refuses the run today: the gateway accepts the
-bearer and its upstream to the 4B fails authentication.</p>
+integration tests at worktree commit <code>9e48ea6</code>). The first attempt at the owed
+draws met a closed channel: the gateway accepted the bearer and its upstream to
+the 4B failed authentication.</p>
 <p><strong>Fen's model moved (operator direction, 2026-12-16).</strong> The rope box now
 serves <code>qwen4-35b-a3b-compact</code> in place of <code>qwen3.5-4b</code>, and the owed draws and
 the acceptance run there. No card parameter set is recorded for this model, so

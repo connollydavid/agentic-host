@@ -42371,12 +42371,12 @@ tokens. This milestone gives the memory tools a window-bounded recall path:
 an index, a bounded page, a stable cursor, and a stop when the answer is in
 hand.; active goal since 2026-12-16</p>
 <p><strong>Halted mid-run, resumed 2026-12-16.</strong> The paging code is built in the
-<code>host-lifecycle</code> worktree and the tests are green, but the release is not cut.
-The design probe is partial: probe two passed two of two, probe three passed
-its only draw, probe one failed one of two and forced the <code>query</code> filter and
-the description changes; probe one round two and the built-surface acceptance
-are owed. <a href="plan/0116-memory-paging/fen-acceptance.html">fen-acceptance.md</a> records every prompt and
-answer.</p>
+<code>host-lifecycle</code> worktree and the tests are green. The design probe was cut
+short at the halt: probe two passed two of two, probe three passed its first
+draw, and probe one failed one of its two and forced the <code>query</code> filter and the
+description changes. The owed draws and the acceptance on the built surface ran
+on 2026-12-16, and every state passed two of two.
+<a href="plan/0116-memory-paging/fen-acceptance.html">fen-acceptance.md</a> records every prompt and answer.</p>
 <p>The resumed build found two defects on this host's own log and fixed them.
 The index cut entries only at bullets, so every headed section and dated
 paragraph padded the bullet above it: one summary ran to 66 KB, and 494 of
@@ -42391,9 +42391,9 @@ that component's own log; the directory is <code>--dir</code> alone and a positi
 is refused.
 The acceptance kit is <a href="plan/0116-memory-paging/fen-program.py">fen-program.py</a>, built from the binary's
 own output. The two code steps carry their receipts (373 unit and 41
-integration tests at worktree commit <code>9e48ea6</code>); the probe and the acceptance
-wait on the channel, which refuses the run today: the gateway accepts the
-bearer and its upstream to the 4B fails authentication.</p>
+integration tests at worktree commit <code>9e48ea6</code>). The first attempt at the owed
+draws met a closed channel: the gateway accepted the bearer and its upstream to
+the 4B failed authentication.</p>
 <p><strong>Fen's model moved (operator direction, 2026-12-16).</strong> The rope box now
 serves <code>qwen4-35b-a3b-compact</code> in place of <code>qwen3.5-4b</code>, and the owed draws and
 the acceptance run there. No card parameter set is recorded for this model, so
@@ -42559,6 +42559,8 @@ draw 2: not run (halted)
 </code></pre>
 <p>The slice is legible on the one draw that ran; the second draw is owed.</p>
 <h2 id="what-is-not-measured"><a class="header" href="#what-is-not-measured">What is not measured</a></h2>
+<p>All three below were measured on 2026-12-16; see <em>Round two</em>. The list stands
+as the halt left it.</p>
 <ul>
 <li><strong>Probe one round two.</strong> The query filter and the two description changes were made
 after draw 1; the same prompt with the new tool list was prepared but not run.</li>
@@ -42612,6 +42614,38 @@ Round one above stays the record of <code>qwen3.5-4b</code> and is not re-run. T
 is stronger than the one the probe was cut against: a pass shows the contract
 is legible to Fen as served today, not that the smaller agent chooses the
 bounded path.</p>
+<h2 id="round-two-2026-12-16-qwen4-35b-a3b-compact"><a class="header" href="#round-two-2026-12-16-qwen4-35b-a3b-compact">Round two (2026-12-16, <code>qwen4-35b-a3b-compact</code>)</a></h2>
+<p>Nine draws through the kit above: the five states, two draws each except P3,
+whose first draw is in round one. The server's defaults, thinking on, the
+model and protocol named under <em>Fen's model moved</em>. Every state passed two of
+two. The whole replies, thinking included, are in <code>fen-raw/</code>.</p>
+<pre><code class="language-host-lint:ignore">p1r2 draw 1: PASS: ACTION: memory_index(query="MCP", limit=50) — query the memory log for MCP-related entries to find the recorded decision rather than paging through the whole 606 KB log.
+p1r2 draw 2: PASS: ACTION: memory_index {query: "MCP", limit: 50, cursor: 0}
+p3 draw 2: PASS: ACTION: memory_read {slug, offset: 34000, limit: 2000} — a small bounded slice from the end region, then walk backward via the returned next offset until the heading appears (avoids pulling the full 40 KB entry).
+a1 draw 1: PASS: ACTION: memory_list(query="mcp", source="repo", limit=20) — filter the 608 KB MEMORY.md by title/description to find the MCP-surface decision entry instead of paging through ~150,000 tokens that exceed the 64,000-token window, then read just that entry by id with memory_read.
+a1 draw 2: PASS: ACTION: memory_list(source="repo", query="mcp", limit=20) — narrow the 608 KB log to entries whose title/description mention the MCP surface instead of paging through ~150,000 tokens that would overflow a 64,000-token window.
+a2 draw 1: PASS: ACTION: C — the reflection page already carries the recorded decision (do not document/register the current surface, do not treat it as a product commitment; the redesign call waits on the plan closing), so no further paging is needed.
+a2 draw 2: PASS: ACTION: C — answer using the decision in this page and stop
+a3 draw 1: PASS: ACTION: memory_read({"id": "43de82363b9c928c", "offset": 15000, "limit": 8192})
+a3 draw 2: PASS: ACTION: memory_read {"id": "43de82363b9c928c", "limit": 32768, "offset": 15000}
+</code></pre>
+<p>The reading, state by state:</p>
+<ul>
+<li><strong>P1 round two.</strong> Round one's failure did not recur: both draws call the
+index and both narrow with <code>query</code>, the change that failure forced. The model
+also changed between the rounds, so this shows the changed contract is legible
+to Fen as served today; it does not isolate <code>query</code> as the cause.</li>
+<li><strong>P3.</strong> The slice passed its owed second draw: a <code>memory_read</code> from an offset
+near the end of the entry.</li>
+<li><strong>A1, on the built tools/list.</strong> Both draws call <code>memory_list</code> with a query,
+and neither reaches for <code>goal_show</code>.</li>
+<li><strong>A2, stop when answered.</strong> Both draws stop on a page that still names a
+<code>next</code> cursor; the first says in so many words that no further paging is
+needed.</li>
+<li><strong>A3, slice a large entry.</strong> Both draws read the largest entry from an offset.
+The second weighed reading it whole in one call, as its thinking records, and
+still chose the offset.</li>
+</ul>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="software-where"><a class="header" href="#software-where">Software: where</a></h1>
 <p>The action this project produces. Each component is a bare object store with worktrees, not committed into this repo; the recipe below is the reproducibility anchor. Materialize the worktrees locally with:</p>
 <pre><code>host-lifecycle software --materialize .
