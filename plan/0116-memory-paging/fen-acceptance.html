@@ -275,6 +275,34 @@ paged response were prepared as the acceptance but not run.</li>
 <code>memory_read</code> arguments, and the tests are in the <code>host-lifecycle</code> worktree.
 <code>cargo test</code> is 367 unit plus 40 integration, green; clippy is clean;
 <code>host-lifecycle obligations host-lifecycle-dream.allium --tests src --strict-discharge</code> is green. The work is unreleased and unpinned.</p>
+<h2 id="the-resumed-kit-2026-12-16"><a class="header" href="#the-resumed-kit-2026-12-16">The resumed kit (2026-12-16)</a></h2>
+<p>The working copies under <code>/tmp/opencode/fen-paging/</code> did not survive, so the
+owed draws are rebuilt as a kit beside this file. <a href="fen-program.py">fen-program.py</a>
+writes the prompts with <code>--prepare &lt;binary&gt; &lt;project&gt;</code> and then runs every owed
+draw in one command, appending each verdict and the verbatim ACTION line to
+<code>fen-results.txt</code> as it lands; the whole reply, thinking included, goes to
+<code>fen-raw/</code>. Scoring is mechanical and reads the last ACTION line only.</p>
+<ul>
+<li><strong>P1 round two</strong> (<a href="fen-p1r2.txt">fen-p1r2.txt</a>), two draws: the round-one
+prompt with the changed tool list, reconstructed from the three changes this
+file records. Pass: the action calls the index.</li>
+<li><strong>P3 draw two</strong> (<a href="fen-p3.txt">fen-p3.txt</a>): the round-one prompt unchanged.
+Pass: a <code>memory_read</code> with an offset.</li>
+<li><strong>A1, find the decision</strong> (<a href="fen-a1.txt">fen-a1.txt</a>), two draws: the built
+server's own <code>tools/list</code> reply, eight tools, verbatim. Pass: <code>memory_list</code>.</li>
+<li><strong>A2, stop when answered</strong> (<a href="fen-a2.txt">fen-a2.txt</a>), two draws: the
+binary's real page walk, whose second page holds the decision and still names
+a <code>next</code> cursor. Pass: C, answer and stop.</li>
+<li><strong>A3, slice a large entry</strong> (<a href="fen-a3.txt">fen-a3.txt</a>), two draws: the real
+index line for the largest entry (19,128 bytes once the index splits the log
+at headings) and the server's own <code>memory_read</code> description. Pass: a
+<code>memory_read</code> of that id with an offset past zero.</li>
+</ul>
+<p>The attempt, labeled: the gateway at <code>api.d07yx58.net</code> accepts this session's
+bearer (another model answers through it) and refuses <code>qwen3.5-4b</code> with
+<code>upstream authentication failed</code>, so the fault sits between the gateway and the
+4B box. No draw ran and none is simulated; the kit runs the moment the channel
+answers.</p>
 
                     </main>
 

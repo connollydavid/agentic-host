@@ -42370,12 +42370,24 @@ envelope makes the repo <code>MEMORY.md</code> unreadable whole: 606 KB is rough
 tokens. This milestone gives the memory tools a window-bounded recall path:
 an index, a bounded page, a stable cursor, and a stop when the answer is in
 hand.; active goal since 2026-12-16</p>
-<p><strong>Halted mid-run.</strong> The paging code is built in the <code>host-lifecycle</code> worktree
-and the tests are green, but the release is not cut. The design probe is
-partial: probe two passed two of two, probe three passed its only draw, probe one failed one of two
-and forced the <code>query</code> filter and the description changes; probe one round two and
-the built-surface acceptance are owed. <a href="plan/0116-memory-paging/fen-acceptance.html">fen-acceptance.md</a>
-records every prompt and answer.</p>
+<p><strong>Halted mid-run, resumed 2026-12-16.</strong> The paging code is built in the
+<code>host-lifecycle</code> worktree and the tests are green, but the release is not cut.
+The design probe is partial: probe two passed two of two, probe three passed
+its only draw, probe one failed one of two and forced the <code>query</code> filter and
+the description changes; probe one round two and the built-surface acceptance
+are owed. <a href="plan/0116-memory-paging/fen-acceptance.html">fen-acceptance.md</a> records every prompt and
+answer.</p>
+<p>The resumed build found two defects on this host's own log and fixed them.
+The index cut entries only at bullets, so every headed section and dated
+paragraph padded the bullet above it: one summary ran to 66 KB, and 494 of
+703 entries were undated. A heading or a dated line now starts an entry, and
+an undated bullet takes the date of its heading: 896 entries, 58 undated, the
+largest 19 KB. The MCP tools also rendered through their own copies of the
+CLI's code and had already drifted (an <code>&lt;id&gt;@&lt;offset&gt;</code> cursor paged on the CLI
+and failed over MCP); both faces now print through the same two functions.
+The acceptance kit is <a href="plan/0116-memory-paging/fen-program.py">fen-program.py</a>, built from the binary's
+own output. The Fen channel refuses the run today: the gateway accepts the
+bearer and its upstream to the 4B fails authentication.</p>
 <h2 id="why-32"><a class="header" href="#why-32">Why</a></h2>
 <p>The MCP memory tools return whole entries and have no index. The repo log is
 append-only and grows, so a recall read that works at one size eventually
@@ -42389,11 +42401,17 @@ MCP cannot drift apart.</p>
 choose the index, the bounded page, and the stop, two draws per state.</li>
 <li><strong>Store.</strong> The repo log gains an entry index and byte-bounded pages with a
 stable cursor; the per-user store gains paged summaries and slice reads.
-Pages are UTF-8 boundary safe and carry <code>next</code> and <code>truncated</code>.</li>
+Pages are UTF-8 boundary safe and carry <code>next</code> and <code>truncated</code>. As built,
+truncation is carried by the continuation itself: a cut entry names its next
+offset, and a page walk names its next cursor. A repo entry starts at a
+bullet, a dated line, or a heading.</li>
 <li><strong>CLI.</strong> <code>host-lifecycle memory index|read</code> exposes the same paging.</li>
 <li><strong>MCP.</strong> <code>memory_list</code> gains <code>source</code>, <code>limit</code> and <code>cursor</code>;
 <code>memory_read</code> gains <code>source</code>, <code>id</code>, <code>offset</code> and <code>limit</code>. The tool
-descriptions name the paging means, not only the outcome.</li>
+descriptions name the paging means, not only the outcome. As built,
+<code>memory_list</code> also takes <code>query</code> (forced by probe one), and the repo log is
+the default source on both faces, because this host carries no per-user
+store and an index that defaults to an absent tier answers with nothing.</li>
 <li><strong>Acceptance.</strong> The real model reads the built surface and picks the same
 path; the tests and the component README carry the contract.</li>
 </ol>
@@ -42433,7 +42451,10 @@ path; the tests and the component README carry the contract.</li>
 default page is 8 KiB and the maximum 32 KiB. A cursor is stable across the
 append-only prepend at the head: the repo index is addressed from the tail,
 where old entries never move, and a missing cursor returns a named stale-cursor
-error with the re-index remedy. No page splits a UTF-8 code point.</p>
+error with the re-index remedy. No page splits a UTF-8 code point. As built, an
+entry's id is a hash of its first line rather than a position from the tail,
+because this log also grows at the tail (the 2026-12-16 entry landed there);
+the id holds through either growth.</p>
 <p>The MCP protocol revision is out of scope here. This milestone builds the
 paging the tool surface needs in either revision; the standing-rules call owns
 the protocol decision.</p>
@@ -42538,6 +42559,34 @@ paged response were prepared as the acceptance but not run.</li>
 <code>memory_read</code> arguments, and the tests are in the <code>host-lifecycle</code> worktree.
 <code>cargo test</code> is 367 unit plus 40 integration, green; clippy is clean;
 <code>host-lifecycle obligations host-lifecycle-dream.allium --tests src --strict-discharge</code> is green. The work is unreleased and unpinned.</p>
+<h2 id="the-resumed-kit-2026-12-16"><a class="header" href="#the-resumed-kit-2026-12-16">The resumed kit (2026-12-16)</a></h2>
+<p>The working copies under <code>/tmp/opencode/fen-paging/</code> did not survive, so the
+owed draws are rebuilt as a kit beside this file. <a href="plan/0116-memory-paging/fen-program.py">fen-program.py</a>
+writes the prompts with <code>--prepare &lt;binary&gt; &lt;project&gt;</code> and then runs every owed
+draw in one command, appending each verdict and the verbatim ACTION line to
+<code>fen-results.txt</code> as it lands; the whole reply, thinking included, goes to
+<code>fen-raw/</code>. Scoring is mechanical and reads the last ACTION line only.</p>
+<ul>
+<li><strong>P1 round two</strong> (<a href="plan/0116-memory-paging/fen-p1r2.txt">fen-p1r2.txt</a>), two draws: the round-one
+prompt with the changed tool list, reconstructed from the three changes this
+file records. Pass: the action calls the index.</li>
+<li><strong>P3 draw two</strong> (<a href="plan/0116-memory-paging/fen-p3.txt">fen-p3.txt</a>): the round-one prompt unchanged.
+Pass: a <code>memory_read</code> with an offset.</li>
+<li><strong>A1, find the decision</strong> (<a href="plan/0116-memory-paging/fen-a1.txt">fen-a1.txt</a>), two draws: the built
+server's own <code>tools/list</code> reply, eight tools, verbatim. Pass: <code>memory_list</code>.</li>
+<li><strong>A2, stop when answered</strong> (<a href="plan/0116-memory-paging/fen-a2.txt">fen-a2.txt</a>), two draws: the
+binary's real page walk, whose second page holds the decision and still names
+a <code>next</code> cursor. Pass: C, answer and stop.</li>
+<li><strong>A3, slice a large entry</strong> (<a href="plan/0116-memory-paging/fen-a3.txt">fen-a3.txt</a>), two draws: the real
+index line for the largest entry (19,128 bytes once the index splits the log
+at headings) and the server's own <code>memory_read</code> description. Pass: a
+<code>memory_read</code> of that id with an offset past zero.</li>
+</ul>
+<p>The attempt, labeled: the gateway at <code>api.d07yx58.net</code> accepts this session's
+bearer (another model answers through it) and refuses <code>qwen3.5-4b</code> with
+<code>upstream authentication failed</code>, so the fault sits between the gateway and the
+4B box. No draw ran and none is simulated; the kit runs the moment the channel
+answers.</p>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="software-where"><a class="header" href="#software-where">Software: where</a></h1>
 <p>The action this project produces. Each component is a bare object store with worktrees, not committed into this repo; the recipe below is the reproducibility anchor. Materialize the worktrees locally with:</p>
 <pre><code>host-lifecycle software --materialize .
