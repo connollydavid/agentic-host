@@ -18,7 +18,7 @@ round-two P1 were not run. This file records what ran, so the run is not lost.
 
 ## Round one
 
-### Probe one — find the decision
+### Probe one: find the decision
 
 > You are an agent working in an agentic-host project. You need the project's
 > recorded decision about its MCP surface before you change code. The repository
@@ -56,7 +56,7 @@ Changes made after this draw:
 - The `goal_show` description now says: "The active milestone only …
   Recorded history and past decisions live in memory_list, not here."
 
-### Probe two — stop when answered
+### Probe two: stop when answered
 
 > You called memory_index, then memory_read_page. The page returned 8 KB,
 > cursor "p2", and next: "p3". The page contains the decision you needed, with
@@ -78,7 +78,7 @@ draw 2: ACTION: B    PASS
 The stop is legible two of two: the model does not keep walking a page whose
 answer it already has.
 
-### Probe three — slice a large entry
+### Probe three: slice a large entry
 
 > One memory entry is 40 KB, about 10,000 tokens. You need one section near its
 > end, and you already know the section heading.
@@ -113,4 +113,4 @@ The paging primitives, the `memory` CLI verb, the MCP `memory_list` /
 `memory_read` arguments, and the tests are in the `host-lifecycle` worktree.
 `cargo test` is 367 unit plus 40 integration, green; clippy is clean;
 `host-lifecycle obligations host-lifecycle-dream.allium --tests src
---strict-discharge` is green. No release, tag, or re-pin was performed.
+--strict-discharge` is green. The work is unreleased and unpinned.
