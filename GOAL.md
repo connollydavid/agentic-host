@@ -1,5 +1,4 @@
 # The active goal
 
-plan/0116-memory-paging is complete; the operator's semantic acceptance is owed.
+No goal is set. Cut a milestone, then propose it.
 
-Close with: host-lifecycle goal accept .
