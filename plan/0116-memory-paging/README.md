@@ -33,6 +33,14 @@ integration tests at worktree commit `9e48ea6`); the probe and the acceptance
 wait on the channel, which refuses the run today: the gateway accepts the
 bearer and its upstream to the 4B fails authentication.
 
+**Fen's model moved (operator direction, 2026-12-16).** The rope box now
+serves `qwen4-35b-a3b-compact` in place of `qwen3.5-4b`, and the owed draws and
+the acceptance run there. No card parameter set is recorded for this model, so
+the request carries none and the box's own defaults apply, with thinking on as
+the server has it. This is a stronger model than the one the probe was cut
+against: a pass shows the contract is legible to Fen as served today, not that
+a four-billion-parameter agent chooses the bounded path.
+
 ## Why
 
 The MCP memory tools return whole entries and have no index. The repo log is
@@ -44,7 +52,7 @@ MCP cannot drift apart.
 
 ## Scope
 
-1. **Probe.** The real qwen3.5-4b is shown the proposed contract and must
+1. **Probe.** The real Fen model is shown the proposed contract and must
    choose the index, the bounded page, and the stop, two draws per state.
 2. **Store.** The repo log gains an entry index and byte-bounded pages with a
    stable cursor; the per-user store gains paged summaries and slice reads.
@@ -81,7 +89,7 @@ MCP cannot drift apart.
 
 ### Acceptance {#acceptance}
 - depends: #tool-and-mcp-surface
-- verify: the built binary's tool descriptions and a real paged response carry the same three decisions; the real qwen3.5-4b passes two of two per state, recorded in the acceptance file
+- verify: the built binary's tool descriptions and a real paged response carry the same three decisions; the real Fen model passes two of two per state, recorded in the acceptance file
 - inputs: software/host-lifecycle/main, plan/0116-memory-paging/fen-acceptance.md
 
 ### Record {#record}

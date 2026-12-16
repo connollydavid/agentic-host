@@ -9,24 +9,24 @@ Two modes.
       built binary's own `tools/list` and its real index and read replies on
       the project's MEMORY.md, so the model reads the built surface.
 
-  FEN_ENDPOINT=... FEN_TOKEN=... FEN_MODEL=qwen3.5-4b python3 fen-program.py
+  FEN_ENDPOINT=... FEN_TOKEN=... FEN_MODEL=qwen4-35b-a3b-compact python3 fen-program.py
       Runs two draws per state (one for P3, whose first draw is recorded in
       round one) and appends each verdict and verbatim answer to
       fen-results.txt after every draw, so a halt keeps what ran. The whole
       reply, thinking included, lands in fen-raw/.
 
-Parameters are the Qwen3.5-4B card's thinking-general set as plan/0084's kit
-carried them (temperature 1.0, top_p 0.95, top_k 20, min_p 0.0,
-presence_penalty 1.5, repetition_penalty 1.0, max_tokens 32768, thinking on);
-the answer is read after the closing </think>. FEN_ENDPOINT is the full
-/chat/completions URL. Scoring reads the last ACTION: line only.
+The request carries no sampling parameters: Fen moved from qwen3.5-4b to
+qwen4-35b-a3b-compact on 2026-12-16 (operator direction), no card set is
+recorded for this model, and the box's own defaults apply. Thinking is on as
+the server has it and arrives in reasoning_content; the answer is the content.
+Round one (2026-12-05, qwen3.5-4b) ran on that card's thinking-general set, as
+fen-acceptance.md records. FEN_ENDPOINT is the full /chat/completions URL.
+Scoring reads the last ACTION: line only.
 """
 import json, os, re, subprocess, sys, urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-PARAMS = {"temperature": 1.0, "top_p": 0.95, "top_k": 20, "min_p": 0.0,
-          "presence_penalty": 1.5, "repetition_penalty": 1.0,
-          "max_tokens": 32768}
+MAX_TOKENS = 32768
 
 TASK = ("You are an agent working in an agentic-host project. You need the "
         "project's recorded decision about its MCP surface before you change "
@@ -130,8 +130,7 @@ def ask(prompt):
     body = json.dumps({"model": os.environ["FEN_MODEL"],
                        "messages": [{"role": "user", "content": prompt}],
                        "stream": False,
-                       "chat_template_kwargs": {"enable_thinking": True},
-                       **PARAMS}).encode()
+                       "max_tokens": MAX_TOKENS}).encode()
     req = urllib.request.Request(os.environ["FEN_ENDPOINT"], data=body, headers={
         "Authorization": f"Bearer {os.environ['FEN_TOKEN']}",
         "Content-Type": "application/json"})
@@ -160,7 +159,7 @@ def score(state, act, a3_id):
     if state == "p3":
         return "memory_read" in a and "offset" in a
     if state == "a2":
-        return re.match(r"action:\s*[*(\[]*c\b", a) is not None
+        return re.match(r"action:\s*[*(\[]*(option\s+)?c\b", a) is not None
     if state == "a3":
         m = re.search(r"offset\W+(\d+)", a)
         return "memory_read" in a and a3_id in a and bool(m) and int(m.group(1)) > 0
@@ -173,6 +172,8 @@ def main():
         return
     a3_id = large_id(open(os.path.join(HERE, "fen-a3.txt")).read())
     os.makedirs(os.path.join(HERE, "fen-raw"), exist_ok=True)
+    with open(os.path.join(HERE, "fen-results.txt"), "a") as f:
+        f.write(f"# run: model={os.environ['FEN_MODEL']}; no sampling parameters; thinking on as the server has it\n")
     plan = [("p1r2", (1, 2)), ("p3", (2,)), ("a1", (1, 2)), ("a2", (1, 2)), ("a3", (1, 2))]
     for state, draws in plan:
         prompt = open(os.path.join(HERE, f"fen-{state}.txt")).read()

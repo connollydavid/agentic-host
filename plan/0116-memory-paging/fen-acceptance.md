@@ -1,4 +1,4 @@
-# plan/0116 fen-acceptance: memory paging, read by the real qwen3.5-4b
+# plan/0116 fen-acceptance: memory paging, read by the real Fen model
 
 - Date: 2026-12-05
 - Model and parameters: the real `qwen3.5-4b` on the current serving
@@ -145,3 +145,16 @@ bearer (another model answers through it) and refuses `qwen3.5-4b` with
 4B box. No draw ran and none is simulated; the kit runs the moment the channel
 answers. The kit was re-prepared against the binary at worktree commit
 `9e48ea6` after the last code change; the prompts did not move.
+
+## Fen's model moved (2026-12-16)
+
+Operator direction, the same day: the rope box now serves
+`qwen4-35b-a3b-compact` in place of `qwen3.5-4b`, and Fen is that model. The
+owed draws and the acceptance below run on it through the same gateway. No
+card parameter set is recorded for this model, so the request carries no
+sampling parameters and the box's own defaults apply; thinking is on as the
+server has it and arrives in `reasoning_content`, with the answer in `content`.
+Round one above stays the record of `qwen3.5-4b` and is not re-run. The model
+is stronger than the one the probe was cut against: a pass shows the contract
+is legible to Fen as served today, not that the smaller agent chooses the
+bounded path.
