@@ -1840,3 +1840,19 @@
     evidence = at 9e48ea6: host-lifecycle memory index --limit 2 on this tree returns two summaries and next: 64ade676fcf45c03; src/mcp.rs prints memory_list and memory_read through memory::memory_index and memory::memory_read with no second renderer (memory_reads_default_to_the_repo_log_and_print_what_the_cli_prints); tools/list carries eight tools; cargo test 373 unit and 41 integration pass
     tool = host-lifecycle@0.66.0
     recorded = 2026-12-16
+
+[receipt "plan/0116#probe"]
+    disposition = done
+    verify = [fen-acceptance.md](fen-acceptance.md) records two draws per state, the prompt and the verbatim answer; every state passes two of two on the proposed contract, or the failing state names the change it forced
+    inputs = plan/0116-memory-paging/fen-acceptance.md
+    evidence = plan/0116-memory-paging/fen-acceptance.md at 911937a71 records every prompt and verbatim answer: round one (qwen3.5-4b, 2026-12-05) probe one passed one of two and names the change it forced (the query filter and two descriptions), probe two two of two, probe three its first draw; round two (qwen4-35b-a3b-compact by operator direction, 2026-12-16) probe one round two two of two and probe three draw two pass; raw replies in fen-raw/, verdicts in fen-results.txt
+    tool = host-lifecycle@0.66.0
+    recorded = 2026-12-16
+
+[receipt "plan/0116#acceptance"]
+    disposition = done
+    verify = the built binary's tool descriptions and a real paged response carry the same three decisions; the real Fen model passes two of two per state, recorded in the acceptance file
+    inputs = software/host-lifecycle/main, plan/0116-memory-paging/fen-acceptance.md
+    evidence = at worktree commit 9e48ea6: the binary's own tools/list (eight tools), its real page walk and its real index replies are embedded verbatim in fen-a1.txt, fen-a2.txt and fen-a3.txt; on qwen4-35b-a3b-compact (2026-12-16) A1 two of two (memory_list with a query), A2 two of two (stop on a page that still names a next cursor), A3 two of two (memory_read from an offset); nine of nine on the run, recorded in fen-acceptance.md round two
+    tool = host-lifecycle@0.66.0
+    recorded = 2026-12-16
