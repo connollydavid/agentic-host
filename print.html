@@ -46084,6 +46084,7 @@ without changing the shipped arm.</p>
 </ul>
 <h2 id="6-maintain-memorymd"><a class="header" href="#6-maintain-memorymd">6. Maintain MEMORY.md</a></h2>
 <p>MEMORY.md is a persistent scratchpad that records key decisions, discovered constraints, and lessons learned during the project. It exists so that context is not lost between sessions.</p>
+<p>The log outgrows a context window, so recall from it through the <code>memory-recall</code> skill instead of loading the file whole. The skill is linked under <code>.claude/skills/</code>, where OpenCode lists it, and it follows the paged commands: find candidates with <code>host-lifecycle memory index --query "&lt;word&gt;" --limit &lt;N&gt;</code>, then read one entry with <code>host-lifecycle memory read &lt;id&gt;</code> (adding <code>--offset &lt;N&gt;</code> for the next slice).</p>
 <p>Rules:</p>
 <ul>
 <li>After completing a significant task, resolving a non-obvious bug, or discovering an unexpected constraint, add a short entry to MEMORY.md. Each entry should be one to three sentences describing what happened and why it matters.</li>
