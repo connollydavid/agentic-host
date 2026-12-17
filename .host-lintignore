@@ -58,3 +58,10 @@ plan/0113-host-deep-research-ab/harness/confirmation/draws/
 # snapshots and native outputs; verbatim, never reworded.
 plan/0113-host-deep-research-ab/harness/smoke/draws/
 plan/0113-host-deep-research-ab/harness/ship/ship-run/
+
+# Bench evidence (plan/0117): the verbatim baseline, acceptance and Weco loop
+# records for the memory-recall prompt bench; rewording them would corrupt the
+# record of what was measured.
+plan/0117-memory-recall-prompt/bench/baseline.json
+plan/0117-memory-recall-prompt/bench/acceptance.json
+plan/0117-memory-recall-prompt/bench/weco/.weco/

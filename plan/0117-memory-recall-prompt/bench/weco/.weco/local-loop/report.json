@@ -1,0 +1,47 @@
+{
+  "metric": "recall_score",
+  "goal": "maximize",
+  "steps": 6,
+  "best": {
+    "step": 0,
+    "value": 1.0
+  },
+  "history": [
+    {
+      "step": 0,
+      "value": 1.0,
+      "improved_best": true,
+      "output_tail": "d1#1 PASS correct=1 clean=1 peak=8867 maxout=1885 trunc=0 rounds=5 skill=1\nd1#2 PASS correct=1 clean=1 peak=10368 maxout=3871 trunc=0 rounds=6 skill=1\nd2#1 PASS correct=1 clean=1 peak=11789 maxout=4452 trunc=0 rounds=5 skill=1\nd2#2 PASS correct=1 clean=1 peak=8309 maxout=1885 trunc=0 rounds=4 skill=1\nd3#1 PASS correct=1 clean=1 peak=8949 maxout=1885 trunc=0 rounds=3 skill=1\nd3#2 PASS correct=1 clean=1 peak=9207 maxout=1885 trunc=0 rounds=6 skill=1\nd4#1 PASS correct=1 clean=1 peak=8809 maxout=1885 trunc=0 rounds=3 skill=1\nd4#2 PASS correct=1 clean=1 peak=10896 maxout=6316 trunc=0 rounds=3 skill=1\nd5#1 PASS correct=1 clean=1 peak=9151 maxout=2500 trunc=0 rounds=3 skill=1\nd5#2 PASS correct=1 clean=1 peak=9507 maxout=2500 trunc=0 rounds=3 skill=1\nd6#1 PASS correct=1 clean=1 peak=8223 maxout=2871 trunc=0 rounds=1 skill=0\nd6#2 PASS correct=1 clean=1 peak=8424 maxout=1885 trunc=0 rounds=5 skill=1\nd7#1 PASS correct=1 clean=1 peak=8642 maxout=1885 trunc=0 rounds=3 skill=1\nd7#2 PASS correct=1 clean=1 peak=8432 maxout=1885 trunc=0 rounds=3 skill=1\npassed 14/14\nrecall_score: 1.0000\n"
+    },
+    {
+      "step": 1,
+      "value": 0.9286,
+      "improved_best": false,
+      "output_tail": "d1#1 PASS correct=1 clean=1 peak=8789 maxout=2145 trunc=0 rounds=3 skill=1\nd1#2 FAIL correct=1 clean=0 peak=19042 maxout=35641 trunc=1 rounds=4 skill=1\nd2#1 PASS correct=1 clean=1 peak=9601 maxout=2844 trunc=0 rounds=3 skill=1\nd2#2 PASS correct=1 clean=1 peak=8292 maxout=2145 trunc=0 rounds=3 skill=1\nd3#1 PASS correct=1 clean=1 peak=9093 maxout=2145 trunc=0 rounds=3 skill=1\nd3#2 PASS correct=1 clean=1 peak=9018 maxout=2145 trunc=0 rounds=3 skill=1\nd4#1 PASS correct=1 clean=1 peak=8841 maxout=2145 trunc=0 rounds=3 skill=1\nd4#2 PASS correct=1 clean=1 peak=10556 maxout=6316 trunc=0 rounds=3 skill=1\nd5#1 PASS correct=1 clean=1 peak=11458 maxout=8018 trunc=0 rounds=3 skill=1\nd5#2 PASS correct=1 clean=1 peak=9220 maxout=2500 trunc=0 rounds=3 skill=1\nd6#1 PASS correct=1 clean=1 peak=8203 maxout=2871 trunc=0 rounds=1 skill=0\nd6#2 PASS correct=1 clean=1 peak=8360 maxout=2145 trunc=0 rounds=4 skill=1\nd7#1 PASS correct=1 clean=1 peak=8660 maxout=2145 trunc=0 rounds=3 skill=1\nd7#2 PASS correct=1 clean=1 peak=8745 maxout=2145 trunc=0 rounds=3 skill=1\nfailures: d1#2(out>16384,truncated)\npassed 13/14\nrecall_score: 0.9286\n"
+    },
+    {
+      "step": 2,
+      "value": 0.9286,
+      "improved_best": false,
+      "output_tail": "d1#1 PASS correct=1 clean=1 peak=11627 maxout=11790 trunc=0 rounds=4 skill=1\nd1#2 PASS correct=1 clean=1 peak=8833 maxout=2569 trunc=0 rounds=3 skill=1\nd2#1 PASS correct=1 clean=1 peak=8496 maxout=2569 trunc=0 rounds=4 skill=1\nd2#2 PASS correct=1 clean=1 peak=8495 maxout=2569 trunc=0 rounds=4 skill=1\nd3#1 PASS correct=1 clean=1 peak=9188 maxout=2569 trunc=0 rounds=3 skill=1\nd3#2 PASS correct=1 clean=1 peak=11931 maxout=9608 trunc=0 rounds=5 skill=1\nd4#1 PASS correct=1 clean=1 peak=8799 maxout=2569 trunc=0 rounds=3 skill=1\nd4#2 PASS correct=1 clean=1 peak=10487 maxout=6316 trunc=0 rounds=3 skill=1\nd5#1 PASS correct=1 clean=1 peak=9338 maxout=2569 trunc=0 rounds=3 skill=1\nd5#2 PASS correct=1 clean=1 peak=9338 maxout=2569 trunc=0 rounds=3 skill=1\nd6#1 FAIL correct=1 clean=0 peak=17633 maxout=634430 trunc=1 rounds=3 skill=1\nd6#2 PASS correct=1 clean=1 peak=8226 maxout=2871 trunc=0 rounds=1 skill=0\nd7#1 PASS correct=1 clean=1 peak=8778 maxout=2569 trunc=0 rounds=3 skill=1\nd7#2 PASS correct=1 clean=1 peak=10716 maxout=7172 trunc=0 rounds=3 skill=1\nfailures: d6#1(out>16384,truncated)\npassed 13/14\nrecall_score: 0.9286\n"
+    },
+    {
+      "step": 3,
+      "value": 0.9286,
+      "improved_best": false,
+      "output_tail": "d1#1 PASS correct=1 clean=1 peak=8882 maxout=2782 trunc=0 rounds=3 skill=1\nd1#2 FAIL correct=1 clean=0 peak=17480 maxout=35641 trunc=1 rounds=5 skill=1\nd2#1 PASS correct=1 clean=1 peak=8540 maxout=2782 trunc=0 rounds=3 skill=1\nd2#2 PASS correct=1 clean=1 peak=8462 maxout=2782 trunc=0 rounds=3 skill=1\nd3#1 PASS correct=1 clean=1 peak=9188 maxout=2782 trunc=0 rounds=3 skill=1\nd3#2 PASS correct=1 clean=1 peak=9188 maxout=2782 trunc=0 rounds=3 skill=1\nd4#1 PASS correct=1 clean=1 peak=8912 maxout=2782 trunc=0 rounds=3 skill=1\nd4#2 PASS correct=1 clean=1 peak=9192 maxout=2782 trunc=0 rounds=4 skill=1\nd5#1 PASS correct=1 clean=1 peak=8359 maxout=2782 trunc=0 rounds=3 skill=1\nd5#2 PASS correct=1 clean=1 peak=9390 maxout=2782 trunc=0 rounds=3 skill=1\nd6#1 PASS correct=1 clean=1 peak=8213 maxout=2871 trunc=0 rounds=1 skill=0\nd6#2 PASS correct=1 clean=1 peak=8672 maxout=2782 trunc=0 rounds=5 skill=1\nd7#1 PASS correct=1 clean=1 peak=8830 maxout=2782 trunc=0 rounds=3 skill=1\nd7#2 PASS correct=1 clean=1 peak=10628 maxout=7192 trunc=0 rounds=3 skill=1\nfailures: d1#2(out>16384,truncated)\npassed 13/14\nrecall_score: 0.9286\n"
+    },
+    {
+      "step": 4,
+      "value": 1.0,
+      "improved_best": false,
+      "output_tail": "d1#1 PASS correct=1 clean=1 peak=8876 maxout=2750 trunc=0 rounds=3 skill=1\nd1#2 PASS correct=1 clean=1 peak=9670 maxout=3844 trunc=0 rounds=4 skill=1\nd2#1 PASS correct=1 clean=1 peak=9600 maxout=2750 trunc=0 rounds=4 skill=1\nd2#2 PASS correct=1 clean=1 peak=8456 maxout=2750 trunc=0 rounds=3 skill=1\nd3#1 PASS correct=1 clean=1 peak=9182 maxout=2750 trunc=0 rounds=3 skill=1\nd3#2 PASS correct=1 clean=1 peak=10915 maxout=9588 trunc=0 rounds=1 skill=1\nd4#1 PASS correct=1 clean=1 peak=8845 maxout=2750 trunc=0 rounds=3 skill=1\nd4#2 PASS correct=1 clean=1 peak=13006 maxout=12502 trunc=0 rounds=4 skill=0\nd5#1 PASS correct=1 clean=1 peak=9347 maxout=2750 trunc=0 rounds=3 skill=1\nd5#2 PASS correct=1 clean=1 peak=8352 maxout=2750 trunc=0 rounds=3 skill=1\nd6#1 PASS correct=1 clean=1 peak=8305 maxout=2871 trunc=0 rounds=2 skill=0\nd6#2 PASS correct=1 clean=1 peak=8833 maxout=2750 trunc=0 rounds=7 skill=1\nd7#1 PASS correct=1 clean=1 peak=8824 maxout=2750 trunc=0 rounds=3 skill=1\nd7#2 PASS correct=1 clean=1 peak=10761 maxout=7192 trunc=0 rounds=3 skill=1\npassed 14/14\nrecall_score: 1.0000\n"
+    },
+    {
+      "step": 5,
+      "value": 0.9286,
+      "improved_best": false,
+      "output_tail": "d1#1 PASS correct=1 clean=1 peak=9144 maxout=3054 trunc=0 rounds=3 skill=1\nd1#2 PASS correct=1 clean=1 peak=8956 maxout=3054 trunc=0 rounds=3 skill=1\nd2#1 PASS correct=1 clean=1 peak=9758 maxout=3054 trunc=0 rounds=3 skill=1\nd2#2 PASS correct=1 clean=1 peak=8536 maxout=3054 trunc=0 rounds=3 skill=1\nd3#1 FAIL correct=1 clean=0 peak=17343 maxout=36733 trunc=1 rounds=1 skill=1\nd3#2 PASS correct=1 clean=1 peak=9262 maxout=3054 trunc=0 rounds=3 skill=1\nd4#1 PASS correct=1 clean=1 peak=12205 maxout=12502 trunc=0 rounds=3 skill=1\nd4#2 PASS correct=1 clean=1 peak=8925 maxout=3054 trunc=0 rounds=3 skill=1\nd5#1 PASS correct=1 clean=1 peak=9464 maxout=3054 trunc=0 rounds=3 skill=1\nd5#2 PASS correct=1 clean=1 peak=8433 maxout=3054 trunc=0 rounds=3 skill=1\nd6#1 PASS correct=1 clean=1 peak=8803 maxout=3054 trunc=0 rounds=4 skill=1\nd6#2 PASS correct=1 clean=1 peak=8759 maxout=3054 trunc=0 rounds=4 skill=1\nd7#1 PASS correct=1 clean=1 peak=8965 maxout=3054 trunc=0 rounds=3 skill=1\nd7#2 PASS correct=1 clean=1 peak=8904 maxout=3054 trunc=0 rounds=3 skill=1\nfailures: d3#1(out>16384,truncated)\npassed 13/14\nrecall_score: 0.9286\n"
+    }
+  ]
+}

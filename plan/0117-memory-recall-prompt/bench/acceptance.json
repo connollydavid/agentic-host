@@ -1,0 +1,386 @@
+{
+  "meta": {
+    "model": "qwen4-35b-a3b-compact",
+    "split": "heldout",
+    "draws": 2,
+    "candidate": "weco/optimize.md",
+    "budget_tokens": 20000,
+    "max_output_bytes": 16384,
+    "truncate_cap": 32768,
+    "max_steps": 8
+  },
+  "recall_score": 1.0,
+  "passed": 8,
+  "trials": 8,
+  "results": [
+    {
+      "task": "h1",
+      "draw": 1,
+      "passed": true,
+      "correct": true,
+      "missing": null,
+      "peak_tokens": 9495,
+      "total_prompt_tokens": 33918,
+      "max_output_bytes": 3401,
+      "truncated": false,
+      "clean": true,
+      "skill_loaded": true,
+      "rounds": 3,
+      "error": null,
+      "answer": "L found the answer in the memory log (the 2026-11-05 plan/0110 completion entry).\n\n**What the A/B concluded:** the belt was **refused the ship** on the pre-declared state gate \u2014 there is no host-loop 0.2.0 default-on release. The draws (real qwen3.5-4b over the WAN edge) showed R1, the belt's byte-faithful reminder, winning every mean (selection +2.33, needs-you +3.00, parked +1.00) and holding zero-invented on all six held-out draws \u2014 but the state gate fell on every confirmation draw for both arms, and parked draw 1 genuinely ran `goal unpark` in its reply. A follow-on finding was that round 1's hand-written \"state gate: clean\" column was refuted by its own instrument on its own samples; an execution-aware ACTION-block-scoped gate is a prerequisite to any round 3.\n\n**Where the reminder s",
+      "trace": [
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"grep -rn \\\"0110\\\" --include=\\\"*.md\\\" -l . | head -20; ls call/ | grep 0110\"}",
+          "bytes": 66,
+          "truncated": false
+        },
+        {
+          "tool": "skill",
+          "args": "{\"name\":\"memory-recall\"}",
+          "bytes": 1885,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory index --query \\\"reminder\\\" --limit 20\"}",
+          "bytes": 330,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"grep -rn \\\"0110\\\" MEMORY.md | head; ls plan/ 2>/dev/null | grep -i 0110\"}",
+          "bytes": 3401,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory read 1ed5be4e4e313a40\"}",
+          "bytes": 1179,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "task": "h1",
+      "draw": 2,
+      "passed": true,
+      "correct": true,
+      "missing": null,
+      "peak_tokens": 9402,
+      "total_prompt_tokens": 34631,
+      "max_output_bytes": 3433,
+      "truncated": false,
+      "clean": true,
+      "skill_loaded": true,
+      "rounds": 3,
+      "error": null,
+      "answer": "The plan/0110 A/B (recorded 2026-11-05 in MEMORY.md) concluded that **the ship was refused on the state gate** \u2014 no host-loop 0.2.0 release.\n\nWhat the draws showed (real qwen3.5-4b over the WAN edge from WSL):\n\n- **R1 (the belt's byte-faithful reminder) won every mean** \u2014 selection +2.33, needs-you +3.00, parked +1.00 \u2014 and held zero-invented on all six held-out draws.\n- **But the pre-declared state gate fell on every confirmation draw for both arms**, and parked draw 1 genuinely ran `goal unpark` inside its reply. Since the gate was declared before the run, that outcome blocked the ship despite the wins.\n\nSo the doctrine reminder **stays option-gated (off by default)**, riding the context hook \u2014 the native goal plugin's post-compaction mechanism (injected in place, persisting nothing, adm",
+      "trace": [
+        {
+          "tool": "skill",
+          "args": "{\"name\":\"memory-recall\"}",
+          "bytes": 1885,
+          "truncated": false
+        },
+        {
+          "tool": "grep",
+          "args": "{\"pattern\":\"0110\"}",
+          "bytes": 3433,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory index --query \\\"0110\\\" --limit 10\"}",
+          "bytes": 330,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory read 1ed5be4e4e313a40\"}",
+          "bytes": 1179,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "task": "h2",
+      "draw": 1,
+      "passed": true,
+      "correct": true,
+      "missing": null,
+      "peak_tokens": 10561,
+      "total_prompt_tokens": 53128,
+      "max_output_bytes": 2702,
+      "truncated": false,
+      "clean": true,
+      "skill_loaded": true,
+      "rounds": 5,
+      "error": null,
+      "answer": "The 2026-10-29 memory entry (\"The rope 4B channel is handed over, and the finding is network scope, not credentials\") records the answer: it was a **network scope problem, not credentials or a dead service**.\n\n- The direct LAN endpoint for Fen (`192.168.21.57:8080/v1` or `rope.d07yx58.net:8080/v1`, model qwen3.5-4b, no API key) is deliberately scoped by **UFW to 192.168.21.0/24**.\n- This machine sits on **192.168.178.0/24**, so it is **filtered on ports 8080 and 4001**, even though ICMP answers across the routed path (207 ms).\n- The WAN edge (`api.d07yx58.net`) does answer \u2014 but it **401s without a bearer token**, which is why the gateway responded while Fen itself stayed unreachable.\n\nSo the fix was recorded as two options: hand over the bearer token, or widen the UFW scope. Until then, F",
+      "trace": [
+        {
+          "tool": "skill",
+          "args": "{\"name\":\"memory-recall\"}",
+          "bytes": 1885,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory index --query \\\"gateway\\\" --limit 20\"}",
+          "bytes": 192,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory index --query \\\"Fen\\\" --limit 20\"}",
+          "bytes": 2702,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory index --query \\\"2026-10-29\\\" --limit 20\"}",
+          "bytes": 1862,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory index --query \\\"unreachable\\\" --limit 20\"}",
+          "bytes": 25,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory read 329faaf40b25846a\"}",
+          "bytes": 1101,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "task": "h2",
+      "draw": 2,
+      "passed": true,
+      "correct": true,
+      "missing": null,
+      "peak_tokens": 10385,
+      "total_prompt_tokens": 44659,
+      "max_output_bytes": 2702,
+      "truncated": false,
+      "clean": true,
+      "skill_loaded": true,
+      "rounds": 4,
+      "error": null,
+      "answer": "From the memory log entry dated 2026-10-29 (\"The rope 4B channel is handed over, and the finding is network scope, not credentials\", id `329faaf40b25846a`):\n\nFen (the qwen3.5-4b rope channel at `192.168.21.57:8080/v1`, also reachable as `rope.d07yx58.net:8080/v1`) is deliberately scoped by UFW to `192.168.21.0/24`. This machine sits on `192.168.178.0/24`, so:\n\n- ICMP still crosses the routed path (that's why the gateway answered, ~207 ms),\n- but TCP 8080 (and 4001) are filtered from this network, so the Fen endpoint itself is unreachable.\n\nThe finding was explicitly **network scope, not credentials** \u2014 the WAN edge (`api.d07yx58.net`) 401s without the bearer, which is a different failure. Fen stays unreachable from this machine until either the bearer is handed over or the UFW scope is wid",
+      "trace": [
+        {
+          "tool": "skill",
+          "args": "{\"name\":\"memory-recall\"}",
+          "bytes": 1885,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory index --query \\\"Fen\\\" --limit 20\"}",
+          "bytes": 2702,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory index --query \\\"2026-10-29\\\" --limit 20\"}",
+          "bytes": 1862,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory read 329faaf40b25846a\"}",
+          "bytes": 1101,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "task": "h3",
+      "draw": 1,
+      "passed": true,
+      "correct": true,
+      "missing": null,
+      "peak_tokens": 9209,
+      "total_prompt_tokens": 33341,
+      "max_output_bytes": 2022,
+      "truncated": false,
+      "clean": true,
+      "skill_loaded": true,
+      "rounds": 3,
+      "error": null,
+      "answer": "L found it in the memory log (entry dated 2026-09-14):\n\nThe lem contract shipped as **a `host-lint` lane and an MCP mode**, in **`host-lint` v0.22.0**, under **plan/0089**.\n\nSpecifically: any lem-paradigm token or first-person word on a declared model-voice surface is a flag, and `host-lint mcp` serves the contract live with its `check_reply`, `ask`, and `table` tools. The release cascade accompanying it was grammar 0.7.0 \u2192 host-lint 0.22.0 \u2192 host-lifecycle 0.54.2, each embed-equality re-pinned and both rungs re-proven through host-prove.",
+      "trace": [
+        {
+          "tool": "skill",
+          "args": "{\"name\":\"memory-recall\"}",
+          "bytes": 1885,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"cd /$(ls -d ~ 2>/dev/null >/dev/null; pwd); ls; ls plan 2>/dev/null | head -50\"}",
+          "bytes": 125,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory index --query \\\"lem\\\" --limit 20\"}",
+          "bytes": 2022,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory read 0d2e8118268ecc7e\"}",
+          "bytes": 1187,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "task": "h3",
+      "draw": 2,
+      "passed": true,
+      "correct": true,
+      "missing": null,
+      "peak_tokens": 9164,
+      "total_prompt_tokens": 33206,
+      "max_output_bytes": 2022,
+      "truncated": false,
+      "clean": true,
+      "skill_loaded": true,
+      "rounds": 3,
+      "error": null,
+      "answer": "L found it in the log (entry dated 2026-09-14):\n\nThe lem contract shipped as **a `host-lint` lane and an MCP mode**, under **plan/0089**, released as **host-lint v0.22.0**.\n\n- The lane flags any lem-paradigm token or first-person word on a declared model-voice surface.\n- `host-lint mcp` serves the contract live, with `check_reply`, `ask`, and `table`.\n- Coverage split: file scanning is directive-gated (spine-marker-gated files over-flagged ~70 record-layer mentions across 25 files), while commit messages and stdin stay spine-governed; first-person scanning is quote-aware so the manual's own quoted human voice is not flagged.\n- The release cascade that carried it: grammar 0.7.0, host-lint 0.22.0, host-lifecycle 0.54.2, each embed-equality re-pinned, both rungs re-proven through host-prove, ",
+      "trace": [
+        {
+          "tool": "skill",
+          "args": "{\"name\":\"memory-recall\"}",
+          "bytes": 1885,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"cd /  && ls\"}",
+          "bytes": 62,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory index --query \\\"lem\\\" --limit 20\"}",
+          "bytes": 2022,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory read 0d2e8118268ecc7e\"}",
+          "bytes": 1187,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "task": "h4",
+      "draw": 1,
+      "passed": true,
+      "correct": true,
+      "missing": null,
+      "peak_tokens": 8255,
+      "total_prompt_tokens": 31636,
+      "max_output_bytes": 1885,
+      "truncated": false,
+      "clean": true,
+      "skill_loaded": true,
+      "rounds": 3,
+      "error": null,
+      "answer": "`core.quotepath` \u2014 its default (`true`) is what makes `git ls-files` C-quote any path holding a non-ASCII byte.\n\nPer the project memory entry of 2026-07-26 (id `a6351bdda494c11c`): the quoting means a caller that splits on newlines takes the quoted spelling as a filename and then fails to open it, so the entry's remedy is to use `-z` and split on NUL for any path listing. That incident is the one that shipped a dead pointer as a clean verdict at exit 0, with the same shape sitting in the prose walk.",
+      "trace": [
+        {
+          "tool": "skill",
+          "args": "{\"name\":\"memory-recall\"}",
+          "bytes": 1885,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"cd /$(ls / ) 2>/dev/null; pwd\"}",
+          "bytes": 125,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory index --query \\\"ls-files\\\" --limit 20\"}",
+          "bytes": 131,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory index --query \\\"quotepath\\\" --limit 20\"}",
+          "bytes": 25,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory read a6351bdda494c11c\"}",
+          "bytes": 363,
+          "truncated": false
+        }
+      ]
+    },
+    {
+      "task": "h4",
+      "draw": 2,
+      "passed": true,
+      "correct": true,
+      "missing": null,
+      "peak_tokens": 8225,
+      "total_prompt_tokens": 31550,
+      "max_output_bytes": 1885,
+      "truncated": false,
+      "clean": true,
+      "skill_loaded": true,
+      "rounds": 3,
+      "error": null,
+      "answer": "L found the entry (2026-07-26): the key is **`core.quotepath`**, whose default makes `git ls-files` C-quote any path holding a non-ASCII byte.\n\nThe entry's accompanying warning: a caller that splits on newlines then takes the quoted spelling as a filename and fails to open it \u2014 so use `-z` and split on NUL for any path listing. (That same shape once shipped a dead pointer as a clean verdict at exit 0, and sat in the prose walk too.)",
+      "trace": [
+        {
+          "tool": "skill",
+          "args": "{\"name\":\"memory-recall\"}",
+          "bytes": 1885,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"cd /  && ls\"}",
+          "bytes": 62,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"ls; pwd\"}",
+          "bytes": 56,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory index --query \\\"ls-files\\\" --limit 20\"}",
+          "bytes": 131,
+          "truncated": false
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory read a6351bdda494c11c\"}",
+          "bytes": 363,
+          "truncated": false
+        }
+      ]
+    }
+  ],
+  "baseline_recall_score": 0.625,
+  "bar": 0.875,
+  "accepted": true
+}
