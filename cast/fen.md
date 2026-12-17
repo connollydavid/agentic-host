@@ -59,11 +59,9 @@ large entry whole before choosing the slice.
 
 The realization the persona was cut against; every record dated before
 2026-12-16 ran on it. A four-billion-parameter model quantized to **Q8_0**,
-served on the rope box (on a 3060 Ti, ~128K context) and reached through the
-`pal` MCP via `mcp__pal__chat` with `model: qwen3.5-4b` (aliases `local` /
-`coder` / `rope-text`). Upstream Fen is described as a "code-gen/unit-test
-worker": competent at narrow generation, shaky at long, exact, multi-step
-orchestration.
+served on the rope box (on a 3060 Ti, ~128K context). Upstream Fen is described
+as a "code-gen/unit-test worker": competent at narrow generation, shaky at
+long, exact, multi-step orchestration.
 
 **What was measured on it: textual, low-fidelity at action.** Reasons
 adequately within a single step but fumbles execution: Fen drops or garbles
