@@ -2716,3 +2716,10 @@
     recorded = 2026-12-17
     revision = c9cc2a511044cdb74908187749a41de9d00af26d
     conclusion = success
+
+[receipt "publish" "host-lifecycle"]
+    disposition = done
+    evidence = v0.68.0@2abd23df8ac9bdefb110420e0ee776e7993f88afbfad20652283c5aad969a934
+    tool = host-lifecycle@0.67.0
+    recorded = 2026-12-17
+    revision = c9cc2a511044cdb74908187749a41de9d00af26d
