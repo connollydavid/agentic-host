@@ -1,10 +1,13 @@
 # plan/0117: the memory-recall prompt
 
-**Status: cut 2026-12-17, in build** (operator direction: update the prompts so
-the memory log stays out of the context window idiomatically within OpenCode;
-use Fen and a canned environment with Weco). plan/0116 gave the memory tools a
+**Status: shipped 2026-12-17** (operator direction: update the prompts so the
+memory log stays out of the context window idiomatically within OpenCode; use
+Fen and a canned environment with Weco). plan/0116 gave the memory tools a
 paged path; this milestone finds and ships the prompt text that makes an agent
-reach for it instead of pulling the whole `MEMORY.md`.
+reach for it instead of pulling the whole `MEMORY.md`. The winning
+`memory-recall` skill ships with host-lifecycle v0.68.0 and is linked under
+`.claude/skills/`; the manual's memory section points to it. The benchmark
+records are under `bench/`.
 
 ## Why
 
