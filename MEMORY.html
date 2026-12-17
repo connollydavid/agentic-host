@@ -3308,6 +3308,12 @@ host install mode (cosign), Fen acceptance on the built oneshot/resolve paths.</
 <li>
 <p>2026-12-17 — <strong>plan/0117 baseline: no-skill Fen (qwen4-35b-a3b-compact) scored dev 7/14 (0.5000) and held-out 5/8 (0.6250), but answered every task correctly.</strong> Every failure was a clean-output violation (a single tool result over 16384 bytes, one truncated at the 32768 cap, or peak prompt over 20000 tokens) — the unguided agent pulls large chunks of <code>MEMORY.md</code>. The baseline lives in <code>plan/0117-memory-recall-prompt/bench/baseline.json</code>. On the same date the gateway stopped serving <code>qwen3.8-flash-next*</code> (404) and OpenCode's default moved to <code>glm-5.3-flash</code>; the Weco optimizer runs on that default.</p>
 </li>
+<li>
+<p>2026-12-17 — <strong>plan/0117 is complete: the <code>memory-recall</code> skill ships in host-lifecycle v0.68.0 and lifts Fen's recall from the baseline to full acceptance.</strong> The no-skill baseline answered every task correctly but failed clean output (dev 0.5000, held-out 0.6250); the winning Weco candidate scored dev 1.0000 at step 0 and held-out 1.0000 (8/8, skill loaded every time, peaks under 11k tokens). The skill lives at <code>software/host-lifecycle/main/skills/memory-recall/SKILL.md</code>, verbatim from the accepted candidate, linked under <code>.claude/skills/</code> where OpenCode v2.6.1 lists it (no MCP registration: the skill calls the <code>host-lifecycle memory</code> CLI through bash); <code>AGENTS.md</code> section 6 points to it.</p>
+</li>
+<li>
+<p>2026-12-17 — <strong>Weco's local loop does not keep the best candidate and the release tag CI can queue out on a macOS arm64 runner.</strong> Weco overwrites <code>optimize.md</code> each step and its report names only the best step, so the step-0 winner had to be recovered verbatim from the OpenCode session log; and the v0.68.0 tag run was cancelled twice with the <code>macos-latest</code> arm64 job queued, unstarted, for 15 minutes before a third attempt passed and published the asset (canonical hash <code>2abd23df8ac9…</code>, installed at <code>~/.local/bin/host-lifecycle</code>). Bench prompts are excluded from the root prose walk in <code>.host-lintignore</code> because the verbatim prompt raises warnings the verify recheck treats as a regression.</p>
+</li>
 </ul>
 
                     </main>
