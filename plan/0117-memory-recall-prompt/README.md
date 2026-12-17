@@ -73,8 +73,21 @@ per task in baseline and acceptance, the subject is Fen
 thinking on. The optimizer is Weco's local loop driving OpenCode
 (`qwen3.8-flash-next`), editing only the candidate prompt in its workspace;
 the eval harness, fixture and held-out tasks live outside that workspace and
-are hash-checked. The fixture pins the real host `MEMORY.md` and `AGENTS.md` at
-commit `650cc9a88` (blobs `d0537c83…` and `85dcf9de…`). One variable changes at
-a time: the candidate skill against the same fixture, tools, tasks and budget.
+are hash-checked in `bench/kit.sha256`. The fixture pins the real host
+`MEMORY.md` and `AGENTS.md` at commit `650cc9a88` (blobs `d0537c83…` and
+`85dcf9de…`) and lives at `/tmp/opencode/memory-recall-fixture`, rebuilt from
+those blobs by `evaluate.py` and blob-hash checked. One variable changes at a
+time: the candidate skill against the same fixture, tools, tasks and budget.
 The metric is outcome-based (the log stays out of context and the answer is
 right); it does not forbid a bounded grep.
+
+Pre-registered numbers: a trial passes when the answer matches the task's
+expected clauses, the peak prompt is at most 20000 tokens, no single tool
+result is larger than 16384 bytes (the tool cap is 32768 bytes and a truncated
+output fails), and the answer arrives within 8 tool rounds. Two draws per task;
+seven dev tasks and four held-out tasks, so an eval is 14 dev trials and the
+held-out acceptance is 8 trials. Acceptance bar: `recall_score` at least 0.875
+(7 of 8) and strictly above the no-skill baseline on the same tasks. One live
+trial measured about 2.5 to 4 minutes on the box, which appears to serialize
+parallel calls; the eval's `--workers` parallelism is set but does not buy
+wall time while that holds.

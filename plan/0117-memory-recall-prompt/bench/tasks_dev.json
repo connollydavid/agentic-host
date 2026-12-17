@@ -1,0 +1,44 @@
+[
+  {
+    "id": "d1",
+    "question": "In the OpenCode v2.4.2 scratch database, which table holds replies, and where does a fetched page live?",
+    "expect": [["session_message"], ["session_part"]],
+    "sample_ok": "Replies live in the `session_message` table, and a fetched page lives in `session_part` as `state.content`."
+  },
+  {
+    "id": "d2",
+    "question": "An empty file on PATH shadowed /usr/bin/env in November 2026 and made `env VAR=... command` return 0 without running anything. What was that file renamed to?",
+    "expect": [["env\\.empty-shadow\\.bak", "env\\.empty-shadow"]],
+    "sample_ok": "It was renamed to `env.empty-shadow.bak`."
+  },
+  {
+    "id": "d3",
+    "question": "The 2026-11-26 entry renames the endpoint and retires an old router name. What is the endpoint called now, and which router name is retired?",
+    "expect": [["api\\.d07yx58\\.net"], ["rope router"]],
+    "sample_ok": "The endpoint is `api.d07yx58.net`; `rope router` is retired wherever it named the router."
+  },
+  {
+    "id": "d4",
+    "question": "How does the smoke gate treat a budget-exhausted draw in the deep-research harness?",
+    "expect": [["terminal arm result", "terminal result"]],
+    "sample_ok": "A budget-exhausted draw is a terminal arm result, not a harness break."
+  },
+  {
+    "id": "d5",
+    "question": "The standing gotchas entry says to run `gh auth switch --user <account>` before every push. Which GitHub account is it?",
+    "expect": [["connollydavid"]],
+    "sample_ok": "The account is `connollydavid`."
+  },
+  {
+    "id": "d6",
+    "question": "Rapid pushes raced the Site deploy on the gh-pages ref until the workflow serialized it. What is the concurrency group name?",
+    "expect": [["site-publish"]],
+    "sample_ok": "The concurrency group is `site-publish`."
+  },
+  {
+    "id": "d7",
+    "question": "According to the 2026-12-16 entry, what two steps clear a red setup gate left by `software --verify-build`?",
+    "expect": [["install-hooks"]],
+    "sample_ok": "A recorded local build followed by `software --install-hooks`."
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "h1",
+    "question": "What did the plan/0110 A/B conclude about shipping the doctrine reminder belt, and where does the reminder stay?",
+    "expect": [["option-gated", "ship gate failed", "refused the ship", "did not ship", "no 0\\.2\\.0"]],
+    "sample_ok": "The A/B refused the ship on the state gate; the reminder stays option-gated."
+  },
+  {
+    "id": "h2",
+    "question": "Why was Fen unreachable from this machine on 2026-10-29 even though the gateway answered?",
+    "expect": [["192\\.168\\.21\\.0/24", "ufw", "firewall"]],
+    "sample_ok": "The LAN endpoint is scoped by UFW to 192.168.21.0/24, and this host sits outside it."
+  },
+  {
+    "id": "h3",
+    "question": "The lem contract shipped as a lane and a mode in which tool, and under which plan?",
+    "expect": [["host-lint"], ["plan/0089", "0089"]],
+    "sample_ok": "It shipped as a host-lint lane and an MCP mode (plan/0089)."
+  },
+  {
+    "id": "h4",
+    "question": "Which default git configuration key makes `git ls-files` C-quote a path holding a non-ASCII byte?",
+    "expect": [["core\\.quotepath"]],
+    "sample_ok": "The default `core.quotepath` does that."
+  }
+]
