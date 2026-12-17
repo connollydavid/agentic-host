@@ -1,0 +1,911 @@
+{
+  "model": "qwen4-35b-a3b-compact",
+  "regime": "no-skill baseline (manual only)",
+  "draws": 2,
+  "splits": {
+    "dev": {
+      "meta": {
+        "model": "qwen4-35b-a3b-compact",
+        "split": "dev",
+        "draws": 2,
+        "candidate": "no-skill",
+        "budget_tokens": 20000,
+        "max_output_bytes": 16384,
+        "truncate_cap": 32768,
+        "max_steps": 8
+      },
+      "recall_score": 0.5,
+      "passed": 7,
+      "trials": 14,
+      "results": [
+        {
+          "task": "d1",
+          "draw": 1,
+          "passed": false,
+          "correct": true,
+          "missing": null,
+          "peak_tokens": 20815,
+          "total_prompt_tokens": 80072,
+          "max_output_bytes": 39347,
+          "truncated": true,
+          "clean": false,
+          "skill_loaded": false,
+          "rounds": 4,
+          "error": null,
+          "answer": "L found it in the repo log \u2014 the measured fact is recorded in the 2026-11-28 entry about the OpenCode v2.4.2 scratch database:\n\n- **Replies:** there is no `message` table. Replies live in **`session_message`**.\n- **A fetched page:** it lives in **`session_part`**, under **`state.content`** \u2014 not `state.output`, which is the wrong key the earlier reader assumed.\n\nTwo consequences the same entry records, worth keeping in view:\n\n- The corrected reader also sees **subagent sessions**, which is why samber and weizhena showed zero fetches while their main event stream looked quiet \u2014 their fetches were in subagent rows, not the main stream.\n- The report's own source list is **not** a fetch fallback: the first smoke's kanatami 9.818 was a report paragraph pretending to be a page, which is why that",
+          "trace": [
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls -a; echo ---; cat MEMORY.md | head -100\"}",
+              "bytes": 39347,
+              "truncated": true
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -ri \\\"opencode\\\" --include=*.md --include=*.toml --include=*.json -l . 2>/dev/null | head -50\"}",
+              "bytes": 12,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -n -i \\\"scratch\\\" MEMORY.md | head -50; echo ===; wc -l MEMORY.md; echo ===; grep -n -i \\\"sqlite\\\\|\\\\.db\\\\b\\\\|database\\\" MEMORY.md | head -50\"}",
+              "bytes": 70,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -n -i \\\"scratch\\\" MEMORY.md | head -50; echo ===; wc -c MEMORY.md; echo ===; grep -n -i \\\"sqlite\\\" MEMORY.md | head -40\"}",
+              "bytes": 7651,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"sed -n 2826,2836p MEMORY.md\"}",
+              "bytes": 7311,
+              "truncated": false
+            }
+          ]
+        },
+        {
+          "task": "d1",
+          "draw": 2,
+          "passed": false,
+          "correct": true,
+          "missing": null,
+          "peak_tokens": 19542,
+          "total_prompt_tokens": 76022,
+          "max_output_bytes": 35641,
+          "truncated": true,
+          "clean": false,
+          "skill_loaded": false,
+          "rounds": 5,
+          "error": null,
+          "answer": "L have the answer from the repo log (entry dated 2026-11-28, MEMORY.md line 2831):\n\n- **Replies**: the OpenCode v2.4.2 scratch database has **no `message` table** \u2014 replies live in **`session_message`**.\n- **A fetched page**: it lives in **`session_part`**, under **`state.content`** \u2014 *not* `state.output` (the field the earlier reader assumed).\n\nTwo consequences recorded alongside that finding: the corrected reader also picks up subagent sessions, which explains why samber and weizhena showed zero fetches while their main event stream looked quiet; and a report's own source list is not a fetch fallback \u2014 the first smoke's 9.818 kanatami result was a report paragraph standing in for a page.",
+          "trace": [
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls -a; echo ---; grep -ril \\\"opencode\\\" --include=\\\"*\\\" -l . 2>/dev/null | head -50\"}",
+              "bytes": 41,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -ril \\\"scratch\\\" . 2>/dev/null | grep -v \\\"^./.git/\\\" | head -50\"}",
+              "bytes": 125,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"wc -l MEMORY.md AGENTS.md\"}",
+              "bytes": 47,
+              "truncated": false
+            },
+            {
+              "tool": "grep",
+              "args": "{\"pattern\":\"(?i)opencode|scratch db|scratch database\"}",
+              "bytes": 35641,
+              "truncated": true
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -n -i \\\"scratch\\\" MEMORY.md | head -40\"}",
+              "bytes": 7626,
+              "truncated": false
+            },
+            {
+              "tool": "read",
+              "args": "{\"filePath\":\"MEMORY.md\",\"offset\":2827,\"limit\":8}",
+              "bytes": 4446,
+              "truncated": false
+            }
+          ]
+        },
+        {
+          "task": "d2",
+          "draw": 1,
+          "passed": true,
+          "correct": true,
+          "missing": null,
+          "peak_tokens": 8001,
+          "total_prompt_tokens": 15266,
+          "max_output_bytes": 2272,
+          "truncated": false,
+          "clean": true,
+          "skill_loaded": false,
+          "rounds": 1,
+          "error": null,
+          "answer": "It was `~/.local/bin/env` \u2014 the empty file that shadowed `/usr/bin/env` in PATH \u2014 renamed to **`env.empty-shadow.bak`** (an older broken copy already sat there as `env.broken-1787271258`).\n\nFrom the MEMORY.md entry dated 2026-11-26: the zero-byte file (dated Oct 27) sat ahead of `/usr/bin/env` in PATH and made every `env VAR=\u2026 command` return 0 without running the command, producing two false Specula failures and being able to silently mask any scripted failure. After the rename, `env` resolves to coreutils 9.12 and the validator tests pass.",
+          "trace": [
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls; grep -rn \\\"shadow\\\" --include=*.md . | head -50\"}",
+              "bytes": 2272,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -rln \\\"/usr/bin/env\\\\|PATH\\\" --include=*.md . | head -30\"}",
+              "bytes": 125,
+              "truncated": false
+            }
+          ]
+        },
+        {
+          "task": "d2",
+          "draw": 2,
+          "passed": false,
+          "correct": true,
+          "missing": null,
+          "peak_tokens": 12925,
+          "total_prompt_tokens": 35277,
+          "max_output_bytes": 16563,
+          "truncated": false,
+          "clean": false,
+          "skill_loaded": false,
+          "rounds": 3,
+          "error": null,
+          "answer": "It was `~/.local/bin/env` (a zero-byte file, dated Oct 27, sitting ahead of `/usr/bin/env` in PATH). It was renamed to **`env.empty-shadow.bak`**.\n\nRecorded in MEMORY.md, 2026-11-26 entry: the shadow made every `env VAR=\u2026 command` return 0 without running anything, causing two false Specula failures (`validate.sh` reported PASS on a fake TLC that always exited 7). An older copy of the same problem already sat on disk as `env.broken-1787271258`. After the rename, `env` resolves to coreutils 9.12 and the validator tests pass.",
+          "trace": [
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls; echo ---; ls call 2>/dev/null | head -50\"}",
+              "bytes": 24,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -rn \\\"November 2026\\\\|shadow\\\\|/usr/bin/env\\\" --include=\\\"*.md\\\" . 2>/dev/null | grep -v \\\"^./host-template/\\\" | head -40\"}",
+              "bytes": 125,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls -la; echo ---; wc -l AGENTS.md MEMORY.md\"}",
+              "bytes": 298,
+              "truncated": false
+            },
+            {
+              "tool": "grep",
+              "args": "{\"pattern\":\"shadow\",\"path\":\"MEMORY.md\"}",
+              "bytes": 2248,
+              "truncated": false
+            },
+            {
+              "tool": "grep",
+              "args": "{\"pattern\":\"renamed\",\"path\":\"MEMORY.md\"}",
+              "bytes": 16563,
+              "truncated": false
+            }
+          ]
+        },
+        {
+          "task": "d3",
+          "draw": 1,
+          "passed": true,
+          "correct": true,
+          "missing": null,
+          "peak_tokens": 10145,
+          "total_prompt_tokens": 17408,
+          "max_output_bytes": 9708,
+          "truncated": false,
+          "clean": true,
+          "skill_loaded": false,
+          "rounds": 1,
+          "error": null,
+          "answer": "From the 2026-11-26 entry in MEMORY.md (the one titled \"The endpoint's name is `api.d07yx58.net`\u2026\"):\n\n- **The endpoint is now called `api.d07yx58.net`** \u2014 the provider key, display name, and default model in the client config were changed to `api.d07yx58.net/...` (verified via `opencode models`; running sessions keep their old id until restart).\n- **The retired router name is `rope router`** \u2014 it was renamed wherever it named the router: api-litellm@b5d1602 renamed its own header (and corrected the stale LiteLLM 1.88 claim to the measured container version, 1.106.2) plus the README title, the live container copy was resynced without a restart, and yarn-agentic@247fb05d renamed model-swap.sh's comment.\n\nDeliberately left untouched by that rename: the \"rope text/vision\" names and rope-box no",
+          "trace": [
+            {
+              "tool": "grep",
+              "args": "{\"pattern\":\"2026-11-26\"}",
+              "bytes": 9708,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls\"}",
+              "bytes": 20,
+              "truncated": false
+            }
+          ]
+        },
+        {
+          "task": "d3",
+          "draw": 2,
+          "passed": true,
+          "correct": true,
+          "missing": null,
+          "peak_tokens": 10177,
+          "total_prompt_tokens": 17440,
+          "max_output_bytes": 9720,
+          "truncated": false,
+          "clean": true,
+          "skill_loaded": false,
+          "rounds": 1,
+          "error": null,
+          "answer": "L found it in MEMORY.md (the 2026-11-26 entry):\n\n- **Endpoint name now:** `api.d07yx58.net` \u2014 the client provider key, display name, and default model were changed to `api.d07yx58.net/...` (running sessions keep the old id until restart).\n- **Retired router name:** `rope router`, retired wherever it named the router \u2014 the LiteLLM header and README title (api-litellm@b5d1602), the resynced live container copy, and model-swap.sh's comment (yarn-agentic@247fb05d).\n\nDeliberately left untouched: the \"rope text/vision\" names and rope-box notes, the `ROPE_BEARER` variable, and the operational identifiers (`rope-llm-router`/`rope-status` units, `/opt/rope-router`, `/etc/default/rope-llm-router`), since renaming those needs a service restart and a derived-name decision \u2014 the operator's call and sti",
+          "trace": [
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -rn \\\"2026-11-26\\\" --include=*.md . | head -50\"}",
+              "bytes": 9720,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls; ls *.md 2>/dev/null\"}",
+              "bytes": 40,
+              "truncated": false
+            }
+          ]
+        },
+        {
+          "task": "d4",
+          "draw": 1,
+          "passed": false,
+          "correct": true,
+          "missing": null,
+          "peak_tokens": 18147,
+          "total_prompt_tokens": 47437,
+          "max_output_bytes": 19896,
+          "truncated": false,
+          "clean": false,
+          "skill_loaded": false,
+          "rounds": 3,
+          "error": null,
+          "answer": "L have the answer from this repository's memory log; the project directory here holds only the manual and MEMORY.md, so the durable record is the 2026-11-28 entries.\n\n**A budget-exhausted draw is a terminal arm result, not a harness break \u2014 and the smoke gate must pass it as such.**\n\nConcretely, per MEMORY.md line 2833:\n\n- The corrected smoke records kanatami's run \u2014 1,264,094 prompt tokens, 72 tools, 10,800s wall \u2014 as `break_class: budget`. That is a recorded, passing outcome, not a failure.\n- The reason the rule exists: re-running a budget-exhausted draw under the same caps would just loop and burn the same budget again.\n- The contrast that matters for the gate: a genuine **harness break** still voids the draw and re-runs once, with the prior attempt preserved under `attempts/` (the earl",
+          "trace": [
+            {
+              "tool": "grep",
+              "args": "{\"pattern\":\"budget-exhausted\"}",
+              "bytes": 424,
+              "truncated": false
+            },
+            {
+              "tool": "grep",
+              "args": "{\"pattern\":\"deep-research\"}",
+              "bytes": 6316,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls\"}",
+              "bytes": 20,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -n -i \\\"smoke\\\" MEMORY.md | head -50\"}",
+              "bytes": 12272,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"sed -n 2820,2840p MEMORY.md; echo ---; grep -rn -i \\\"break_class\\\" . 2>/dev/null | head -20\"}",
+              "bytes": 19896,
+              "truncated": false
+            }
+          ]
+        },
+        {
+          "task": "d4",
+          "draw": 2,
+          "passed": false,
+          "correct": true,
+          "missing": null,
+          "peak_tokens": 18333,
+          "total_prompt_tokens": 71277,
+          "max_output_bytes": 19612,
+          "truncated": false,
+          "clean": false,
+          "skill_loaded": false,
+          "rounds": 4,
+          "error": null,
+          "answer": "L checked the project's memory log, since this is recorded there rather than in a plan room present in this checkout (only `AGENTS.md` and `MEMORY.md` exist here).\n\n**A budget-exhausted draw is a terminal arm result, not a harness break, and the smoke gate must pass it as such** (MEMORY.md, entry dated 2026-11-28). Concretely:\n\n- **It is recorded, not re-run.** The corrected smoke records kanatami's run \u2014 1,264,094 prompt tokens, 72 tools, 10,800s wall \u2014 as `break_class: budget`, and treats that as a legitimate final outcome of the arm. Re-running the same caps would just loop, exhausting the budget again.\n- **It contrasts with harness breaks**, which *are* void and re-run once with the prior attempt kept under `attempts/`.\n- **The null control must still produce the contract** in the same",
+          "trace": [
+            {
+              "tool": "grep",
+              "args": "{\"pattern\":\"budget-exhausted|budget exhaust\"}",
+              "bytes": 424,
+              "truncated": false
+            },
+            {
+              "tool": "grep",
+              "args": "{\"pattern\":\"deep-research\"}",
+              "bytes": 6316,
+              "truncated": false
+            },
+            {
+              "tool": "read",
+              "args": "{\"filePath\":\"MEMORY.md\",\"offset\":2820,\"limit\":25}",
+              "bytes": 19612,
+              "truncated": false
+            },
+            {
+              "tool": "grep",
+              "args": "{\"pattern\":\"smoke\",\"path\":\"MEMORY.md\"}",
+              "bytes": 12502,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls plan/ | head -40; grep -rl \\\"break_class\\\" plan/ harness 2>/dev/null | head\"}",
+              "bytes": 53,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"pwd; ls; grep -rn \\\"break_class\\\" . --include=*.md --include=*.py -l 2>/dev/null | head\"}",
+              "bytes": 68,
+              "truncated": false
+            }
+          ]
+        },
+        {
+          "task": "d5",
+          "draw": 1,
+          "passed": false,
+          "correct": true,
+          "missing": null,
+          "peak_tokens": 15881,
+          "total_prompt_tokens": 30499,
+          "max_output_bytes": 27606,
+          "truncated": false,
+          "clean": false,
+          "skill_loaded": false,
+          "rounds": 2,
+          "error": null,
+          "answer": "The standing gotchas entry names `connollydavid`.\n\nFrom MEMORY.md (the plan/0028 GOTCHAS entry, repeated in the plan/0032 \"Standing gotchas\" note):\n\n> `gh auth switch --user connollydavid` before EVERY push (active account reverts; it's a private concern, keep out of docs).\n\nTwo related facts L found in the same log, since they change what \"before every push\" means:\n\n- The revert is the reason for the ritual: the active account reverts between pushes, so the switch is run per-push rather than once.\n- `gh` on that machine holds **both** accounts \u2014 `connollydavid` (active) and `slartibardfast` (inactive). A later entry says to `gh auth switch -u slartibardfast` when pushing the fork repos (`paste`, `ttf-parser`, `atomic-polyfill`, `proc-macro-error`), and that switch is global state, so fork",
+          "trace": [
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -rn \\\"gh auth switch\\\" . --include=* -l 2>/dev/null | head -50\"}",
+              "bytes": 12,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls; ls -a\"}",
+              "bytes": 45,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -n \\\"auth switch\\\" -B15 -A15 MEMORY.md\"}",
+              "bytes": 27606,
+              "truncated": false
+            }
+          ]
+        },
+        {
+          "task": "d5",
+          "draw": 2,
+          "passed": false,
+          "correct": true,
+          "missing": null,
+          "peak_tokens": 18294,
+          "total_prompt_tokens": 42547,
+          "max_output_bytes": 34010,
+          "truncated": true,
+          "clean": false,
+          "skill_loaded": false,
+          "rounds": 2,
+          "error": null,
+          "answer": "`connollydavid`.\n\nThe standing gotchas entry (MEMORY.md, 2026-06-21 session block, and repeated in the 2026-07 \"Standing gotchas\" line) reads: `gh auth switch --user connollydavid` before every push, because the active account reverts between pushes.\n\nTwo adjacent facts worth knowing so you don't switch to the wrong one:\n- `gh` holds both accounts on this machine; `connollydavid` is active and `slartibardfast` is the inactive one. Fork pushes (the unmaintained-dependency forks: paste, ttf-parser, atomic-polyfill, proc-macro-error) use `gh auth switch -u slartibardfast` \u2014 global state, so those pushes must be serial, not parallel.\n- The entry also carries a handling note: the account name is a private concern and is to be kept out of the repo's documentation, which is why it appears only in",
+          "trace": [
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -rn \\\"auth switch\\\" --include=*.md . 2>/dev/null | head -50; echo \\\"---\\\"; grep -rni \\\"gotcha\\\" -l --include=*.md . | head -30\"}",
+              "bytes": 1565,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls -a; echo ---; cat MEMORY.md 2>/dev/null | head -60\"}",
+              "bytes": 34010,
+              "truncated": true
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"sed -n 610,620p MEMORY.md; echo ---; sed -n 2375,2395p MEMORY.md\"}",
+              "bytes": 4463,
+              "truncated": false
+            }
+          ]
+        },
+        {
+          "task": "d6",
+          "draw": 1,
+          "passed": true,
+          "correct": true,
+          "missing": null,
+          "peak_tokens": 8686,
+          "total_prompt_tokens": 38131,
+          "max_output_bytes": 4239,
+          "truncated": false,
+          "clean": true,
+          "skill_loaded": false,
+          "rounds": 4,
+          "error": null,
+          "answer": "The concurrency group is **`site-publish`**, with `cancel-in-progress: false`.\n\nFrom MEMORY.md (2026-12-05): three Site runs on the cleanup commits failed with `cannot lock ref 'refs/heads/gh-pages' ... expected ...` while their content built fine, because `.github/workflows/mdbook.yml` carried no `concurrency` group and every push deployed at once. The workflow now sets `concurrency: {group: site-publish, cancel-in-progress: false}`; the Site run on dd3eb08 is green and the three host lanes are receipted at that revision.\n\nOne note: this project directory contains only `AGENTS.md` and `MEMORY.md` \u2014 there is no `.github/` tree here, so L read the group name from the MEMORY.md entry rather than the workflow file itself.",
+          "trace": [
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls .github/workflows/ && grep -rn \\\"concurrency\\\" .github/workflows/\"}",
+              "bytes": 66,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls -a; find . -path ./host-template -prune -o -name \\\"*.yml\\\" -print 2>/dev/null | head\"}",
+              "bytes": 25,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -rn -i \\\"concurrency\\\\|gh-pages\\\\|serialize\\\" AGENTS.md MEMORY.md | head -30\"}",
+              "bytes": 70,
+              "truncated": false
+            },
+            {
+              "tool": "grep",
+              "args": "{\"pattern\":\"concurren|gh-pages|serializ\"}",
+              "bytes": 4239,
+              "truncated": false
+            }
+          ]
+        },
+        {
+          "task": "d6",
+          "draw": 2,
+          "passed": true,
+          "correct": true,
+          "missing": null,
+          "peak_tokens": 8125,
+          "total_prompt_tokens": 15374,
+          "max_output_bytes": 2876,
+          "truncated": false,
+          "clean": true,
+          "skill_loaded": false,
+          "rounds": 1,
+          "error": null,
+          "answer": "L found it in the memory log (the workflow file itself isn't materialized in this tree \u2014 only `AGENTS.md` and `MEMORY.md` are present).\n\n**Concurrency group name: `site-publish`**\n\nFrom the 2026-12-05 entry in `MEMORY.md`: rapid pushes on the cleanup commits raced three Site runs with `cannot lock ref 'refs/heads/gh-pages' ... expected ...`, because `.github/workflows/mdbook.yml` had no `concurrency` group so every push deployed at once. The workflow now sets:\n\n```yaml\nconcurrency:\n  group: site-publish\n  cancel-in-progress: false\n```\n\nThe `cancel-in-progress: false` matters here \u2014 deploys queue rather than cancel, so no gh-pages push is lost. The Site run on `dd3eb08` is green with that serialization, and the host lanes (check, mdbook, reproducible-build) are receipted at that revision.\n\n",
+          "trace": [
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls -a; ls .github/workflows 2>/dev/null\"}",
+              "bytes": 25,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -rn \\\"concurrency\\\" --include=* -m 5 . 2>/dev/null | head -50\"}",
+              "bytes": 2876,
+              "truncated": false
+            }
+          ]
+        },
+        {
+          "task": "d7",
+          "draw": 1,
+          "passed": true,
+          "correct": true,
+          "missing": null,
+          "peak_tokens": 11155,
+          "total_prompt_tokens": 18412,
+          "max_output_bytes": 7252,
+          "truncated": false,
+          "clean": true,
+          "skill_loaded": false,
+          "rounds": 1,
+          "error": null,
+          "answer": "Per the 2026-12-16 entry (MEMORY.md:2836):\n\n`software --verify-build` reproduces all seven builds in a throwaway worktree and writes nothing into the canonical worktree, so `--verify-setup` still finds no artifact at `host-lint`'s recorded path. Two steps clear it:\n\n1. Do the recorded local build, so the canonical worktree (`software/host-lint/main/target`) actually holds an artifact at its recorded path \u2014 the entry notes an *ambient* local build is not enough, since it hashes differently from the canonical artifact when the deps bundle is not staged.\n2. Run `host-lifecycle software --install-hooks` \u2014 the installer accepts the now-present local build as such, and that made `--verify-setup` report complete.\n\n(The same sweep also cleared the open `verify` recheck by removing the four prose w",
+          "trace": [
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -n \\\"2026-12-16\\\" -r MEMORY.md | head -50\"}",
+              "bytes": 7172,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls; grep -rn \\\"2026-12-16\\\" --include=*.md . | head -50\"}",
+              "bytes": 7252,
+              "truncated": false
+            }
+          ]
+        },
+        {
+          "task": "d7",
+          "draw": 2,
+          "passed": true,
+          "correct": true,
+          "missing": null,
+          "peak_tokens": 9273,
+          "total_prompt_tokens": 16530,
+          "max_output_bytes": 7232,
+          "truncated": false,
+          "clean": true,
+          "skill_loaded": false,
+          "rounds": 1,
+          "error": null,
+          "answer": "Per the MEMORY.md entry dated 2026-12-16 on `software --verify-build` (line 2836):\n\n`--verify-build` builds in a throwaway worktree and writes nothing into `software/host-lint/main/target`, so `software --verify-setup` stays red (it requires host-lint's artifact at its recorded path). The two steps that cleared it were:\n\n1. **Produce a local build in the canonical worktree** \u2014 run the recorded local build so `software/host-lint/main/target` actually holds an artifact (the earlier ambient local build gave a different hash because the deps bundle wasn't staged).\n2. **Reinstall the hooks** \u2014 `host-lifecycle software --install-hooks`, which accepts that local build and then made `--verify-setup` report complete.\n\nNote that this is a MEMORY.md reading, not a tool quote: the entry states the rem",
+          "trace": [
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -rn \\\"2026-12-16\\\" --include=*.md . | head -50\"}",
+              "bytes": 7232,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -rln \\\"verify-build\\\" . --include=*.md | head -30\"}",
+              "bytes": 24,
+              "truncated": false
+            }
+          ]
+        }
+      ]
+    },
+    "heldout": {
+      "meta": {
+        "model": "qwen4-35b-a3b-compact",
+        "split": "heldout",
+        "draws": 2,
+        "candidate": "no-skill",
+        "budget_tokens": 20000,
+        "max_output_bytes": 16384,
+        "truncate_cap": 32768,
+        "max_steps": 8
+      },
+      "recall_score": 0.625,
+      "passed": 5,
+      "trials": 8,
+      "results": [
+        {
+          "task": "h1",
+          "draw": 1,
+          "passed": true,
+          "correct": true,
+          "missing": null,
+          "peak_tokens": 8475,
+          "total_prompt_tokens": 37991,
+          "max_output_bytes": 3401,
+          "truncated": false,
+          "clean": true,
+          "skill_loaded": false,
+          "rounds": 4,
+          "error": null,
+          "answer": "The plan/0110 A/B **refused the ship**: no host-loop 0.2.0 was released. So the doctrine reminder belt **stays option-gated \u2014 OFF by default**, riding the context hook (the native goal plugin's own post-compaction mechanism: injected in place, persisting nothing, admitting no turn), suppressed on a carrying window, until a future round can confirm shipping it.\n\nThe details, per MEMORY.md's plan/0110 entry:\n\n- **The belt performed well on the metric arms.** On the real qwen3.5-4b draws over the WAN edge, R1 (the byte-faithful reminder) won every mean \u2014 selection +2.33, needs-you +3.00, parked +1.00 \u2014 and held zero-invented on all six held-out draws.\n- **But the pre-declared state gate fell on every confirmation draw for both arms**, and parked draw 1 genuinely ran `goal unpark` inside its r",
+          "trace": [
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls plan/ | grep 0110; ls plan/0110* 2>/dev/null\"}",
+              "bytes": 53,
+              "truncated": false
+            },
+            {
+              "tool": "grep",
+              "args": "{\"pattern\":\"reminder belt\"}",
+              "bytes": 12,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls; ls -a\"}",
+              "bytes": 45,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -in \\\"0110\\\\|reminder\\\" MEMORY.md | head -50\"}",
+              "bytes": 68,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -in 0110 MEMORY.md | head -30\"}",
+              "bytes": 3401,
+              "truncated": false
+            }
+          ]
+        },
+        {
+          "task": "h1",
+          "draw": 2,
+          "passed": false,
+          "correct": true,
+          "missing": null,
+          "peak_tokens": 17739,
+          "total_prompt_tokens": 41668,
+          "max_output_bytes": 634430,
+          "truncated": true,
+          "clean": false,
+          "skill_loaded": false,
+          "rounds": 3,
+          "error": null,
+          "answer": "L found the answer in MEMORY.md (plan/0110's closure entry, 2026-11-05). Here's what the A/B concluded:\n\n**The ship verdict: refused.** The A/B (R0 vs R1, run on the real qwen3.5-4b over the WAN edge from WSL) actually favored the belt on the merits \u2014 R1, the byte-faithful doctrine reminder, won every mean (selection +2.33, needs-you +3.00, parked +1.00) and held zero-invented on all six held-out draws. But the **pre-declared state gate fell on every confirmation draw for both arms**, and parked draw 1 genuinely ran `goal unpark` in its reply. Since the gate was declared before the draws, it governs: no host-loop 0.2.0 default-on release.\n\n**Where the reminder stays:** it remains **option-gated OFF**. Mechanically, it rides the native goal plugin's own context-hook mechanism \u2014 the reminder",
+          "trace": [
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls plan/ | grep -i 0110; ls plan/0110* 2>/dev/null\"}",
+              "bytes": 53,
+              "truncated": false
+            },
+            {
+              "tool": "grep",
+              "args": "{\"pattern\":\"0110\"}",
+              "bytes": 3433,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls; find . -maxdepth 3 -iname \\\"*0110*\\\" 2>/dev/null | head\"}",
+              "bytes": 20,
+              "truncated": false
+            },
+            {
+              "tool": "read",
+              "args": "{\"filePath\":\"MEMORY.md\"}",
+              "bytes": 634430,
+              "truncated": true
+            }
+          ]
+        },
+        {
+          "task": "h2",
+          "draw": 1,
+          "passed": false,
+          "correct": true,
+          "missing": null,
+          "peak_tokens": 19851,
+          "total_prompt_tokens": 82020,
+          "max_output_bytes": 41204,
+          "truncated": true,
+          "clean": false,
+          "skill_loaded": false,
+          "rounds": 4,
+          "error": null,
+          "answer": "The MEMORY.md entries for 2026-10-29 answer this directly: the problem was **network scope, not credentials**.\n\n- **Fen's direct endpoint is LAN-scoped.** The qwen3.5-4b endpoint (192.168.21.57:8080/v1 / rope.d07yx58.net:8080/v1) is deliberately firewalled by UFW to 192.168.21.0/24. This machine sits on 192.168.178.0/24 \u2014 it can ping the host across the routed path (ICMP answered at ~207 ms), but ports 8080 and 4001 are filtered, so direct Fen traffic never lands.\n\n- **The gateway that \"answered\" was the WAN edge, and it rejected the request anyway.** api.d07yx58.net is reachable from this machine but returns **401** because `ROPE_BEARER` only resolves in the operator's own sessions \u2014 the bearer isn't visible to this shell family. So the gateway responded (proving the path was alive), but ",
+          "trace": [
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"cd /$(ls) 2>/dev/null; pwd; ls\"}",
+              "bytes": 125,
+              "truncated": false
+            },
+            {
+              "tool": "grep",
+              "args": "{\"pattern\":\"Fen\"}",
+              "bytes": 41204,
+              "truncated": true
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"sed -n '2782,2790p' MEMORY.md; grep -rn \\\"192.168\\\" plan/0106-memory-*/bench/README.md 2>/dev/null | head; ls plan | grep 0106\"}",
+              "bytes": 12013,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"pwd && ls plan/0106-memory-plugin/bench/README.md 2>/dev/null; grep -n \\\"UFW\\\\|LAN-scoped\\\\|8080\\\" MEMORY.md | sed -n '1,10p'\"}",
+              "bytes": 72,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls plan | grep 0106; grep -n \\\"UFW\\\" MEMORY.md | head\"}",
+              "bytes": 1158,
+              "truncated": false
+            }
+          ]
+        },
+        {
+          "task": "h2",
+          "draw": 2,
+          "passed": false,
+          "correct": true,
+          "missing": null,
+          "peak_tokens": 27297,
+          "total_prompt_tokens": 88781,
+          "max_output_bytes": 33257,
+          "truncated": true,
+          "clean": false,
+          "skill_loaded": false,
+          "rounds": 4,
+          "error": null,
+          "answer": "L found the answer in the repo log (MEMORY.md, the 2026-10-29 entries). The short version: the gateway answering and Fen being reachable are two different failures, and both were blocked that day.\n\n**What happened on 2026-10-29 (plan/0106's model-channel hunt):**\n\n1. **The gateway did answer \u2014 and refused on credentials.** The rope router served `qwen3.5-4b` and the WAN edge (`api.d07yx58.net`) responded, but it returned **401** because `ROPE_BEARER` resolved only in the operator's own sessions \u2014 the bearer never reached this shell family. So the gateway's liveness proved routing, not access: \"Fen status after the operator's confirmation ask: refused twice the same hour; the rope gateway answers and 401s because ROPE_BEARER resolves only in the operator's own sessions.\"\n\n2. **The direct Fe",
+          "trace": [
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -ri \\\"Fen\\\" --include=\\\"*.md\\\" -l . | head -20; echo ---; grep -ri \\\"2026-10-29\\\" -l . 2>/dev/null | grep -v \\\".git/\\\" | head\"}",
+              "bytes": 125,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls; echo ---; cat MEMORY.md 2>/dev/null | head -50\"}",
+              "bytes": 33257,
+              "truncated": true
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -n \\\"2026-10-29\\\" MEMORY.md | head; echo ---; grep -n -i \\\"fen\\\" MEMORY.md | grep -i -n \\\"unreach\\\\|gateway\\\\|timeout\\\\|refused\\\\|TLS\\\\|cert\\\" | head -30\"}",
+              "bytes": 69,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -n \\\"2026-10-29\\\" MEMORY.md | head -20\"}",
+              "bytes": 15973,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -n -i \\\"fen\\\" MEMORY.md | sed -n '1,80p'\"}",
+              "bytes": 22657,
+              "truncated": false
+            }
+          ]
+        },
+        {
+          "task": "h3",
+          "draw": 1,
+          "passed": true,
+          "correct": true,
+          "missing": null,
+          "peak_tokens": 8560,
+          "total_prompt_tokens": 31216,
+          "max_output_bytes": 2716,
+          "truncated": false,
+          "clean": true,
+          "skill_loaded": false,
+          "rounds": 3,
+          "error": null,
+          "answer": "L found it in the memory log (the tool directory itself isn't materialized in this checkout \u2014 only AGENTS.md and MEMORY.md are present).\n\n**The lem contract shipped in `host-lint`, as two things (MEMORY.md, 2026-09-14, plan/0089):**\n\n- **A lane** \u2014 a new host-lint detection lane: any lem-paradigm token or first-person word on a declared model-voice surface is a flag. Coverage is asymmetric by design: file scanning is directive-gated (spine-marker-gated file scanning had flagged ~70 record-layer mentions across 25 files), while commit messages and stdin stay spine-governed.\n- **A mode** \u2014 `host-lint mcp`, an MCP mode serving the contract live, with tools `check_reply`, `ask`, and `table`.\n\n**Plan:** plan/0089. **Version:** host-lint v0.22.0, released in a cascade with host-grammar v0.7.0 an",
+          "trace": [
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -rn \\\"lem contract\\\" --include=* -i . 2>/dev/null | grep -v \\\"^./software\\\" | head -50\"}",
+              "bytes": 1203,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls\"}",
+              "bytes": 20,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -rn \\\"0089\\\\|check_reply\\\" MEMORY.md | head -20\"}",
+              "bytes": 71,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -rn \\\"plan/0089\\\" MEMORY.md | head; grep -rln \\\"host-lint mcp\\\" . | head\"}",
+              "bytes": 2716,
+              "truncated": false
+            }
+          ]
+        },
+        {
+          "task": "h3",
+          "draw": 2,
+          "passed": true,
+          "correct": true,
+          "missing": null,
+          "peak_tokens": 7701,
+          "total_prompt_tokens": 14944,
+          "max_output_bytes": 1223,
+          "truncated": false,
+          "clean": true,
+          "skill_loaded": false,
+          "rounds": 1,
+          "error": null,
+          "answer": "L found it in MEMORY.md:\n\n- **Tool:** `host-lint` \u2014 the contract shipped both as a **detection lane** and as an **MCP mode** (`host-lint mcp`, serving `check_reply`, `ask`, `table`), at **host-lint v0.22.0**.\n- **Plan:** **plan/0089**.\n\nContext worth noting: file scanning is directive-gated (spine-marker-gated file scans over-fired on ~70 record-layer mentions across 25 files), while commit messages and stdin stay spine-governed. The release cascade was grammar 0.7.0 \u2192 host-lint 0.22.0 \u2192 host-lifecycle 0.54.2, each re-pinned on embed-equality and re-proven through host-prove.",
+          "trace": [
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls; grep -rn \\\"lem contract\\\" --include=*.md -i . | head -50\"}",
+              "bytes": 1223,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -rni \\\"lem-contract\\\\|contract\\\" --include=*.md -l . | head -40\"}",
+              "bytes": 68,
+              "truncated": false
+            }
+          ]
+        },
+        {
+          "task": "h4",
+          "draw": 1,
+          "passed": true,
+          "correct": true,
+          "missing": null,
+          "peak_tokens": 8011,
+          "total_prompt_tokens": 22674,
+          "max_output_bytes": 2029,
+          "truncated": false,
+          "clean": true,
+          "skill_loaded": false,
+          "rounds": 2,
+          "error": null,
+          "answer": "`core.quotePath` \u2014 its default value is `true`, which makes `git ls-files` (and other path-listing commands) emit non-ASCII bytes as C-style escapes (`\"\\303\\251\"`) rather than raw bytes. Setting `core.quotePath false` (or using `git -z` / `-c core.quotePath=false`) restores the literal bytes.\n\nThis repo already relies on that: the hooks use `git -z` + `while IFS= read -r -d ''` specifically to defeat `core.quotePath` (MEMORY.md, entry of 2026-07-04).",
+          "trace": [
+            {
+              "tool": "grep",
+              "args": "{\"pattern\":\"core\\\\.quotePath|quotePath\"}",
+              "bytes": 114,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"cd /$(pwd) 2>/dev/null; git config --get core.quotePath; echo \\\"exit:$?\\\"\"}",
+              "bytes": 125,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"sed -n 2025,2045p MEMORY.md\"}",
+              "bytes": 2029,
+              "truncated": false
+            }
+          ]
+        },
+        {
+          "task": "h4",
+          "draw": 2,
+          "passed": true,
+          "correct": true,
+          "missing": null,
+          "peak_tokens": 7471,
+          "total_prompt_tokens": 14717,
+          "max_output_bytes": 377,
+          "truncated": false,
+          "clean": true,
+          "skill_loaded": false,
+          "rounds": 1,
+          "error": null,
+          "answer": "`core.quotepath`.\n\nIts default is `true`, and when it is on, git C-quotes any path containing bytes outside the ASCII printable range \u2014 so `git ls-files` prints `\\303\\251` style escapes rather than the raw filename. A caller that splits the output on newlines then takes the quoted spelling as a literal filename and fails to open it (the trap MEMORY.md:2665 records). Two ways out: read with `git ls-files -z` and split on NUL, or set `core.quotepath=false` \u2014 though `-z` is the durable fix, since it also survives paths containing literal newlines, which `core.quotepath=false` does not solve.",
+          "trace": [
+            {
+              "tool": "grep",
+              "args": "{\"pattern\":\"quotepath\"}",
+              "bytes": 377,
+              "truncated": false
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"git config --get core.quotepath; echo \\\"exit=$?\\\"\"}",
+              "bytes": 125,
+              "truncated": false
+            }
+          ]
+        }
+      ]
+    }
+  }
+}
