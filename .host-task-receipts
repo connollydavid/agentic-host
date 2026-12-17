@@ -1896,3 +1896,11 @@
     evidence = evaluate.py --self-test ok; live Fen trials printed recall_score (baseline 0.5000 dev / 0.6250 heldout; acceptance 1.0000 heldout)
     tool = host-lifecycle@0.67.0
     recorded = 2026-12-17
+
+[receipt "plan/0117#ship"]
+    disposition = done
+    verify = the winning prompt is placed in its OpenCode surface, the gates are green, and `MEMORY.md` records the result
+    inputs = software/host-lifecycle/main/skills, AGENTS.md, MEMORY.md
+    evidence = memory-recall skill shipped in host-lifecycle v0.68.0, linked at .claude/skills/memory-recall and listed by OpenCode v2.6.1; AGENTS.md section 6 points to it; gates green (validate, prose, reconcile, refs, book, software --check, ci, verify-setup); MEMORY note 60feab640
+    tool = host-lifecycle@0.68.0
+    recorded = 2026-12-17
