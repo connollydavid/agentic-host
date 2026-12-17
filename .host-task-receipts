@@ -1872,3 +1872,19 @@
     evidence = bench/baseline.json: no-skill dev 7/14 (0.5000), heldout 5/8 (0.6250), 2 draws each
     tool = host-lifecycle@0.67.0
     recorded = 2026-12-17
+
+[receipt "plan/0117#optimize"]
+    disposition = done
+    verify = plan/0117-memory-recall-prompt/bench/weco/.weco/local-loop/report.json records the steps and the best `recall_score`, above the baseline
+    inputs = plan/0117-memory-recall-prompt/bench/weco/optimize.md
+    evidence = weco report: best recall_score 1.0000 at step 0 (dev, above baseline 0.5000); kit hashes unchanged
+    tool = host-lifecycle@0.67.0
+    recorded = 2026-12-17
+
+[receipt "plan/0117#acceptance"]
+    disposition = done
+    verify = the winning `optimize.md` scored on the held-out tasks, two draws each, reaches `recall_score` at least 0.875 and above the held-out baseline; recorded in plan/0117-memory-recall-prompt/bench/acceptance.json
+    inputs = plan/0117-memory-recall-prompt/bench/acceptance.json
+    evidence = acceptance.json: heldout recall_score 1.0000 (8/8), baseline 0.6250, bar 0.875, accepted
+    tool = host-lifecycle@0.67.0
+    recorded = 2026-12-17
