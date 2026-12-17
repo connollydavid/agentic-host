@@ -2701,3 +2701,10 @@
     tool = host-lifecycle@0.67.0
     recorded = 2026-12-16
     target = plan/0116-memory-paging
+
+[receipt "release" "host-lifecycle"]
+    disposition = done
+    evidence = v0.68.0@2abd23df8ac9bdefb110420e0ee776e7993f88afbfad20652283c5aad969a934
+    authorization = plan/0117#ship
+    tool = host-lifecycle@0.67.0
+    recorded = 2026-12-17
