@@ -110,6 +110,8 @@ Rules:
 
 MEMORY.md is a persistent scratchpad that records key decisions, discovered constraints, and lessons learned during the project. It exists so that context is not lost between sessions.
 
+The log outgrows a context window, so recall from it through the `memory-recall` skill instead of loading the file whole. The skill is linked under `.claude/skills/`, where OpenCode lists it, and it follows the paged commands: find candidates with `host-lifecycle memory index --query "<word>" --limit <N>`, then read one entry with `host-lifecycle memory read <id>` (adding `--offset <N>` for the next slice).
+
 Rules:
 - After completing a significant task, resolving a non-obvious bug, or discovering an unexpected constraint, add a short entry to MEMORY.md. Each entry should be one to three sentences describing what happened and why it matters.
 - Update MEMORY.md in a separate commit. Do not bundle MEMORY.md changes with code changes. Commit and push immediately, under the same rule as PLAN.md and milestone docs (see the audited-plans rule above).

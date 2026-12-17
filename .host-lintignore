@@ -65,3 +65,5 @@ plan/0113-host-deep-research-ab/harness/ship/ship-run/
 plan/0117-memory-recall-prompt/bench/baseline.json
 plan/0117-memory-recall-prompt/bench/acceptance.json
 plan/0117-memory-recall-prompt/bench/weco/.weco/
+plan/0117-memory-recall-prompt/bench/weco/optimize.md
+plan/0117-memory-recall-prompt/bench/weco/baseline.md

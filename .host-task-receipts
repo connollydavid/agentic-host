@@ -1888,3 +1888,11 @@
     evidence = acceptance.json: heldout recall_score 1.0000 (8/8), baseline 0.6250, bar 0.875, accepted
     tool = host-lifecycle@0.67.0
     recorded = 2026-12-17
+
+[receipt "plan/0117#bench"]
+    disposition = done
+    verify = `python3 plan/0117-memory-recall-prompt/bench/evaluate.py --self-test` passes and one live trial prints `recall_score:`
+    inputs = plan/0117-memory-recall-prompt/bench/evaluate.py, plan/0117-memory-recall-prompt/bench/tasks_dev.json, plan/0117-memory-recall-prompt/bench/tasks_heldout.json
+    evidence = evaluate.py --self-test ok; live Fen trials printed recall_score (baseline 0.5000 dev / 0.6250 heldout; acceptance 1.0000 heldout)
+    tool = host-lifecycle@0.67.0
+    recorded = 2026-12-17
