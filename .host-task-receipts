@@ -1864,3 +1864,11 @@
     evidence = host-lifecycle v0.67.0 released through the tool-carried sequence (release commit 3282033, tag pushed, the canonical artifact reproduced by software --verify-build and matched by the published linux-amd64 asset), re-pinned in .host-software with the template's two pins in ccfaf86 (host commit 20caf70ae carrying the release and publish receipts); the component README documents the paging contract; the PLAN.md row reads complete (ddd90380c); MEMORY.md records the result (14ce10c5f); at ddd90380c validate plan/, book --check and software --check each exit 0 with no hazard or drift; the component lane at its pin receipted (92a5ee68a)
     tool = host-lifecycle@0.67.0
     recorded = 2026-12-16
+
+[receipt "plan/0117#baseline"]
+    disposition = done
+    verify = plan/0117-memory-recall-prompt/bench/baseline.json records the no-skill baseline on the dev and held-out tasks, two draws per task
+    inputs = plan/0117-memory-recall-prompt/bench/baseline.json
+    evidence = bench/baseline.json: no-skill dev 7/14 (0.5000), heldout 5/8 (0.6250), 2 draws each
+    tool = host-lifecycle@0.67.0
+    recorded = 2026-12-17
