@@ -176,26 +176,37 @@
                     <main>
                         <hr />
 <h2>name: memory-recall
-description: Recall recorded project history and past decisions from the memory log; use when a task depends on what the project recorded before.</h2>
+description: Recall past entries from the project's MEMORY.md log; use for any question about something the project recorded — a decision, date, command, name, version or incident — even if it reads like general knowledge. Load this skill before searching or reading MEMORY.md.</h2>
 <h1 id="memory-recall"><a class="header" href="#memory-recall">Memory recall</a></h1>
-<p>The repository <code>MEMORY.md</code> is a large append-only log of recorded decisions.
-It does not fit in a small context window, so do not read, print or grep the
-whole file. Recall through the paged memory commands instead:</p>
+<p><code>MEMORY.md</code> is a ~600 KB log with one entry per line. Reading it directly
+(<code>read</code>, <code>cat</code>, <code>head</code>, <code>tail</code>) or a broad <code>grep</code> over it overflows the
+tool-output cap and fails the task. Recall only through the paged commands.</p>
 <ol>
-<li>Find candidate entries with the index:
-<code>host-lifecycle memory index --query "&lt;distinctive words&gt;" --limit 20</code>
-The query is case-insensitive over each entry's title, date and id. Pass the
-distinctive word from the question (a tool name, a date, a feature).</li>
-<li>Read the entry by its id:
+<li>Search the index, one command per try:
+<code>host-lifecycle memory index --query "&lt;word&gt;" --limit 20</code>
+The query is a case-insensitive phrase over each entry's title, date or id,
+so pass ONE word, never the whole question. Choose the question's rarest
+distinctive word, written as the log would write it: a command, tool, file,
+product or feature name. A word naming the thing asked for (a name, number
+or group) is rarely in a title; prefer words describing the event.</li>
+<li>If nothing is found, or no listed title answers the question, retry with a
+different single word: the question's next distinctive word, a shorter form
+of the first (drop its ending), or a date from the question written as
+<code>2026-11-26</code>. Try at most three words. Never give up after one empty
+result, and never answer from your own knowledge.</li>
+<li>Read the entry whose title matches the question, copying its id exactly:
 <code>host-lifecycle memory read &lt;id&gt;</code>
-That returns at most 8 KiB. If it ends with
-<code>[next offset N of M bytes]</code> and the answer was not in the slice, ask for
-the next slice: <code>host-lifecycle memory read &lt;id&gt; --offset &lt;N&gt;</code>.</li>
-<li>Stop when the answer is in hand: answer from the entry you read, naming its
-date, and do not pull further entries.</li>
+The index line is only a preview; the exact answer is in the entry. A read
+returns at most 8 KiB. If it ends with <code>[next offset N of M bytes]</code> and the
+answer was not in the slice, continue with
+<code>host-lifecycle memory read &lt;id&gt; --offset &lt;N&gt;</code>.</li>
+<li>Stop as soon as the answer is in hand and do not pull more entries. Reply
+from that entry: name its date and copy names, commands and identifiers
+exactly as written. If the question asks for two things, give both.</li>
+<li>If bash reports "read-only inspection only", one word of your command
+matched a forbidden command name (for example the word <code>env</code>); retry with a
+different query word instead of repeating the same command.</li>
 </ol>
-<p>If the index finds nothing, try a different word before giving up. Never read
-<code>MEMORY.md</code> whole with <code>read</code>, <code>cat</code>, <code>head</code>, <code>tail</code> or a broad <code>grep</code>.</p>
 
                     </main>
 
