@@ -229,11 +229,9 @@ large entry whole before choosing the slice.</p>
 <h3 id="qwen35-4b-q8_0-until-2026-12-16"><a class="header" href="#qwen35-4b-q8_0-until-2026-12-16"><code>qwen3.5-4b</code> (Q8_0), until 2026-12-16</a></h3>
 <p>The realization the persona was cut against; every record dated before
 2026-12-16 ran on it. A four-billion-parameter model quantized to <strong>Q8_0</strong>,
-served on the rope box (on a 3060 Ti, ~128K context) and reached through the
-<code>pal</code> MCP via <code>mcp__pal__chat</code> with <code>model: qwen3.5-4b</code> (aliases <code>local</code> /
-<code>coder</code> / <code>rope-text</code>). Upstream Fen is described as a "code-gen/unit-test
-worker": competent at narrow generation, shaky at long, exact, multi-step
-orchestration.</p>
+served on the rope box (on a 3060 Ti, ~128K context). Upstream Fen is described
+as a "code-gen/unit-test worker": competent at narrow generation, shaky at
+long, exact, multi-step orchestration.</p>
 <p><strong>What was measured on it: textual, low-fidelity at action.</strong> Reasons
 adequately within a single step but fumbles execution: Fen drops or garbles
 tool calls, mis-sequences a procedure, or hand-edits a config file and gets a
