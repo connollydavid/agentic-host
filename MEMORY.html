@@ -3305,6 +3305,9 @@ host install mode (cosign), Fen acceptance on the built oneshot/resolve paths.</
 <li>
 <p>2026-12-17 — <strong>The <code>pal</code> MCP path to the 4B (<code>mcp__pal__chat</code>, aliases <code>local</code> / <code>coder</code> / <code>rope-text</code>) is defunct and was removed from <code>cast/fen.md</code>'s prior realization.</strong> Fen is reached only through <code>api.d07yx58.net</code> as <code>qwen4-35b-a3b-compact</code>; the 2026-12-16 convening record in <code>plan/0116-memory-paging/cast-convening.md</code> keeps the old path as the brief it was given.</p>
 </li>
+<li>
+<p>2026-12-17 — <strong>plan/0117 baseline: no-skill Fen (qwen4-35b-a3b-compact) scored dev 7/14 (0.5000) and held-out 5/8 (0.6250), but answered every task correctly.</strong> Every failure was a clean-output violation (a single tool result over 16384 bytes, one truncated at the 32768 cap, or peak prompt over 20000 tokens) — the unguided agent pulls large chunks of <code>MEMORY.md</code>. The baseline lives in <code>plan/0117-memory-recall-prompt/bench/baseline.json</code>. On the same date the gateway stopped serving <code>qwen3.8-flash-next*</code> (404) and OpenCode's default moved to <code>glm-5.3-flash</code>; the Weco optimizer runs on that default.</p>
+</li>
 </ul>
 
                     </main>
