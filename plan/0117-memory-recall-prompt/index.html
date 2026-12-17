@@ -175,11 +175,14 @@
                 <div id="content" class="content">
                     <main>
                         <h1 id="plan0117-the-memory-recall-prompt"><a class="header" href="#plan0117-the-memory-recall-prompt">plan/0117: the memory-recall prompt</a></h1>
-<p><strong>Status: cut 2026-12-17, in build</strong> (operator direction: update the prompts so
-the memory log stays out of the context window idiomatically within OpenCode;
-use Fen and a canned environment with Weco). plan/0116 gave the memory tools a
+<p><strong>Status: shipped 2026-12-17</strong> (operator direction: update the prompts so the
+memory log stays out of the context window idiomatically within OpenCode; use
+Fen and a canned environment with Weco). plan/0116 gave the memory tools a
 paged path; this milestone finds and ships the prompt text that makes an agent
-reach for it instead of pulling the whole <code>MEMORY.md</code>.</p>
+reach for it instead of pulling the whole <code>MEMORY.md</code>. The winning
+<code>memory-recall</code> skill ships with host-lifecycle v0.68.0 and is linked under
+<code>.claude/skills/</code>; the manual's memory section points to it. The benchmark
+records are under <code>bench/</code>.</p>
 <h2 id="why"><a class="header" href="#why">Why</a></h2>
 <p><code>MEMORY.md</code> is about 600 KiB, roughly 154k tokens at the four-bytes-per-token
 rule. The paged path exists in host-lifecycle v0.67.0 (an index, a bounded
