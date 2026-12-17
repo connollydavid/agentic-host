@@ -71,7 +71,9 @@ The canned environment is mechanical and deterministic: no LLM judge, two draws
 per task in baseline and acceptance, the subject is Fen
 (`qwen4-35b-a3b-compact`) through the gateway with the server's defaults and
 thinking on. The optimizer is Weco's local loop driving OpenCode
-(`qwen3.8-flash-next`), editing only the candidate prompt in its workspace;
+(`glm-5.3-flash`, the configured default after the 2026-12-17 gateway cutover;
+the earlier `qwen3.8-flash-next` name is no longer served), editing only the
+candidate prompt in its workspace;
 the eval harness, fixture and held-out tasks live outside that workspace and
 are hash-checked in `bench/kit.sha256`. The fixture pins the real host
 `MEMORY.md` and `AGENTS.md` at commit `650cc9a88` (blobs `d0537c83…` and
