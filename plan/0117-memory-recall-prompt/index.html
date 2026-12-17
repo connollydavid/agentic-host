@@ -246,7 +246,9 @@ acceptance.</li>
 per task in baseline and acceptance, the subject is Fen
 (<code>qwen4-35b-a3b-compact</code>) through the gateway with the server's defaults and
 thinking on. The optimizer is Weco's local loop driving OpenCode
-(<code>qwen3.8-flash-next</code>), editing only the candidate prompt in its workspace;
+(<code>glm-5.3-flash</code>, the configured default after the 2026-12-17 gateway cutover;
+the earlier <code>qwen3.8-flash-next</code> name is no longer served), editing only the
+candidate prompt in its workspace;
 the eval harness, fixture and held-out tasks live outside that workspace and
 are hash-checked in <code>bench/kit.sha256</code>. The fixture pins the real host
 <code>MEMORY.md</code> and <code>AGENTS.md</code> at commit <code>650cc9a88</code> (blobs <code>d0537c83…</code> and
