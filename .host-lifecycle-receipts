@@ -2708,3 +2708,11 @@
     authorization = plan/0117#ship
     tool = host-lifecycle@0.67.0
     recorded = 2026-12-17
+
+[receipt "ci" "software/host-lifecycle/main/ci"]
+    disposition = done
+    evidence = https://github.com/connollydavid/host-lifecycle/actions/runs/50173484987
+    tool = host-lifecycle@0.67.0
+    recorded = 2026-12-17
+    revision = c9cc2a511044cdb74908187749a41de9d00af26d
+    conclusion = success
