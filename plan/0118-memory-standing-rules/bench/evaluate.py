@@ -106,6 +106,7 @@ OPENCODE_CONFIG = """{
       "models": {
         "qwen4-35b-a3b-compact": {
           "name": "Qwen4 compact",
+          "reasoning": false,
           "limit": {"context": 131072, "output": 16384}
         }
       }

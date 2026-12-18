@@ -51,7 +51,7 @@ Each trial runs the same fixture on both subjects:
 
 - **opencode**: the installed `opencode` CLI with its agent loop, started
   headlessly in the fixture directory and routed by project config to the
-  gateway's `qwen4-35b-a3b-compact` model;
+  gateway's `qwen4-35b-a3b-compact` model with reasoning disabled;
 - **fen**: `qwen4-35b-a3b-compact` through the gateway, with `bash`, `read`,
   `write`, `edit` tools.
 
