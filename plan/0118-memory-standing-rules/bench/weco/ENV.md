@@ -81,9 +81,11 @@ The held-out acceptance tasks are not in this workspace.
   `../kit.sha256` and a changed kit scores zero.
 - Keep the candidate as Markdown that fits where the append-only-memory bullet
   stood in the manual's list; the candidate is inserted verbatim at top level
-  under the section heading and must stay under 8000 bytes.
-- Keep it short enough for a small model to follow in one go. You are
-  optimizing the rule text, not adding code or tools.
+  under the section heading and must stay at or under 400 bytes, no longer than
+  the baseline bullet.
+- Write terse and direct: short declarative sentences, no semicolons, no
+  filler, no AI tropes. You are optimizing the rule text, not adding code or
+  tools.
 - Do not run the evaluation loop yourself; the harness measures after each
   step. Read `../evaluate.py` or `.weco/local-loop/steps.jsonl` if you want to
   understand how the metric behaves.

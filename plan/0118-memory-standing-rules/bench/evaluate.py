@@ -42,6 +42,7 @@ OPENCODE_TIMEOUT = int(os.environ.get("OPENCODE_TIMEOUT", "300"))
 FEN_TIMEOUT = int(os.environ.get("FEN_TIMEOUT", "240"))
 MAX_STEPS = 12
 MAX_TOKENS = 4096
+MAX_CANDIDATE_BYTES = 400
 
 # Provenance: host-template/AGENTS.md at template commit a1f5b79
 # (sha256 236927a145646f7331e0c2af5e524e22987d2dd994947850f7b0acff7dc45d95).
@@ -166,8 +167,8 @@ def read_candidate(path: str) -> str:
     text = text.replace("\r\n", "\n").strip()
     if not text:
         raise ValueError("candidate rule text is empty")
-    if len(text.encode("utf-8")) > 8000:
-        raise ValueError("candidate rule text exceeds 8000 bytes")
+    if len(text.encode("utf-8")) > MAX_CANDIDATE_BYTES:
+        raise ValueError(f"candidate rule text exceeds {MAX_CANDIDATE_BYTES} bytes")
     return text
 
 
