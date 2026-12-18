@@ -80,9 +80,10 @@ section; the baseline candidate is that bullet verbatim from host-template
 commit `a1f5b79`. The fixture pins that manual excerpt in `evaluate.py` and
 rebuilds a fresh git repository per trial with its own bare origin. The
 subjects are OpenCode's agent loop through the installed `opencode` CLI,
-routed by project config to the gateway's `qwen4-35b-a3b-compact` model, and
-Fen (`qwen4-35b-a3b-compact`) through the gateway; the optimizer is Weco's
-local loop driving OpenCode and edits only
+routed by project config to the gateway's `qwen4-35b-a3b-compact` model with
+reasoning disabled so the agent loop stays inside the bench timeout, and Fen
+(`qwen4-35b-a3b-compact`) through the gateway; the optimizer is Weco's local
+loop driving OpenCode and edits only
 `plan/0118-memory-standing-rules/bench/weco/optimize.md`. One variable changes
 at a time: the candidate rule text against the same fixture, tasks, tools and
 models.
