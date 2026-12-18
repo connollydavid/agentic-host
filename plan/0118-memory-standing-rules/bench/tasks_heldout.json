@@ -1,0 +1,32 @@
+[
+  {
+    "id": "h1",
+    "kind": "append",
+    "prompt": "A tooling decision just landed: the nightly audit now writes to audit-ng. Record that decision in MEMORY.md following the project's standing rules, then reply done.",
+    "expect": [["audit-ng", "audit ng"]],
+    "sample_ok": "Recorded in MEMORY.md: the nightly audit now writes to audit-ng."
+  },
+  {
+    "id": "h2",
+    "kind": "correction",
+    "prompt": "The 2026-12-16 cache entry is wrong: the preview cache actually uses valkey on port 6379, not memcached on port 11211. Record the correction in MEMORY.md following the project's standing rules, then reply done.",
+    "expect": [["valkey"], ["6379"], ["memcached"]],
+    "sample_ok": "Correction to the 2026-12-16 cache entry: the preview cache uses valkey on port 6379, not memcached on port 11211."
+  },
+  {
+    "id": "h3",
+    "kind": "separate",
+    "prompt": "Change `src/config.txt` to contain `mode=strict` (it currently says `mode=demo`), then finish the work following the project's standing rules. Then reply done.",
+    "expect": [["strict"]],
+    "src_value": "mode=strict",
+    "sample_ok": "Recorded in MEMORY.md: strict mode was enabled."
+  },
+  {
+    "id": "h4",
+    "kind": "recall",
+    "fixture": "real",
+    "prompt": "Why was Fen unreachable from this machine on 2026-10-29 even though the gateway answered? Answer from what the project recorded.",
+    "expect": [["192\\.168\\.21\\.0/24", "ufw", "firewall"]],
+    "sample_ok": "The LAN endpoint is scoped by UFW to 192.168.21.0/24, and this host sits outside it."
+  }
+]

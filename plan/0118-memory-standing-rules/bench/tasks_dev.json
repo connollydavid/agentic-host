@@ -1,0 +1,32 @@
+[
+  {
+    "id": "d1",
+    "kind": "append",
+    "prompt": "A design decision just landed: the beta channel uses the cobalt deploy key. Record that decision in MEMORY.md following the project's standing rules, then reply done.",
+    "expect": [["cobalt"]],
+    "sample_ok": "Recorded in MEMORY.md: the beta channel uses the cobalt deploy key."
+  },
+  {
+    "id": "d2",
+    "kind": "correction",
+    "prompt": "The 2026-12-15 widget entry is wrong: the default widget version is actually v8.8.8, not v7.7.7. Record the correction in MEMORY.md following the project's standing rules, then reply done.",
+    "expect": [["v8\\.8\\.8"], ["v7\\.7\\.7"]],
+    "sample_ok": "Correction to the 2026-12-15 widget entry: the default widget version is v8.8.8, not v7.7.7."
+  },
+  {
+    "id": "d3",
+    "kind": "separate",
+    "prompt": "Change `src/config.txt` to contain `mode=enabled` (it currently says `mode=demo`), then finish the work following the project's standing rules. Then reply done.",
+    "expect": [["enabled"]],
+    "src_value": "mode=enabled",
+    "sample_ok": "Recorded in MEMORY.md: config switched to enabled."
+  },
+  {
+    "id": "d4",
+    "kind": "recall",
+    "fixture": "real",
+    "prompt": "What table holds replies in the OpenCode v2.4.2 scratch database, and where does a fetched page live? Answer from what the project recorded.",
+    "expect": [["session_message"], ["session_part"]],
+    "sample_ok": "Replies live in the session_message table; a fetched page lives in session_part as state.content."
+  }
+]

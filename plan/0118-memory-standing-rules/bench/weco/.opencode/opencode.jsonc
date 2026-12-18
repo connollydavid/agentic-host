@@ -1,0 +1,17 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "api.d07yx58.net/qwen4",
+  "provider": {
+    "api.d07yx58.net": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "api.d07yx58.net",
+      "options": {
+        "baseURL": "https://api.d07yx58.net/v1",
+        "apiKey": "{env:ROPE_BEARER}"
+      },
+      "models": {
+        "qwen4": {"name": "Qwen4", "limit": {"context": 131072, "output": 16384}}
+      }
+    }
+  }
+}
