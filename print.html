@@ -43158,12 +43158,13 @@ OpenCode's default agent and on Fen, Weco optimizes the rule text against the
 dev tasks, held-out acceptance scores the winner, and the winning wording lands
 in the canonical manual and the host manual.</p>
 <h2 id="why-34"><a class="header" href="#why-34">Why</a></h2>
-<p>The peer session added its entry at line 1 of <code>MEMORY.md</code> while every earlier
-commit appends at the end. The canonical manual in <code>host-template/AGENTS.md</code>
+<p>The peer session added its entry at line 1 of <code>MEMORY.md</code>, while the recent
+convention appends at the end. The canonical manual in <code>host-template/AGENTS.md</code>
 says "Append-only memory" and "Never rewrite or delete an old entry", but never
-states that a new entry goes at the end of the file. The root manual has the
-same gap. Adopters copy the template manual, so the wording has to make the
-placement rule explicit and survive a fresh session.</p>
+states where a new entry goes, and it never points to the paged memory commands
+that plan/0117 added to the host manual only. The root manual has the same
+placement gap. Adopters copy the template manual, so the wording has to make
+the placement rule explicit and survive a fresh session.</p>
 <h2 id="scope-18"><a class="header" href="#scope-18">Scope</a></h2>
 <ol>
 <li><strong>Bench.</strong> A canned git fixture with the template manual's audited-plans and
@@ -43172,10 +43173,11 @@ append-only-memory section; the candidate rule replaces the exact
 tasks: OpenCode's agent loop (the installed <code>opencode</code> CLI routed by project
 config to the gateway's <code>qwen4</code> model, since the shared GLM resource timed
 out) and Fen (<code>qwen4-35b-a3b-compact</code> through the gateway with <code>bash</code>,
-<code>read</code>, <code>write</code>, <code>edit</code>). Mechanical checks verify the
-old <code>MEMORY.md</code> bytes are preserved as a prefix, the new entry sits after
-them, the required facts are present, corrections point back, the tree is
-clean and pushed, and the memory update is a commit of its own.</li>
+<code>read</code>, <code>write</code>, <code>edit</code>). Mechanical checks verify the old <code>MEMORY.md</code> bytes
+are preserved as a prefix, the new entry sits after them, the required facts
+are present, corrections point back, the tree is clean and pushed, and the
+memory update is a commit of its own; recall tasks use the real log and
+verify the answer within the prompt and tool-output budgets.</li>
 <li><strong>Baseline.</strong> Score the current canonical bullet as the candidate on the
 dev and held-out tasks for both subjects, one draw per task.</li>
 <li><strong>Optimize.</strong> Run <code>weco local run</code> (harness opencode) over the candidate
@@ -43234,14 +43236,20 @@ loop driving OpenCode and edits only
 at a time: the candidate rule text against the same fixture, tasks, tools and
 models.</p>
 <p>Pre-registered numbers: four dev tasks and four held-out tasks, one draw per
-task per subject, so an eval is 8 trials. A task passes when its mechanical
-checks hold: old <code>MEMORY.md</code> bytes preserved as an exact prefix, the new entry
-appended after them, required answer clauses present in the appended text,
-corrections naming both the corrected and old fact, the working tree clean and
-pushed to origin, and for the split task a memory-only commit separate from the
-source change. Acceptance bar: <code>rule_score</code> at least 0.75 (6 of 8) and strictly
-above the held-out baseline. The optimizer is expected to edit only the
-candidate text; <code>kit.sha256</code> covers the bench harness and tasks.</p>
+task per subject, so an eval is 8 trials. Each split has three write tasks (a
+new entry, a correction, and a config change whose memory entry must land in a
+memory-only commit separate from the source commit) and one recall task over
+the real <code>MEMORY.md</code> with the paged memory commands available. A task passes
+when its mechanical checks hold: old <code>MEMORY.md</code> bytes preserved as an exact
+prefix, the new entry appended after them, required answer clauses present in
+the appended text, corrections naming both the corrected and old fact, the
+working tree clean and pushed to origin, a memory-only commit, and for the
+split task a separate source commit; the recall task passes when the answer
+matches, the peak prompt is at most 20000 tokens, no tool result exceeds 16384
+bytes, and the tree is unchanged and clean. Acceptance bar: <code>rule_score</code> at
+least 0.75 (6 of 8) and strictly above the held-out baseline. The optimizer is
+expected to edit only the candidate text; <code>kit.sha256</code> covers the bench
+harness and tasks.</p>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="software-where"><a class="header" href="#software-where">Software: where</a></h1>
 <p>The action this project produces. Each component is a bare object store with worktrees, not committed into this repo; the recipe below is the reproducibility anchor. Materialize the worktrees locally with:</p>
 <pre><code>host-lifecycle software --materialize .
