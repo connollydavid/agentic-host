@@ -43169,9 +43169,10 @@ placement rule explicit and survive a fresh session.</p>
 <li><strong>Bench.</strong> A canned git fixture with the template manual's audited-plans and
 append-only-memory section; the candidate rule replaces the exact
 <code>- **Append-only memory.**</code> bullet. Two subject runners score the same
-tasks: OpenCode's default agent (the installed <code>opencode</code> CLI with its
-configured default model) and Fen (<code>qwen4-35b-a3b-compact</code> through the
-gateway with <code>bash</code>, <code>read</code>, <code>write</code>, <code>edit</code>). Mechanical checks verify the
+tasks: OpenCode's agent loop (the installed <code>opencode</code> CLI routed by project
+config to the gateway's <code>qwen4</code> model, since the shared GLM resource timed
+out) and Fen (<code>qwen4-35b-a3b-compact</code> through the gateway with <code>bash</code>,
+<code>read</code>, <code>write</code>, <code>edit</code>). Mechanical checks verify the
 old <code>MEMORY.md</code> bytes are preserved as a prefix, the new entry sits after
 them, the required facts are present, corrections point back, the tree is
 clean and pushed, and the memory update is a commit of its own.</li>
@@ -43225,9 +43226,10 @@ bullet inside the template manual's <code>## Audited plans and append-only memor
 section; the baseline candidate is that bullet verbatim from host-template
 commit <code>a1f5b79</code>. The fixture pins that manual excerpt in <code>evaluate.py</code> and
 rebuilds a fresh git repository per trial with its own bare origin. The
-subjects are OpenCode's configured default model through the installed
-<code>opencode</code> CLI and Fen (<code>qwen4-35b-a3b-compact</code>) through the gateway; the
-optimizer is Weco's local loop driving OpenCode and edits only
+subjects are OpenCode's agent loop through the installed <code>opencode</code> CLI,
+routed by project config to the gateway's <code>qwen4</code> model, and Fen
+(<code>qwen4-35b-a3b-compact</code>) through the gateway; the optimizer is Weco's local
+loop driving OpenCode and edits only
 <code>plan/0118-memory-standing-rules/bench/weco/optimize.md</code>. One variable changes
 at a time: the candidate rule text against the same fixture, tasks, tools and
 models.</p>
