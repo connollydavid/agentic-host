@@ -98,7 +98,8 @@ the appended text, corrections naming both the corrected and old fact, the
 working tree clean and pushed to origin, a memory-only commit, and for the
 split task a separate source commit; the recall task passes when the answer
 matches, the peak prompt is at most 20000 tokens, no tool result exceeds 16384
-bytes, and the tree is unchanged and clean. Acceptance bar: `rule_score` at
-least 0.75 (6 of 8) and strictly above the held-out baseline. The optimizer is
-expected to edit only the candidate text; `kit.sha256` covers the bench
-harness and tasks.
+bytes, and the tree is unchanged and clean. The candidate is capped at 400
+bytes, no longer than the baseline bullet, and is written terse: short direct
+sentences, no semicolons, no filler. Acceptance bar: `rule_score` at least 0.75
+(6 of 8) and strictly above the held-out baseline. The optimizer is expected to
+edit only the candidate text; `kit.sha256` covers the bench harness and tasks.
