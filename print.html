@@ -43154,7 +43154,7 @@ fresh session prepended a <code>MEMORY.md</code> entry instead of appending it, 
 upgrade the standing rules; if the rule does not hold here, it will not hold
 for adopters). The canonical template manual's append-only memory rule is the
 candidate prompt. A canned bench measures fresh-session memory handling on
-OpenCode's default agent and on Fen, Weco optimizes the rule text against the
+OpenCode's agent loop and on Fen, Weco optimizes the rule text against the
 dev tasks, held-out acceptance scores the winner, and the winning wording lands
 in the canonical manual and the host manual.</p>
 <h2 id="why-34"><a class="header" href="#why-34">Why</a></h2>
@@ -43171,9 +43171,9 @@ the placement rule explicit and survive a fresh session.</p>
 append-only-memory section; the candidate rule replaces the exact
 <code>- **Append-only memory.**</code> bullet. Two subject runners score the same
 tasks: OpenCode's agent loop (the installed <code>opencode</code> CLI routed by project
-config to the gateway's <code>qwen4</code> model, since the shared GLM resource timed
-out) and Fen (<code>qwen4-35b-a3b-compact</code> through the gateway with <code>bash</code>,
-<code>read</code>, <code>write</code>, <code>edit</code>). Mechanical checks verify the old <code>MEMORY.md</code> bytes
+config to the gateway's <code>qwen4-35b-a3b-compact</code> model, since the shared GLM
+resource timed out) and Fen (<code>qwen4-35b-a3b-compact</code> through the gateway with
+<code>bash</code>, <code>read</code>, <code>write</code>, <code>edit</code>). Mechanical checks verify the old <code>MEMORY.md</code> bytes
 are preserved as a prefix, the new entry sits after them, the required facts
 are present, corrections point back, the tree is clean and pushed, and the
 memory update is a commit of its own; recall tasks use the real log and
@@ -43229,9 +43229,9 @@ section; the baseline candidate is that bullet verbatim from host-template
 commit <code>a1f5b79</code>. The fixture pins that manual excerpt in <code>evaluate.py</code> and
 rebuilds a fresh git repository per trial with its own bare origin. The
 subjects are OpenCode's agent loop through the installed <code>opencode</code> CLI,
-routed by project config to the gateway's <code>qwen4</code> model, and Fen
-(<code>qwen4-35b-a3b-compact</code>) through the gateway; the optimizer is Weco's local
-loop driving OpenCode and edits only
+routed by project config to the gateway's <code>qwen4-35b-a3b-compact</code> model, and
+Fen (<code>qwen4-35b-a3b-compact</code>) through the gateway; the optimizer is Weco's
+local loop driving OpenCode and edits only
 <code>plan/0118-memory-standing-rules/bench/weco/optimize.md</code>. One variable changes
 at a time: the candidate rule text against the same fixture, tasks, tools and
 models.</p>
