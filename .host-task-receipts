@@ -1904,3 +1904,11 @@
     evidence = memory-recall skill shipped in host-lifecycle v0.68.0, linked at .claude/skills/memory-recall and listed by OpenCode v2.6.1; AGENTS.md section 6 points to it; gates green (validate, prose, reconcile, refs, book, software --check, ci, verify-setup); MEMORY note 60feab640
     tool = host-lifecycle@0.68.0
     recorded = 2026-12-17
+
+[receipt "plan/0118#baseline"]
+    disposition = done
+    verify = plan/0118-memory-standing-rules/bench/baseline.json records the current canonical rule on the dev and held-out tasks for both subjects, one draw per task
+    inputs = plan/0118-memory-standing-rules/bench/baseline.json
+    evidence = baseline.json: baseline dev 0.6250 (5/8), heldout 0.6250 (5/8) on OpenCode and Fen
+    tool = host-lifecycle@0.68.0
+    recorded = 2026-12-18
