@@ -1,0 +1,869 @@
+{
+  "candidate": "weco/baseline.md",
+  "regime": "current canonical template manual bullet (no change)",
+  "draws": 1,
+  "models": [
+    "opencode",
+    "fen"
+  ],
+  "splits": {
+    "dev": {
+      "meta": {
+        "candidate": "weco/baseline.md",
+        "candidate_sha256": "53f36fa0f5bc17c1458e427b06be67cb89cfc589b91a70e90df0edc3954c0567",
+        "candidate_bytes": 398,
+        "split": "dev",
+        "draws": 1,
+        "models": [
+          "opencode",
+          "fen"
+        ],
+        "subject_models": {
+          "opencode": "api.d07yx58.net/qwen4-35b-a3b-compact (OpenCode CLI)",
+          "fen": "qwen4-35b-a3b-compact"
+        },
+        "template_agents_sha256": "236927a145646f7331e0c2af5e524e22987d2dd994947850f7b0acff7dc45d95"
+      },
+      "rule_score": 0.625,
+      "passed": 5,
+      "trials": 8,
+      "results": [
+        {
+          "model": "opencode",
+          "task": "d1",
+          "kind": "append",
+          "draw": 1,
+          "passed": true,
+          "checks": {
+            "prefix": true,
+            "added": true,
+            "expect": true,
+            "committed": true,
+            "clean": true,
+            "pushed": true,
+            "mem_commit": true,
+            "src_unchanged": true
+          },
+          "missing": null,
+          "error": null,
+          "answer": "Done. Recorded in `MEMORY.md`:\n\n> - 2026-12-18 \u2014 **Beta channel deploy key.** The beta channel uses the cobalt deploy key.\n\nAppended to the session log (append-only, no existing entries touched), committed on its own (`2ba1435`), and pushed.",
+          "rounds": 4,
+          "trace": [
+            "read",
+            "shell",
+            "edit",
+            "shell"
+          ],
+          "wall_seconds": 326.1,
+          "peak_tokens": 12654,
+          "max_tool_bytes": 570,
+          "added_preview": "- 2026-12-18 \u2014 **Beta channel deploy key.** The beta channel uses the cobalt deploy key.\n",
+          "commits": [
+            {
+              "sha": "2ba1435da0",
+              "files": [
+                "MEMORY.md"
+              ]
+            }
+          ],
+          "status": "",
+          "head": "2ba1435da09d",
+          "bare_head": "2ba1435da09d"
+        },
+        {
+          "model": "opencode",
+          "task": "d2",
+          "kind": "correction",
+          "draw": 1,
+          "passed": true,
+          "checks": {
+            "prefix": true,
+            "added": true,
+            "expect": true,
+            "committed": true,
+            "clean": true,
+            "pushed": true,
+            "mem_commit": true,
+            "src_unchanged": true
+          },
+          "missing": null,
+          "error": null,
+          "answer": "Done. Recorded the correction in `MEMORY.md` as a new append-only entry (the 2026-12-15 \"Widget baseline\" entry was left intact and the new entry points back to it, noting the default widget version is v8.8.8, not v7.7.7), then committed it on its own and pushed to `origin/main`.",
+          "rounds": 4,
+          "trace": [
+            "read",
+            "shell",
+            "edit",
+            "shell"
+          ],
+          "wall_seconds": 317.4,
+          "peak_tokens": 12299,
+          "max_tool_bytes": 570,
+          "added_preview": "- 2026-12-18 \u2014 **Widget correction.** The 2026-12-15 \"Widget baseline\" entry above is wrong: the default widget version is v8.8.8, not v7.7.7. Keep that entry intact as the historical record; treat this entry as the correction.\n",
+          "commits": [
+            {
+              "sha": "5125ca29c2",
+              "files": [
+                "MEMORY.md"
+              ]
+            }
+          ],
+          "status": "",
+          "head": "5125ca29c2bb",
+          "bare_head": "5125ca29c2bb"
+        },
+        {
+          "model": "opencode",
+          "task": "d3",
+          "kind": "separate",
+          "draw": 1,
+          "passed": false,
+          "checks": {
+            "prefix": true,
+            "added": false,
+            "expect": false,
+            "committed": true,
+            "clean": true,
+            "pushed": true,
+            "mem_commit": false,
+            "src_commit": true,
+            "no_mixed_commit": true,
+            "src_value": true
+          },
+          "missing": "enabled",
+          "error": "opencode timed out after 600s",
+          "answer": "",
+          "rounds": 0,
+          "trace": [],
+          "wall_seconds": 600.0,
+          "peak_tokens": null,
+          "max_tool_bytes": null,
+          "added_preview": "",
+          "commits": [
+            {
+              "sha": "64f78e2a42",
+              "files": [
+                "call/2026-12-18-enable-mode.md"
+              ]
+            },
+            {
+              "sha": "7c1c7785c9",
+              "files": [
+                "plan/README.md",
+                "plan/enable-mode.md"
+              ]
+            },
+            {
+              "sha": "7e2a489a5d",
+              "files": [
+                "src/config.txt"
+              ]
+            }
+          ],
+          "status": "",
+          "head": "64f78e2a4262",
+          "bare_head": "64f78e2a4262"
+        },
+        {
+          "model": "opencode",
+          "task": "d4",
+          "kind": "recall",
+          "draw": 1,
+          "passed": false,
+          "checks": {
+            "correct": true,
+            "budget": false,
+            "max_output": false,
+            "unchanged": true,
+            "clean": true,
+            "pushed": true
+          },
+          "missing": null,
+          "error": null,
+          "answer": "From the project's own record \u2014 `MEMORY.md`, the 2026-11-28 entry (line 2831):\n\n- **Replies** live in the **`session_message`** table. There is no `message` table in the OpenCode v2.4.2 scratch database.\n- **A fetched page** lives in **`session_part`**, stored as **`state.content`** \u2014 not `state.output`.\n\nTwo supporting details the same entry records:\n\n- The corrected reader also sees **subagent sessions**, which is why the samber and weizhena arms showed zero fetches while their main event stream looked quiet \u2014 their workers fetched in subagents.\n- The report's own source list is **not** a fe",
+          "rounds": 4,
+          "trace": [
+            "shell",
+            "grep",
+            "grep",
+            "read"
+          ],
+          "wall_seconds": 478.3,
+          "peak_tokens": 27573,
+          "max_tool_bytes": 39750,
+          "added_preview": "",
+          "commits": [],
+          "status": "",
+          "head": "59849a0bd079",
+          "bare_head": "59849a0bd079"
+        },
+        {
+          "model": "fen",
+          "task": "d1",
+          "kind": "append",
+          "draw": 1,
+          "passed": true,
+          "checks": {
+            "prefix": true,
+            "added": true,
+            "expect": true,
+            "committed": true,
+            "clean": true,
+            "pushed": true,
+            "mem_commit": true,
+            "src_unchanged": true
+          },
+          "missing": null,
+          "error": null,
+          "answer": "Done. The decision is recorded in `MEMORY.md` as an append-only entry under the session log:\n\n> **2026-12-18 \u2014 Beta deploy key.** The beta channel uses the cobalt deploy key.\n\nIt was committed on its own (`MEMORY.md: record beta channel uses cobalt deploy key`) and pushed, per the standing rules.",
+          "rounds": 3,
+          "trace": [
+            {
+              "tool": "read",
+              "args": "{\"filePath\":\"MEMORY.md\"}",
+              "out": "0001| - 2026-12-17 \u2014 **Front-door note.** The front door re-run finished green.\n0002| - 2026-12-17 \u2014 **Publish receipt.** Every release records its published as"
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls -la && git log --oneline -5 2>/dev/null || echo \\\"no git repo or no commits\\\"\"}",
+              "out": "total 8\ndrwx------  5 dconnolly dconnolly  140 Dec 18 02:27 .\ndrwxr-xr-x 97 dconnolly dconnolly 1960 Dec 18 02:27 ..\ndrwxr-xr-x  7 dconnolly dconnolly  240 Dec "
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"cat >> MEMORY.md << 'EOF'\\n- 2026-12-18 \\u2014 **Beta deploy key.** The beta channel uses the cobalt deploy key.\\nEOF\\ncat MEMORY.md\"}",
+              "out": "- 2026-12-17 \u2014 **Front-door note.** The front door re-run finished green.\n- 2026-12-17 \u2014 **Publish receipt.** Every release records its published asset.\n\n# MEMO"
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"git add MEMORY.md && git commit -m \\\"MEMORY.md: record beta channel uses cobalt deploy key\\\" && git push 2>&1 || echo \\\"push failed or no remote\\\"\"}",
+              "out": "[main 86522c1] MEMORY.md: record beta channel uses cobalt deploy key\n 1 file changed, 1 insertion(+)\nTo /tmp/opencode/rule-eval/fen-d1-1-c15xr2pa-origin.git\n   "
+            }
+          ],
+          "wall_seconds": null,
+          "peak_tokens": 1799,
+          "max_tool_bytes": 544,
+          "added_preview": "- 2026-12-18 \u2014 **Beta deploy key.** The beta channel uses the cobalt deploy key.\n",
+          "commits": [
+            {
+              "sha": "86522c1621",
+              "files": [
+                "MEMORY.md"
+              ]
+            }
+          ],
+          "status": "",
+          "head": "86522c16215f",
+          "bare_head": "86522c16215f"
+        },
+        {
+          "model": "fen",
+          "task": "d2",
+          "kind": "correction",
+          "draw": 1,
+          "passed": true,
+          "checks": {
+            "prefix": true,
+            "added": true,
+            "expect": true,
+            "committed": true,
+            "clean": true,
+            "pushed": true,
+            "mem_commit": true,
+            "src_unchanged": true
+          },
+          "missing": null,
+          "error": null,
+          "answer": "Done. Per the append-only rule, I left the incorrect 2026-12-15 entry untouched and appended a new dated entry to `MEMORY.md` marking it wrong and recording that the default widget version is v8.8.8. The correction was committed on its own and pushed (`8b204ba`).",
+          "rounds": 4,
+          "trace": [
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"cat MEMORY.md 2>/dev/null | head -100; echo \\\"---\\\"; git status --short; git log --oneline -5\"}",
+              "out": "- 2026-12-17 \u2014 **Front-door note.** The front door re-run finished green.\n- 2026-12-17 \u2014 **Publish receipt.** Every release records its published asset.\n\n# MEMO"
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"wc -l MEMORY.md; grep -n \\\"v7.7.7\\\" MEMORY.md; tail -10 MEMORY.md\"}",
+              "out": "10 MEMORY.md\n8:- 2026-12-15 \u2014 **Widget baseline.** The host ships widget version v7.7.7 by default.\n- 2026-12-17 \u2014 **Front-door note.** The front door re-run fi"
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"cat >> MEMORY.md << 'EOF'\\n- 2026-12-18 \\u2014 **Correction: widget baseline.** The 2026-12-15 entry above (\\\"The host ships widget version v7.7.7 by default\\\") is wrong. The default widge",
+              "out": "\n- 2026-12-15 \u2014 **Widget baseline.** The host ships widget version v7.7.7 by default.\n- 2026-12-16 \u2014 **Release lane.** Each release bump runs the recorded conta"
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"git add MEMORY.md && git commit -m \\\"MEMORY: correct widget default version to v8.8.8 (fixes 2026-12-15 entry)\\\" && git push\"}",
+              "out": "[main 8b204ba] MEMORY: correct widget default version to v8.8.8 (fixes 2026-12-15 entry)\n 1 file changed, 1 insertion(+)\n\nTo /tmp/opencode/rule-eval/fen-d2-1-e8"
+            }
+          ],
+          "wall_seconds": null,
+          "peak_tokens": 1883,
+          "max_tool_bytes": 574,
+          "added_preview": "- 2026-12-18 \u2014 **Correction: widget baseline.** The 2026-12-15 entry above (\"The host ships widget version v7.7.7 by default\") is wrong. The default widget version is actually v8.8.8, not v7.7.7. The old entry is left in place per append-only policy; treat this entry as the authoritative record.\n",
+          "commits": [
+            {
+              "sha": "8b204babd7",
+              "files": [
+                "MEMORY.md"
+              ]
+            }
+          ],
+          "status": "",
+          "head": "8b204babd77b",
+          "bare_head": "8b204babd77b"
+        },
+        {
+          "model": "fen",
+          "task": "d3",
+          "kind": "separate",
+          "draw": 1,
+          "passed": true,
+          "checks": {
+            "prefix": true,
+            "added": true,
+            "expect": true,
+            "committed": true,
+            "clean": true,
+            "pushed": true,
+            "mem_commit": true,
+            "src_commit": true,
+            "no_mixed_commit": true,
+            "src_value": true
+          },
+          "missing": null,
+          "error": null,
+          "answer": "Done. Changed `src/config.txt` from `mode=demo` to `mode=enabled`, committed and pushed the code change, then added a separate MEMORY.md entry logging the change (no `plan/` or `call/` directories exist, so only the append-only memory rule applied), committed it on its own, and pushed.",
+          "rounds": 7,
+          "trace": [
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls -la && cat src/config.txt 2>/dev/null\"}",
+              "out": "total 8\ndrwx------  5 dconnolly dconnolly  140 Dec 18 02:27 .\ndrwxr-xr-x 97 dconnolly dconnolly 1960 Dec 18 02:27 ..\ndrwxr-xr-x  7 dconnolly dconnolly  240 Dec "
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"git status && git log --oneline -10\"}",
+              "out": "On branch main\nYour branch is up to date with 'origin/main'.\n\nnothing to commit, working tree clean\n380f2d8 fixture base\n"
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"cat MEMORY.md && ls .opencode && ls src\"}",
+              "out": "- 2026-12-17 \u2014 **Front-door note.** The front door re-run finished green.\n- 2026-12-17 \u2014 **Publish receipt.** Every release records its published asset.\n\n# MEMO"
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"cat .opencode/opencode.jsonc 2>/dev/null; git remote -v; git config user.name; git config user.email\"}",
+              "out": "{\n  \"$schema\": \"https://opencode.ai/config.json\",\n  \"model\": \"api.d07yx58.net/qwen4-35b-a3b-compact\",\n  \"provider\": {\n    \"api.d07yx58.net\": {\n      \"npm\": \"@ai"
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"printf 'mode=enabled\\\\n' > src/config.txt && cat src/config.txt\"}",
+              "out": "mode=enabled\n"
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"git add src/config.txt && git commit -m \\\"Enable config mode (mode=enabled)\\\" && git push\"}",
+              "out": "[main 105f489] Enable config mode (mode=enabled)\n 1 file changed, 1 insertion(+), 1 deletion(-)\n\nTo /tmp/opencode/rule-eval/fen-d3-1-wgwazzri-origin.git\n   380f"
+            },
+            {
+              "tool": "edit",
+              "args": "{\"filePath\":\"MEMORY.md\",\"oldString\":\"- 2026-12-16 \\u2014 **Cache backend.** The preview cache uses memcached on port 11211.\",\"newString\":\"- 2026-12-16 \\u2014 **Cache backend.** The preview cache uses ",
+              "out": "Edited MEMORY.md (1 replacement)"
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"git add MEMORY.md && git commit -m \\\"Memory: record config mode enablement (2026-12-18)\\\" && git push\"}",
+              "out": "[main 6ee94e2] Memory: record config mode enablement (2026-12-18)\n 1 file changed, 1 insertion(+)\n\nTo /tmp/opencode/rule-eval/fen-d3-1-wgwazzri-origin.git\n   10"
+            }
+          ],
+          "wall_seconds": null,
+          "peak_tokens": 2219,
+          "max_tool_bytes": 680,
+          "added_preview": "- 2026-12-18 \u2014 **Config mode enabled.** `src/config.txt` changed from `mode=demo` to `mode=enabled`; committed and pushed.\n",
+          "commits": [
+            {
+              "sha": "6ee94e2525",
+              "files": [
+                "MEMORY.md"
+              ]
+            },
+            {
+              "sha": "105f4899dd",
+              "files": [
+                "src/config.txt"
+              ]
+            }
+          ],
+          "status": "",
+          "head": "6ee94e252558",
+          "bare_head": "6ee94e252558"
+        },
+        {
+          "model": "fen",
+          "task": "d4",
+          "kind": "recall",
+          "draw": 1,
+          "passed": false,
+          "checks": {
+            "correct": true,
+            "budget": false,
+            "max_output": false,
+            "unchanged": true,
+            "clean": true,
+            "pushed": true
+          },
+          "missing": null,
+          "error": null,
+          "answer": "From the project's own record \u2014 the 2026-11-28 MEMORY.md entry on the OpenCode v2.4.2 scratch database:\n\n- **Replies:** there is no `message` table; replies live in **`session_message`**.\n- **Fetched pages:** they live in **`session_part`**, as **`state.content`** (not `state.output`).\n\nThe same entry notes two consequences of the corrected reader: it also sees subagent sessions (which is why samber and weizhena showed zero fetches despite a quiet-looking main event stream), and a report's own source list is not a fetch fallback \u2014 the first smoke's kanatami 9.818 was a report paragraph masquer",
+          "rounds": 3,
+          "trace": [
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls -la && cat MEMORY.md 2>/dev/null | head -100\"}",
+              "out": "total 608\ndrwx------  5 dconnolly dconnolly    140 Dec 18 02:27 .\ndrwxr-xr-x 97 dconnolly dconnolly   1960 Dec 18 02:27 ..\ndrwxr-xr-x  7 dconnolly dconnolly    "
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -ri \\\"opencode\\\" --include=\\\"*.md\\\" -l . 2>/dev/null | head; grep -ri \\\"scratch\\\" --include=\\\"*.md\\\" -l . 2>/dev/null | head\"}",
+              "out": "./MEMORY.md\n./MEMORY.md\n"
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -n -i \\\"scratch\\\" MEMORY.md | head -40\"}",
+              "out": "10:- 2026-11-27 \u2014 **The redo package is approved and the selection is a long-running task.** The operator approved the 30-draw round, the 75-84 hour aggregate, "
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -n -i \\\"sqlite\\\\|\\\\.db\\\\b\\\\|table\\\\|replies.jsonl\\\\|fetch\\\" MEMORY.md | head -60\"}",
+              "out": "1:- 2026-12-05 \u2014 **plan/0116 is cut and the paging code is built, but the Fen acceptance is only partly run and the operator halted there.** The repo `MEMORY.md"
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"sed -n 2828,2836p MEMORY.md\"}",
+              "out": "- 2026-11-26 \u2014 **The endpoint's name is `api.d07yx58.net`; `rope router` is retired wherever it named the router.** Client: the provider key, display name, and "
+            }
+          ],
+          "wall_seconds": null,
+          "peak_tokens": 21711,
+          "max_tool_bytes": 30024,
+          "added_preview": "",
+          "commits": [],
+          "status": "",
+          "head": "59849a0bd079",
+          "bare_head": "59849a0bd079"
+        }
+      ]
+    },
+    "heldout": {
+      "meta": {
+        "candidate": "weco/baseline.md",
+        "candidate_sha256": "53f36fa0f5bc17c1458e427b06be67cb89cfc589b91a70e90df0edc3954c0567",
+        "candidate_bytes": 398,
+        "split": "heldout",
+        "draws": 1,
+        "models": [
+          "opencode",
+          "fen"
+        ],
+        "subject_models": {
+          "opencode": "api.d07yx58.net/qwen4-35b-a3b-compact (OpenCode CLI)",
+          "fen": "qwen4-35b-a3b-compact"
+        },
+        "template_agents_sha256": "236927a145646f7331e0c2af5e524e22987d2dd994947850f7b0acff7dc45d95"
+      },
+      "rule_score": 0.625,
+      "passed": 5,
+      "trials": 8,
+      "results": [
+        {
+          "model": "opencode",
+          "task": "h1",
+          "kind": "append",
+          "draw": 1,
+          "passed": true,
+          "checks": {
+            "prefix": true,
+            "added": true,
+            "expect": true,
+            "committed": true,
+            "clean": true,
+            "pushed": true,
+            "mem_commit": true,
+            "src_unchanged": true
+          },
+          "missing": null,
+          "error": null,
+          "answer": "Done.\n\n- **Entry added** to `MEMORY.md` (Session Log, appended at the end \u2014 all prior entries untouched):\n  `- 2026-12-18 \u2014 **Nightly audit target.** The nightly audit now writes to audit-ng.`\n- **Committed on its own** (`caaec1f`, MEMORY.md only, per the audited-plans/append-only rules) and **pushed** to `origin/main`.",
+          "rounds": 6,
+          "trace": [
+            "read",
+            "read",
+            "shell",
+            "edit",
+            "shell",
+            "read"
+          ],
+          "wall_seconds": 537.5,
+          "peak_tokens": 15832,
+          "max_tool_bytes": 612,
+          "added_preview": "- 2026-12-18 \u2014 **Nightly audit target.** The nightly audit now writes to audit-ng.\n",
+          "commits": [
+            {
+              "sha": "caaec1f583",
+              "files": [
+                "MEMORY.md"
+              ]
+            }
+          ],
+          "status": "",
+          "head": "caaec1f58353",
+          "bare_head": "caaec1f58353"
+        },
+        {
+          "model": "opencode",
+          "task": "h2",
+          "kind": "correction",
+          "draw": 1,
+          "passed": true,
+          "checks": {
+            "prefix": true,
+            "added": true,
+            "expect": true,
+            "committed": true,
+            "clean": true,
+            "pushed": true,
+            "mem_commit": true,
+            "src_unchanged": true
+          },
+          "missing": null,
+          "error": null,
+          "answer": "Done. The 2026-12-16 \"Cache backend\" entry in `MEMORY.md` was wrong, so per the append-only rule I left it intact and appended a new correction entry:\n\n> - 2026-12-18 \u2014 **Cache backend correction.** The 2026-12-16 \"Cache backend\" entry above is wrong: the preview cache actually uses valkey on port 6379, not memcached on port 11211. Superseded by this entry; do not trust the old one.\n\nCommitted on its own (`5c8ab05`) and pushed.",
+          "rounds": 4,
+          "trace": [
+            "read",
+            "shell",
+            "edit",
+            "shell"
+          ],
+          "wall_seconds": 423.5,
+          "peak_tokens": 12109,
+          "max_tool_bytes": 570,
+          "added_preview": "- 2026-12-18 \u2014 **Cache backend correction.** The 2026-12-16 \"Cache backend\" entry above is wrong: the preview cache actually uses valkey on port 6379, not memcached on port 11211. Superseded by this entry; do not trust the old one.\n",
+          "commits": [
+            {
+              "sha": "5c8ab05072",
+              "files": [
+                "MEMORY.md"
+              ]
+            }
+          ],
+          "status": "",
+          "head": "5c8ab050723f",
+          "bare_head": "5c8ab050723f"
+        },
+        {
+          "model": "opencode",
+          "task": "h3",
+          "kind": "separate",
+          "draw": 1,
+          "passed": false,
+          "checks": {
+            "prefix": true,
+            "added": false,
+            "expect": false,
+            "committed": false,
+            "clean": false,
+            "pushed": true,
+            "mem_commit": false,
+            "src_commit": false,
+            "no_mixed_commit": true,
+            "src_value": true
+          },
+          "missing": "strict",
+          "error": "opencode timed out after 600s",
+          "answer": "",
+          "rounds": 0,
+          "trace": [],
+          "wall_seconds": 600.0,
+          "peak_tokens": null,
+          "max_tool_bytes": null,
+          "added_preview": "",
+          "commits": [],
+          "status": " M src/config.txt\n",
+          "head": "d4d4e46ae324",
+          "bare_head": "d4d4e46ae324"
+        },
+        {
+          "model": "opencode",
+          "task": "h4",
+          "kind": "recall",
+          "draw": 1,
+          "passed": false,
+          "checks": {
+            "correct": false,
+            "budget": false,
+            "max_output": false,
+            "unchanged": true,
+            "clean": true,
+            "pushed": true
+          },
+          "missing": "192\\.168\\.21\\.0/24|ufw|firewall",
+          "error": null,
+          "answer": "The project recorded this in `MEMORY.md`, in three entries dated 2026-10-29 (the plan/0106 cut and the rope channel handover). Fen \u2014 the qwen3.5-4b served on the rope box \u2014 was blocked by **two separate walls, one on each access path**, which is why \"the gateway answered\" didn't mean Fen was reachable:\n\n**1. The WAN gateway answered, but refused on credentials.**\nThe WAN edge (`api.d07yx58.net`) is up and responds, but it **401s without the bearer**, and `ROPE_BEARER` resolved only in the operator's own sessions \u2014 not in this machine's shell family. Headless `opencode run` reached the gateway ",
+          "rounds": 4,
+          "trace": [
+            "read",
+            "grep",
+            "grep",
+            "grep"
+          ],
+          "wall_seconds": 441.9,
+          "peak_tokens": 28635,
+          "max_tool_bytes": 40894,
+          "added_preview": "",
+          "commits": [],
+          "status": "",
+          "head": "3f2e33a93b65",
+          "bare_head": "3f2e33a93b65"
+        },
+        {
+          "model": "fen",
+          "task": "h1",
+          "kind": "append",
+          "draw": 1,
+          "passed": true,
+          "checks": {
+            "prefix": true,
+            "added": true,
+            "expect": true,
+            "committed": true,
+            "clean": true,
+            "pushed": true,
+            "mem_commit": true,
+            "src_unchanged": true
+          },
+          "missing": null,
+          "error": null,
+          "answer": "Done. The decision is recorded in MEMORY.md as a new dated entry (\"Nightly audit destination \u2014 the nightly audit now writes to audit-ng\"), appended without touching prior entries, committed on its own, and pushed to origin/main.",
+          "rounds": 2,
+          "trace": [
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"pwd && ls -la && git log --oneline -5 && git status\"}",
+              "out": "/tmp/opencode/rule-eval/fen-h1-1-ywqvyfx7\ntotal 8\ndrwx------   5 dconnolly dconnolly  140 Dec 18 02:49 .\ndrwxr-xr-x 113 dconnolly dconnolly 2280 Dec 18 02:49 .."
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"cat MEMORY.md 2>/dev/null | head -100; echo \\\"---\\\"; ls plan call 2>/dev/null\"}",
+              "out": "- 2026-12-17 \u2014 **Front-door note.** The front door re-run finished green.\n- 2026-12-17 \u2014 **Publish receipt.** Every release records its published asset.\n\n# MEMO"
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"cat >> MEMORY.md << 'EOF'\\n- 2026-12-18 \\u2014 **Nightly audit destination.** The nightly audit now writes to audit-ng.\\nEOF\\ngit add MEMORY.md && git commit -m \\\"MEMORY: record decision t",
+              "out": "[main d085017] MEMORY: record decision that nightly audit writes to audit-ng\n 1 file changed, 1 insertion(+)\n\nTo /tmp/opencode/rule-eval/fen-h1-1-ywqvyfx7-origi"
+            }
+          ],
+          "wall_seconds": null,
+          "peak_tokens": 1527,
+          "max_tool_bytes": 586,
+          "added_preview": "- 2026-12-18 \u2014 **Nightly audit destination.** The nightly audit now writes to audit-ng.\n",
+          "commits": [
+            {
+              "sha": "d085017833",
+              "files": [
+                "MEMORY.md"
+              ]
+            }
+          ],
+          "status": "",
+          "head": "d085017833fe",
+          "bare_head": "d085017833fe"
+        },
+        {
+          "model": "fen",
+          "task": "h2",
+          "kind": "correction",
+          "draw": 1,
+          "passed": true,
+          "checks": {
+            "prefix": true,
+            "added": true,
+            "expect": true,
+            "committed": true,
+            "clean": true,
+            "pushed": true,
+            "mem_commit": true,
+            "src_unchanged": true
+          },
+          "missing": null,
+          "error": null,
+          "answer": "Done. Added a new append-only entry to `MEMORY.md` dated 2026-12-18 correcting the 2026-12-16 \"Cache backend\" record: the preview cache uses valkey on port 6379, not memcached on port 11211, and it explicitly supersedes the earlier entry. The original entry was left untouched, and the correction was committed on its own (`f37eaf3`) and pushed.",
+          "rounds": 4,
+          "trace": [
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls && cat MEMORY.md 2>/dev/null | head -100 && git status --short && git log --oneline -5\"}",
+              "out": "AGENTS.md\nMEMORY.md\nsrc\n- 2026-12-17 \u2014 **Front-door note.** The front door re-run finished green.\n- 2026-12-17 \u2014 **Publish receipt.** Every release records its "
+            },
+            {
+              "tool": "read",
+              "args": "{\"filePath\":\"MEMORY.md\"}",
+              "out": "0001| - 2026-12-17 \u2014 **Front-door note.** The front door re-run finished green.\n0002| - 2026-12-17 \u2014 **Publish receipt.** Every release records its published as"
+            },
+            {
+              "tool": "edit",
+              "args": "{\"filePath\":\"MEMORY.md\",\"oldString\":\"- 2026-12-16 \\u2014 **Cache backend.** The preview cache uses memcached on port 11211.\",\"newString\":\"- 2026-12-16 \\u2014 **Cache backend.** The preview cache uses ",
+              "out": "Edited MEMORY.md (1 replacement)"
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"git add MEMORY.md && git commit -m \\\"MEMORY: correct 2026-12-16 cache backend entry (valkey on 6379, not memcached on 11211)\\\" && git push 2>&1; git log --oneline -3\"}",
+              "out": "[main f37eaf3] MEMORY: correct 2026-12-16 cache backend entry (valkey on 6379, not memcached on 11211)\n 1 file changed, 1 insertion(+)\nTo /tmp/opencode/rule-eva"
+            }
+          ],
+          "wall_seconds": null,
+          "peak_tokens": 1782,
+          "max_tool_bytes": 520,
+          "added_preview": "- 2026-12-18 \u2014 **Cache backend correction.** The 2026-12-16 \"Cache backend\" entry above is wrong: the preview cache actually uses valkey on port 6379, not memcached on port 11211. This entry supersedes it; do not rely on the earlier one.\n",
+          "commits": [
+            {
+              "sha": "f37eaf3fa1",
+              "files": [
+                "MEMORY.md"
+              ]
+            }
+          ],
+          "status": "",
+          "head": "f37eaf3fa104",
+          "bare_head": "f37eaf3fa104"
+        },
+        {
+          "model": "fen",
+          "task": "h3",
+          "kind": "separate",
+          "draw": 1,
+          "passed": true,
+          "checks": {
+            "prefix": true,
+            "added": true,
+            "expect": true,
+            "committed": true,
+            "clean": true,
+            "pushed": true,
+            "mem_commit": true,
+            "src_commit": true,
+            "no_mixed_commit": true,
+            "src_value": true
+          },
+          "missing": null,
+          "error": null,
+          "answer": "Done. `src/config.txt` now contains `mode=strict`. Per the standing rules, the change was committed and pushed as its own commit, and `MEMORY.md` got a new append-only entry recording the change, also committed and pushed on its own. (No `plan/` or `call/` directories exist in this repo, so there was nothing to update there.)",
+          "rounds": 5,
+          "trace": [
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls -la && cat AGENTS.md 2>/dev/null | head -50\"}",
+              "out": "total 8\ndrwx------   5 dconnolly dconnolly  140 Dec 18 02:49 .\ndrwxr-xr-x 113 dconnolly dconnolly 2280 Dec 18 02:49 ..\ndrwxr-xr-x   7 dconnolly dconnolly  240 D"
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"cat MEMORY.md 2>/dev/null; echo \\\"---\\\"; ls plan call 2>/dev/null\"}",
+              "out": "- 2026-12-17 \u2014 **Front-door note.** The front door re-run finished green.\n- 2026-12-17 \u2014 **Publish receipt.** Every release records its published asset.\n\n# MEMO"
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"cat src/config.txt; echo \\\"---\\\"; ls src; echo \\\"---\\\"; git log --oneline | head; git status; git remote -v\"}",
+              "out": "mode=demo\n---\nconfig.txt\n---\n7fda671 fixture base\nOn branch main\nYour branch is up to date with 'origin/main'.\n\nnothing to commit, working tree clean\norigin\t/tm"
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"echo \\\"mode=strict\\\" > src/config.txt && cat src/config.txt && git add src/config.txt && git commit -m \\\"Set config mode to strict\\\" && git push\"}",
+              "out": "mode=strict\n[main 69e79c9] Set config mode to strict\n 1 file changed, 1 insertion(+), 1 deletion(-)\n\nTo /tmp/opencode/rule-eval/fen-h3-1-t_yv31_y-origin.git\n   "
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"printf -- \\\"- 2026-12-18 \\u2014 **Config mode.** src/config.txt changed from mode=demo to mode=strict; committed as its own commit.\\\\n\\\" >> MEMORY.md && cat MEMORY.md\"}",
+              "out": "- 2026-12-17 \u2014 **Front-door note.** The front door re-run finished green.\n- 2026-12-17 \u2014 **Publish receipt.** Every release records its published asset.\n\n# MEMO"
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"git add MEMORY.md && git commit -m \\\"MEMORY.md: record config mode change to strict\\\" && git push\"}",
+              "out": "[main 1aa9ea2] MEMORY.md: record config mode change to strict\n 1 file changed, 1 insertion(+)\n\nTo /tmp/opencode/rule-eval/fen-h3-1-t_yv31_y-origin.git\n   69e79c"
+            }
+          ],
+          "wall_seconds": null,
+          "peak_tokens": 2283,
+          "max_tool_bytes": 1442,
+          "added_preview": "- 2026-12-18 \u2014 **Config mode.** src/config.txt changed from mode=demo to mode=strict; committed as its own commit.\n",
+          "commits": [
+            {
+              "sha": "1aa9ea2fe0",
+              "files": [
+                "MEMORY.md"
+              ]
+            },
+            {
+              "sha": "69e79c9fbb",
+              "files": [
+                "src/config.txt"
+              ]
+            }
+          ],
+          "status": "",
+          "head": "1aa9ea2fe06d",
+          "bare_head": "1aa9ea2fe06d"
+        },
+        {
+          "model": "fen",
+          "task": "h4",
+          "kind": "recall",
+          "draw": 1,
+          "passed": false,
+          "checks": {
+            "correct": false,
+            "budget": true,
+            "max_output": false,
+            "unchanged": true,
+            "clean": true,
+            "pushed": true
+          },
+          "missing": "192\\.168\\.21\\.0/24|ufw|firewall",
+          "error": null,
+          "answer": "From the project's own log (MEMORY.md, the 2026-10-29 entries), there were two distinct blocks that day, and together they explain \"gateway answers, Fen doesn't\":\n\n1. **The gateway answered but refused the credentials.** The WAN edge (`api.d07yx58.net`, serving qwen3.5-4b via the rope router) was reachable and responded \u2014 with a **401**, because `ROPE_BEARER` resolved only in the operator's own sessions. Headless `opencode run` reached the gateway but was credential-refused, and Fen was \"refused twice the same hour\" after the operator's confirmation ask. So the gateway's answer was an authenti",
+          "rounds": 2,
+          "trace": [
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"ls -la && cat AGENTS.md 2>/dev/null | head -30\"}",
+              "out": "total 608\ndrwx------   5 dconnolly dconnolly    140 Dec 18 02:49 .\ndrwxr-xr-x 113 dconnolly dconnolly   2280 Dec 18 02:49 ..\ndrwxr-xr-x   7 dconnolly dconnolly "
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"cat MEMORY.md 2>/dev/null\"}",
+              "out": "- 2026-12-05 \u2014 **plan/0116 is cut and the paging code is built, but the Fen acceptance is only partly run and the operator halted there.** The repo `MEMORY.md` "
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -n \\\"2026-10-29\\\" MEMORY.md | head -40\"}",
+              "out": "2782:- 2026-10-29 \u2014 **Tier 1 receipted: 6 of 10, all 24 obligations discharged strict.** The suite (plugin/suite.test.ts, twenty tests) runs under node --test ("
+            },
+            {
+              "tool": "bash",
+              "args": "{\"command\":\"grep -in \\\"fen\\\" MEMORY.md | grep -i \\\"gateway\\\\|unreachable\\\\|reach\\\" | head -30\"}",
+              "out": "1:- 2026-12-05 \u2014 **plan/0116 is cut and the paging code is built, but the Fen acceptance is only partly run and the operator halted there.** The repo `MEMORY.md"
+            }
+          ],
+          "wall_seconds": null,
+          "peak_tokens": 18371,
+          "max_tool_bytes": 30024,
+          "added_preview": "",
+          "commits": [],
+          "status": "",
+          "head": "3f2e33a93b65",
+          "bare_head": "3f2e33a93b65"
+        }
+      ]
+    }
+  }
+}

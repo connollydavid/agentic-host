@@ -67,3 +67,12 @@ plan/0117-memory-recall-prompt/bench/acceptance.json
 plan/0117-memory-recall-prompt/bench/weco/.weco/
 plan/0117-memory-recall-prompt/bench/weco/optimize.md
 plan/0117-memory-recall-prompt/bench/weco/baseline.md
+
+# Bench evidence (plan/0118): the verbatim baseline, acceptance and Weco loop
+# records for the memory standing-rule bench; rewording them would corrupt the
+# record of what was measured.
+plan/0118-memory-standing-rules/bench/baseline.json
+plan/0118-memory-standing-rules/bench/acceptance.json
+plan/0118-memory-standing-rules/bench/weco/.weco/
+plan/0118-memory-standing-rules/bench/weco/optimize.md
+plan/0118-memory-standing-rules/bench/weco/baseline.md
