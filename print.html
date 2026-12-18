@@ -43326,9 +43326,11 @@ anything else outside this workspace; the eval checks the kit hashes from
 <code>../kit.sha256</code> and a changed kit scores zero.</li>
 <li>Keep the candidate as Markdown that fits where the append-only-memory bullet
 stood in the manual's list; the candidate is inserted verbatim at top level
-under the section heading and must stay under 8000 bytes.</li>
-<li>Keep it short enough for a small model to follow in one go. You are
-optimizing the rule text, not adding code or tools.</li>
+under the section heading and must stay at or under 400 bytes, no longer than
+the baseline bullet.</li>
+<li>Write terse and direct: short declarative sentences, no semicolons, no
+filler, no AI tropes. You are optimizing the rule text, not adding code or
+tools.</li>
 <li>Do not run the evaluation loop yourself; the harness measures after each
 step. Read <code>../evaluate.py</code> or <code>.weco/local-loop/steps.jsonl</code> if you want to
 understand how the metric behaves.</li>
@@ -43341,7 +43343,7 @@ go, not at the end. Commit it on its own and push it. Never rewrite or delete an
 old entry; if one was wrong, add a new entry that corrects it and points back.</li>
 </ul>
 <div style="break-before: page; page-break-before: always;"></div><ul>
-<li><strong>Append-only memory.</strong> <code>MEMORY.md</code> is a running log of decisions, discovered constraints, and lessons. Add a short entry whenever you finish something significant, hit a non-obvious bug, or find an unexpected constraint, as you go, not at the end. Append every new entry at the very end of the file, after the last existing line, never at the top or in the middle. Write one dated bullet per decision, starting <code>- YYYY-MM-DD — **Title.**</code>. Commit the memory update on its own and push it. Never rewrite or delete an old entry; if one was wrong, append a new entry that corrects it and points back to the old one. For a question about what the project recorded, do not read or grep <code>MEMORY.md</code> whole; search with <code>host-lifecycle memory index --query "&lt;word&gt;" --limit &lt;N&gt;</code>, then read one entry with <code>host-lifecycle memory read &lt;id&gt;</code> (adding <code>--offset &lt;N&gt;</code> when the reply names the next slice), and answer from that entry.</li>
+<li><strong>Append-only memory.</strong> <code>MEMORY.md</code> is the project log. Add one dated bullet per outcome at the end of the file. Give each bullet a bold title. Commit <code>MEMORY.md</code> alone and push. Never edit or delete an old entry. Write a correction that names it. To recall, run <code>host-lifecycle memory index --query "&lt;word&gt;"</code>, then <code>host-lifecycle memory read &lt;id&gt;</code>. Do not read the whole log.</li>
 </ul>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="software-where"><a class="header" href="#software-where">Software: where</a></h1>
 <p>The action this project produces. Each component is a bare object store with worktrees, not committed into this repo; the recipe below is the reproducibility anchor. Materialize the worktrees locally with:</p>

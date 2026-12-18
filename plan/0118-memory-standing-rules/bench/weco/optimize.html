@@ -175,7 +175,7 @@
                 <div id="content" class="content">
                     <main>
                         <ul>
-<li><strong>Append-only memory.</strong> <code>MEMORY.md</code> is a running log of decisions, discovered constraints, and lessons. Add a short entry whenever you finish something significant, hit a non-obvious bug, or find an unexpected constraint, as you go, not at the end. Append every new entry at the very end of the file, after the last existing line, never at the top or in the middle. Write one dated bullet per decision, starting <code>- YYYY-MM-DD — **Title.**</code>. Commit the memory update on its own and push it. Never rewrite or delete an old entry; if one was wrong, append a new entry that corrects it and points back to the old one. For a question about what the project recorded, do not read or grep <code>MEMORY.md</code> whole; search with <code>host-lifecycle memory index --query "&lt;word&gt;" --limit &lt;N&gt;</code>, then read one entry with <code>host-lifecycle memory read &lt;id&gt;</code> (adding <code>--offset &lt;N&gt;</code> when the reply names the next slice), and answer from that entry.</li>
+<li><strong>Append-only memory.</strong> <code>MEMORY.md</code> is the project log. Add one dated bullet per outcome at the end of the file. Give each bullet a bold title. Commit <code>MEMORY.md</code> alone and push. Never edit or delete an old entry. Write a correction that names it. To recall, run <code>host-lifecycle memory index --query "&lt;word&gt;"</code>, then <code>host-lifecycle memory read &lt;id&gt;</code>. Do not read the whole log.</li>
 </ul>
 
                     </main>
