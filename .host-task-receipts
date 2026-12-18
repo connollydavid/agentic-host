@@ -1912,3 +1912,11 @@
     evidence = baseline.json: baseline dev 0.6250 (5/8), heldout 0.6250 (5/8) on OpenCode and Fen
     tool = host-lifecycle@0.68.0
     recorded = 2026-12-18
+
+[receipt "plan/0118#baseline"]
+    disposition = done
+    verify = plan/0118-memory-standing-rules/bench/baseline.json records the current canonical rule on the dev and held-out tasks for both subjects, one draw per task
+    inputs = plan/0118-memory-standing-rules/bench/baseline.json
+    evidence = baseline.json: baseline dev 0.6250 (5/8), heldout 0.5000 (4/8) on OpenCode and Fen with reasoning disabled
+    tool = host-lifecycle@0.68.0
+    recorded = 2026-12-18
