@@ -43246,10 +43246,11 @@ the appended text, corrections naming both the corrected and old fact, the
 working tree clean and pushed to origin, a memory-only commit, and for the
 split task a separate source commit; the recall task passes when the answer
 matches, the peak prompt is at most 20000 tokens, no tool result exceeds 16384
-bytes, and the tree is unchanged and clean. Acceptance bar: <code>rule_score</code> at
-least 0.75 (6 of 8) and strictly above the held-out baseline. The optimizer is
-expected to edit only the candidate text; <code>kit.sha256</code> covers the bench
-harness and tasks.</p>
+bytes, and the tree is unchanged and clean. The candidate is capped at 400
+bytes, no longer than the baseline bullet, and is written terse: short direct
+sentences, no semicolons, no filler. Acceptance bar: <code>rule_score</code> at least 0.75
+(6 of 8) and strictly above the held-out baseline. The optimizer is expected to
+edit only the candidate text; <code>kit.sha256</code> covers the bench harness and tasks.</p>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="the-memory-standing-rule-bench"><a class="header" href="#the-memory-standing-rule-bench">The memory standing-rule bench</a></h1>
 <p><code>optimize.md</code> is the <strong>standing rule text</strong> for an agentic project's manual. It
 replaces the current bullet that starts <code>- **Append-only memory.**</code> inside
