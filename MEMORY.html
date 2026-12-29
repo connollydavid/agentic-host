@@ -3318,6 +3318,9 @@ host install mode (cosign), Fen acceptance on the built oneshot/resolve paths.</
 <li>
 <p>2026-12-29 — <strong>The gateway's serving degraded further: both qwen4 backends now fail, and the plan/0118 bench subjects moved to <code>glm-5.3-flash-maya-m-derisked</code>.</strong> <code>qwen4-35b-a3b-compact</code> and <code>qwen4</code> return instant 500s ("upstream internal error", route-level, not load), <code>qwen3.8-flash-next*</code> still 404s (down since 2026-12-17), and only the GLM lane answers (<code>glm-5.3-flash</code> and <code>glm-5.3-flash-maya-m-derisked</code>, the latter 2.5s on a trivial call); <code>evaluate.py</code>'s <code>OPENCODE_CONFIG</code> and <code>FEN_MODEL</code> default moved to the derisked model with reasoning off, the baseline was re-measured under that protocol, and the README records the switch. Since <code>cast/fen.md</code> realizes Fen as the weakest working model the serving offers, the operator is owed a direction on Fen's next realization once the outage ends or the derisked lane is accepted.</p>
 </li>
+<li>
+<p>2026-12-29 — <strong>Weco's local loop crashes under a non-blocking stdout: <code>opencode_bridge.py:78</code> writes each event to <code>sys.stdout</code> and raises <code>BlockingIOError [Errno 11]</code> when one large <code>tool_use</code> event overflows the capture pipe, killing the loop before <code>report.json</code> is written.</strong> The fix is to redirect the command's stdout to a regular file (<code>&gt; log 2&gt;&amp;1</code>); then bridge writes block on disk and cannot fail with EAGAIN. The plan/0118 step-0 candidate had already scored 1.0000 on dev (and held-out 8/8, accepted) before the crash, and <code>report.json</code> would otherwise have to be reconstructed from <code>steps.jsonl</code>.</p>
+</li>
 </ul>
 
                     </main>
