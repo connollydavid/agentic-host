@@ -25,9 +25,10 @@ the placement rule explicit and survive a fresh session.
    append-only-memory section; the candidate rule replaces the exact
    `- **Append-only memory.**` bullet. Two subject runners score the same
    tasks: OpenCode's agent loop (the installed `opencode` CLI routed by project
-   config to the gateway's `qwen4-35b-a3b-compact` model, since the shared GLM
-   resource timed out) and Fen (`qwen4-35b-a3b-compact` through the gateway with
-   `bash`, `read`, `write`, `edit`). Mechanical checks verify the old `MEMORY.md` bytes
+   config to the gateway's `glm-5.3-flash-maya-m-derisked` model, since both
+   qwen4 backends began returning 500s at the gateway) and Fen
+   (`glm-5.3-flash-maya-m-derisked` through the gateway with `bash`, `read`,
+   `write`, `edit`). Mechanical checks verify the old `MEMORY.md` bytes
    are preserved as a prefix, the new entry sits after them, the required facts
    are present, corrections point back, the tree is clean and pushed, and the
    memory update is a commit of its own; recall tasks use the real log and
@@ -80,9 +81,10 @@ section; the baseline candidate is that bullet verbatim from host-template
 commit `a1f5b79`. The fixture pins that manual excerpt in `evaluate.py` and
 rebuilds a fresh git repository per trial with its own bare origin. The
 subjects are OpenCode's agent loop through the installed `opencode` CLI,
-routed by project config to the gateway's `qwen4-35b-a3b-compact` model with
-reasoning disabled so the agent loop stays inside the bench timeout, and Fen
-(`qwen4-35b-a3b-compact`) through the gateway; the optimizer is Weco's local
+routed by project config to the gateway's `glm-5.3-flash-maya-m-derisked`
+model with reasoning disabled so the agent loop stays inside the bench
+timeout, and Fen (`glm-5.3-flash-maya-m-derisked`) through the gateway; the
+optimizer is Weco's local
 loop driving OpenCode and edits only
 `plan/0118-memory-standing-rules/bench/weco/optimize.md`. One variable changes
 at a time: the candidate rule text against the same fixture, tasks, tools and
