@@ -51,8 +51,8 @@ Each trial runs the same fixture on both subjects:
 
 - **opencode**: the installed `opencode` CLI with its agent loop, started
   headlessly in the fixture directory and routed by project config to the
-  gateway's `qwen4-35b-a3b-compact` model with reasoning disabled;
-- **fen**: `qwen4-35b-a3b-compact` through the gateway, with `bash`, `read`,
+  gateway's `glm-5.3-flash-maya-m-derisked` model with reasoning disabled;
+- **fen**: `glm-5.3-flash-maya-m-derisked` through the gateway, with `bash`, `read`,
   `write`, `edit` tools.
 
 The metric is **`rule_score`**: the fraction of trials that pass over the four

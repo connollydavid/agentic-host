@@ -33,7 +33,7 @@ from pathlib import Path
 BENCH = Path(__file__).resolve().parent
 REPO = BENCH.parents[2]
 
-FEN_MODEL = os.environ.get("FEN_MODEL", "qwen4-35b-a3b-compact")
+FEN_MODEL = os.environ.get("FEN_MODEL", "glm-5.3-flash-maya-m-derisked")
 ENDPOINT = os.environ.get("FEN_ENDPOINT", "https://api.d07yx58.net/v1/chat/completions")
 TOKEN = os.environ.get("FEN_TOKEN") or os.environ.get("ROPE_BEARER") or ""
 EVAL_ROOT = Path(os.environ.get("RULE_EVAL_ROOT", "/tmp/opencode/rule-eval"))
@@ -94,7 +94,7 @@ INITIAL_SRC = "mode=demo\n"
 # project config, while keeping the installed OpenCode CLI and its agent loop.
 OPENCODE_CONFIG = """{
   "$schema": "https://opencode.ai/config.json",
-  "model": "api.d07yx58.net/qwen4-35b-a3b-compact",
+  "model": "api.d07yx58.net/glm-5.3-flash-maya-m-derisked",
   "provider": {
     "api.d07yx58.net": {
       "npm": "@ai-sdk/openai-compatible",
@@ -104,8 +104,8 @@ OPENCODE_CONFIG = """{
         "apiKey": "{env:ROPE_BEARER}"
       },
       "models": {
-        "qwen4-35b-a3b-compact": {
-          "name": "Qwen4 compact",
+        "glm-5.3-flash-maya-m-derisked": {
+          "name": "GLM derisked",
           "reasoning": false,
           "limit": {"context": 131072, "output": 16384}
         }
@@ -800,7 +800,7 @@ def main() -> int:
             "candidate_sha256": hashlib.sha256(candidate.encode()).hexdigest(),
             "candidate_bytes": len(candidate.encode("utf-8")),
             "split": args.split, "draws": args.draws, "models": models,
-            "subject_models": {"opencode": "api.d07yx58.net/qwen4-35b-a3b-compact (OpenCode CLI)", "fen": FEN_MODEL},
+            "subject_models": {"opencode": "api.d07yx58.net/glm-5.3-flash-maya-m-derisked (OpenCode CLI)", "fen": FEN_MODEL},
             "template_agents_sha256": TEMPLATE_AGENTS_SHA256,
         }
         Path(args.out).write_text(json.dumps(
