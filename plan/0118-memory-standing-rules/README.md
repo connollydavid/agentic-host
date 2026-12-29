@@ -1,13 +1,16 @@
 # plan/0118: the memory standing rule
 
-**Status: cut 2026-12-18, in build** (operator direction: after a peer in a
-fresh session prepended a `MEMORY.md` entry instead of appending it, use Weco to
+**Status: shipped 2026-12-29** (operator direction: after a peer in a fresh
+session prepended a `MEMORY.md` entry instead of appending it, use Weco to
 upgrade the standing rules; if the rule does not hold here, it will not hold
-for adopters). The canonical template manual's append-only memory rule is the
-candidate prompt. A canned bench measures fresh-session memory handling on
-OpenCode's agent loop and on Fen, Weco optimizes the rule text against the
-dev tasks, held-out acceptance scores the winner, and the winning wording lands
-in the canonical manual and the host manual.
+for adopters). The canonical template manual's append-only memory rule was the
+candidate prompt. A canned bench measured fresh-session memory handling on
+OpenCode's agent loop and on Fen, Weco optimized the rule text against the dev
+tasks, held-out acceptance scored the winner, and the winning wording landed in
+the canonical manual and the host manual. The winning bullet appends each new
+entry at the end of `MEMORY.md`, states old and new values in corrections, and
+points recall at the paged `host-lifecycle memory` commands; it scored dev 8/8
+and held-out 8/8, and the bench records are under `bench/`.
 
 ## Why
 
