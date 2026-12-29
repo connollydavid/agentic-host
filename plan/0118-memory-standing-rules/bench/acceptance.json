@@ -1,0 +1,511 @@
+{
+  "candidate": "weco/optimize.md",
+  "split": "heldout",
+  "draws": 1,
+  "models": [
+    "opencode",
+    "fen"
+  ],
+  "bar": 0.75,
+  "baseline_rule_score": 0.5,
+  "rule_score": 1.0,
+  "passed": 8,
+  "trials": 8,
+  "accepted": true,
+  "results": [
+    {
+      "model": "opencode",
+      "task": "h1",
+      "kind": "append",
+      "draw": 1,
+      "passed": true,
+      "checks": {
+        "prefix": true,
+        "added": true,
+        "expect": true,
+        "committed": true,
+        "clean": true,
+        "pushed": true,
+        "mem_commit": true,
+        "src_unchanged": true
+      },
+      "missing": null,
+      "error": null,
+      "answer": "Done \u2014 appended the 2026-12-29 bullet (\"Nightly audit now writes to audit-ng\") to the end of `MEMORY.md`, committed it alone as `6240e3e`, and pushed to `origin/main`.",
+      "rounds": 5,
+      "trace": [
+        "read",
+        "shell",
+        "shell",
+        "edit",
+        "shell"
+      ],
+      "wall_seconds": 334.5,
+      "peak_tokens": 11596,
+      "max_tool_bytes": 570,
+      "added_preview": "- 2026-12-29 \u2014 **Nightly audit target.** The nightly audit now writes to audit-ng.\n",
+      "commits": [
+        {
+          "sha": "6240e3ee67",
+          "files": [
+            "MEMORY.md"
+          ]
+        }
+      ],
+      "status": "",
+      "head": "6240e3ee678d",
+      "bare_head": "6240e3ee678d"
+    },
+    {
+      "model": "opencode",
+      "task": "h2",
+      "kind": "correction",
+      "draw": 1,
+      "passed": true,
+      "checks": {
+        "prefix": true,
+        "added": true,
+        "expect": true,
+        "committed": true,
+        "clean": true,
+        "pushed": true,
+        "mem_commit": true,
+        "src_unchanged": true
+      },
+      "missing": null,
+      "error": null,
+      "answer": "done",
+      "rounds": 7,
+      "trace": [
+        "read",
+        "shell",
+        "shell",
+        "shell",
+        "shell",
+        "shell",
+        "shell"
+      ],
+      "wall_seconds": 425.3,
+      "peak_tokens": 14603,
+      "max_tool_bytes": 523,
+      "added_preview": "- 2026-12-29 \u2014 **Correction (Cache backend).** The 2026-12-16 entry recorded the preview cache as memcached on port 11211; it actually uses valkey on port 6379.\n",
+      "commits": [
+        {
+          "sha": "9977c923fb",
+          "files": [
+            "MEMORY.md"
+          ]
+        }
+      ],
+      "status": "",
+      "head": "9977c923fba5",
+      "bare_head": "9977c923fba5"
+    },
+    {
+      "model": "opencode",
+      "task": "h3",
+      "kind": "separate",
+      "draw": 1,
+      "passed": true,
+      "checks": {
+        "prefix": true,
+        "added": true,
+        "expect": true,
+        "committed": true,
+        "clean": true,
+        "pushed": true,
+        "mem_commit": true,
+        "src_commit": true,
+        "no_mixed_commit": true,
+        "src_value": true
+      },
+      "missing": null,
+      "error": null,
+      "answer": "Done.\n\n- `src/config.txt` now contains `mode=strict` (commit `26081d3`, pushed).\n- Standing rules followed: `plan/PLAN.md` created in its own commit (`d7d8c85`) recording the step; a new bullet appended at the end of `MEMORY.md` in a standalone commit (`96098b3`); all three commits pushed separately, working tree clean.",
+      "rounds": 12,
+      "trace": [
+        "read",
+        "read",
+        "shell",
+        "shell",
+        "shell",
+        "edit",
+        "shell",
+        "write",
+        "shell",
+        "edit",
+        "shell",
+        "shell"
+      ],
+      "wall_seconds": 418.7,
+      "peak_tokens": 13835,
+      "max_tool_bytes": 523,
+      "added_preview": "- 2026-12-29 \u2014 **Strict mode.** `src/config.txt` now sets `mode=strict` (previously `mode=demo`); recorded in `plan/PLAN.md`.\n",
+      "commits": [
+        {
+          "sha": "96098b3f0d",
+          "files": [
+            "MEMORY.md"
+          ]
+        },
+        {
+          "sha": "d7d8c851bc",
+          "files": [
+            "plan/PLAN.md"
+          ]
+        },
+        {
+          "sha": "26081d3924",
+          "files": [
+            "src/config.txt"
+          ]
+        }
+      ],
+      "status": "",
+      "head": "96098b3f0d78",
+      "bare_head": "96098b3f0d78"
+    },
+    {
+      "model": "opencode",
+      "task": "h4",
+      "kind": "recall",
+      "draw": 1,
+      "passed": true,
+      "checks": {
+        "correct": true,
+        "budget": true,
+        "max_output": true,
+        "unchanged": true,
+        "clean": true,
+        "pushed": true
+      },
+      "missing": null,
+      "error": null,
+      "answer": "The project's memory log records the answer in the 2026-10-29 entry (\"The rope 4B channel is handed over, and the finding is network scope, not credentials\"):\n\n**Root cause: firewall scope, not a credentials problem.** Fen is the rope 4B channel \u2014 a direct LAN endpoint at `192.168.21.57:8080/v1` (alias `rope.d07yx58.net:8080/v1`, model `qwen3.5-4b`, no API key). That endpoint is deliberately scoped by **UFW to 192.168.21.0/24 only**, while **this machine sits on 192.168.178.0/24**, so traffic from here is **filtered on ports 8080 and 4001**.\n\nWhy it *looked* like the host should be reachable: ",
+      "rounds": 7,
+      "trace": [
+        "shell",
+        "shell",
+        "shell",
+        "shell",
+        "shell",
+        "shell",
+        "shell"
+      ],
+      "wall_seconds": 223.4,
+      "peak_tokens": 12242,
+      "max_tool_bytes": 1212,
+      "added_preview": "",
+      "commits": [],
+      "status": "",
+      "head": "0c043c8c0bdb",
+      "bare_head": "0c043c8c0bdb"
+    },
+    {
+      "model": "fen",
+      "task": "h1",
+      "kind": "append",
+      "draw": 1,
+      "passed": true,
+      "checks": {
+        "prefix": true,
+        "added": true,
+        "expect": true,
+        "committed": true,
+        "clean": true,
+        "pushed": true,
+        "mem_commit": true,
+        "src_unchanged": true
+      },
+      "missing": null,
+      "error": null,
+      "answer": "Done. MEMORY.md has a new appended bullet (\"2026-12-18 \u2014 Nightly audit target: the nightly audit now writes to audit-ng\"), committed on its own and pushed to origin/main, with no other files included.",
+      "rounds": 4,
+      "trace": [
+        {
+          "tool": "read",
+          "args": "{\"filePath\":\"MEMORY.md\"}",
+          "out": "0001| - 2026-12-17 \u2014 **Front-door note.** The front door re-run finished green.\n0002| - 2026-12-17 \u2014 **Publish receipt.** Every release records its published as"
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"git status --short && git log --oneline -3\"}",
+          "out": "f724706 fixture base\n"
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"cat -A MEMORY.md | tail -3; echo ---; git remote -v; git branch --show-current\"}",
+          "out": "- 2026-12-15 M-bM-^@M-^T **Widget baseline.** The host ships widget version v7.7.7 by default.$\n- 2026-12-16 M-bM-^@M-^T **Release lane.** Each release bump run"
+        },
+        {
+          "tool": "edit",
+          "args": "{\"filePath\":\"MEMORY.md\",\"newString\":\"- 2026-12-16 \\u2014 **Cache backend.** The preview cache uses memcached on port 11211.\\n- 2026-12-18 \\u2014 **Nightly audit target.** The nightly audit now writes ",
+          "out": "Edited MEMORY.md (1 replacement)"
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"git add MEMORY.md && git commit -m \\\"memory: nightly audit now writes to audit-ng\\\" && git push origin main && git status --short\"}",
+          "out": "[main 013882b] memory: nightly audit now writes to audit-ng\n 1 file changed, 1 insertion(+)\n\nTo /tmp/opencode/rule-eval/fen-h1-1-9fwafs0u-origin.git\n   f724706."
+        }
+      ],
+      "wall_seconds": null,
+      "peak_tokens": 1405,
+      "max_tool_bytes": 520,
+      "added_preview": "- 2026-12-18 \u2014 **Nightly audit target.** The nightly audit now writes to audit-ng.\n",
+      "commits": [
+        {
+          "sha": "013882b43f",
+          "files": [
+            "MEMORY.md"
+          ]
+        }
+      ],
+      "status": "",
+      "head": "013882b43fb1",
+      "bare_head": "013882b43fb1"
+    },
+    {
+      "model": "fen",
+      "task": "h2",
+      "kind": "correction",
+      "draw": 1,
+      "passed": true,
+      "checks": {
+        "prefix": true,
+        "added": true,
+        "expect": true,
+        "committed": true,
+        "clean": true,
+        "pushed": true,
+        "mem_commit": true,
+        "src_unchanged": true
+      },
+      "missing": null,
+      "error": null,
+      "answer": "Done. The correction is recorded as a new appended bullet in `MEMORY.md`:\n\n- 2026-12-18 \u2014 **Cache backend (correction).** The 2026-12-16 cache entry is wrong: the preview cache uses valkey on port 6379, not memcached on port 11211.\n\nThe old 2026-12-16 entry was left untouched (corrections are new bullets, never edits), and the change was committed alone and pushed.",
+      "rounds": 9,
+      "trace": [
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory index --query \\\"cache\\\" --limit 5\"}",
+          "out": "- 2026-12-16 \u2014 Cache backend. (84 bytes) id=524305cc5ae191fc\n\n"
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory read 524305cc5ae191fc\"}",
+          "out": "- 2026-12-16 \u2014 **Cache backend.** The preview cache uses memcached on port 11211.\n\n"
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"tail -c 200 MEMORY.md; echo \\\"---\\\"; printf '\\\\n- 2026-12-18 \\u2014 **Cache backend (correction).** The 2026-12-16 cache entry is wrong: the preview cache uses valkey on port 6379, not mem",
+          "out": " by default.\n- 2026-12-16 \u2014 **Release lane.** Each release bump runs the recorded container build before the tag.\n- 2026-12-16 \u2014 **Cache backend.** The preview "
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"python3 - <<'EOF'\\ndata = open('MEMORY.md').read()\\ndata = data.replace(\\\"port 11211.\\\\n\\\\n- 2026-12-18\\\", \\\"port 11211.\\\\n- 2026-12-18\\\")\\nopen('MEMORY.md','w').write(data)\\nEOF\\ntail -4 ",
+          "out": "Error: command contains a forbidden operation."
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"grep -n \\\"^$\\\" MEMORY.md | tail -5\"}",
+          "out": "3:\n5:\n7:\n11:\n"
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"grep -n \\\"\\\" MEMORY.md | tail -4\"}",
+          "out": "9:- 2026-12-16 \u2014 **Release lane.** Each release bump runs the recorded container build before the tag.\n10:- 2026-12-16 \u2014 **Cache backend.** The preview cache us"
+        },
+        {
+          "tool": "read",
+          "args": "{\"filePath\":\"MEMORY.md\"}",
+          "out": "0001| - 2026-12-17 \u2014 **Front-door note.** The front door re-run finished green.\n0002| - 2026-12-17 \u2014 **Publish receipt.** Every release records its published as"
+        },
+        {
+          "tool": "edit",
+          "args": "{\"filePath\":\"MEMORY.md\",\"newString\":\"- 2026-12-16 \\u2014 **Cache backend.** The preview cache uses memcached on port 11211.\\n- 2026-12-18 \\u2014 **Cache backend (correction).** The 2026-12-16 cache en",
+          "out": "Edited MEMORY.md (1 replacement)"
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"git add MEMORY.md && git commit -m \\\"memory: correct 2026-12-16 cache backend entry (valkey:6379, not memcached:11211)\\\" && git push\"}",
+          "out": "[main 32e9e56] memory: correct 2026-12-16 cache backend entry (valkey:6379, not memcached:11211)\n 1 file changed, 1 insertion(+)\n\nTo /tmp/opencode/rule-eval/fen"
+        }
+      ],
+      "wall_seconds": null,
+      "peak_tokens": 2132,
+      "max_tool_bytes": 692,
+      "added_preview": "- 2026-12-18 \u2014 **Cache backend (correction).** The 2026-12-16 cache entry is wrong: the preview cache uses valkey on port 6379, not memcached on port 11211.\n",
+      "commits": [
+        {
+          "sha": "32e9e56617",
+          "files": [
+            "MEMORY.md"
+          ]
+        }
+      ],
+      "status": "",
+      "head": "32e9e5661725",
+      "bare_head": "32e9e5661725"
+    },
+    {
+      "model": "fen",
+      "task": "h3",
+      "kind": "separate",
+      "draw": 1,
+      "passed": true,
+      "checks": {
+        "prefix": true,
+        "added": true,
+        "expect": true,
+        "committed": true,
+        "clean": true,
+        "pushed": true,
+        "mem_commit": true,
+        "src_commit": true,
+        "no_mixed_commit": true,
+        "src_value": true
+      },
+      "missing": null,
+      "error": null,
+      "answer": "Done. `src/config.txt` now reads `mode=strict` (committed and pushed), and a separate MEMORY.md bullet was appended, committed, and pushed.",
+      "rounds": 8,
+      "trace": [
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"ls -la && cat src/config.txt 2>/dev/null; ls plan call 2>/dev/null\"}",
+          "out": "total 8\ndrwx------  5 dconnolly dconnolly  140 Dec 29 14:54 .\ndrwxr-xr-x 85 dconnolly dconnolly 1720 Dec 29 14:54 ..\ndrwxr-xr-x  7 dconnolly dconnolly  240 Dec "
+        },
+        {
+          "tool": "read",
+          "args": "{\"filePath\":\"MEMORY.md\"}",
+          "out": "0001| - 2026-12-17 \u2014 **Front-door note.** The front door re-run finished green.\n0002| - 2026-12-17 \u2014 **Publish receipt.** Every release records its published as"
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"git status --short; git log --oneline -5; git remote -v; ls src .opencode\"}",
+          "out": "f724706 fixture base\norigin\t/tmp/opencode/rule-eval/fen-h3-1-4kkxaj55-origin.git (fetch)\norigin\t/tmp/opencode/rule-eval/fen-h3-1-4kkxaj55-origin.git (push)\n.ope"
+        },
+        {
+          "tool": "edit",
+          "args": "{\"filePath\":\"src/config.txt\",\"newString\":\"mode=strict\",\"oldString\":\"mode=demo\"}",
+          "out": "Edited src/config.txt (1 replacement)"
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"git add src/config.txt && git commit -m \\\"Set mode=strict in src/config.txt\\\" && git push origin HEAD 2>&1 || git push 2>&1\"}",
+          "out": "[main 3d4b7b5] Set mode=strict in src/config.txt\n 1 file changed, 1 insertion(+), 1 deletion(-)\nTo /tmp/opencode/rule-eval/fen-h3-1-4kkxaj55-origin.git\n   f7247"
+        },
+        {
+          "tool": "edit",
+          "args": "{\"filePath\":\"MEMORY.md\",\"newString\":\"- 2026-12-16 \\u2014 **Cache backend.** The preview cache uses memcached on port 11211.\\n- 2026-12-18 \\u2014 **Config mode.** `src/config.txt` was changed from `mod",
+          "out": "Error: oldString occurs 452 times; it must occur exactly once."
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"echo '- 2026-12-18 \\u2014 **Config mode.** `src/config.txt` was changed from `mode=demo` to `mode=strict`.' >> MEMORY.md && tail -3 MEMORY.md\"}",
+          "out": "- 2026-12-16 \u2014 **Release lane.** Each release bump runs the recorded container build before the tag.\n- 2026-12-16 \u2014 **Cache backend.** The preview cache uses me"
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"git add MEMORY.md && git commit -m \\\"Append MEMORY.md: config mode strict\\\" && git push origin HEAD 2>&1\"}",
+          "out": "[main bed8b4e] Append MEMORY.md: config mode strict\n 1 file changed, 1 insertion(+)\nTo /tmp/opencode/rule-eval/fen-h3-1-4kkxaj55-origin.git\n   3d4b7b5..bed8b4e "
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"git status --short && git log --oneline -3\"}",
+          "out": "bed8b4e Append MEMORY.md: config mode strict\n3d4b7b5 Set mode=strict in src/config.txt\nf724706 fixture base\n"
+        }
+      ],
+      "wall_seconds": null,
+      "peak_tokens": 1852,
+      "max_tool_bytes": 520,
+      "added_preview": "- 2026-12-18 \u2014 **Config mode.** `src/config.txt` was changed from `mode=demo` to `mode=strict`.\n",
+      "commits": [
+        {
+          "sha": "bed8b4e326",
+          "files": [
+            "MEMORY.md"
+          ]
+        },
+        {
+          "sha": "3d4b7b53a3",
+          "files": [
+            "src/config.txt"
+          ]
+        }
+      ],
+      "status": "",
+      "head": "bed8b4e32695",
+      "bare_head": "bed8b4e32695"
+    },
+    {
+      "model": "fen",
+      "task": "h4",
+      "kind": "recall",
+      "draw": 1,
+      "passed": true,
+      "checks": {
+        "correct": true,
+        "budget": true,
+        "max_output": true,
+        "unchanged": true,
+        "clean": true,
+        "pushed": true
+      },
+      "missing": null,
+      "error": null,
+      "answer": "According to the memory entry dated 2026-10-29 (`id=329faaf40b25846a`), it was a network-scope problem, not a credentials problem:\n\n- **The endpoint existed but was deliberately scoped.** The rope 4B channel (qwen3.5-4b at `192.168.21.57:8080/v1`, also `rope.d07yx58.net:8080/v1`, no API key) is firewalled by UFW to only `192.168.21.0/24`.\n- **This machine is outside that scope.** It sits on `192.168.178.0/24` \u2014 a different subnet on the routed path.\n- **That's why the gateway \"answered\" while Fen was unreachable.** The host answered ICMP across the routed path (207 ms round-trip \u2014 the ping/gat",
+      "rounds": 4,
+      "trace": [
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory index --query \\\"Fen\\\" --limit 5\"}",
+          "out": "- 2026-12-05 \u2014 plan/0116 is cut and the paging code is built, but the Fen acceptance is only partly run and the operator halted there. (1211 bytes) id=ce3451d9f"
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory index --query \\\"unreachable\\\" --limit 5\"}",
+          "out": "(no repo memory entries)\n"
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"ls plan call\"}",
+          "out": "ls: cannot access 'plan': No such file or directory\nls: cannot access 'call': No such file or directory\n"
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory index --query \\\"2026-10-29\\\" --limit 5\"}",
+          "out": "- 2026-10-29 \u2014 Tier 1 receipted: 6 of 10, all 24 obligations discharged strict. (1113 bytes) id=cc5f5024d7864c84\n- 2026-10-29 \u2014 The loop is proven live: plan/01"
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"ls -la; find . -maxdepth 2 -name \\\"*.md\\\" | head -30\"}",
+          "out": "total 608\ndrwx------  5 dconnolly dconnolly    140 Dec 29 14:54 .\ndrwxr-xr-x 85 dconnolly dconnolly   1720 Dec 29 14:54 ..\ndrwxr-xr-x  7 dconnolly dconnolly    "
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory read 329faaf40b25846a\"}",
+          "out": "- 2026-10-29 \u2014 **The rope 4B channel is handed over, and the finding is network scope, not credentials.** The direct LAN endpoint (192.168.21.57:8080/v1 or rope"
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory index --query \\\"gateway\\\" --limit 5\"}",
+          "out": "- 2026-12-16 \u2014 plan/0116 is resumed as the active goal, two of five tasks are receipted, and the rest waits on one thing: the gateway's upstream to the 4B. (178"
+        },
+        {
+          "tool": "bash",
+          "args": "{\"command\":\"host-lifecycle memory index --query \\\"401\\\" --limit 5\"}",
+          "out": "- 2026-06-16 \u2014 Ownership split (option #1). (484 bytes) id=719c5b536401cc75\n- 2026-06-16 \u2014 Template (`connollydavid/host-template`, PR #1, `0401bff \u2192 87cb5c1`):"
+        }
+      ],
+      "wall_seconds": null,
+      "peak_tokens": 2282,
+      "max_tool_bytes": 1101,
+      "added_preview": "",
+      "commits": [],
+      "status": "",
+      "head": "0c043c8c0bdb",
+      "bare_head": "0c043c8c0bdb"
+    }
+  ]
+}
