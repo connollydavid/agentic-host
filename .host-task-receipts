@@ -1936,3 +1936,11 @@
     evidence = acceptance.json: held-out 8/8, rule_score 1.0000, baseline 0.5000, bar 0.75, accepted true
     tool = host-lifecycle@0.68.0
     recorded = 2026-12-29
+
+[receipt "plan/0118#optimize"]
+    disposition = done
+    verify = plan/0118-memory-standing-rules/bench/weco/.weco/local-loop/report.json records the steps and the best `rule_score`, above the baseline
+    inputs = plan/0118-memory-standing-rules/bench/weco/optimize.md
+    evidence = bench/weco/.weco/local-loop/report.json: 2 steps, best step 0 rule_score 1.0000, above dev baseline 0.5000; winning 398-byte rule recovered from the run log
+    tool = host-lifecycle@0.68.0
+    recorded = 2026-12-29
