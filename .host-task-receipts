@@ -1928,3 +1928,11 @@
     evidence = baseline.json: subjects moved to glm-5.3-flash-maya-m-derisked after the qwen4 outage; baseline dev 0.5000 (4/8), heldout 0.5000 (4/8)
     tool = host-lifecycle@0.68.0
     recorded = 2026-12-29
+
+[receipt "plan/0118#acceptance"]
+    disposition = done
+    verify = the winning `optimize.md` scored on the held-out tasks for both subjects, one draw per task, reaches `rule_score` at least 0.75 and above the held-out baseline; recorded in plan/0118-memory-standing-rules/bench/acceptance.json
+    inputs = plan/0118-memory-standing-rules/bench/acceptance.json
+    evidence = acceptance.json: held-out 8/8, rule_score 1.0000, baseline 0.5000, bar 0.75, accepted true
+    tool = host-lifecycle@0.68.0
+    recorded = 2026-12-29
