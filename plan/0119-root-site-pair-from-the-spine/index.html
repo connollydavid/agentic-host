@@ -202,7 +202,7 @@ recorded under Findings.</p>
 <li>The manual is the superset of the single-file dump, the front-door README and
 the template manual, bi-directionally synced by protocol in this repo.</li>
 <li>The site serves the llmstxt.org pair (<code>llms.txt</code>, <code>llms-full.txt</code>); the stub
-<code>index.html</code> stays, linking both.</li>
+<code>index.html</code> stays and links both.</li>
 <li>The renderer is a <code>host-lifecycle</code> subcommand, generic for a project's root
 domain as <code>book</code> is for its docs subdomain, with a <code>--check</code> drift gate.</li>
 <li>The validation is pre-registered and scientific: Maya
@@ -237,8 +237,8 @@ summary and the link list (the full file, the entrance, the docs site);
 <code>llms-full.txt</code> is the ordered concatenation of the sources under one H1.
 <code>llms --check</code> fails on any drift between the declared sources and a rendered
 pair; the component's release, re-pin and receipt follow.</li>
-<li><strong>Render as-is.</strong> Render the current superset with no new prose and record
-its token count; the treatment envelope follows from the number.</li>
+<li><strong>Render as-is.</strong> Render the current superset exactly as the sources stand
+and record its token count; the treatment envelope follows from the number.</li>
 <li><strong>Bench.</strong> Fixtures, probes with canonical output formats and mechanical
 checkers (classify the case, the next step or the human stop, a fact, a
 procedure), a dev pilot for the baseline rate, the power simulation, and
