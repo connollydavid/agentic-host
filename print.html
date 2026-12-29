@@ -43346,7 +43346,7 @@ go, not at the end. Commit it on its own and push it. Never rewrite or delete an
 old entry; if one was wrong, add a new entry that corrects it and points back.</li>
 </ul>
 <div style="break-before: page; page-break-before: always;"></div><ul>
-<li><strong>Append-only memory.</strong> <code>MEMORY.md</code> is the project log. Add one dated bullet per outcome at the end of the file. Give each bullet a bold title. Commit <code>MEMORY.md</code> alone and push. Never edit or delete an old entry. Write a correction that names it. To recall, run <code>host-lifecycle memory index --query "&lt;word&gt;"</code>, then <code>host-lifecycle memory read &lt;id&gt;</code>. Do not read the whole log.</li>
+<li><strong>Memory.</strong> Append a bullet at the end of <code>MEMORY.md</code> for each finished decision or change. Never edit or delete old entries. Corrections are new bullets stating old and new values. Commit each change alone, never mixing MEMORY.md with other files, and push. Recall: run <code>host-lifecycle memory index --query "&lt;word&gt;" --limit 5</code>, then <code>host-lifecycle memory read &lt;id&gt;</code>. Never grep or read the log.</li>
 </ul>
 <div style="break-before: page; page-break-before: always;"></div><h1 id="software-where"><a class="header" href="#software-where">Software: where</a></h1>
 <p>The action this project produces. Each component is a bare object store with worktrees, not committed into this repo; the recipe below is the reproducibility anchor. Materialize the worktrees locally with:</p>
