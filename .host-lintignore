@@ -76,3 +76,4 @@ plan/0118-memory-standing-rules/bench/acceptance.json
 plan/0118-memory-standing-rules/bench/weco/.weco/
 plan/0118-memory-standing-rules/bench/weco/optimize.md
 plan/0118-memory-standing-rules/bench/weco/baseline.md
+plan/0118-memory-standing-rules/bench/acceptance-398.json
