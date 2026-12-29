@@ -175,14 +175,17 @@
                 <div id="content" class="content">
                     <main>
                         <h1 id="plan0118-the-memory-standing-rule"><a class="header" href="#plan0118-the-memory-standing-rule">plan/0118: the memory standing rule</a></h1>
-<p><strong>Status: cut 2026-12-18, in build</strong> (operator direction: after a peer in a
-fresh session prepended a <code>MEMORY.md</code> entry instead of appending it, use Weco to
+<p><strong>Status: shipped 2026-12-29</strong> (operator direction: after a peer in a fresh
+session prepended a <code>MEMORY.md</code> entry instead of appending it, use Weco to
 upgrade the standing rules; if the rule does not hold here, it will not hold
-for adopters). The canonical template manual's append-only memory rule is the
-candidate prompt. A canned bench measures fresh-session memory handling on
-OpenCode's agent loop and on Fen, Weco optimizes the rule text against the
-dev tasks, held-out acceptance scores the winner, and the winning wording lands
-in the canonical manual and the host manual.</p>
+for adopters). The canonical template manual's append-only memory rule was the
+candidate prompt. A canned bench measured fresh-session memory handling on
+OpenCode's agent loop and on Fen, Weco optimized the rule text against the dev
+tasks, held-out acceptance scored the winner, and the winning wording landed in
+the canonical manual and the host manual. The winning bullet appends each new
+entry at the end of <code>MEMORY.md</code>, states old and new values in corrections, and
+points recall at the paged <code>host-lifecycle memory</code> commands; it scored dev 8/8
+and held-out 8/8, and the bench records are under <code>bench/</code>.</p>
 <h2 id="why"><a class="header" href="#why">Why</a></h2>
 <p>The peer session added its entry at line 1 of <code>MEMORY.md</code>, while the recent
 convention appends at the end. The canonical manual in <code>host-template/AGENTS.md</code>
