@@ -11,7 +11,7 @@ declared sources and never hand-edited. A pre-registered Weco bench scores the
 manual against the entrance README as the baseline, on Maya
 (`glm-5.3-flash-maya-m-derisked`) as the primary subject and Fen
 (`qwen4-35b-a3b-compact`) as the robustness arm. The authority map and the two
-sync directions are recorded as a `call/`.
+sync directions are recorded as a `call/`.; active goal since 2026-12-29
 
 ## Why
 

@@ -2723,3 +2723,9 @@
     tool = host-lifecycle@0.67.0
     recorded = 2026-12-17
     revision = c9cc2a511044cdb74908187749a41de9d00af26d
+
+[receipt "goal" "set"]
+    disposition = done
+    tool = host-lifecycle@0.68.0
+    recorded = 2026-12-29
+    target = plan/0119-root-site-pair-from-the-spine
