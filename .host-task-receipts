@@ -1944,3 +1944,11 @@
     evidence = bench/weco/.weco/local-loop/report.json: 2 steps, best step 0 rule_score 1.0000, above dev baseline 0.5000; winning 398-byte rule recovered from the run log
     tool = host-lifecycle@0.68.0
     recorded = 2026-12-29
+
+[receipt "plan/0118#ship"]
+    disposition = done
+    verify = the winning rule is placed in `host-template/AGENTS.md` and `AGENTS.md`, the gates are green, and `MEMORY.md` records the result
+    inputs = host-template/AGENTS.md, AGENTS.md, MEMORY.md
+    evidence = host-template 08c3ad9 and host 5216a4e20: the winning 399-byte bullet in host-template/AGENTS.md, section 6 wording in AGENTS.md, gates green
+    tool = host-lifecycle@0.68.0
+    recorded = 2026-12-29
