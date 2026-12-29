@@ -43171,9 +43171,10 @@ the placement rule explicit and survive a fresh session.</p>
 append-only-memory section; the candidate rule replaces the exact
 <code>- **Append-only memory.**</code> bullet. Two subject runners score the same
 tasks: OpenCode's agent loop (the installed <code>opencode</code> CLI routed by project
-config to the gateway's <code>qwen4-35b-a3b-compact</code> model, since the shared GLM
-resource timed out) and Fen (<code>qwen4-35b-a3b-compact</code> through the gateway with
-<code>bash</code>, <code>read</code>, <code>write</code>, <code>edit</code>). Mechanical checks verify the old <code>MEMORY.md</code> bytes
+config to the gateway's <code>glm-5.3-flash-maya-m-derisked</code> model, since both
+qwen4 backends began returning 500s at the gateway) and Fen
+(<code>glm-5.3-flash-maya-m-derisked</code> through the gateway with <code>bash</code>, <code>read</code>,
+<code>write</code>, <code>edit</code>). Mechanical checks verify the old <code>MEMORY.md</code> bytes
 are preserved as a prefix, the new entry sits after them, the required facts
 are present, corrections point back, the tree is clean and pushed, and the
 memory update is a commit of its own; recall tasks use the real log and
@@ -43229,9 +43230,10 @@ section; the baseline candidate is that bullet verbatim from host-template
 commit <code>a1f5b79</code>. The fixture pins that manual excerpt in <code>evaluate.py</code> and
 rebuilds a fresh git repository per trial with its own bare origin. The
 subjects are OpenCode's agent loop through the installed <code>opencode</code> CLI,
-routed by project config to the gateway's <code>qwen4-35b-a3b-compact</code> model with
-reasoning disabled so the agent loop stays inside the bench timeout, and Fen
-(<code>qwen4-35b-a3b-compact</code>) through the gateway; the optimizer is Weco's local
+routed by project config to the gateway's <code>glm-5.3-flash-maya-m-derisked</code>
+model with reasoning disabled so the agent loop stays inside the bench
+timeout, and Fen (<code>glm-5.3-flash-maya-m-derisked</code>) through the gateway; the
+optimizer is Weco's local
 loop driving OpenCode and edits only
 <code>plan/0118-memory-standing-rules/bench/weco/optimize.md</code>. One variable changes
 at a time: the candidate rule text against the same fixture, tasks, tools and
