@@ -180,7 +180,8 @@
 clause's turn-end duty was passive and unnamed, and an adopter
 (agentic-openwrt-packages, reported 2027-01-02 at template baseline 08c3ad9,
 host-lifecycle v0.68.0) reported a turn done while the pushed default-branch
-runs were red: the agent ran <code>host-lifecycle ci .</code>, read <code>ok ci host/check — discharged at 73258f4 (92 behind HEAD)</code> as the verdict, and never called the
+runs were red: the agent ran <code>host-lifecycle ci .</code>, read the <code>ok ci host/check</code> line discharged at 73258f4, ninety-two commits behind HEAD, as the
+verdict, and never called the
 forge. Two gaps in the clause contributed, and a third sentence claimed more
 than the tool enforces.</p>
 <h2 id="what-is-measured"><a class="header" href="#what-is-measured">What is measured</a></h2>
@@ -195,8 +196,8 @@ deliberately discharges the host root's lanes at <strong>any revision on the
 current line of HEAD</strong>, printing the discharged revision and its distance
 behind HEAD; only components are held to one revision, their recorded pin.
 This is not drift: plan/0096's addendum rules the receipts-commit lag
-<strong>structural</strong> — the commit that writes a receipt always postdates the run it
-records, so a receipt required <em>at</em> HEAD could never discharge HEAD — and the
+<strong>structural</strong> (the commit that writes a receipt always postdates the run it
+records, so a receipt required <em>at</em> HEAD could never discharge HEAD), and the
 <code>on_current_line</code> ancestor tolerance with the disclosed lag is the design
 that survived CI. The issue's alternative reading ("require the tool to
 reject ancestor receipts") would fight that design and is refused here; the
@@ -214,11 +215,11 @@ pushed default-branch head (<code>gh run list --branch main</code> and <code>gh 
 or the forge's equivalent). Local gates, a clean <code>host-lifecycle ci</code>, and a
 <code>ci</code> receipt at an older commit are <strong>not that read</strong>.</li>
 <li>The non-green rule gains its definition: a non-green <strong>or unread</strong> latest
-run means the turn is not done — fix it in that turn, or record the <code>ci</code>
+run means the turn is not done: fix it in that turn, or record the <code>ci</code>
 receipt carrying the run URL at that head with the non-green conclusion.
 Never report done while the current default-branch run is red or unread.</li>
 <li>The judge sentence states the actual contract: <code>host-lifecycle ci</code> judges
-offline against receipts, never the forge — each component's receipt must
+offline against receipts, never the forge: each component's receipt must
 sit at its recorded pin, and the host root's receipt may sit at any revision
 on the current line, the lag disclosed by naming the discharged revision and
 its distance behind HEAD.</li>
@@ -236,12 +237,14 @@ green</li>
 <li>inputs: host-template/AGENTS.md, host-template/UPGRADING.md</li>
 <li>note: the wording follows the issue's suggested tightening, reconciled to
 the measured judge behavior</li>
+<li>Landed 2027-01-02: the paragraph rewritten at <a href="https://github.com/connollydavid/host-template/commit/00e26b8">00e26b8</a> (prose clean), the ledger entry keyed <code>00e26b8</code> recorded with <code>grep -qsF "are not that read"</code> green, zero pending. The ledger append itself measured a defect of the environment: the CRLF working checkout plus a tool-layer LF append staged a whole-file mixed-EOL blob (<a href="https://github.com/connollydavid/host-template/commit/fa03370">fa03370</a>), repaired to the LF form in <a href="https://github.com/connollydavid/host-template/commit/de31c5f">de31c5f</a> and pinned by a template <code>.gitattributes</code> (<code>*.md text eol=lf</code>) in <a href="https://github.com/connollydavid/host-template/commit/af15783">af15783</a>, the same guard the host has carried since plan/0030</li>
 </ul>
 <h3 id="apply"><a class="header" href="#apply">Apply</a></h3>
 <ul>
 <li>verify: the host manual's receipts paragraph carries the same tightening;
 <code>host-lifecycle upgrade .</code> prints zero pending; the receipts line records</li>
 <li>depends: #spine</li>
+<li>Landed 2027-01-02: the pointer bumped at <a href="https://github.com/connollydavid/agentic-host/commit/45cfd6ee1">45cfd6ee1</a>, the manual's clause re-rendered and <code>upgrade . --record 00e26b8</code> green at <a href="https://github.com/connollydavid/agentic-host/commit/49bc72e57">49bc72e57</a>. The record's write flipped <code>.host-receipts</code> the same way (extensionless, so the <code>*.md</code> attribute missed it): repaired to LF and the receipt family pinned in the host <code>.gitattributes</code> at <a href="https://github.com/connollydavid/agentic-host/commit/ed0f87401">ed0f87401</a></li>
 </ul>
 <h3 id="duty"><a class="header" href="#duty">Duty</a></h3>
 <ul>
