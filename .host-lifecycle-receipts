@@ -2729,3 +2729,27 @@
     tool = host-lifecycle@0.68.0
     recorded = 2026-12-29
     target = plan/0119-root-site-pair-from-the-spine
+
+[receipt "ci" "host/check"]
+    disposition = done
+    evidence = https://github.com/connollydavid/agentic-host/actions/runs/53326382844
+    tool = host-lifecycle@0.64.0
+    recorded = 2027-01-02
+    revision = 1b5197267f12da68549b5f183bcc79b14a5e51d8
+    conclusion = success
+
+[receipt "ci" "host/mdbook"]
+    disposition = done
+    evidence = https://github.com/connollydavid/agentic-host/actions/runs/53326382875
+    tool = host-lifecycle@0.64.0
+    recorded = 2027-01-02
+    revision = 1b5197267f12da68549b5f183bcc79b14a5e51d8
+    conclusion = success
+
+[receipt "ci" "host/reproducible-build"]
+    disposition = done
+    evidence = https://github.com/connollydavid/agentic-host/actions/runs/53326382933
+    tool = host-lifecycle@0.64.0
+    recorded = 2027-01-02
+    revision = 1b5197267f12da68549b5f183bcc79b14a5e51d8
+    conclusion = success
