@@ -1,6 +1,6 @@
 # plan/0120: the turn-end duty names the live read
 
-**Status: cut 2027-01-02, in build** (operator direction: take up
+**Status: complete 2027-01-02** (operator direction: take up
 [host#32](https://github.com/connollydavid/host/issues/32)). The receipts
 clause's turn-end duty was passive and unnamed, and an adopter
 (agentic-openwrt-packages, reported 2027-01-02 at template baseline 08c3ad9,
@@ -82,8 +82,21 @@ manual by the apply.
   repos it pushes (agentic-host, host-template) and records the host lanes'
   receipts at the pushed head citing run URLs, before the turn reports done
 - depends: #apply
+- Landed 2027-01-02: the close read caught this host's own head red (the verify
+  recheck re-opened on an em-dash in this plan's PLAN.md row, the fix having
+  been made locally and never committed, [1b5197267](https://github.com/connollydavid/agentic-host/commit/1b5197267)),
+  which is the exact shape the landed clause refuses: a clean local scan and a
+  clean offline judge said nothing about the pushed bytes. The template's three
+  lanes at [af15783](https://github.com/connollydavid/host-template/commit/af15783) and this
+  host's three lanes at the fixed head
+  ([check](https://github.com/connollydavid/agentic-host/actions/runs/53326382844),
+  [site](https://github.com/connollydavid/agentic-host/actions/runs/53326382875),
+  [reproducible build](https://github.com/connollydavid/agentic-host/actions/runs/53326382933))
+  read green and the host receipts bank at [7f5e0dd04](https://github.com/connollydavid/agentic-host/commit/7f5e0dd04)
 
 ### Records {#records}
 
 - verify: the PLAN.md row, MEMORY, the gate
 - depends: #duty
+- Landed 2027-01-02: the row complete, MEMORY corrected with the uncommitted-fix
+  lesson, the gate green
