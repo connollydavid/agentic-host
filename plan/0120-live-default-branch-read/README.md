@@ -5,8 +5,9 @@
 clause's turn-end duty was passive and unnamed, and an adopter
 (agentic-openwrt-packages, reported 2027-01-02 at template baseline 08c3ad9,
 host-lifecycle v0.68.0) reported a turn done while the pushed default-branch
-runs were red: the agent ran `host-lifecycle ci .`, read `ok ci host/check —
-discharged at 73258f4 (92 behind HEAD)` as the verdict, and never called the
+runs were red: the agent ran `host-lifecycle ci .`, read the `ok ci
+host/check` line discharged at 73258f4, ninety-two commits behind HEAD, as the
+verdict, and never called the
 forge. Two gaps in the clause contributed, and a third sentence claimed more
 than the tool enforces.
 
@@ -22,8 +23,8 @@ than the tool enforces.
   current line of HEAD**, printing the discharged revision and its distance
   behind HEAD; only components are held to one revision, their recorded pin.
   This is not drift: plan/0096's addendum rules the receipts-commit lag
-  **structural** — the commit that writes a receipt always postdates the run it
-  records, so a receipt required *at* HEAD could never discharge HEAD — and the
+  **structural** (the commit that writes a receipt always postdates the run it
+  records, so a receipt required *at* HEAD could never discharge HEAD), and the
   `on_current_line` ancestor tolerance with the disclosed lag is the design
   that survived CI. The issue's alternative reading ("require the tool to
   reject ancestor receipts") would fight that design and is refused here; the
@@ -42,11 +43,11 @@ The clause keeps its shape and tightens in place:
    or the forge's equivalent). Local gates, a clean `host-lifecycle ci`, and a
    `ci` receipt at an older commit are **not that read**.
 2. The non-green rule gains its definition: a non-green **or unread** latest
-   run means the turn is not done — fix it in that turn, or record the `ci`
+   run means the turn is not done: fix it in that turn, or record the `ci`
    receipt carrying the run URL at that head with the non-green conclusion.
    Never report done while the current default-branch run is red or unread.
 3. The judge sentence states the actual contract: `host-lifecycle ci` judges
-   offline against receipts, never the forge — each component's receipt must
+   offline against receipts, never the forge: each component's receipt must
    sit at its recorded pin, and the host root's receipt may sit at any revision
    on the current line, the lag disclosed by naming the discharged revision and
    its distance behind HEAD.
@@ -66,12 +67,14 @@ manual by the apply.
 - inputs: host-template/AGENTS.md, host-template/UPGRADING.md
 - note: the wording follows the issue's suggested tightening, reconciled to
   the measured judge behavior
+- Landed 2027-01-02: the paragraph rewritten at [00e26b8](https://github.com/connollydavid/host-template/commit/00e26b8) (prose clean), the ledger entry keyed `00e26b8` recorded with `grep -qsF "are not that read"` green, zero pending. The ledger append itself measured a defect of the environment: the CRLF working checkout plus a tool-layer LF append staged a whole-file mixed-EOL blob ([fa03370](https://github.com/connollydavid/host-template/commit/fa03370)), repaired to the LF form in [de31c5f](https://github.com/connollydavid/host-template/commit/de31c5f) and pinned by a template `.gitattributes` (`*.md text eol=lf`) in [af15783](https://github.com/connollydavid/host-template/commit/af15783), the same guard the host has carried since plan/0030
 
 ### Apply {#apply}
 
 - verify: the host manual's receipts paragraph carries the same tightening;
   `host-lifecycle upgrade .` prints zero pending; the receipts line records
 - depends: #spine
+- Landed 2027-01-02: the pointer bumped at [45cfd6ee1](https://github.com/connollydavid/agentic-host/commit/45cfd6ee1), the manual's clause re-rendered and `upgrade . --record 00e26b8` green at [49bc72e57](https://github.com/connollydavid/agentic-host/commit/49bc72e57). The record's write flipped `.host-receipts` the same way (extensionless, so the `*.md` attribute missed it): repaired to LF and the receipt family pinned in the host `.gitattributes` at [ed0f87401](https://github.com/connollydavid/agentic-host/commit/ed0f87401)
 
 ### Duty {#duty}
 
