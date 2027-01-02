@@ -1,3 +1,14 @@
 # Normalize authored docs to LF so host-lint --docs and the verify gate see identical
 # bytes across the Windows/WSL/Linux-CI split (plan/0030 D3/D4 determinism).
 *.md text eol=lf
+# The receipt and recipe family is tool-written with LF bytes; pin it so a
+# Windows checkout + tool append cannot stage a mixed-EOL blob (the 00e26b8
+# record flipped .host-receipts on 2027-01-02, measured in plan/0120).
+.host text eol=lf
+.host-receipts text eol=lf
+.host-lifecycle-receipts text eol=lf
+.host-task-receipts text eol=lf
+.host-software text eol=lf
+.host-inventory text eol=lf
+.host-lintignore text eol=lf
+.host-corpus text eol=lf
